@@ -1,0 +1,76 @@
+{
+  "restaurant": {
+    "id": "video-BV1zLMHzcERj",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/邯郸%20好再来",
+    "name": "好再来饭店",
+    "province": "河北",
+    "city": "邯郸",
+    "address": "河北省邯郸市曲周县依庄乡",
+    "addressCandidates": [],
+    "longitude": 115.202292,
+    "latitude": 36.666144,
+    "coverImage": "assets/images/covers/BV1zLMHzcERj.jpg",
+    "cuisine": "冀菜",
+    "averagePrice": 245,
+    "totalSpend": 245,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1zLMHzcERj/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "溜肥肠",
+        "price": 60.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 193.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1zLMHzcERj/dish-39fd484a87fda8e9edea.jpg",
+        "evidence": "60 就这个菜量",
+        "priceEvidence": "60 就这个菜量",
+        "sourceTime": 190.5,
+        "imageTime": 189.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 60.0,
+            "currency": "CNY",
+            "time": 193.0,
+            "evidence": "60 就这个菜量",
+            "source": "ocr"
+          },
+          {
+            "price": 60.0,
+            "evidence": "60 就这个菜量",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 193.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为邯郸·好再来；公开地图结果对应好再来饭店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1zLMHzcERj",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "60067e6459cb4fc2c618651d97e72d7b13b10d818cc7ff78b4dd93fc9084cd2c"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.264307+00:00"
+}

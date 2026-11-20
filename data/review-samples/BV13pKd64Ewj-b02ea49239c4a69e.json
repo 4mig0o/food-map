@@ -1,0 +1,715 @@
+{
+  "restaurant": {
+    "id": "video-BV13pKd64Ewj",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "district-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E6%9B%BC%E8%B0%B7%20SOMSOM%20%E9%A4%90%E5%8E%85%20%E5%9C%B0%E5%9D%80",
+    "name": "SOM SOM Seafood",
+    "province": "海外",
+    "city": "曼谷",
+    "address": "659 Chulalongkorn 4 Alley, Wang Mai, Pathum Wan, Bangkok 10330, Thailand",
+    "addressCandidates": [],
+    "longitude": 100.5274,
+    "latitude": 13.7426,
+    "coverImage": "assets/images/covers/BV13pKd64Ewj.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 618,
+    "totalSpend": 618,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV13pKd64Ewj",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "合人民币",
+            "time": 14,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币",
+            "time": 14.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000064.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000065.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000066.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "90人民币",
+            "time": 41.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000084.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000147.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000356.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000357.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000485.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000486.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000487.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000488.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000489.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000490.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.75,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031750-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000032250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000073260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.767,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177760-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000178260-8865ea10.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "鱼露炸鲈鱼",
+        "price": 90.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "人民币（视频口述折算）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 41.5,
+        "description": "",
+        "image": "assets/images/analysis/BV13pKd64Ewj/dish-3cab62787152f2d0fff1.jpg",
+        "evidence": "鱼露炸鲈鱼",
+        "priceEvidence": "90人民币",
+        "sourceTime": 37.5,
+        "imageTime": 38.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 90.0,
+            "currency": "CNY",
+            "time": 41.5,
+            "evidence": "90人民币",
+            "source": "ocr"
+          },
+          {
+            "price": 90.0,
+            "evidence": "90人民币",
+            "unit": "人民币（视频口述折算）",
+            "currency": "CNY",
+            "time": 41.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "合人民币",
+            "time": 14,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币",
+            "time": 14.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000064.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000065.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000066.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "90人民币",
+            "time": 41.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000084.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000147.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000356.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000357.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000485.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000486.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000487.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000488.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000489.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000490.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.75,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031750-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000032250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000073260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.767,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177760-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000178260-8865ea10.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "冬阴蟹肉炒饭",
+        "price": 40.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "人民币（视频口述折算）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 73.0,
+        "description": "",
+        "image": "assets/images/analysis/BV13pKd64Ewj/dish-c218191e5963a383998c.jpg",
+        "evidence": "冬阴蟹肉炒饭",
+        "priceEvidence": "40人民币",
+        "sourceTime": 71.0,
+        "imageTime": 72.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 40.0,
+            "currency": "CNY",
+            "time": 73.0,
+            "evidence": "40人民币",
+            "source": "ocr"
+          },
+          {
+            "price": 40.0,
+            "evidence": "40人民币",
+            "unit": "人民币（视频口述折算）",
+            "currency": "CNY",
+            "time": 73.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [
+          {
+            "text": "合人民币",
+            "time": 14,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币",
+            "time": 14.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000064.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000065.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000066.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "90人民币",
+            "time": 41.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000084.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000147.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000356.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000357.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000485.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000486.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000487.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000488.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000489.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000490.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.75,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031750-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000032250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000073260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.767,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177760-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000178260-8865ea10.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "黄咖喱蟹",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "人民币（视频口述折算）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV13pKd64Ewj/dish-3694769da9aebab8eae3.jpg",
+        "evidence": "黄咖喱蟹690泰铢",
+        "priceEvidence": "",
+        "sourceTime": 95.5,
+        "imageTime": 96.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 150.0,
+            "currency": "CNY",
+            "time": 98.5,
+            "evidence": "就是150一个",
+            "source": "ocr",
+            "verification": "amount-or-name-association-unconfirmed"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "合人民币",
+            "time": 14,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币",
+            "time": 14.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000064.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000065.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000066.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "90人民币",
+            "time": 41.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000084.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000147.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000356.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000357.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000485.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 242.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000486.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000487.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 243.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000488.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000489.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合人民币是600多",
+            "time": 244.5,
+            "image": "analysis-work/BV13pKd64Ewj/timeline-frames/b4ca23b70cc9687e/frame-000490.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 31.75,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000031750-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "凭啥它200人民币一个",
+            "time": 32.25,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000032250-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "40人民币",
+            "time": 73.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000073260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177260-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 177.767,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000177760-8865ea10.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "合100人民币一个",
+            "time": 178.267,
+            "image": "analysis-work/BV13pKd64Ewj/evidence-frames/request-000178260-8865ea10.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "烤河虾",
+        "price": 100.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "人民币/只（视频口述折算）",
+        "quantity": 2.0,
+        "quantityUnit": "只",
+        "priceTime": 177.5,
+        "description": "",
+        "image": "assets/images/analysis/BV13pKd64Ewj/dish-fb61cee27921e1e36a16.jpg",
+        "evidence": "烤河虾",
+        "priceEvidence": "合100人民币一个",
+        "sourceTime": 162.5,
+        "imageTime": 164.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 177.5,
+            "evidence": "合100人民币一个",
+            "source": "ocr"
+          },
+          {
+            "price": 100.0,
+            "evidence": "合100人民币一个",
+            "unit": "人民币/只（视频口述折算）",
+            "quantity": 2.0,
+            "quantityUnit": "只",
+            "currency": "CNY",
+            "time": 177.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV13pKd64Ewj",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "fa450104fc41e0dedc872cc7ec369cd7147995011b6c9771d04e325e53037065"
+  },
+  "before": {},
+  "at": "2026-11-02T11:39:43.346826+00:00"
+}

@@ -1,0 +1,228 @@
+{
+  "restaurant": {
+    "id": "video-BV1ZT42167Mb",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E6%9D%AD%E5%B7%9E%20%E8%8C%B6%E4%BA%BA%E6%9D%91",
+    "name": "茶人村·只此江南",
+    "province": "浙江",
+    "city": "杭州",
+    "address": "浙江省杭州市西湖区龙井路99号",
+    "addressCandidates": [],
+    "longitude": 120.126803,
+    "latitude": 30.234534,
+    "coverImage": "assets/images/covers/BV1ZT42167Mb.jpg",
+    "cuisine": "杭帮/浙菜",
+    "averagePrice": 506,
+    "totalSpend": 506,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1ZT42167Mb/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "茶人脆皮鸡",
+        "price": 108.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/半只",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 16.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1ZT42167Mb/dish-9743aa0731c650bd37e6.jpg",
+        "evidence": "108就是半只鸡",
+        "priceEvidence": "108就是半只鸡",
+        "sourceTime": 14.0,
+        "imageTime": 27.0,
+        "variant": "半只",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 16.0,
+            "evidence": "108就是半只鸡",
+            "source": "ocr"
+          },
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 16.0,
+            "evidence": "108就是半只鸡",
+            "unit": "元/半只"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香芋煲",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 44.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1ZT42167Mb/dish-a01b9ea9bb3d04374b66.jpg",
+        "evidence": "小份58",
+        "priceEvidence": "小份58",
+        "sourceTime": 43.5,
+        "imageTime": 45.0,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 44.0,
+            "evidence": "小份58",
+            "source": "ocr"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 44.0,
+            "evidence": "小份58",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "虾汤八宝豆",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 94.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1ZT42167Mb/dish-756a54e30adc67048ea4.jpg",
+        "evidence": "虾汤八宝豆88",
+        "priceEvidence": "虾汤八宝豆88",
+        "sourceTime": 94.5,
+        "imageTime": 93.813,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 94.5,
+            "evidence": "虾汤八宝豆88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 94.5,
+            "evidence": "虾汤八宝豆88",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "红烧肉",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/块",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 126.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1ZT42167Mb/dish-0d770fa2e2ffb779ed70.jpg",
+        "evidence": "38一块",
+        "priceEvidence": "38一块",
+        "sourceTime": 125.313,
+        "imageTime": 126.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 126.0,
+            "evidence": "38一块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 126.0,
+            "evidence": "38一块",
+            "unit": "元/块"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "私房鳅鱼小份168"
+          }
+        ],
+        "name": "私房鳅鱼",
+        "price": 168.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 136.379,
+        "description": "",
+        "image": "assets/images/analysis/BV1ZT42167Mb/dish-8c55884766715b77242f.jpg",
+        "evidence": "私房鳅鱼小份168",
+        "priceEvidence": "私房鳅鱼小份168",
+        "sourceTime": 136.379,
+        "imageTime": 136.379,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 136.379,
+            "evidence": "私房鳅鱼小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "evidence": "私房鳅鱼小份168",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 136.379
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1ZT42167Mb",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "2001816428d3870012ae692699d67ce193cfc1867916415c763453573c5d79fb"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.345745+00:00"
+}

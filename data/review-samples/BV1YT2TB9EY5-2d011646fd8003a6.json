@@ -1,0 +1,348 @@
+{
+  "restaurant": {
+    "id": "video-BV1YT2TB9EY5",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/西双版纳%20佤王宴",
+    "name": "佤王宴·民族文化餐厅(景洪店)",
+    "province": "云南",
+    "city": "景洪",
+    "address": "云南省西双版纳傣族自治州景洪市嘎洒街道庄慕路曼养广68号102室（近曼弄枫村委会）",
+    "addressCandidates": [],
+    "longitude": 100.823115,
+    "latitude": 21.980269,
+    "coverImage": "assets/images/covers/BV1YT2TB9EY5.jpg",
+    "cuisine": "滇菜/云南菜",
+    "averagePrice": 270,
+    "totalSpend": 270,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1YT2TB9EY5/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "飘香里脊",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 127.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1YT2TB9EY5/dish-79d19da239fb5241aaa2.jpg",
+        "evidence": "飘香里脊98",
+        "priceEvidence": "飘香里脊98",
+        "sourceTime": 127.0,
+        "imageTime": 126.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 127.0,
+            "evidence": "飘香里脊98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 127.0,
+            "evidence": "飘香里脊98",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "佐料炒牛肉",
+        "price": 79.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 81.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1YT2TB9EY5/dish-feca41370cf8be6a8c85.jpg",
+        "evidence": "佐料炒牛肉79",
+        "priceEvidence": "佐料炒牛肉79",
+        "sourceTime": 81.5,
+        "imageTime": 80.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 79.0,
+            "currency": "UNKNOWN",
+            "time": 81.5,
+            "evidence": "佐料炒牛肉79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "UNKNOWN",
+            "time": 81.25,
+            "evidence": "佐料炒牛肉79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "UNKNOWN",
+            "time": 81.0,
+            "evidence": "佐料炒牛肉79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "UNKNOWN",
+            "time": 80.75,
+            "evidence": "佐料炒牛肉79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "UNKNOWN",
+            "time": 80.5,
+            "evidence": "佐料炒牛肉79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "UNKNOWN",
+            "time": 80.25,
+            "evidence": "佐料炒牛肉79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "UNKNOWN",
+            "time": 80.0,
+            "evidence": "佐料炒牛肉79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "evidence": "佐料炒牛肉79",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 81.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "佤族鸡肉烂饭",
+        "price": 59.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 22.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1YT2TB9EY5/dish-2cfa702feeb7d5fb01b2.jpg",
+        "evidence": "佤族鸡肉烂饭59",
+        "priceEvidence": "佤族鸡肉烂饭59",
+        "sourceTime": 22.0,
+        "imageTime": 21.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 22.0,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 21.75,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 21.5,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 21.25,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 21.0,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 20.75,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 20.5,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 20.25,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 20.0,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "currency": "UNKNOWN",
+            "time": 19.75,
+            "evidence": "佤族鸡肉烂饭59",
+            "source": "ocr"
+          },
+          {
+            "price": 59.0,
+            "evidence": "佤族鸡肉烂饭59",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 22.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老奶洋芋炒茼蒿",
+        "price": 29.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 183.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1YT2TB9EY5/dish-77c7d055224c036d2181.jpg",
+        "evidence": "老奶洋芋炒筒蒿29",
+        "priceEvidence": "老奶洋芋炒筒蒿29",
+        "sourceTime": 183.0,
+        "imageTime": 182.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 183.0,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 182.5,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 182.25,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 181.75,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 181.5,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 181.25,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 181.0,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 182.75,
+            "evidence": "老奶洋芋炒茴蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "UNKNOWN",
+            "time": 182.0,
+            "evidence": "老奶洋芋炒茴蒿29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "evidence": "老奶洋芋炒筒蒿29",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 183.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为西双版纳·佤王宴；公开地图结果对应景洪店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1YT2TB9EY5",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "6c62e1c31a70cefff4ea910bc1f8fa10a6aed069f822826bf5fb1214e168ad3d"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.967980+00:00"
+}

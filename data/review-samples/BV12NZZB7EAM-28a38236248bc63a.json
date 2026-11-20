@@ -1,0 +1,69 @@
+{
+  "restaurant": {
+    "id": "video-BV12NZZB7EAM",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "district-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E6%AF%95%E8%8A%82%20%E8%BE%BE%E8%BE%BE%E7%82%92%E9%B8%A1%20%E5%9C%B0%E5%9D%80",
+    "name": "达达炒鸡",
+    "province": "贵州",
+    "city": "毕节",
+    "address": "贵州省毕节市七星关区市西街道和平社区沿河路菜市场61号门面",
+    "addressCandidates": [],
+    "longitude": 105.2927,
+    "latitude": 27.3018,
+    "coverImage": "assets/images/covers/BV12NZZB7EAM.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 1,
+    "totalSpend": 1,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV12NZZB7EAM",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "炒鸡",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "麻辣，带鲜辣椒香和清新的感觉，味道不错。",
+        "image": "assets/images/analysis/BV12NZZB7EAM/dish-b581553949a802f6c3e3.jpg",
+        "evidence": "约100秒上菜/品尝阶段大盘炒鸡特写；炒鸡",
+        "priceEvidence": "",
+        "sourceTime": 100.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 138.0,
+            "currency": "CNY",
+            "time": 27.75,
+            "evidence": "138元",
+            "source": "ocr"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV12NZZB7EAM",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "52ce4b1eae530b45d476f2399a08a44b70325dc6bd6f4dd3d4d7ea5f5f11d9be"
+  },
+  "before": {},
+  "at": "2026-11-06T06:46:42.962902+00:00"
+}

@@ -1,0 +1,226 @@
+{
+  "restaurant": {
+    "id": "video-BV1iLsuzhE7X",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/承德%20满族八大碗",
+    "name": "乔家满族八大碗(流水沟店)",
+    "province": "河北",
+    "city": "承德",
+    "address": "河北省承德市双桥区太平桥1号（中兴路与流水沟路交叉口）",
+    "addressCandidates": [],
+    "longitude": 117.945717,
+    "latitude": 40.983968,
+    "coverImage": "assets/images/covers/BV1iLsuzhE7X.jpg",
+    "cuisine": "冀菜",
+    "averagePrice": 338,
+    "totalSpend": 338,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1iLsuzhE7X/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "杏仁水豆腐",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 45.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1iLsuzhE7X/dish-395e07c164d75d2c8162.jpg",
+        "evidence": "48",
+        "priceEvidence": "48",
+        "sourceTime": 39.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 45.5,
+            "evidence": "48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 45.5,
+            "evidence": "48",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老满族过年菜",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/小份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 154.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1iLsuzhE7X/dish-21dccfa21516ebcd20fa.jpg",
+        "evidence": "小份58",
+        "priceEvidence": "小份58",
+        "sourceTime": 152.5,
+        "imageTime": null,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 154.5,
+            "evidence": "小份58",
+            "source": "ocr"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 154.5,
+            "evidence": "小份58",
+            "unit": "元/小份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "满族烧麦",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/屉",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 190.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1iLsuzhE7X/dish-f65717c082a7e0330069.jpg",
+        "evidence": "这一屉烧麦58",
+        "priceEvidence": "这一屉烧麦58",
+        "sourceTime": 187.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 190.5,
+            "evidence": "这一屉烧麦58",
+            "source": "ocr"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 190.5,
+            "evidence": "这一屉烧麦58",
+            "unit": "元/屉"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酱卤松子雀",
+        "price": 19.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/只",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 119.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1iLsuzhE7X/dish-5ca00a8f53a0295ed12a.jpg",
+        "evidence": "19块钱一只",
+        "priceEvidence": "19块钱一只",
+        "sourceTime": 117.5,
+        "imageTime": 118.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 19.0,
+            "currency": "CNY",
+            "time": 119.5,
+            "evidence": "19块钱一只",
+            "source": "ocr",
+            "unit": "元/只"
+          },
+          {
+            "price": 19.0,
+            "evidence": "19块钱一只",
+            "unit": "元/只",
+            "currency": "CNY",
+            "time": 119.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "阿玛尊肉拼盘",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 59.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1iLsuzhE7X/dish-c6719b03f2b4e9424b94.jpg",
+        "evidence": "阿玛尊肉拼盘小份48",
+        "priceEvidence": "阿玛尊肉拼盘小份48",
+        "sourceTime": 59.5,
+        "imageTime": 60.0,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 59.5,
+            "evidence": "阿玛尊肉拼盘小份48",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 48.0,
+            "evidence": "阿玛尊肉拼盘小份48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 59.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为承德·满族八大碗；公开地图结果对应乔家满族八大碗。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1iLsuzhE7X",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "44caa2fd0b5bc95b9742b4c958110287ede438375945ac6deec8ad86388aac7e"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.200466+00:00"
+}

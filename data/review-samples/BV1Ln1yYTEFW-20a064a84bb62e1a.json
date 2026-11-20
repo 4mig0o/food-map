@@ -1,0 +1,113 @@
+{
+  "restaurant": {
+    "id": "video-BV1Ln1yYTEFW",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/梅州%20叶家饭店",
+    "name": "叶家饭店(叶剑英元帅纪念园店)",
+    "province": "广东",
+    "city": "梅州",
+    "address": "广东省梅州市梅县区雁洋镇雁上村下虎形（叶剑英故居侧）",
+    "addressCandidates": [],
+    "longitude": 116.344038,
+    "latitude": 24.420605,
+    "coverImage": "assets/images/covers/BV1Ln1yYTEFW.jpg",
+    "cuisine": "粤港菜",
+    "averagePrice": 215,
+    "totalSpend": 215,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1Ln1yYTEFW/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "盐蒸农家鸡",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 112.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1Ln1yYTEFW/dish-9fdeae7c67baa245bd49.jpg",
+        "evidence": "嗯盐蒸农家鸡118",
+        "priceEvidence": "嗯盐蒸农家鸡118",
+        "sourceTime": 110.37,
+        "imageTime": 112.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 112.5,
+            "evidence": "嗯盐蒸农家鸡118",
+            "source": "ocr"
+          },
+          {
+            "price": 118.0,
+            "evidence": "嗯盐蒸农家鸡118",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 112.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "红焖客家素豆腐",
+        "price": 28.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 96.296,
+        "description": "",
+        "image": "assets/images/analysis/BV1Ln1yYTEFW/dish-417bed5e12c841e6f650.jpg",
+        "evidence": "红焖客家素豆腐；28里边没有加肉的家常菜",
+        "priceEvidence": "红焖客家素豆腐；28里边没有加肉的家常菜",
+        "sourceTime": 94.81,
+        "imageTime": 95.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 96.296,
+            "evidence": "红焖客家素豆腐；28里边没有加肉的家常菜",
+            "source": "ocr"
+          },
+          {
+            "price": 28.0,
+            "evidence": "红焖客家素豆腐；28里边没有加肉的家常菜",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 96.296
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1Ln1yYTEFW",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "1eaa1c788c0d67ea864227d9a1569c3c6954309c5f0ffe9785ce3b0b4208f274"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.995331+00:00"
+}

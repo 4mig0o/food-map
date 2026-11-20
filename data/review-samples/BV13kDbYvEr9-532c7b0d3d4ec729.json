@@ -1,0 +1,188 @@
+{
+  "restaurant": {
+    "id": "video-BV13kDbYvEr9",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/珲春%20震海贝烤贝",
+    "name": "震海贝烤贝(珲春店)",
+    "province": "吉林",
+    "city": "珲春",
+    "address": "吉林省珲春市森林山大路环亚山城A区66栋101号门市",
+    "addressCandidates": [],
+    "longitude": 130.371977,
+    "latitude": 42.894835,
+    "coverImage": "assets/images/covers/BV13kDbYvEr9.jpg",
+    "cuisine": "东北菜",
+    "averagePrice": 644,
+    "totalSpend": 644,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV13kDbYvEr9/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "板蟹",
+        "price": 155.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 91.08,
+        "description": "板蟹拆开上桌，壳里装了蟹黄拌的料；博主这条二斤三两八。",
+        "image": "assets/images/analysis/BV13kDbYvEr9/dish-1d66dd98083756117076.jpg",
+        "evidence": "海蟹一百五十五一斤",
+        "priceEvidence": "海蟹一百五十五一斤",
+        "sourceTime": 18.18,
+        "imageTime": 94.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 155.0,
+            "currency": "CNY",
+            "time": 91.08,
+            "evidence": "海蟹一百五十五一斤",
+            "source": "video"
+          },
+          {
+            "price": 155.0,
+            "currency": "CNY",
+            "time": 91.08,
+            "evidence": "海蟹一百五十五一斤",
+            "unit": "元/斤"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄贝",
+        "price": 65.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 55.44,
+        "description": "三个黄贝一斤零八钱、合 70 块两毛；博主说口感可以、肯定是鲜活的。",
+        "image": "assets/images/analysis/BV13kDbYvEr9/dish-999c343c116658e6ee53.jpg",
+        "evidence": "这黄贝仨六十五一斤",
+        "priceEvidence": "这黄贝仨六十五一斤",
+        "sourceTime": 55.44,
+        "imageTime": 55.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 65.0,
+            "currency": "CNY",
+            "time": 55.44,
+            "evidence": "这黄贝仨六十五一斤",
+            "source": "video"
+          },
+          {
+            "price": 65.0,
+            "currency": "CNY",
+            "time": 55.44,
+            "evidence": "这黄贝仨六十五一斤",
+            "unit": "元/斤"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "牛肉",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 65.09,
+        "description": "用贝壳垫着在炭火上烤的牛肉，博主说筋膜比较多、脂肪含量不大。",
+        "image": "assets/images/analysis/BV13kDbYvEr9/dish-fdfaadab5b41ef36acb9.jpg",
+        "evidence": "牛肉38",
+        "priceEvidence": "牛肉38",
+        "sourceTime": 65.09,
+        "imageTime": 65.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 65.09,
+            "evidence": "牛肉38",
+            "source": "video"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 65.09,
+            "evidence": "牛肉38",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "扇贝",
+        "price": 95.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 36.5,
+        "description": "",
+        "image": "assets/images/analysis/BV13kDbYvEr9/dish-210c637a09a6537fab32.jpg",
+        "evidence": "95一斤",
+        "priceEvidence": "95一斤",
+        "sourceTime": 34.98,
+        "imageTime": 35.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 95.0,
+            "currency": "CNY",
+            "time": 36.5,
+            "evidence": "95一斤",
+            "source": "ocr",
+            "unit": "元/斤"
+          },
+          {
+            "price": 95.0,
+            "evidence": "95一斤",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 36.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV13kDbYvEr9",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "8675a9707017a368fb56657159a6b1849b66b0e5f54e0b0b25c74be9970cfec8"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.481095+00:00"
+}

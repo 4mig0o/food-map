@@ -1,5 +1,4 @@
 import json
-import base64
 import hashlib
 import html
 import math
@@ -11,12 +10,14 @@ import sys
 import tempfile
 import threading
 import time
+import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 from urllib.request import Request, urlopen
 from analysis_jobs import AnalysisCancelled, AnalysisJobManager
 import overall_reviews
+import restaurant_storage
 import store_expansion
 import store_expansion_runner
 from bilibili_client import BilibiliError, VIDEO_ID, auth_status as check_bilibili_auth_status, fetch_recent_videos, get_cookie
@@ -42,7 +43,7 @@ DATA_LOCK = threading.RLock()
 JOB_MANAGERS = {}
 EXPANSION_MANAGERS = {}
 EXPANSION_ACTIVE = {"queued", "running", "cancelling"}
-APP_VERSION = "food-map-analysis-20261111-57"
+APP_VERSION = "food-map-analysis-20261121-58"
 # 菜品价格允许的币种（2026-11-20 用户要求新增泰铢、澳门币、其他）。
 #   CNY 人民币 / HKD 港币 / THB 泰铢 / MOP 澳门币 / OTHER 其他
 PRICE_CURRENCIES = (None, "CNY", "HKD", "THB", "MOP", "KRW", "OTHER")
@@ -134,9 +135,10 @@ def run_analysis_video(video, root, progress_callback, cancel_event):
 def job_manager_for(root=None):
     root = Path(root or ROOT).resolve()
     key = str(root)
-    if key not in JOB_MANAGERS:
-        JOB_MANAGERS[key] = AnalysisJobManager(root, run_analysis_video)
-    return JOB_MANAGERS[key]
+    with DATA_LOCK:
+        if key not in JOB_MANAGERS:
+            JOB_MANAGERS[key] = AnalysisJobManager(root, run_analysis_video)
+        return JOB_MANAGERS[key]
 
 
 def analysis_capabilities_cached(root=None, force=False):
@@ -293,22 +295,7 @@ def known_video_ids():
     return known
 
 
-def write_json(path, data):
-    """Write JSON atomically so an interrupted update cannot corrupt the source file."""
-    path = Path(path)
-    path.parent.mkdir(parents=True, exist_ok=True)
-    payload = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
-    with tempfile.NamedTemporaryFile(
-        "w", encoding="utf-8", dir=path.parent, prefix=f".{path.name}.", suffix=".tmp", delete=False
-    ) as handle:
-        temporary = Path(handle.name)
-        handle.write(payload)
-        handle.flush()
-        os.fsync(handle.fileno())
-    try:
-        os.replace(temporary, path)
-    finally:
-        temporary.unlink(missing_ok=True)
+write_json = restaurant_storage.write_json
 
 
 def is_within_root(path):
@@ -320,15 +307,7 @@ def is_within_root(path):
 
 
 def backup_file(path):
-    path = Path(path)
-    if not path.is_file():
-        return None
-    backup_dir = ROOT / "data" / "backups"
-    backup_dir.mkdir(parents=True, exist_ok=True)
-    stamp = __import__("datetime").datetime.now().strftime("%Y%m%d-%H%M%S-%f")
-    backup = backup_dir / f"{path.stem}-{stamp}{path.suffix}"
-    shutil.copy2(path, backup)
-    return backup
+    return restaurant_storage.backup_file(ROOT, path)
 
 
 def require_text(value, field, errors, maximum=500):
@@ -362,7 +341,7 @@ def validate_restaurant(restaurant, video_id):
     if not isinstance(restaurant, dict):
         return {"restaurant": "必须是对象"}
     for field in ("name", "province", "city", "address"):
-        require_text(restaurant.get(field), f"restaurant.{field}", errors, 300)
+        restaurant[field] = require_text(restaurant.get(field), f"restaurant.{field}", errors, 300)
 
     longitude = restaurant.get("longitude")
     latitude = restaurant.get("latitude")
@@ -387,14 +366,16 @@ def validate_restaurant(restaurant, video_id):
     if video_url and not re.match(r"^https://www\.bilibili\.com/video/BV[0-9A-Za-z]+/?(?:\?.*)?$", str(video_url)):
         errors["restaurant.videoUrl"] = "必须是 B 站视频链接"
 
-    for field in ("averagePrice", "totalSpend", "rating"):
+    for field in ("averagePrice", "totalSpend", "people", "rating"):
         value = restaurant.get(field)
         if value in (None, ""):
             restaurant[field] = None
             continue
         try:
             number = float(value)
-            if not __import__("math").isfinite(number) or number < 0:
+            if isinstance(value, bool) or not math.isfinite(number) or number < 0:
+                raise ValueError
+            if field == "people" and (number < 1 or not number.is_integer()):
                 raise ValueError
             if field == "rating" and number > 5:
                 raise ValueError
@@ -402,102 +383,138 @@ def validate_restaurant(restaurant, video_id):
         except (TypeError, ValueError):
             errors[f"restaurant.{field}"] = "必须是非负数字" + ("且不超过 5" if field == "rating" else "")
 
-    dishes = restaurant.get("dishes", [])
-    if not isinstance(dishes, list):
-        errors["restaurant.dishes"] = "必须是数组"
-        return errors
-    if len(dishes) > 100:
-        errors["restaurant.dishes"] = "单店最多保存 100 道菜"
-    for index, dish in enumerate(dishes):
-        prefix = f"restaurant.dishes[{index}]"
-        if not isinstance(dish, dict):
-            errors[prefix] = "必须是对象"
-            continue
-        require_text(dish.get("name"), f"{prefix}.name", errors, 120)
-        evidence = dish.get("evidence")
-        if isinstance(evidence, list) and all(isinstance(item, str) for item in evidence):
-            evidence = "；".join(item.strip() for item in evidence if item.strip())
-        dish["evidence"] = require_text(evidence, f"{prefix}.evidence", errors, 1000)
-        image = dish.get("image")
-        if not isinstance(image, str) or not image.strip():
-            errors[f"{prefix}.image"] = "必须提供本地菜品图片"
-        else:
-            source = (ROOT / image).resolve()
-            allowed = (ROOT / "assets/images/analysis" / video_id, ROOT / "analysis-work" / video_id)
-            if not any(source.is_relative_to(folder.resolve()) for folder in allowed) or not source.is_file() or source.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
-                errors[f"{prefix}.image"] = "必须是该视频已存在的本地特写，不可用封面代替"
-        if dish.get("evidenceOnly") or dish.get("confidence") == "comment":
-            errors[f"{prefix}.evidence"] = "候选未核对，不能直接入图"
-        try:
-            source_time = float(dish.get("sourceTime"))
-            if not __import__("math").isfinite(source_time) or source_time < 0:
-                raise ValueError
-        except (TypeError, ValueError):
-            errors[f"{prefix}.sourceTime"] = "必须提供有效的视频时间"
-        if dish.get("price") not in (None, "") and not (isinstance(dish.get("priceEvidence"), str) and dish["priceEvidence"].strip()):
-            errors[f"{prefix}.priceEvidence"] = "有菜品价格时必须提供价格证据"
+    if restaurant.get("rating") is not None and not str(restaurant.get("ratingEvidence") or "").strip():
+        errors["restaurant.rating"] = "评分缺少证据，请留空"
     return errors
+
+
+def pending_after_publish(video_id):
+    path = ROOT / "data/pending-videos.json"
+    pending = restaurant_storage.read_json(path) if path.exists() else {"videos": []}
+    videos = [item for item in pending["videos"] if item.get("id") != video_id]
+    return {**pending, "videos": videos, "updatedAt": FoodMapHandler.timestamp()}
+
+
+def normalize_coordinate_system(value):
+    name = str(value or "unknown").strip().lower().replace("-", "")
+    return name if name in {"gcj02", "wgs84", "bd09", "unknown"} else None
+
+
+def apply_coordinate_metadata(row, errors):
+    system = normalize_coordinate_system(row.get("coordinateSystem"))
+    precision = row.get("coordinatePrecision")
+    url = row.get("coordinateSourceUrl")
+    if system is None:
+        errors["restaurant.coordinateSystem"] = "请选择有效坐标系"
+    elif system != "unknown" and (precision not in ("shop", "building") or not store_expansion.safe_url(url)):
+        errors["restaurant.coordinatePrecision"] = "已知坐标系需要点位精度和来源链接"
+    elif system == "unknown":
+        row.update(coordinateSystem=system, coordinatePrecision=None, coordinateSourceUrl=None,
+                   coordinateConfidence="manual-pending", approximateLocation=True,
+                   verificationNote="人工确认店址；坐标系尚未核验，导航请检索门店。")
+    else:
+        row.update(coordinateSystem=system, coordinateConfidence=f"{precision}-poi",
+                   approximateLocation=precision != "shop",
+                   verificationNote="建筑级点位，请核对门店入口。" if precision == "building" else "")
+
+
+def expansion_publication(body, row, video_id, existing):
+    doc = store_expansion.load_stores(ROOT)
+    records = doc["restaurants"]
+    linked = [r for r in records.values() if r.get("status") == "located"
+              and any(v.get("id") == video_id for v in r.get("videos", []))]
+    store_id = body.get("fromExpansionId")
+    if not store_id:
+        if linked and not existing:
+            raise store_expansion.ExpansionError("请从新增店铺地址队列发起正式发布。", 409)
+        return None
+    if not isinstance(store_id, str):
+        raise store_expansion.ExpansionError("地址记录编号无效")
+    prior = records.get(store_id)
+    if not prior or [v.get("id") for v in prior.get("videos", [])] != [video_id]:
+        raise store_expansion.ExpansionError("地址记录需要对应此视频的单店发布。", 409)
+    expected = body.get("expansionVersion")
+    version = prior.get("version")
+    retry = (existing and prior.get("status") == "published" and type(expected) is int
+             and expected in {version, version - 1} and existing.get("fromExpansionId") == store_id)
+    if not retry and (prior.get("status") != "located" or type(expected) is not int or version != expected
+                      or any(r.get("id") != store_id for r in linked) or existing):
+        raise store_expansion.ExpansionError("地址记录已变更，请刷新后再发布。", 409)
+    point = prior.get("coordinates") or {}
+    if (any(store_expansion.norm(row[field]) != store_expansion.norm(prior[field])
+            for field in ("name", "province", "city", "address"))
+            or (row["longitude"], row["latitude"]) != (point.get("longitude"), point.get("latitude"))):
+        raise store_expansion.ExpansionError("提交的分店信息或经纬度与地址记录不一致。", 409)
+    row.update(fromExpansionId=store_id, coordinateSystem=point.get("system"),
+               coordinatePrecision=point.get("precision"), coordinateSourceUrl=point.get("url"),
+               addressEvidence=prior.get("addressEvidence"))
+    if retry:
+        return None
+    stamp = FoodMapHandler.timestamp()
+    history = list(prior.get("history", []))
+    history.append({k: v for k, v in prior.items() if k != "history"})
+    records[store_id] = dict(prior, status="published", version=version + 1,
+                             updatedAt=stamp, publishedAt=stamp, history=history[-20:])
+    return doc
 
 
 def confirm_restaurant(body):
     errors = {}
-    video_id = validate_video(body.get("video"), errors)
+    video = body.get("video")
+    video_id = validate_video(video, errors)
     raw = body.get("restaurant")
-    errors.update(validate_restaurant(raw, video_id))
+    row = {key: value for key, value in raw.items() if key not in {"fromExpansionId", "addressEvidence",
+                                                              "mapLongitude", "mapLatitude", "mapRouteUrl"}} if isinstance(raw, dict) else raw
+    errors.update(validate_restaurant(row, video_id))
     if body.get("singleStoreVerified") is not True:
         errors["singleStoreVerified"] = "请核对并确认一条视频只对应一家店"
-    confirmed_merge_count = 0
-    if not errors and isinstance(raw, dict):
-        raw["dishes"], confirmed_merge_count = _merge_reviewed_dishes(raw.get("dishes", []))
-    if not errors and ("合集" in str(body["video"].get("title", "")) or video_id in {
-        row.get("id") for row in json.loads((ROOT / "data/excluded-videos.json").read_text(encoding="utf-8"))
-    }):
-        errors["video"] = "该视频属于排除项，不能入图"
     if errors:
         return 400, {"error": "提交内容未通过校验", "fields": errors}
     with DATA_LOCK:
-        if video_id in store_expansion.address_only_video_ids(ROOT):
-            return 409, {"error": "这条视频已在新增店铺地址队列，请从该队列修改地址。"}
-        published_path = ROOT / "data/restaurants.json"
-        source_path = ROOT / "data/confirmed-restaurants.json"
-        restaurants = json.loads(published_path.read_text(encoding="utf-8"))
-        confirmed = json.loads(source_path.read_text(encoding="utf-8")) if source_path.exists() else {}
-        existing = next((row for row in restaurants if row.get("sourceVideoId") == video_id), None)
-        duplicate = existing is not None
-        if existing and existing.get("name") != raw["name"].strip():
-            return 409, {"error": "这条视频已有另一家店，不能按多店视频入图"}
-        if not existing:
-            row = materialize_restaurant_images(raw, video_id)
-            for dish in row.get("dishes", []):
-                dish["verificationStatus"] = "verified"
-            row.update({"id": f"video-{video_id}", "sourceVideoId": video_id,
-                        "videoUrl": body["video"]["url"], "sourceVideoTitle": body["video"].get("title", ""),
-                        "name": raw["name"].strip(), "status": "manual-confirmed", "storeConfidence": "verified",
-                        "averagePrice": None, "totalSpend": None, "people": None,
-                        "coordinateSystem": "unknown", "coordinateConfidence": "manual-pending",
-                        "approximateLocation": True, "verificationNote": "人工确认店址；坐标系尚未核验，导航请检索门店。"})
-            row["dishVerificationStatus"] = "verified" if row.get("dishes") else "no-evidence"
-            if row.get("rating") is not None and not str(raw.get("ratingEvidence") or "").strip():
-                return 400, {"error": "评分缺少证据，请留空", "fields": {"restaurant.rating": "未核对评分请留空"}}
-            confirmed[video_id] = row
-            backup_file(published_path)
-            backup_file(source_path)
-            # Persist the source first; a later rebuild can recover an interrupted publish.
-            write_json(source_path, confirmed)
-            restaurants.insert(0, row)
-            write_json(published_path, restaurants)
-            existing = row
-        pending = read_pending()
-        pending["videos"] = [item for item in pending["videos"] if item["id"] != video_id]
-        pending["updatedAt"] = FoodMapHandler.timestamp()
-        write_json(ROOT / "data/pending-videos.json", pending)
-        # 2026-11-13：菜品已入图，把地址队列里这条记录标为 published，
-        # 这样它不再被 address_only_video_ids() 拦截（否则已发布的视频仍被判为队列独占）。
+        restaurant_storage.recover(ROOT)
+        if ("合集" in str(video.get("title", "")) or video_id in {
+                r.get("id") for r in restaurant_storage.read_json(ROOT / "data/excluded-videos.json") or []}):
+            return 400, {"error": "该视频属于排除项，不能入图"}
+        restaurants = restaurant_storage.read_json(ROOT / "data/restaurants.json")
+        existing = next((r for r in restaurants if r.get("sourceVideoId") == video_id), None)
         try:
-            store_expansion.mark_published(ROOT, video_id, write_json, backup_file)
-        except Exception as error:      # noqa: BLE001 - 标记失败不能影响发布结果
-            print(f"[warn] 标记地址队列 published 失败：{type(error).__name__}: {error}")
-        return 200, {"confirmed": existing["name"], "duplicate": duplicate, "mergedDuplicates": confirmed_merge_count}
+            expansion = expansion_publication(body, row, video_id, existing)
+        except store_expansion.ExpansionError as error:
+            return error.status, {"error": str(error)}
+        apply_coordinate_metadata(row, errors)
+        dishes, dish_errors, merged_count = validate_reviewed_dishes(
+            video_id, row.get("dishes", []), strict_prices=True, persist_images=existing is None)
+        errors.update({f"restaurant.{field}": message for field, message in dish_errors.items()})
+        row["dishes"] = dishes
+        if existing:
+            fields = [key for key, value in row.items() if key not in {
+                "id", "status", "coverImage", "sourceVideoId", "videoUrl", "sourceVideoTitle",
+                "verificationNote", "dishVerificationStatus", "storeConfidence",
+            } and value != existing.get(key)]
+            if any(key.startswith("restaurant.dishes") for key in errors) and "dishes" not in fields:
+                fields.append("dishes")
+            if fields or errors:
+                return 409, {"error": "该视频已有正式门店，请核对当前版本后再追加菜品。",
+                             "code": "restaurant-exists", "restaurantVersion": restaurant_version(existing),
+                             "changedFields": fields, "fields": errors}
+            return 200, {"confirmed": existing["name"], "duplicate": True, "mergedDuplicates": 0}
+        if errors:
+            return 400, {"error": "提交内容未通过校验", "fields": errors}
+        row = materialize_restaurant_images(row, video_id)
+        row.update(id=f"video-{video_id}", videoUrl=video["url"], sourceVideoTitle=video.get("title", ""),
+                   status="manual-confirmed", storeConfidence="verified",
+                   dishVerificationStatus=dish_verification_status(dishes))
+        extras = {"pending-videos.json": pending_after_publish(video_id)}
+        if expansion is not None:
+            extras["store-expansion-restaurants.json"] = expansion
+        restaurant_storage.save_restaurants(ROOT, [row, *restaurants], extras)
+        return 200, {"confirmed": row["name"], "duplicate": False, "mergedDuplicates": merged_count}
+
+
+def dish_verification_status(dishes):
+    if not dishes:
+        return "no-evidence"
+    return "verified" if all(d.get("verificationStatus") == "verified" for d in dishes) else "pending"
 
 
 def restaurant_version(restaurant):
@@ -760,7 +777,7 @@ def _merge_reviewed_dishes(dishes):
     return output, merged_count
 
 
-def validate_reviewed_dishes(video_id, dishes):
+def validate_reviewed_dishes(video_id, dishes, *, strict_prices=False, persist_images=True):
     errors = {}
     if not isinstance(dishes, list) or len(dishes) > 100:
         return None, {"dishes": "菜品必须是数组，单店最多 100 道"}, 0
@@ -777,6 +794,8 @@ def validate_reviewed_dishes(video_id, dishes):
         if isinstance(evidence, list):
             evidence = "；".join(str(item).strip() for item in evidence if str(item).strip())
         evidence = str(evidence or "").strip()
+        if dish.get("evidenceOnly") or dish.get("confidence") == "comment":
+            errors[f"{prefix}.evidence"] = "候选未核对，不能直接入图"
         if not evidence or len(evidence) > 1000:
             errors[f"{prefix}.evidence"] = "请填写视频语音或烧录字幕中的原文证据"
         image_source = safe_dish_image(video_id, dish.get("image"))
@@ -856,6 +875,8 @@ def validate_reviewed_dishes(video_id, dishes):
             errors[f"{prefix}.priceReviewConfirmed"] = "请确认已经检查原视频且确实没有提到价格"
         if price_status != "known" and price_evidence:
             errors[f"{prefix}.priceEvidence"] = "没有已核实报价时不能保存价格证据"
+        if price_status == "known" and strict_prices and not currency:
+            errors[f"{prefix}.priceCurrency"] = "有报价时请选择币种"
         if price_status == "known" and not price_evidence:
             errors[f"{prefix}.priceEvidence"] = "有价格时必须填写视频价格证据"
         price_unit = str(dish.get("priceUnit") or "").strip()
@@ -919,26 +940,17 @@ def validate_reviewed_dishes(video_id, dishes):
                         clean_extra.append(normalized)
         if any(errors.get(f"{prefix}.{field}") for field in ("name", "evidence", "image", "sourceTime", "imageTime", "price", "priceEvidence", "priceStatus", "priceReviewConfirmed", "priceTime", "quantity", "priceUnit", "priceCurrency", "priceBasis", "priceObservations", "priceCurrencyEvidence", "images")):
             continue
-        safe_video = re.sub(r"[^A-Za-z0-9_-]", "", video_id)
-
-        def materialize(source, normalized):
-            """把分析区里的图复制进 assets，返回新路径（与主图同一套规则）。"""
-            digest = hashlib.sha256(source.read_bytes()).hexdigest()
-            name = f"dish-{digest[:20]}{source.suffix.lower()}"
-            target = ROOT / "assets" / "images" / "analysis" / safe_video / name
-            target.parent.mkdir(parents=True, exist_ok=True)
-            if not target.exists():
-                shutil.copy2(source, target)
-            return target.relative_to(ROOT).as_posix()
-
-        image_path = materialize(image_source, dish.get("image"))
+        image_path = dish_image_path(image_source, video_id, persist_images)
         extra_paths = []
         for normalized in clean_extra:
             source = safe_dish_image(video_id, normalized)
             if source is not None:
-                path = materialize(source, normalized)
+                path = dish_image_path(source, video_id, persist_images)
                 if path != image_path and path not in extra_paths:
                     extra_paths.append(path)
+        if price_status == "not_mentioned":
+            currency, basis, clean_observations, currency_evidence = None, None, [], []
+            price_unit, quantity, quantity_unit = "", None, ""
         output.append({
             "priceCurrency": currency, "priceBasis": basis, "priceObservations": clean_observations, "priceCurrencyEvidence": currency_evidence,
             "name": name, "price": price, "priceStatus": price_status, "priceReviewConfirmed": price_review_confirmed,
@@ -949,98 +961,88 @@ def validate_reviewed_dishes(video_id, dishes):
             "priceEvidence": price_evidence if price is not None else "", "sourceTime": source_time,
             "imageTime": image_time,
             "variant": str(dish.get("variant") or "").strip(),
-            "verificationStatus": "verified",
+            "verificationStatus": "needs-review" if price_status == "unknown" else "verified",
         })
     merged, merged_count = _merge_reviewed_dishes(output)
+    for dish in merged:
+        if dish.get("priceStatus") in {"unknown", "conflict"}:
+            dish["verificationStatus"] = "needs-review"
     return merged, errors, merged_count
 
 
-def update_restaurant_dishes(video_id, body):
-    if body.get("priceContractVersion") == 1 and isinstance(body.get("dishes"), list):
-        fields = {f"dishes[{i}].priceCurrency": "有报价时请选择人民币、港币、泰铢、澳门币、韩元或其他" for i, d in enumerate(body["dishes"]) if isinstance(d, dict) and d.get("priceStatus") == "known" and d.get("priceCurrency") not in PRICE_CURRENCIES}
-        if fields: return 400, {"error": "菜品没有通过核验", "fields": fields}
+def dish_identity(dish):
+    def normalize(value):
+        return "".join(unicodedata.normalize("NFKC", str(value or "")).casefold().split())
 
+    return normalize(dish.get("name")), normalize(dish.get("variant"))
+
+
+def update_restaurant_dishes(video_id, body):
     if body.get("completeReview") is True and job_manager_for().active_for_video(video_id):
         return 409, {"error": "请先停止此店正在进行的分析"}
     expected = str(body.get("expectedVersion") or "")
     if not re.fullmatch(r"[0-9a-f]{64}", expected):
         return 400, {"error": "缺少有效的数据版本，请重新载入店铺资料。"}
-    dishes, errors, merged_count = validate_reviewed_dishes(video_id, body.get("dishes"))
-    if errors:
-        return 400, {"error": "菜品没有通过核验", "fields": errors}
+    submitted = body.get("dishes")
+    if not isinstance(submitted, list) or len(submitted) > 100:
+        return 400, {"error": "菜品必须是数组，单店最多 100 道"}
+    if body.get("priceContractVersion") == 1 and body.get("preserveExisting") is not True:
+        missing = {f"dishes[{i}].priceCurrency": "有报价时请选择币种"
+                   for i, dish in enumerate(submitted) if isinstance(dish, dict)
+                   and dish.get("priceStatus") == "known" and not dish.get("priceCurrency")}
+        if missing:
+            return 400, {"error": "菜品没有通过核验", "fields": missing}
     with DATA_LOCK:
-        restaurants_path = ROOT / "data" / "restaurants.json"
-        source_path = ROOT / "data" / "confirmed-restaurants.json"
-        archive_path = ROOT / "data" / "dish-review-history.json"
-        restaurants = json.loads(restaurants_path.read_text(encoding="utf-8-sig"))
+        restaurant_storage.recover(ROOT)
+        restaurants = restaurant_storage.read_json(ROOT / "data/restaurants.json")
         target = next((row for row in restaurants if row.get("sourceVideoId") == video_id), None)
         if target is None:
             return 404, {"error": "地图中找不到此视频对应的店铺。"}
         if restaurant_version(target) != expected:
-            return 409, {"error": "店铺资料已被其他修改更新，请刷新后再保存。"}
-        confirmed = json.loads(source_path.read_text(encoding="utf-8-sig")) if source_path.exists() else {}
-        if not isinstance(confirmed, dict):
-            return 500, {"error": "持久确认数据格式异常，未修改地图。"}
-        history = json.loads(archive_path.read_text(encoding="utf-8-sig")) if archive_path.exists() else {}
-        if not isinstance(history, dict):
-            history = {}
-        if target.get("dishes"):
-            history.setdefault(video_id, []).append({"at": FoodMapHandler.timestamp(), "restaurant": target.get("name", ""), "dishes": target["dishes"]})
-        updated = dict(target)
-        updated["dishes"] = dishes
-        updated["dishEvidenceOnly"] = False
-        updated["dishVerificationStatus"] = "verified" if dishes else "no-evidence"
+            return 409, {"error": "店铺资料已被其他修改更新，请刷新后再保存。",
+                         "restaurantVersion": restaurant_version(target)}
+        previous = target.get("dishes", [])
+        append = body.get("preserveExisting") is True
+        if append and (submitted[:len(previous)] != previous or len(submitted) <= len(previous)):
+            return 400, {"error": "请保留原表中的菜品，并在末尾提交新菜。"}
+        to_validate = submitted[len(previous):] if append else submitted
+        dishes, errors, merged_count = validate_reviewed_dishes(
+            video_id, to_validate, strict_prices=append or body.get("priceContractVersion") == 1)
+        if errors:
+            return 400, {"error": "菜品没有通过核验", "fields": errors}
+        if append:
+            identities = {dish_identity(dish) for dish in previous}
+            if any(dish_identity(dish) in identities for dish in dishes):
+                return 409, {"error": "新增菜品与已有菜品重名，请打开菜品核对处理。"}
+            dishes = previous + dishes
+        verification = dish_verification_status(dishes)
+        if body.get("completeReview") is True and verification == "pending":
+            return 400, {"error": "仍有待核菜品，请先保存草稿并核实后完成审核。"}
+        history = restaurant_storage.read_json(ROOT / "data/dish-review-history.json") or {}
+        extras = {}
+        if previous:
+            history.setdefault(video_id, []).append({"at": FoodMapHandler.timestamp(),
+                                                     "restaurant": target["name"], "dishes": previous})
+            extras["dish-review-history.json"] = history
+        updated = dict(target, dishes=dishes, dishEvidenceOnly=False, dishVerificationStatus=verification)
         updated["dishUpdateRevision"] = hashlib.sha256(json.dumps(dishes, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
         restaurants[restaurants.index(target)] = updated
-        confirmed[video_id] = updated
+        version = restaurant_version(updated)
         if body.get("completeReview") is True:
-            intent_path = ROOT / "data/review-completion-intents.json"
-            intents = json.loads(intent_path.read_text(encoding="utf-8")) if intent_path.exists() else {}
-            intents[video_id] = restaurant_version(updated)
-            write_json(intent_path, intents)
-        backup_file(restaurants_path)
-        backup_file(source_path)
-        backup_file(archive_path)
-        write_json(archive_path, history)
-        write_json(source_path, confirmed)
-        write_json(restaurants_path, restaurants)
-        if body.get("completeReview") is True:
-            from review_progress import record
-            record(ROOT, updated, "completed", restaurant_version(updated))
-        return 200, {"updated": updated["name"], "dishes": len(dishes), "mergedDuplicates": merged_count, "version": restaurant_version(updated)}
+            from review_progress import prepare_record
+            progress, _ = prepare_record(ROOT, updated, "completed", version)
+            extras["dish-review-progress.json"] = progress
+            intents = restaurant_storage.read_json(ROOT / "data/review-completion-intents.json") or {}
+            intents[video_id] = version
+            extras["review-completion-intents.json"] = intents
+        if append:
+            extras["pending-videos.json"] = pending_after_publish(video_id)
+        restaurant_storage.save_restaurants(ROOT, restaurants, extras)
+        return 200, {"updated": updated["name"], "dishes": len(dishes), "mergedDuplicates": merged_count, "version": version}
 
 
 def recover_confirmed_dish_updates():
-    source_path = ROOT / "data" / "confirmed-restaurants.json"
-    published_path = ROOT / "data" / "restaurants.json"
-    if not source_path.is_file() or not published_path.is_file():
-        return 0
-    try:
-        confirmed = json.loads(source_path.read_text(encoding="utf-8-sig"))
-        restaurants = json.loads(published_path.read_text(encoding="utf-8-sig"))
-    except (OSError, json.JSONDecodeError):
-        return 0
-    if not isinstance(confirmed, dict) or not isinstance(restaurants, list):
-        return 0
-    changes = 0
-    for row in restaurants:
-        source = confirmed.get(row.get("sourceVideoId"))
-        if isinstance(source, dict) and source.get("dishUpdateRevision") and source.get("dishUpdateRevision") != row.get("dishUpdateRevision"):
-            row["dishes"] = source.get("dishes", [])
-            row["dishVerificationStatus"] = source.get("dishVerificationStatus", "pending")
-            row["dishUpdateRevision"] = source["dishUpdateRevision"]
-            changes += 1
-    if changes:
-        backup_file(published_path)
-        write_json(published_path, restaurants)
-    intent_path = ROOT / "data/review-completion-intents.json"
-    if intent_path.exists():
-        from review_progress import record
-        intents = json.loads(intent_path.read_text(encoding="utf-8"))
-        for row in restaurants:
-            if intents.get(row.get("sourceVideoId")) == restaurant_version(row):
-                record(ROOT, row, "completed", restaurant_version(row))
-    return changes
+    return int(restaurant_storage.recover(ROOT))
 
 
 def write_dish_dedup_report():
@@ -1107,7 +1109,7 @@ def analysis_frames_available(frames):
         return False
 
 
-def analysis_cache_info(video_id, fingerprint=None):
+def analysis_cache_info(video_id, fingerprint=None, parts=None):
     from dish_context import requires_context_refresh
     if not isinstance(video_id, str) or not VIDEO_ID.fullmatch(video_id):
         return {"valid": False, "data": {}, "candidates": [], "staleCandidates": 0, "reason": "视频编号无效"}
@@ -1131,7 +1133,7 @@ def analysis_cache_info(video_id, fingerprint=None):
         reason = "分析规则版本已更新，旧候选仅作线索，请重新分析"
     elif data.get("analysisFingerprint") != (fingerprint or analysis_fingerprint(ROOT)):
         from fingerprint_drift import classify
-        drift = classify(data, fingerprint_parts(ROOT))
+        drift = classify(data, parts if parts is not None else fingerprint_parts(ROOT))
         if drift["level"] == "re-tier":
             reason = ""
             refresh = drift
@@ -1195,7 +1197,7 @@ _BACKFILL_LOCK = threading.Lock()
 
 
 def _backfill_cache_fresh(cached, signature):
-    return bool(cached) and cached[0] == signature and time.monotonic() - cached[1] < 30
+    return bool(cached) and cached[0] == signature and time.monotonic() - cached[1] < 300
 
 
 def dish_backfill_report():
@@ -1227,13 +1229,16 @@ def _backfill_signature():
 def _compute_dish_backfill_report():
     signature = _backfill_signature()
     from review_progress import read as read_review_progress
-    review_progress = read_review_progress(ROOT)
-    try:
-        restaurants = json.loads((ROOT / "data" / "restaurants.json").read_text(encoding="utf-8-sig"))
-    except (OSError, json.JSONDecodeError):
-        restaurants = []
-    from video_analyzer import analysis_fingerprint
-    fingerprint = analysis_fingerprint(ROOT) if analyze_video_media is not None else ""
+    with DATA_LOCK:
+        restaurant_storage.recover(ROOT)
+        review_progress = read_review_progress(ROOT)
+        try:
+            restaurants = restaurant_storage.read_json(ROOT / "data/restaurants.json") or []
+        except (OSError, json.JSONDecodeError):
+            restaurants = []
+    from video_analyzer import analysis_fingerprint, fingerprint_parts
+    parts = fingerprint_parts(ROOT) if analyze_video_media is not None else None
+    fingerprint = analysis_fingerprint(ROOT, parts) if parts is not None else ""
     latest = {}
     jobs_dir = ROOT / "data" / "analysis-jobs"
     for job_path in jobs_dir.glob("*.json"):
@@ -1254,7 +1259,7 @@ def _compute_dish_backfill_report():
     for restaurant in restaurants:
         video_id = restaurant.get("sourceVideoId", "")
         dishes = restaurant.get("dishes") or []
-        cache = analysis_cache_info(video_id, fingerprint)
+        cache = analysis_cache_info(video_id, fingerprint, parts)
         data = cache["data"]
         old_candidates = cache["staleCandidates"]
         candidates = cache["candidates"]
@@ -1376,10 +1381,36 @@ def archive_cover_placeholder_dishes():
     if archived:
         backup_file(path)
         write_json(ROOT / "data" / "unverified-dishes-archive.json", {"updatedAt": FoodMapHandler.timestamp(), "rule": "封面或缺失图片菜品的原始记录；仅供人工复核，不会自动发布", "videos": archived})
-        write_json(path, restaurants)
+        restaurant_storage.save_restaurants(ROOT, restaurants)
     result = {"removedCoverOrMissingImages": removed, "realImagesMarkedForReview": flagged, "stores": len(restaurants)}
     write_json(marker, result)
     return result
+
+
+def copy_published_asset(source, target):
+    if source == target or target.is_file():
+        return
+    target.parent.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile("wb", dir=target.parent, suffix=".tmp", delete=False) as out:
+            temporary = Path(out.name)
+            with source.open("rb") as stream:
+                shutil.copyfileobj(stream, out)
+            out.flush()
+            os.fsync(out.fileno())
+        os.replace(temporary, target)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+
+
+def dish_image_path(source, video_id, persist):
+    digest = hashlib.sha256(source.read_bytes()).hexdigest()[:20]
+    target = ROOT / "assets/images/analysis" / video_id / f"dish-{digest}{source.suffix.lower()}"
+    if persist:
+        copy_published_asset(source, target)
+    return target.relative_to(ROOT).as_posix()
 
 
 def materialize_image(value, video_id, kind, index=0):
@@ -1388,16 +1419,15 @@ def materialize_image(value, video_id, kind, index=0):
         return value
     normalized = value.replace("%5C", "/").replace("\\", "/")
     source = (ROOT / normalized.lstrip("/")).resolve()
-    if not source.is_file() or not is_within_root(source):
-        return value
+    if not source.is_file() or not is_within_root(source) or source.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
+        return None
     safe_video = re.sub(r"[^A-Za-z0-9_-]", "", str(video_id or "video")) or "video"
     suffix = source.suffix.lower() or ".jpg"
     target_dir = ROOT / "assets" / "images" / "analysis" / safe_video
     target_dir.mkdir(parents=True, exist_ok=True)
     digest = hashlib.sha256(source.read_bytes()).hexdigest()[:20]
     target = target_dir / f"{kind}-{digest}{suffix}"
-    if not target.exists():
-        shutil.copy2(source, target)
+    copy_published_asset(source, target)
     return f"assets/images/analysis/{safe_video}/{target.name}"
 
 
@@ -1452,6 +1482,36 @@ def expansion_job_request(body):
         return 202, {"job": manager.create_operation(f"store-expansion-{action}", run)}
 
 
+def with_projected_point(row):
+    systems = {"gcj02": "GCJ-02", "wgs84": "WGS84", "bd09": "BD-09"}
+    system = systems.get(normalize_coordinate_system(row.get("coordinateSystem")))
+    lat, lon = row.get("latitude"), row.get("longitude")
+    if not system or not isinstance(lat, (int, float)) or not isinstance(lon, (int, float)):
+        return row
+    point = store_expansion.point_on_map({**row, "coordinates": {
+        "system": system, "latitude": lat, "longitude": lon,
+    }})
+    route = point["routeUrl"] if not row.get("approximateLocation") and row.get("coordinatePrecision") != "building" else None
+    return {**row, "mapLatitude": point["latitude"], "mapLongitude": point["longitude"], "mapRouteUrl": route}
+
+
+def static_file_allowed(path):
+    name = path.as_posix()
+    if name in {"index.html", "blindspot_review_page.html", "data/candidate-restaurants.json",
+                "data/analysis-index.json", "data/regions.json"}:
+        return True
+    if path.parts and path.parts[0] in {"js", "css", "vendor", "assets"}:
+        return path.suffix.lower() in {".js", ".css", ".map", ".svg", ".png", ".jpg", ".jpeg",
+                                       ".webp", ".ico", ".gif", ".woff", ".woff2"}
+    if re.fullmatch(r"analysis-results/BV[A-Za-z0-9]{10}\.json", name):
+        return True
+    if re.fullmatch(r"analysis-work/BV[A-Za-z0-9]{10}/[-A-Za-z0-9_./]+", name):
+        return path.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".wav", ".mp4", ".m4s"}
+    if re.fullmatch(r"work/(?:blindspot-audit-20261027-v2|remaining24-analysis-20261028)/[-A-Za-z0-9_./]+", name):
+        return "backup" not in path.parts and path.suffix.lower() in {".html", ".jpg", ".jpeg", ".png", ".mp4", ".wav", ".json"}
+    return False
+
+
 class FoodMapHandler(BaseHTTPRequestHandler):
     def send_json(self, status, data):
         content = json.dumps(data, ensure_ascii=False).encode("utf-8")
@@ -1474,15 +1534,55 @@ class FoodMapHandler(BaseHTTPRequestHandler):
             raise ValueError("请求必须是 JSON 对象")
         return result
 
+    def local_host(self):
+        host = self.headers.get("Host")
+        port = self.server.server_port
+        if len(self.headers.get_all("Host", [])) != 1 or host not in {f"127.0.0.1:{port}", f"localhost:{port}"}:
+            self.send_json(400, {"error": "请使用本机地图地址"})
+            return None
+        return host
+
     def do_POST(self):
+        host = self.local_host()
+        if not host:
+            return
+        origin = self.headers.get("Origin")
+        site = self.headers.get("Sec-Fetch-Site")
+        if ((origin is not None and origin != f"http://{host}") or
+                (site is not None and site != "same-origin")):
+            self.send_json(403, {"error": "请从本机地图提交操作"})
+            return
+        if self.headers.get_content_type() != "application/json":
+            self.send_json(415, {"error": "请求必须使用 application/json"})
+            return
         try:
+            with DATA_LOCK:
+                restaurant_storage.recover(ROOT)
             route = urlparse(self.path).path
+            if route == "/api/import-discovered":
+                batch = self.read_json().get("videos")
+                if not isinstance(batch, list) or len(batch) > 500:
+                    raise ValueError("videos must contain at most 500 items")
+                imported = {}
+                for item in batch:
+                    if not isinstance(item, dict) or not VIDEO_ID.fullmatch(str(item.get("id", ""))):
+                        continue
+                    imported[item["id"]] = {"id": item["id"], "title": str(item.get("title", ""))[:500],
+                                            "cover": str(item.get("cover", ""))[:1000],
+                                            "url": f"https://www.bilibili.com/video/{item['id']}/"}
+                with DATA_LOCK:
+                    path = ROOT / "data/discovered-videos.json"
+                    current = restaurant_storage.read_json(path) or []
+                    if isinstance(current, dict):
+                        current = current.get("videos", [])
+                    combined = {item["id"]: item for item in current if item.get("id")}
+                    combined.update(imported)
+                    if list(combined.values()) != current:
+                        backup_file(path)
+                        write_json(path, list(combined.values()))
+                self.send_json(200, {"imported": len(imported), "total": len(combined)})
+                return
             if route.startswith("/api/store-expansion/"):
-                origin = self.headers.get("Origin")
-                host = self.headers.get("Host")
-                if self.headers.get_content_type() != "application/json" or (origin and origin != f"http://{host}"):
-                    self.send_json(403, {"error": "请从本机地图提交地址扩充操作"})
-                    return
                 match = re.fullmatch(r"/api/store-expansion/restaurants/(new|[0-9a-f]{32})", route)
                 try:
                     if route == "/api/store-expansion/jobs":
@@ -1490,6 +1590,7 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                         self.send_json(status, payload)
                     elif match:
                         with DATA_LOCK:
+                            restaurant_storage.recover(ROOT)
                             record = store_expansion.save_store(ROOT, match[1], self.read_json(), write_json, backup_file)
                         self.send_json(200, {"restaurant": record})
                     else:
@@ -1501,6 +1602,7 @@ class FoodMapHandler(BaseHTTPRequestHandler):
             if overall_match:
                 try:
                     with DATA_LOCK:
+                        restaurant_storage.recover(ROOT)
                         payload = overall_reviews.save_review(ROOT, overall_match[1], self.read_json())
                     self.send_json(200, payload)
                 except overall_reviews.ReviewError as error:
@@ -1508,12 +1610,13 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                 return
             review_match = re.fullmatch(r"/api/restaurants/(BV[A-Za-z0-9]+)/review-state", route)
             if review_match:
-                from review_progress import record
+                from review_progress import prepare_record
                 body = self.read_json()
                 if body.get("state") not in {"pending", "completed"}:
                     self.send_json(400, {"error": "无效核对状态"})
                     return
                 with DATA_LOCK:
+                    restaurant_storage.recover(ROOT)
                     restaurants = json.loads((ROOT / "data/restaurants.json").read_text(encoding="utf-8-sig"))
                     row = next((r for r in restaurants if r.get("sourceVideoId") == review_match[1]), None)
                     if row is None:
@@ -1525,13 +1628,17 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                     if job_manager_for().active_for_video(review_match[1]):
                         self.send_json(409, {"error": "请先停止此店正在进行的分析"})
                         return
-                    progress = record(ROOT, row, body["state"], restaurant_version(row))
+                    if body["state"] == "completed" and row.get("dishVerificationStatus") == "pending" and any(
+                            d.get("verificationStatus") == "needs-review" for d in row.get("dishes", [])):
+                        self.send_json(400, {"error": "仍有待核菜品，请核实后完成审核。"})
+                        return
+                    data, progress = prepare_record(ROOT, row, body["state"], restaurant_version(row))
+                    extras = {"dish-review-progress.json": data}
                     if body["state"] == "pending":
-                        intent_path = ROOT / "data/review-completion-intents.json"
-                        if intent_path.exists():
-                            intents = json.loads(intent_path.read_text(encoding="utf-8"))
-                            intents.pop(review_match[1], None)
-                            write_json(intent_path, intents)
+                        intents = restaurant_storage.read_json(ROOT / "data/review-completion-intents.json") or {}
+                        if intents.pop(review_match[1], None) is not None:
+                            extras["review-completion-intents.json"] = intents
+                    restaurant_storage.save_restaurants(ROOT, restaurants, extras)
                 self.send_json(200, {"reviewProgress": progress})
                 return
             if route == "/api/update":
@@ -1548,6 +1655,7 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                     source = "cached"
                     warning = f"实时抓取失败，已使用本地候选缓存：{error}"
                 with DATA_LOCK:
+                    restaurant_storage.recover(ROOT)
                     current = read_pending()
                     done = known_video_ids()
                     retained = {item["id"]: item for item in current["videos"] if item["id"] not in done}
@@ -1594,10 +1702,12 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                     self.send_json(400, {"error": "模型文件夹不完整；请选择包含 model.bin、config.json、tokenizer.json 和词表文件的 Whisper 模型。"})
                     return
                 config_path = ROOT / "data" / "analysis-config.json"
-                config = json.loads(config_path.read_text(encoding="utf-8-sig")) if config_path.is_file() else {}
-                config["whisperModelPath"] = str(Path(model_path).expanduser().resolve()) if model_path else ""
-                write_json(config_path, config)
-                clear_analysis_capabilities_cache()
+                with DATA_LOCK:
+                    config = restaurant_storage.read_json(config_path) or {}
+                    config["whisperModelPath"] = str(Path(model_path).expanduser().resolve()) if model_path else ""
+                    backup_file(config_path)
+                    write_json(config_path, config)
+                    clear_analysis_capabilities_cache()
                 self.send_json(200, analysis_capabilities_payload(ROOT, force=True))
                 return
 
@@ -1687,12 +1797,17 @@ class FoodMapHandler(BaseHTTPRequestHandler):
             self.send_json(status, {"error": str(error)})
 
     def do_GET(self):
+        if not self.local_host():
+            return
         parsed = urlparse(self.path)
         path = unquote(parsed.path)
         if path == "/api/store-expansion":
             try:
                 jobs = expansion_manager().recent()
-                self.send_json(200, store_expansion.snapshot(ROOT, jobs[0] if jobs else None))
+                with DATA_LOCK:
+                    restaurant_storage.recover(ROOT)
+                    snapshot = store_expansion.snapshot(ROOT, jobs[0] if jobs else None)
+                self.send_json(200, snapshot)
             except (OSError, ValueError, KeyError):
                 self.send_json(500, {"error": "地址扩充清单暂不可读"})
             return
@@ -1707,7 +1822,10 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                 if overall_match[2]:
                     overall_reviews.stream_media(self, ROOT, overall_match[1], overall_match[2])
                 else:
-                    self.send_json(200, overall_reviews.get_review(ROOT, overall_match[1]))
+                    with DATA_LOCK:
+                        restaurant_storage.recover(ROOT)
+                        review = overall_reviews.get_review(ROOT, overall_match[1])
+                    self.send_json(200, review)
             except overall_reviews.ReviewError as error:
                 self.send_json(error.status, {"error": str(error), "fields": error.fields})
             except (OSError, ValueError, KeyError) as error:
@@ -1715,16 +1833,37 @@ class FoodMapHandler(BaseHTTPRequestHandler):
             return
         if path == "/data/pending-videos.json":
             try:
-                self.send_json(200, read_pending())
+                with DATA_LOCK:
+                    restaurant_storage.recover(ROOT)
+                    pending = read_pending()
+                self.send_json(200, pending)
             except (OSError, ValueError, KeyError):
                 self.send_json(500, {"error": "待确认视频清单暂不可读"})
             return
         if path == "/data/restaurants.json":
             try:
-                rows = json.loads((ROOT / "data/restaurants.json").read_text(encoding="utf-8-sig"))
-                self.send_json(200, overall_reviews.decorate_restaurants(ROOT, rows))
+                with DATA_LOCK:
+                    restaurant_storage.recover(ROOT)
+                    rows = restaurant_storage.read_json(ROOT / "data/restaurants.json") or []
+                    decorated = overall_reviews.decorate_restaurants(ROOT, rows)
+                self.send_json(200, [with_projected_point(row) for row in decorated])
             except (OSError, ValueError, KeyError):
                 self.send_json(500, {"error": "Overall-review source unavailable"})
+            return
+        dishes_match = re.fullmatch(r"/api/restaurants/(BV[A-Za-z0-9]{10})/dishes", path)
+        if dishes_match:
+            try:
+                with DATA_LOCK:
+                    restaurant_storage.recover(ROOT)
+                    rows = restaurant_storage.read_json(ROOT / "data/restaurants.json") or []
+                    row = next((r for r in rows if r.get("sourceVideoId") == dishes_match[1]), None)
+            except (OSError, ValueError, RuntimeError):
+                self.send_json(503, {"error": "门店资料暂不可读，请稍后重试。"})
+                return
+            if row is None:
+                self.send_json(404, {"error": "地图中找不到此视频对应的店铺。"})
+            else:
+                self.send_json(200, {"restaurant": row, "restaurantVersion": restaurant_version(row)})
             return
         if path == "/api/health":
             self.send_json(200, {"ok": True, "appVersion": APP_VERSION, "port": self.server.server_address[1], "analysisApi": True})
@@ -1764,38 +1903,12 @@ class FoodMapHandler(BaseHTTPRequestHandler):
             self.send_json(200, {"videos": read_discovered_videos()})
             return
         if path == "/api/import-discovered":
-            # 仅供本机浏览器导入公开投稿页元数据；数据由浏览器端分批 base64url 传入。
-            encoded = __import__("urllib.parse", fromlist=["parse_qs"]).parse_qs(parsed.query).get("data", [""])[0]
-            if not encoded:
-                self.send_json(400, {"error": "data is required"})
-                return
-            if len(encoded) > 2_000_000:
-                self.send_json(413, {"error": "导入数据过大"})
-                return
-            try:
-                batch = json.loads(base64.urlsafe_b64decode(encoded + "=" * (-len(encoded) % 4)).decode("utf-8"))
-                if not isinstance(batch, list) or len(batch) > 500:
-                    raise ValueError("batch must be a list with at most 500 items")
-                existing = {item.get("id"): item for item in read_discovered_videos() if item.get("id")}
-                for item in batch:
-                    if not isinstance(item, dict) or not re.fullmatch(r"BV[0-9A-Za-z]+", str(item.get("id", ""))):
-                        continue
-                    existing[item["id"]] = {
-                        "id": item["id"],
-                        "title": str(item.get("title", ""))[:500],
-                        "cover": str(item.get("cover", ""))[:1000],
-                        "url": str(item.get("url", ""))[:500],
-                    }
-                result = list(existing.values())
-                write_json(ROOT / "data" / "discovered-videos.json", result)
-                self.send_json(200, {"imported": len(batch), "total": len(result)})
-            except Exception as error:
-                self.send_json(400, {"error": str(error)})
+            self.send_json(405, {"error": "请使用 POST 导入投稿"})
             return
         if path == "/":
             path = "/index.html"
         target = (ROOT / path.lstrip("/")).resolve()
-        if not is_within_root(target) or not target.is_file():
+        if not is_within_root(target) or not static_file_allowed(target.relative_to(ROOT)) or not target.is_file():
             self.send_error(404)
             return
         content = target.read_bytes()
@@ -1826,11 +1939,7 @@ class FoodMapServer(ThreadingHTTPServer):
     request_queue_size = 128
 
 
-if __name__ == "__main__":
-    recover_confirmed_dish_updates()
-    archive_cover_placeholder_dishes()
-    write_dish_dedup_report()
-    dish_backfill_report()
+def start_server():
     port = int(os.environ.get("FOOD_MAP_PORT", "4174"))
     server = FoodMapServer(("127.0.0.1", port), FoodMapHandler)
     print(f"Food map: http://127.0.0.1:{port}")
@@ -1850,3 +1959,10 @@ if __name__ == "__main__":
         )
         print(f"      当前解释器: {sys.executable}")
     server.serve_forever()
+
+
+
+if __name__ == "__main__":
+    with restaurant_storage.write_session(ROOT):
+        recover_confirmed_dish_updates()
+        start_server()

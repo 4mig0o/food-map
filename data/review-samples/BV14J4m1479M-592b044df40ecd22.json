@@ -1,0 +1,43 @@
+{
+  "restaurant": {
+    "id": "video-BV14J4m1479M",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/香港%20爱文生大排档",
+    "name": "爱文生大排档(Oi Man Sang)",
+    "province": "香港",
+    "city": "香港",
+    "address": "中国香港九龙深水埗石硖尾街156-158号耀东大厦地下",
+    "addressCandidates": [],
+    "longitude": 114.1643,
+    "latitude": 22.332,
+    "coverImage": "assets/images/covers/BV14J4m1479M.jpg",
+    "cuisine": "港式大排档",
+    "averagePrice": 812,
+    "totalSpend": 812,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV14J4m1479M/",
+    "dishes": [],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV14J4m1479M",
+    "verificationNote": "",
+    "dishVerificationStatus": "pending"
+  },
+  "before": {
+    "state": "completed",
+    "completedAt": "2026-10-31T12:02:11.978895+00:00",
+    "dishVersion": "0a874c7a214d14bcf65c60cfe2bd2bb1af26f864ab00e463a9528eaa3f5c84f9",
+    "revision": "26802efafcac2620832b91627bc0e9c55ee8e21b35d16187325d9a82be903ba2",
+    "snapshot": "26802efafcac2620"
+  },
+  "at": "2026-10-31T12:03:17.014264+00:00"
+}

@@ -1,0 +1,261 @@
+{
+  "restaurant": {
+    "id": "video-BV1qYqoBmEfg",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E4%B8%8A%E6%B5%B7%20%E5%B8%85%E5%B8%85%E7%B2%BE%E8%87%B4%E5%AE%B6%E5%B8%B8%E8%8F%9C",
+    "name": "帥帥精致家常味(长乐路店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市黄浦区长乐路175-4号（近地铁13号线淮海中路站3号口、锦江饭店旁）",
+    "addressCandidates": [],
+    "longitude": 121.467973,
+    "latitude": 31.226928,
+    "coverImage": "assets/images/covers/BV1qYqoBmEfg.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 1131,
+    "totalSpend": 1131,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1qYqoBmEfg/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "上海五香素鸡",
+        "price": 39.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 17.0,
+        "description": "五香的味道很淡，素鸡很滑，里边有一股鸡蛋羹的味道，非常嫩滑，口感特别像红烧日本豆腐，还带明显的香油味",
+        "image": "assets/images/analysis/BV1qYqoBmEfg/dish-7e37198e62d3feade119.jpg",
+        "evidence": "上海五香素鸡39块",
+        "priceEvidence": "上海五香素鸡39块",
+        "sourceTime": 18.75,
+        "imageTime": 18.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 39.0,
+            "currency": "CNY",
+            "time": 17.0,
+            "evidence": "上海五香素鸡39块",
+            "source": "ocr"
+          },
+          {
+            "price": 39.0,
+            "evidence": "上海五香素鸡39块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 17.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "本帮熏蝶鱼",
+        "price": 89.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 36.1,
+        "description": "蝶鱼炸的外酥里嫩，外边这个汁糖醋的味道很香，挺好吃的，本身油脂就大，炸完进嘴跟果冻似的，但没有九肚鱼那么夸张",
+        "image": "assets/images/analysis/BV1qYqoBmEfg/dish-3468ad8b3d91fe23d783.jpg",
+        "evidence": "本帮熏蝶鱼89",
+        "priceEvidence": "本帮熏蝶鱼89",
+        "sourceTime": 36.383,
+        "imageTime": 36.383,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 89.0,
+            "currency": "CNY",
+            "time": 36.1,
+            "evidence": "本帮熏蝶鱼89",
+            "source": "ocr"
+          },
+          {
+            "price": 89.0,
+            "evidence": "本帮熏蝶鱼89",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 36.1
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "外婆红烧肉",
+        "price": 99.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 55.2,
+        "description": "肥而不腻，入口即烂，肥肉化开，瘦肉不柴；我这北方人吃觉得太甜，没有咸口",
+        "image": "assets/images/analysis/BV1qYqoBmEfg/dish-e01e7414a9b8a3e15f1c.jpg",
+        "evidence": "外婆红烧肉99……二三四五六七八八块",
+        "priceEvidence": "外婆红烧肉99",
+        "sourceTime": 55.5,
+        "imageTime": 55.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 99.0,
+            "currency": "CNY",
+            "time": 55.2,
+            "evidence": "外婆红烧肉99",
+            "source": "ocr"
+          },
+          {
+            "price": 99.0,
+            "evidence": "外婆红烧肉99",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 55.2
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "小仙仙气锅童子鸡",
+        "price": 129.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 135.0,
+        "description": "起的名字好嫩啊，其实就是一锅鸡汤，偏咸",
+        "image": "assets/images/analysis/BV1qYqoBmEfg/dish-b8fac5d4ed141d476ced.jpg",
+        "evidence": "小仙仙气锅童子鸡129",
+        "priceEvidence": "小仙仙气锅童子鸡129",
+        "sourceTime": 136.75,
+        "imageTime": 136.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 129.0,
+            "currency": "CNY",
+            "time": 135.0,
+            "evidence": "小仙仙气锅童子鸡129",
+            "source": "ocr"
+          },
+          {
+            "price": 129.0,
+            "evidence": "小仙仙气锅童子鸡129",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 135.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "江南虾爆鳝",
+        "price": 159.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 150.5,
+        "description": "鳝鱼挂粉炸的，酥脆谈不上就是有点酥；虾仁紧实脆弹，嚼了有点干；糖醋口，带一点姜末味，像吃大闸蟹那个蟹醋，挺好吃",
+        "image": "assets/images/analysis/BV1qYqoBmEfg/dish-8a8f7e4bafe72f744caf.jpg",
+        "evidence": "江南虾爆鳝159",
+        "priceEvidence": "江南虾爆鳝159",
+        "sourceTime": 151.75,
+        "imageTime": 151.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 159.0,
+            "currency": "CNY",
+            "time": 150.5,
+            "evidence": "江南虾爆鳝159",
+            "source": "ocr"
+          },
+          {
+            "price": 159.0,
+            "evidence": "江南虾爆鳝159",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 150.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蕨粑煨猪手",
+        "price": 138.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 181.0,
+        "description": "蕨粑QQ弹弹像软糖，嚼着黏黏的有点粘牙；猪蹄软、烂、绵、黏，挺好吃的，就是甜了点",
+        "image": "assets/images/analysis/BV1qYqoBmEfg/dish-66fce09438cddbee02bc.jpg",
+        "evidence": "蕨粑煨猪手138",
+        "priceEvidence": "蕨粑煨猪手138",
+        "sourceTime": 180.833,
+        "imageTime": 180.833,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 138.0,
+            "currency": "CNY",
+            "time": 181.0,
+            "evidence": "蕨粑煨猪手138",
+            "source": "ocr"
+          },
+          {
+            "price": 138.0,
+            "evidence": "蕨粑煨猪手138",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 181.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1qYqoBmEfg",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "cf4a6d9c2aa92e0cadbacc5735f802a560fc7b27b205f1f1987d56d40befbcac"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.691352+00:00"
+}

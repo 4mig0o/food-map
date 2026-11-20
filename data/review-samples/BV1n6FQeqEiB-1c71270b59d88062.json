@@ -1,0 +1,226 @@
+{
+  "restaurant": {
+    "id": "video-BV1n6FQeqEiB",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/宁德%20荣记饭店",
+    "name": "荣记饭店(南际店)",
+    "province": "福建",
+    "city": "宁德",
+    "address": "福建省宁德市蕉城区蕉南街道南漈路133号",
+    "addressCandidates": [],
+    "longitude": 119.527795,
+    "latitude": 26.6562,
+    "coverImage": "assets/images/covers/BV1n6FQeqEiB.jpg",
+    "cuisine": "粤港菜",
+    "averagePrice": 218,
+    "totalSpend": 218,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1n6FQeqEiB/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "糖醋排骨",
+        "price": 40.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 62.0,
+        "description": "2 元一个，四川做法；小糖醋味带蒜香，外面挂了厚厚一层糊，嚼着软弹。",
+        "image": "assets/images/analysis/BV1n6FQeqEiB/dish-6c8697f1434f9a4bef7e.jpg",
+        "evidence": "糖醋排骨40；两块钱一个，就四川糖醋排骨；小糖醋的味道，然后带有生蒜的那种蒜香；嚼着软弹；外面挂了厚厚的一层糊，比较软",
+        "priceEvidence": "糖醋排骨40",
+        "sourceTime": 62.0,
+        "imageTime": 61.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 40.0,
+            "currency": "CNY",
+            "time": 62.0,
+            "evidence": "糖醋排骨40",
+            "source": "speech"
+          },
+          {
+            "price": 40.0,
+            "evidence": "糖醋排骨40",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 62.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "八带",
+        "price": 45.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 75.833,
+        "description": "又嫩又弹，味道非常鲜亮；这一大盘 45 元，博主觉得不贵。",
+        "image": "assets/images/analysis/BV1n6FQeqEiB/dish-df7a809101278bce182d.jpg",
+        "evidence": "八带45块；又嫩又弹，味道非常鲜亮；这个其实不贵",
+        "priceEvidence": "八带45块这个",
+        "sourceTime": 75.833,
+        "imageTime": 76.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 45.0,
+            "currency": "CNY",
+            "time": 75.833,
+            "evidence": "八带45块这个",
+            "source": "speech"
+          },
+          {
+            "price": 45.0,
+            "evidence": "八带45块这个",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 75.833
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鲜贝炒蛋",
+        "price": 50.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 90.75,
+        "description": "干贝给的量不小，撕成丝掺在蛋液里炒；嚼着蓬松宣软、有弹性，一点不像鸡蛋。",
+        "image": "assets/images/analysis/BV1n6FQeqEiB/dish-4a2840aaf6411009be25.jpg",
+        "evidence": "鲜贝炒蛋50块；这干贝给的量还真不小；口感嚼着一点都不像鸡蛋；干贝撕成丝掺在蛋液里炒，嚼着口感蓬松宣软有弹性",
+        "priceEvidence": "鲜贝炒蛋50",
+        "sourceTime": 90.75,
+        "imageTime": 90.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 50.0,
+            "currency": "CNY",
+            "time": 90.75,
+            "evidence": "鲜贝炒蛋50",
+            "source": "speech"
+          },
+          {
+            "price": 50.0,
+            "evidence": "鲜贝炒蛋50",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 90.75
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炒米粉",
+        "price": 25.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 139.13,
+        "description": "一碗虾干、肉丝、圆白菜炒的，跟温州炒米粉很像；25 元，俩人够吃。",
+        "image": "assets/images/analysis/BV1n6FQeqEiB/dish-3489c385e30a1b7bc0ad.jpg",
+        "evidence": "炒的一碗虾干肉丝圆白菜；这个炒米粉真的和温州炒米粉特别像；这盘米粉25块；俩人够吃",
+        "priceEvidence": "这盘米粉25块",
+        "sourceTime": 128.0,
+        "imageTime": 130.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 139.13,
+            "evidence": "这盘米粉25块",
+            "source": "speech"
+          },
+          {
+            "price": 25.0,
+            "evidence": "这盘米粉25块",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 139.13
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鱼丸汤",
+        "price": 8.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": 4.0,
+        "quantityUnit": "个",
+        "priceTime": 42.25,
+        "description": "4 个鱼丸 8 元。汤比较寡，白醋胡椒的味道；鱼丸里掺了面粉或淀粉，吃到虾干。",
+        "image": "assets/images/analysis/BV1n6FQeqEiB/dish-56d104373040e6c7a91e.jpg",
+        "evidence": "鱼丸汤4个鱼丸8块钱；白醋胡椒粉的味道；其实汤比较寡；鱼丸里是掺了面粉或者淀粉之类的东西；我刚刚吃到虾干",
+        "priceEvidence": "鱼丸汤4个鱼丸8块钱",
+        "sourceTime": 42.25,
+        "imageTime": 42.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 42.25,
+            "evidence": "鱼丸汤4个鱼丸8块钱",
+            "source": "speech"
+          },
+          {
+            "price": 8.0,
+            "evidence": "鱼丸汤4个鱼丸8块钱",
+            "unit": "元",
+            "quantity": 4.0,
+            "quantityUnit": "个",
+            "currency": "CNY",
+            "time": 42.25
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1n6FQeqEiB",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "f5afd3e5e415082ef4e5ad0e26f559504b9fb7240253a4fc52214e9f9a7daa23"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.649967+00:00"
+}

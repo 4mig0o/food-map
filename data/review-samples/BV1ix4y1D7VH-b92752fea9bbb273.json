@@ -1,0 +1,209 @@
+{
+  "restaurant": {
+    "id": "video-BV1ix4y1D7VH",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E5%A4%A7%E5%90%8C%20%E5%87%A4%E4%B8%B4%E9%98%81",
+    "name": "凤临阁",
+    "province": "山西",
+    "city": "大同",
+    "address": "山西省大同市平城区古城街道鼓楼西街与华严街交叉口（近华严寺）",
+    "addressCandidates": [],
+    "longitude": 113.304172,
+    "latitude": 40.097836,
+    "coverImage": "assets/images/covers/BV1ix4y1D7VH.jpg",
+    "cuisine": "晋菜",
+    "averagePrice": 369,
+    "totalSpend": 369,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1ix4y1D7VH/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "海参过油肉",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 21.663,
+        "description": "菜品有大小份之分，这盘点的是中份，里面点的都是海参；海参口感稍欠，有一点蒜香。",
+        "image": "assets/images/analysis/BV1ix4y1D7VH/dish-e6ee3627b9c39d1d9013.jpg",
+        "evidence": "海参过油肉68/中例",
+        "priceEvidence": "海参过油肉68/中例",
+        "sourceTime": 21.663,
+        "imageTime": 22.5,
+        "variant": "中例",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 21.663,
+            "evidence": "海参过油肉68/中例",
+            "source": "video"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 21.663,
+            "evidence": "海参过油肉68/中例",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "纯羊杂",
+        "price": 37.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 38.5,
+        "description": "除了羊杂什么都没有，就撒了点葱。",
+        "image": "assets/images/analysis/BV1ix4y1D7VH/dish-eb2d0e37ff513c17817f.jpg",
+        "evidence": "纯羊杂37/中例",
+        "priceEvidence": "纯羊杂37/中例",
+        "sourceTime": 38.5,
+        "imageTime": 40.5,
+        "variant": "中例",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 37.0,
+            "currency": "CNY",
+            "time": 38.5,
+            "evidence": "纯羊杂37/中例",
+            "source": "video"
+          },
+          {
+            "price": 37.0,
+            "currency": "CNY",
+            "time": 38.5,
+            "evidence": "纯羊杂37/中例",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炸虾大开背",
+        "price": 138.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 67.803,
+        "description": "外面挂了个软炸糊，糊没起来，不酥。",
+        "image": "assets/images/analysis/BV1ix4y1D7VH/dish-f7bd760eaf0f13ed4797.jpg",
+        "evidence": "炸虾大开背138",
+        "priceEvidence": "炸虾大开背138",
+        "sourceTime": 67.803,
+        "imageTime": 76.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 138.0,
+            "currency": "CNY",
+            "time": 67.803,
+            "evidence": "炸虾大开背138",
+            "source": "video"
+          },
+          {
+            "price": 138.0,
+            "currency": "CNY",
+            "time": 67.803,
+            "evidence": "炸虾大开背138",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "抓炒里脊",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 89.803,
+        "description": "里脊切条挂糊炸，最后浇小糖醋汁；博主说吃着还行。",
+        "image": "assets/images/analysis/BV1ix4y1D7VH/dish-f9fe14b6c942e4cdf695.jpg",
+        "evidence": "抓炒里脊：58",
+        "priceEvidence": "抓炒里脊：58",
+        "sourceTime": 89.803,
+        "imageTime": 88.303,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 89.803,
+            "evidence": "抓炒里脊：58",
+            "source": "video"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 89.803,
+            "evidence": "抓炒里脊：58",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "烧卖",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1ix4y1D7VH/dish-01db322a6aec506f29ab.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「这里脊挺好吃的中间是素馅的尖椒的是猪肉的」",
+        "priceEvidence": "",
+        "sourceTime": 126.5,
+        "imageTime": 103.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1ix4y1D7VH",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "50aeaf62b56153291d4b2dde7ff858f168261db596739c99f218d0248b324795"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.718169+00:00"
+}

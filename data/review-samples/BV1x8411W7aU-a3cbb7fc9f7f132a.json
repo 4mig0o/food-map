@@ -1,0 +1,246 @@
+{
+  "restaurant": {
+    "id": "video-BV1x8411W7aU",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/广州%20向群饭店%20龙津东路",
+    "name": "向群饭店(龙津东路总店)",
+    "province": "广东",
+    "city": "广州",
+    "address": "广东省广州市荔湾区龙津东路853-857号",
+    "addressCandidates": [],
+    "longitude": 113.2494,
+    "latitude": 23.1251,
+    "coverImage": "assets/images/covers/BV1x8411W7aU.jpg",
+    "cuisine": "粤菜",
+    "averagePrice": 285,
+    "totalSpend": 285,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1x8411W7aU/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酸辣椒仔姜啫牛肉",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 23.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1x8411W7aU/dish-3dafccae4f8ad14ba226.jpg",
+        "evidence": "酸辣椒仔姜啫牛肉58",
+        "priceEvidence": "酸辣椒仔姜啫牛肉58",
+        "sourceTime": 23.5,
+        "imageTime": 23.296,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 23.5,
+            "evidence": "酸辣椒仔姜啫牛肉58",
+            "source": "speech"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 23.5,
+            "evidence": "酸辣椒仔姜啫牛肉58",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "话梅猪手",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 55.0,
+        "description": "话梅的香味很适合猪肉，博主觉得好吃。",
+        "image": "assets/images/analysis/BV1x8411W7aU/dish-ec64853ad0fed828a20d.jpg",
+        "evidence": "话梅猪手48；这个好吃；话梅那种香味真的很适合这猪肉",
+        "priceEvidence": "话梅猪手48",
+        "sourceTime": 55.0,
+        "imageTime": 55.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 55.0,
+            "evidence": "话梅猪手48",
+            "source": "speech"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 55.0,
+            "evidence": "话梅猪手48",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "葱油鸡",
+        "price": 55.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 88.5,
+        "description": "博主觉得这只鸡偏老。",
+        "image": "assets/images/analysis/BV1x8411W7aU/dish-f95f59e74d144161e997.jpg",
+        "evidence": "葱油鸡是55；其实有点老了吗；他们家的鸡子这里头绝对是非常老的",
+        "priceEvidence": "葱油鸡是55",
+        "sourceTime": 88.5,
+        "imageTime": 87.679,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 88.5,
+            "evidence": "葱油鸡是55",
+            "source": "speech"
+          },
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 88.5,
+            "evidence": "葱油鸡是55",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "茄子煲",
+        "price": 40.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 107.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1x8411W7aU/dish-e509118492bc76ab519c.jpg",
+        "evidence": "茄子煲40",
+        "priceEvidence": "茄子煲40",
+        "sourceTime": 107.0,
+        "imageTime": 107.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 40.0,
+            "currency": "CNY",
+            "time": 107.0,
+            "evidence": "茄子煲40",
+            "source": "speech"
+          },
+          {
+            "price": 40.0,
+            "currency": "CNY",
+            "time": 107.0,
+            "evidence": "茄子煲40",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "牛河",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 126.796,
+        "description": "闻着锅气就很足；35 元。",
+        "image": "assets/images/analysis/BV1x8411W7aU/dish-56f4db7bd8327f79423a.jpg",
+        "evidence": "牛河35；你看看油；这闻着这锅气就足",
+        "priceEvidence": "牛河35",
+        "sourceTime": 126.796,
+        "imageTime": 126.796,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 126.796,
+            "evidence": "牛河35",
+            "source": "speech"
+          },
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 126.796,
+            "evidence": "牛河35",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "姜汁炒芥蓝",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1x8411W7aU/dish-b89ae0c9457ed74e2bf7.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「吃饭时候可以点这么一个菜真探姜汁炒芥蓝好吃」",
+        "priceEvidence": "",
+        "sourceTime": 152.5,
+        "imageTime": 152.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1x8411W7aU",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "bc044194718d05a2955457b280f4abe85130e317ef9e8f5d7aecae8da7b20fce"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.909220+00:00"
+}

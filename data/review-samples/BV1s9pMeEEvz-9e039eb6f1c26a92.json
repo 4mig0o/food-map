@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV1s9pMeEEvz",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/湛江%20津津食品店",
+    "name": "津津食品店",
+    "province": "广东",
+    "city": "湛江",
+    "address": "广东省湛江市霞山区逸仙路91号",
+    "addressCandidates": [],
+    "longitude": 110.42151,
+    "latitude": 21.198634,
+    "coverImage": "assets/images/covers/BV1s9pMeEEvz.jpg",
+    "cuisine": "粤港菜",
+    "averagePrice": 356,
+    "totalSpend": 356,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1s9pMeEEvz/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧鹅",
+        "price": 99.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/盘",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 25.0,
+        "description": "挂炉烧鹅 75 元一斤，这盘 99 元。味道可以，但皮不酥脆。",
+        "image": "assets/images/analysis/BV1s9pMeEEvz/dish-5b011f8a8c214a76562b.jpg",
+        "evidence": "然后烧七十五块一斤；我这边是九十九块；这味道完全是凉了；味道还可以，但是皮不酥脆",
+        "priceEvidence": "我这盘是99块",
+        "sourceTime": 25.0,
+        "imageTime": 22.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 99.0,
+            "currency": "CNY",
+            "time": 25.0,
+            "evidence": "我这盘是99块",
+            "source": "speech"
+          },
+          {
+            "price": 99.0,
+            "evidence": "我这盘是99块",
+            "unit": "元/盘",
+            "currency": "CNY",
+            "time": 25.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鱼头汤",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 57.0,
+        "description": "汤头微带腥味，博主认为煲的时间偏短；配料给得还可以。",
+        "image": "assets/images/analysis/BV1s9pMeEEvz/dish-89f3539714356b0e8ee8.jpg",
+        "evidence": "鱼头汤35块；微微还是有点腥味的啊；煲的时间还是短一点；料还挺不可以的",
+        "priceEvidence": "鱼头汤35块",
+        "sourceTime": 57.0,
+        "imageTime": 56.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 57.0,
+            "evidence": "鱼头汤35块",
+            "source": "speech"
+          },
+          {
+            "price": 35.0,
+            "evidence": "鱼头汤35块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 57.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "沙姜焗大肠",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 78.767,
+        "description": "大肠口感 Q 弹，说明比较新鲜；调味微甜带一点酸，靠蒜头、洋葱、小葱和沙姜撑味。",
+        "image": "assets/images/analysis/BV1s9pMeEEvz/dish-d8da56b8c8474cf56efb.jpg",
+        "evidence": "沙姜焗大肠五十八块；大肠口感的那种Q弹，就证明大肠比较新鲜；至于味道微微的甜，带一点点酸味；里面就是蒜头、洋葱啊、小葱啊，沙姜撑过这个味道",
+        "priceEvidence": "沙姜焗大肠58块",
+        "sourceTime": 78.767,
+        "imageTime": 77.3,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 78.767,
+            "evidence": "沙姜焗大肠58块",
+            "source": "speech"
+          },
+          {
+            "price": 58.0,
+            "evidence": "沙姜焗大肠58块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 78.767
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酸菜炒牛百叶",
+        "price": 55.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 115.5,
+        "description": "酸菜是小酸甜口，油香很足；但牛百叶炒得太老，嚼不动。",
+        "image": "assets/images/analysis/BV1s9pMeEEvz/dish-f781b03404f5adb43d4c.jpg",
+        "evidence": "酸菜炒牛百叶五十五块；酸甜味的小酸菜，油香特别香；主要就是酸菜的小酸甜味，加一点点盐味；但是那个百叶炒太老了，嚼不动",
+        "priceEvidence": "酸菜炒牛百叶55块",
+        "sourceTime": 115.5,
+        "imageTime": 114.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 115.5,
+            "evidence": "酸菜炒牛百叶55块",
+            "source": "speech"
+          },
+          {
+            "price": 55.0,
+            "evidence": "酸菜炒牛百叶55块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 115.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "生蚝鸡煲",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 139.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1s9pMeEEvz/dish-9cb0ad182f67a48954ec.jpg",
+        "evidence": "生蚝鸡煲八十八",
+        "priceEvidence": "生蚝鸡煲88",
+        "sourceTime": 139.0,
+        "imageTime": 137.767,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 139.0,
+            "evidence": "生蚝鸡煲88",
+            "source": "speech"
+          },
+          {
+            "price": 88.0,
+            "evidence": "生蚝鸡煲88",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 139.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1s9pMeEEvz",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "d95fb83bc1c733c02b71f0fb0e9cc24493d8ad8e2ff0e4426cf6ecd3ddfd254b"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.012717+00:00"
+}

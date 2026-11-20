@@ -1,0 +1,177 @@
+{
+  "restaurant": {
+    "id": "video-BV11DBjY4E32",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/赣州%20二两米",
+    "name": "二两米(渔湾里美食街店)",
+    "province": "江西",
+    "city": "赣州",
+    "address": "江西省赣州市章贡区章江北大道100号",
+    "addressCandidates": [],
+    "longitude": 114.933698,
+    "latitude": 25.851257,
+    "coverImage": "assets/images/covers/BV11DBjY4E32.jpg",
+    "cuisine": "赣菜",
+    "averagePrice": 150,
+    "totalSpend": 150,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV11DBjY4E32/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "油条烩牛肉",
+        "price": 55.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 36.0,
+        "description": "",
+        "image": "assets/images/analysis/BV11DBjY4E32/dish-182dab6916f7c03ab434.jpg",
+        "evidence": "油条烩牛肉55",
+        "priceEvidence": "油条烩牛肉55",
+        "sourceTime": 36.0,
+        "imageTime": 34.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 36.0,
+            "evidence": "油条烩牛肉55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 36.0,
+            "evidence": "油条烩牛肉55",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "霉豆大肠",
+        "price": 55.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 79.5,
+        "description": "",
+        "image": "assets/images/analysis/BV11DBjY4E32/dish-7206b09b7caa0fbe27e5.jpg",
+        "evidence": "霉豆大肠55",
+        "priceEvidence": "霉豆大肠55",
+        "sourceTime": 79.5,
+        "imageTime": 79.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 55.0,
+            "currency": "UNKNOWN",
+            "time": 79.5,
+            "evidence": "霉豆大肠55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "UNKNOWN",
+            "time": 79.25,
+            "evidence": "霉豆大肠55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "UNKNOWN",
+            "time": 79.0,
+            "evidence": "霉豆大肠55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "UNKNOWN",
+            "time": 78.5,
+            "evidence": "霉豆大肠55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "UNKNOWN",
+            "time": 78.25,
+            "evidence": "霉豆大肠55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "UNKNOWN",
+            "time": 78.0,
+            "evidence": "霉豆大肠55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "UNKNOWN",
+            "time": 77.75,
+            "evidence": "霉豆大肠55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 79.5,
+            "evidence": "霉豆大肠55",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "西红柿鸡蛋",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV11DBjY4E32/dish-4cd1ff13b47bb081a1e6.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「炒菜炒这口不错真操唐，炒菜炒这口不错真探唐」",
+        "priceEvidence": "",
+        "sourceTime": 62.0,
+        "imageTime": 62.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV11DBjY4E32",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "fde6cdafbc038e001202cafdfc758cb5d2f79b5a5f53aa0df82199dab41dd280"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.179919+00:00"
+}

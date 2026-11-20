@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1st421h7pb",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E5%8C%97%E4%BA%AC%20%E6%96%B0%E7%96%86%E9%A9%BB%E4%BA%AC%E5%8A%9E",
+    "name": "汗腾格里·风味餐厅(新疆驻京办店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区三里河路7号（嘉宾楼一层、二层）北门，新疆驻京办事处院内",
+    "addressCandidates": [],
+    "longitude": 116.339547,
+    "latitude": 39.939735,
+    "coverImage": "assets/images/covers/BV1st421h7pb.jpg",
+    "cuisine": "清真/西北菜",
+    "averagePrice": 763,
+    "totalSpend": 763,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1st421h7pb/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "特色缸缸羊肉",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 95.3,
+        "description": "小缸装的羊汤，先喝汤；羊汤味道很香，只是少了点烟熏火燎的味道。",
+        "image": "assets/images/analysis/BV1st421h7pb/dish-9b98e106ae10e20c79e0.jpg",
+        "evidence": "特色缸缸羊肉36；吃饭先喝汤，一辈子不辛苦；羊汤的味道很香；怎么着都差点那个烟熏火燎的味道",
+        "priceEvidence": "特色缸缸羊肉36",
+        "sourceTime": 95.3,
+        "imageTime": 108.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 95.3,
+            "evidence": "特色缸缸羊肉36",
+            "source": "speech"
+          },
+          {
+            "price": 36.0,
+            "evidence": "特色缸缸羊肉36",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 95.3
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "干煸馕炒肉",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 134.0,
+        "description": "馕块和牛肉一起干煸，肉偏干，孜然辣椒面的味道。",
+        "image": "assets/images/analysis/BV1st421h7pb/dish-1048afb6249c5c6cf98e.jpg",
+        "evidence": "干煸馕炒肉58；一般就是肉干干的；就是孜然辣椒面的那种味",
+        "priceEvidence": "干煸馕炒肉58",
+        "sourceTime": 134.0,
+        "imageTime": 135.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 134.0,
+            "evidence": "干煸馕炒肉58",
+            "source": "speech"
+          },
+          {
+            "price": 58.0,
+            "evidence": "干煸馕炒肉58",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 134.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "抓饭",
+        "price": 42.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 153.5,
+        "description": "博主觉得肉给得太少，不吃肉就没肉香，米饭口感也一般。",
+        "image": "assets/images/analysis/BV1st421h7pb/dish-4631ec3d59ba6f562a6d.jpg",
+        "evidence": "抓饭42；这个抓饭肉太少了；如果你不吃肉，没有肉香味；炒的这口感也很一般",
+        "priceEvidence": "抓饭42",
+        "sourceTime": 153.5,
+        "imageTime": 153.133,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 153.5,
+            "evidence": "抓饭42",
+            "source": "speech"
+          },
+          {
+            "price": 42.0,
+            "evidence": "抓饭42",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 153.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊腰",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 37.0,
+        "description": "36 元一串，一个半腰子，现烤。",
+        "image": "assets/images/analysis/BV1st421h7pb/dish-3aba781dd2e876a06c28.jpg",
+        "evidence": "羊腰三十六一串啊；一个半腰子36",
+        "priceEvidence": "羊腰36",
+        "sourceTime": 37.0,
+        "imageTime": 36.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 37.0,
+            "evidence": "羊腰36",
+            "source": "speech"
+          },
+          {
+            "price": 36.0,
+            "evidence": "羊腰36",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 37.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1st421h7pb",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "10798eee56894eb5cbb7888c3addbf54d32da3f8a966c10bbacaf37944cc9e11"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.255914+00:00"
+}

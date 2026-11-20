@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV1BZpseSEqz",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E6%94%80%E6%9E%9D%E8%8A%B1%20%E6%B8%85%E7%9C%9F%E9%BB%84%E7%89%9B%E8%82%89%E9%A6%86",
+    "name": "清真纯黄牛肉馆",
+    "province": "四川",
+    "city": "攀枝花",
+    "address": "四川省攀枝花市仁和区正和巷15-17号",
+    "addressCandidates": [],
+    "longitude": 101.742082,
+    "latitude": 26.49901,
+    "coverImage": "assets/images/covers/BV1BZpseSEqz.jpg",
+    "cuisine": "清真/西北菜",
+    "averagePrice": 182,
+    "totalSpend": 182,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1BZpseSEqz/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "泡椒牛肉丝",
+        "price": 40.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 50.5,
+        "description": "几乎净是肉丝，肉丝没有上过浆。",
+        "image": "assets/images/analysis/BV1BZpseSEqz/dish-29a52999d73f09a77d45.jpg",
+        "evidence": "泡椒牛肉丝40",
+        "priceEvidence": "泡椒牛肉丝40",
+        "sourceTime": 50.5,
+        "imageTime": 49.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 40.0,
+            "currency": "CNY",
+            "time": 50.5,
+            "evidence": "泡椒牛肉丝40",
+            "source": "video"
+          },
+          {
+            "price": 40.0,
+            "evidence": "泡椒牛肉丝40",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 50.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "三巴汤",
+        "price": 60.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 18.5,
+        "description": "牛筋九分烂，牙一咬就开。",
+        "image": "assets/images/analysis/BV1BZpseSEqz/dish-b7335edaf0c47eba786e.jpg",
+        "evidence": "三巴汤60",
+        "priceEvidence": "三巴汤60",
+        "sourceTime": 18.5,
+        "imageTime": 18.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 60.0,
+            "currency": "CNY",
+            "time": 18.5,
+            "evidence": "三巴汤60",
+            "source": "video"
+          },
+          {
+            "price": 60.0,
+            "evidence": "三巴汤60",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 18.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "油淋干巴",
+        "price": 50.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 76.5,
+        "description": "肥瘦相间，很香，博主说这绝对下饭。",
+        "image": "assets/images/analysis/BV1BZpseSEqz/dish-d4c8d05158b4c3b72a58.jpg",
+        "evidence": "油淋干巴50",
+        "priceEvidence": "油淋干巴50",
+        "sourceTime": 76.5,
+        "imageTime": 76.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 50.0,
+            "currency": "CNY",
+            "time": 76.5,
+            "evidence": "油淋干巴50",
+            "source": "video"
+          },
+          {
+            "price": 50.0,
+            "evidence": "油淋干巴50",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 76.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1BZpseSEqz",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "55536a690e6c3fa5e2a9b24a393954cfa7c57b1062fa0e2d810ac9405068d782"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.562885+00:00"
+}

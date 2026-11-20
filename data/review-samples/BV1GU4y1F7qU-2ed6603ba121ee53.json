@@ -1,0 +1,232 @@
+{
+  "restaurant": {
+    "id": "video-BV1GU4y1F7qU",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20巴依老爷%20魏公村",
+    "name": "巴依老爷新疆美食(魏公村店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市海淀区中关村南大街乙12号天行健商务大厦1楼",
+    "addressCandidates": [],
+    "longitude": 116.3211,
+    "latitude": 39.9576,
+    "coverImage": "assets/images/covers/BV1GU4y1F7qU.jpg",
+    "cuisine": "新疆菜",
+    "averagePrice": 413,
+    "totalSpend": 413,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1GU4y1F7qU/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "清炖羊肉",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 35.12,
+        "description": "清汤炖的羊肉，博主说肉纤维细、口感绵还带一点弹性。",
+        "image": "assets/images/analysis/BV1GU4y1F7qU/dish-efddc682e4c3c35b4067.jpg",
+        "evidence": "清炖羊肉128",
+        "priceEvidence": "清炖羊肉128",
+        "sourceTime": 35.12,
+        "imageTime": 35.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 35.12,
+            "evidence": "清炖羊肉128",
+            "source": "video"
+          },
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 35.12,
+            "evidence": "清炖羊肉128",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "传统回民夹沙",
+        "price": 59.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 83.04,
+        "description": "两层面皮中间夹牛肉馅的肉饼，浇咸鲜口的汁。",
+        "image": "assets/images/analysis/BV1GU4y1F7qU/dish-ea042eb2dd5af2290a32.jpg",
+        "evidence": "传统回民夹沙59块钱",
+        "priceEvidence": "传统回民夹沙59块钱",
+        "sourceTime": 83.04,
+        "imageTime": 85.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 83.04,
+            "evidence": "传统回民夹沙59块钱",
+            "source": "video"
+          },
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 83.04,
+            "evidence": "传统回民夹沙59块钱",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "红柳烤肉",
+        "price": 21.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/根",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 112.28,
+        "description": "红柳枝穿的羊肉串，博主说有点咸。",
+        "image": "assets/images/analysis/BV1GU4y1F7qU/dish-3beadfde3459417e539b.jpg",
+        "evidence": "红柳烤肉21块钱一根",
+        "priceEvidence": "红柳烤肉21块钱一根",
+        "sourceTime": 112.28,
+        "imageTime": 112.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 21.0,
+            "currency": "CNY",
+            "time": 112.28,
+            "evidence": "红柳烤肉21块钱一根",
+            "source": "video"
+          },
+          {
+            "price": 21.0,
+            "currency": "CNY",
+            "time": 112.28,
+            "evidence": "红柳烤肉21块钱一根",
+            "unit": "元/根"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "大盘鸡",
+        "price": 59.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 143.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1GU4y1F7qU/dish-deda43cf48d418cbdd3d.jpg",
+        "evidence": "大盘鸡小份的59块啊",
+        "priceEvidence": "大盘鸡小份的59块啊",
+        "sourceTime": 143.0,
+        "imageTime": 144.0,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 143.0,
+            "evidence": "大盘鸡小份的59块啊",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 59.0,
+            "evidence": "大盘鸡小份的59块啊",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 143.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "孜然炒菠菜",
+        "price": 25.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 56.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1GU4y1F7qU/dish-a4672fe55d28db134ea1.jpg",
+        "evidence": "孜然炒菠菜25块",
+        "priceEvidence": "孜然炒菠菜25块",
+        "sourceTime": 56.0,
+        "imageTime": 72.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 56.0,
+            "evidence": "孜然炒菠菜25块",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 25.0,
+            "evidence": "孜然炒菠菜25块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 56.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1GU4y1F7qU",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "c03ea18713708c6eaf07521a6077b960e7edba4831fc9eda4be0318bbe04106f"
+  },
+  "before": {
+    "state": "pending",
+    "completedAt": null,
+    "dishVersion": "2818ad1cf011775cf41e3617050a08e6f96433cb7d88088b7b1255cf470c7db6",
+    "revision": "4712e7744ace562c1ba296943a9257d803442865e1f32cbc17611d0ff0817545",
+    "snapshot": "4712e7744ace562c"
+  },
+  "at": "2026-11-17T01:39:54.083852+00:00"
+}

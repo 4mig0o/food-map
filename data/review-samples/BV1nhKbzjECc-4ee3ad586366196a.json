@@ -1,0 +1,410 @@
+{
+  "restaurant": {
+    "id": "video-BV1nhKbzjECc",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/宝鸡%20周礼食府",
+    "name": "令氏家外家周礼食府(桥南店)",
+    "province": "陕西",
+    "city": "宝鸡",
+    "address": "陕西省宝鸡市渭滨区公园路1号陕建安装大厦1楼",
+    "addressCandidates": [],
+    "longitude": 107.143593,
+    "latitude": 34.367112,
+    "coverImage": "assets/images/covers/BV1nhKbzjECc.jpg",
+    "cuisine": "陕菜",
+    "averagePrice": 214,
+    "totalSpend": 214,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1nhKbzjECc/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "一口香扶风臊子面",
+        "price": 9.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": 3.0,
+        "quantityUnit": "碗",
+        "priceTime": 20.5,
+        "description": "进嘴醋香为主，木耳、鸡蛋皮，汤里带肉香，很开胃",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-0a0b2daae3187b3a3e4f.jpg",
+        "evidence": "三碗9块钱",
+        "priceEvidence": "三碗9块钱",
+        "sourceTime": 18.5,
+        "imageTime": 18.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 9.0,
+            "currency": "CNY",
+            "time": 20.5,
+            "evidence": "三碗9块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 9.0,
+            "currency": "CNY",
+            "time": 20.5,
+            "evidence": "三碗9块钱",
+            "unit": "元",
+            "quantityUnit": "碗",
+            "quantity": 3.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "一口香臊子豆花",
+        "price": 5.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 120.5,
+        "description": "加芝麻盐的香",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-f0e0b02302a63dbcbeed.jpg",
+        "evidence": "一口香臊子豆花5块钱",
+        "priceEvidence": "一口香臊子豆花5块钱",
+        "sourceTime": 121.5,
+        "imageTime": 121.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 120.5,
+            "evidence": "一口香臊子豆花5块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 120.5,
+            "evidence": "一口香臊子豆花5块钱",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "双色油香卷辣子",
+        "price": 14.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 168.0,
+        "description": "辣子酸甜，带有明显发酵的那种香味；油香有点像油饼，那个饼的口感挺好吃",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-fd4a13df36cebe7f0c9c.jpg",
+        "evidence": "双色油香卷辣子14",
+        "priceEvidence": "双色油香卷辣子14",
+        "sourceTime": 169.75,
+        "imageTime": 169.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 14.0,
+            "currency": "CNY",
+            "time": 168.0,
+            "evidence": "双色油香卷辣子14",
+            "source": "ocr"
+          },
+          {
+            "price": 14.0,
+            "currency": "CNY",
+            "time": 168.0,
+            "evidence": "双色油香卷辣子14",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "水围城",
+        "price": 6.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 41.0,
+        "description": "我觉得它的定位就和过去北京吃凉粉似的，夏天买一块凉粉，剁吧剁吧一拌一大盆，吃了就当饭吃了",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-66dcd1fa97207bf6761f.jpg",
+        "evidence": "水围城小份6块钱",
+        "priceEvidence": "水围城小份6块钱",
+        "sourceTime": 40.5,
+        "imageTime": 40.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 6.0,
+            "currency": "CNY",
+            "time": 41.0,
+            "evidence": "水围城小份6块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 6.0,
+            "currency": "CNY",
+            "time": 41.0,
+            "evidence": "水围城小份6块钱",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "辣子盒子",
+        "price": 15.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 204.0,
+        "description": "芝麻土豆、辣椒还有肉，微甜带有辣椒的香气和发酵的味道，馅很香",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-4cf614f92162e7788c42.jpg",
+        "evidence": "这人这是辣子盒子……小份15块",
+        "priceEvidence": "小份15块",
+        "sourceTime": 202.5,
+        "imageTime": 202.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 15.0,
+            "currency": "CNY",
+            "time": 204.0,
+            "evidence": "小份15块",
+            "source": "ocr"
+          },
+          {
+            "price": 15.0,
+            "currency": "CNY",
+            "time": 204.0,
+            "evidence": "小份15块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "陕北枣饼",
+        "price": 11.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 220.5,
+        "description": "饼里还掺花生，倍儿香，现烙出那种烧饼",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-ddd4652ebb4d2351c096.jpg",
+        "evidence": "陕北枣饼……小份11块",
+        "priceEvidence": "小份11块",
+        "sourceTime": 219.5,
+        "imageTime": 219.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 11.0,
+            "currency": "CNY",
+            "time": 220.5,
+            "evidence": "小份11块",
+            "source": "ocr"
+          },
+          {
+            "price": 11.0,
+            "currency": "CNY",
+            "time": 220.5,
+            "evidence": "小份11块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "豆面糊",
+        "price": 4.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 70.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-7cbb2938006e2764eb3d.jpg",
+        "evidence": "4块钱",
+        "priceEvidence": "4块钱",
+        "sourceTime": 69.0,
+        "imageTime": 69.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 4.0,
+            "currency": "CNY",
+            "time": 70.0,
+            "evidence": "4块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 4.0,
+            "currency": "CNY",
+            "time": 70.0,
+            "evidence": "4块钱",
+            "unit": "元/碗"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "太白积雪",
+        "price": 108.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 280.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-0dc9e5bc401d59c8b0fb.jpg",
+        "evidence": "太白积雪108元／份",
+        "priceEvidence": "太白积雪108元／份",
+        "sourceTime": 268.5,
+        "imageTime": 280.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 280.75,
+            "evidence": "太白积雪108元／份",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 280.75,
+            "evidence": "太白积雪108元／份",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "辣子羊血肥肠",
+        "price": 32.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 242.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1nhKbzjECc/dish-271081dc88b5f86d7368.jpg",
+        "evidence": "辣子羊血肥肠32",
+        "priceEvidence": "辣子羊血肥肠32",
+        "sourceTime": 242.5,
+        "imageTime": 242.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 32.0,
+            "currency": "UNKNOWN",
+            "time": 242.5,
+            "evidence": "辣子羊血肥肠32",
+            "source": "ocr"
+          },
+          {
+            "price": 32.0,
+            "currency": "UNKNOWN",
+            "time": 242.25,
+            "evidence": "辣子羊血肥肠32",
+            "source": "ocr"
+          },
+          {
+            "price": 32.0,
+            "currency": "UNKNOWN",
+            "time": 242.0,
+            "evidence": "辣子羊血肥肠32",
+            "source": "ocr"
+          },
+          {
+            "price": 32.0,
+            "currency": "UNKNOWN",
+            "time": 241.5,
+            "evidence": "辣子羊血肥肠32",
+            "source": "ocr"
+          },
+          {
+            "price": 32.0,
+            "currency": "UNKNOWN",
+            "time": 241.0,
+            "evidence": "辣子羊血肥肠32",
+            "source": "ocr"
+          },
+          {
+            "price": 32.0,
+            "currency": "UNKNOWN",
+            "time": 240.5,
+            "evidence": "辣子羊血肥肠32",
+            "source": "ocr"
+          },
+          {
+            "price": 32.0,
+            "evidence": "辣子羊血肥肠32",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 242.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为宝鸡·周礼食府；公开地图结果对应桥南店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1nhKbzjECc",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "bad027ac20ba47840af0bde5f3ed1a56dedffe2cffa26ea5a69f005782dbb214"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.800249+00:00"
+}

@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV19v4y1b7Nb",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20准噶尔餐厅",
+    "name": "准噶尔餐厅(新疆驻京办龙爪树店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市朝阳区小红门路312号",
+    "addressCandidates": [],
+    "longitude": 116.4578,
+    "latitude": 39.8451,
+    "coverImage": "assets/images/covers/BV19v4y1b7Nb.jpg",
+    "cuisine": "新疆菜",
+    "averagePrice": 1022,
+    "totalSpend": 1022,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV19v4y1b7Nb/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "面包羊腿",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 54.84,
+        "description": "挺好吃的它这个",
+        "image": "assets/images/analysis/BV19v4y1b7Nb/dish-757354214bf5147244f8.jpg",
+        "evidence": "这个面包羊腿198",
+        "priceEvidence": "这个面包羊腿198",
+        "sourceTime": 54.84,
+        "imageTime": 56.18,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 54.84,
+            "evidence": "这个面包羊腿198",
+            "source": "speech"
+          },
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 54.84,
+            "evidence": "这个面包羊腿198",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "石河子凉皮",
+        "price": 29.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 24.2,
+        "description": "凉皮浇辣椒油，博主说闻着这辣椒油好香。",
+        "image": "assets/images/analysis/BV19v4y1b7Nb/dish-8e540531f01d7001d645.jpg",
+        "evidence": "石河子凉皮 29块钱",
+        "priceEvidence": "石河子凉皮 29块钱",
+        "sourceTime": 24.2,
+        "imageTime": 27.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 29.0,
+            "currency": "CNY",
+            "time": 24.2,
+            "evidence": "石河子凉皮 29块钱",
+            "source": "video"
+          },
+          {
+            "price": 29.0,
+            "currency": "CNY",
+            "time": 24.2,
+            "evidence": "石河子凉皮 29块钱",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "大盘鸡",
+        "price": 89.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 102.57,
+        "description": "鸡肉是红烧的味道、微微带点辣，土豆是白的。",
+        "image": "assets/images/analysis/BV19v4y1b7Nb/dish-3876fc027f1317b11de1.jpg",
+        "evidence": "大盘鸡89",
+        "priceEvidence": "大盘鸡89",
+        "sourceTime": 101.76,
+        "imageTime": 102.796,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 89.0,
+            "currency": "CNY",
+            "time": 102.57,
+            "evidence": "大盘鸡89",
+            "source": "video"
+          },
+          {
+            "price": 89.0,
+            "currency": "CNY",
+            "time": 102.57,
+            "evidence": "大盘鸡89",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "菜心巴楚菇",
+        "price": 158.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 152.61,
+        "description": "菜心配巴楚菇的素菜，博主说这名字像干巴菌、看着也像。",
+        "image": "assets/images/analysis/BV19v4y1b7Nb/dish-cb61a9e7c0e53a033d88.jpg",
+        "evidence": "菜心巴楚菇158素菜",
+        "priceEvidence": "菜心巴楚菇158素菜",
+        "sourceTime": 152.61,
+        "imageTime": 157.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 152.61,
+            "evidence": "菜心巴楚菇158素菜",
+            "source": "video"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 152.61,
+            "evidence": "菜心巴楚菇158素菜",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烤包子",
+        "price": 10.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 192.8,
+        "description": "十块钱一个，鸡肉馅，博主说皮特别薄、挺值。",
+        "image": "assets/images/analysis/BV19v4y1b7Nb/dish-88ba16031489a45c48b6.jpg",
+        "evidence": "烤包子十块钱一个",
+        "priceEvidence": "烤包子十块钱一个",
+        "sourceTime": 192.8,
+        "imageTime": 193.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 10.0,
+            "currency": "CNY",
+            "time": 192.8,
+            "evidence": "烤包子十块钱一个",
+            "source": "video"
+          },
+          {
+            "price": 10.0,
+            "currency": "CNY",
+            "time": 192.8,
+            "evidence": "烤包子十块钱一个",
+            "unit": "元/个"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV19v4y1b7Nb",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "42b385a9085814cc1fd4c6f72fc68bf9be5ae19e61fdce99070ce0ec6831bb83"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.127897+00:00"
+}

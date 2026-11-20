@@ -1,0 +1,260 @@
+{
+  "restaurant": {
+    "id": "video-BV1e5411y7aX",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/沈阳%20泥炉烤肉%20万寿寺街",
+    "name": "很久以前老泥炉烤肉(万寿寺街店)",
+    "province": "辽宁",
+    "city": "沈阳",
+    "address": "辽宁省沈阳市沈河区万寿寺街138号",
+    "addressCandidates": [],
+    "longitude": 123.4475,
+    "latitude": 41.8021,
+    "coverImage": "assets/images/covers/BV1e5411y7aX.jpg",
+    "cuisine": "东北烤肉",
+    "averagePrice": 406,
+    "totalSpend": 406,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1e5411y7aX/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "西塔老太太特色烤牛肉",
+        "price": 39.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 87.52,
+        "description": "腌好的一盘牛肉片，博主说自己吃、烤得比较嫩。",
+        "image": "assets/images/analysis/BV1e5411y7aX/dish-27f871f0854b9223fead.jpg",
+        "evidence": "西塔老太太特色烤牛肉39",
+        "priceEvidence": "西塔老太太特色烤牛肉39",
+        "sourceTime": 87.933,
+        "imageTime": 90.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 39.0,
+            "currency": "CNY",
+            "time": 87.52,
+            "evidence": "西塔老太太特色烤牛肉39",
+            "source": "video"
+          },
+          {
+            "price": 39.0,
+            "currency": "CNY",
+            "time": 87.52,
+            "evidence": "西塔老太太特色烤牛肉39",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "重磅横膈膜",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 147.05,
+        "description": "店里推荐指数最高的一道肉，博主说脂肪的香味差一点。",
+        "image": "assets/images/analysis/BV1e5411y7aX/dish-7509928c78b38bb4c0f3.jpg",
+        "evidence": "重磅横膈膜118",
+        "priceEvidence": "重磅横膈膜118",
+        "sourceTime": 147.05,
+        "imageTime": 149.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 147.05,
+            "evidence": "重磅横膈膜118",
+            "source": "video"
+          },
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 147.05,
+            "evidence": "重磅横膈膜118",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香翁凤梨牛排",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 217.2,
+        "description": "牛排装在挖空的凤梨里上桌，配凤梨片一起烤；博主说这种分割法他分不太清部位。",
+        "image": "assets/images/analysis/BV1e5411y7aX/dish-1c01bf9b663d14d6ba40.jpg",
+        "evidence": "香翁凤梨牛排98",
+        "priceEvidence": "香翁凤梨牛排98",
+        "sourceTime": 217.2,
+        "imageTime": 218.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 217.2,
+            "evidence": "香翁凤梨牛排98",
+            "source": "video"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 217.2,
+            "evidence": "香翁凤梨牛排98",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老太太秘制雪花肥瘦",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 113.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1e5411y7aX/dish-506e78f5665155baef85.jpg",
+        "evidence": "老太太秘制雪花肥瘦68",
+        "priceEvidence": "老太太秘制雪花肥瘦68",
+        "sourceTime": 113.5,
+        "imageTime": 114.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 113.5,
+            "evidence": "老太太秘制雪花肥瘦68",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 68.0,
+            "evidence": "老太太秘制雪花肥瘦68",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 113.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老式拌饭",
+        "price": 15.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 42.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1e5411y7aX/dish-b1d3d2f198254607b3a6.jpg",
+        "evidence": "老式拌饭15",
+        "priceEvidence": "老式拌饭15",
+        "sourceTime": 42.0,
+        "imageTime": 41.866,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 15.0,
+            "currency": "UNKNOWN",
+            "time": 42.0,
+            "evidence": "老式拌饭15",
+            "source": "ocr"
+          },
+          {
+            "price": 15.0,
+            "currency": "UNKNOWN",
+            "time": 41.866,
+            "evidence": "老式拌饭15",
+            "source": "ocr"
+          },
+          {
+            "price": 15.0,
+            "currency": "UNKNOWN",
+            "time": 41.5,
+            "evidence": "老式拌饭15",
+            "source": "ocr"
+          },
+          {
+            "price": 15.0,
+            "currency": "UNKNOWN",
+            "time": 41.366,
+            "evidence": "老式拌饭15",
+            "source": "ocr"
+          },
+          {
+            "price": 15.0,
+            "currency": "UNKNOWN",
+            "time": 41.0,
+            "evidence": "老式拌饭15",
+            "source": "ocr"
+          },
+          {
+            "price": 15.0,
+            "currency": "UNKNOWN",
+            "time": 40.55,
+            "evidence": "老式拌饭15",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 15.0,
+            "evidence": "老式拌饭15",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 42.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1e5411y7aX",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "849e4968afa9c19d180269ee1ac1a101560a4bdac0cfec87c020d3ee137d2768"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.734907+00:00"
+}

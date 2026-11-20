@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV1SrmbYsE1X",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/珲春%20向日葵",
+    "name": "向日葵饭店",
+    "province": "吉林",
+    "city": "珲春",
+    "address": "吉林省珲春市口岸大路1796号信合家园",
+    "addressCandidates": [],
+    "longitude": 130.361197,
+    "latitude": 42.871713,
+    "coverImage": "assets/images/covers/BV1SrmbYsE1X.jpg",
+    "cuisine": "东北菜",
+    "averagePrice": 242,
+    "totalSpend": 242,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1SrmbYsE1X/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "牛肉盖饭",
+        "price": 30.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 30.25,
+        "description": "牛肉量不算多，但用的牛肉质量好，很香、汁浓、几乎没汤；米饭是延边大米，很好吃。",
+        "image": "assets/images/analysis/BV1SrmbYsE1X/dish-6d27751096e04084a766.jpg",
+        "evidence": "说实话我觉得肉不是特别多；他使的牛肉质量非常好，非常香，汁很浓，然后没什么汤；延边那块大米很好吃",
+        "priceEvidence": "牛肉盖饭30",
+        "sourceTime": 30.25,
+        "imageTime": 29.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 30.0,
+            "currency": "CNY",
+            "time": 30.25,
+            "evidence": "牛肉盖饭30",
+            "source": "speech"
+          },
+          {
+            "price": 30.0,
+            "evidence": "牛肉盖饭30",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 30.25
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "锅包肉",
+        "price": 42.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 52.5,
+        "description": "复炸时油温偏低，不够酥脆；肉嚼不动，汁的味道偏重，酸甜口还行。",
+        "image": "assets/images/analysis/BV1SrmbYsE1X/dish-b048015392215ea8178a.jpg",
+        "evidence": "锅包肉42；差点意思不够酥脆，还炸第二遍的时候油温低了；而且他这个肉嚼不出来，口感汁的味道大，酸甜的还可以",
+        "priceEvidence": "锅包肉42",
+        "sourceTime": 52.5,
+        "imageTime": 51.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 52.5,
+            "evidence": "锅包肉42",
+            "source": "speech"
+          },
+          {
+            "price": 42.0,
+            "evidence": "锅包肉42",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 52.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "铁板牛肠",
+        "price": 52.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 68.75,
+        "description": "博主吃不惯：牛肠里的脂肪油嚼不烂，八分烂、费牙；香味其实不错，但太腻。",
+        "image": "assets/images/analysis/BV1SrmbYsE1X/dish-860ff35e789b78178eac.jpg",
+        "evidence": "铁板牛肠52不行；这玩意我有点吃不惯，他这牛肠里边那个脂肪那个油就完全在嚼着呢；八分烂，费点力气嚼；其实你嚼着蛮香，但是里面那个油让我觉得太腻了",
+        "priceEvidence": "铁板牛肠52",
+        "sourceTime": 68.75,
+        "imageTime": 68.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 52.0,
+            "currency": "CNY",
+            "time": 68.75,
+            "evidence": "铁板牛肠52",
+            "source": "speech"
+          },
+          {
+            "price": 52.0,
+            "evidence": "铁板牛肠52",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 68.75
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酱四宝",
+        "price": 65.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 83.0,
+        "description": "店里最贵的一道。酱牛肉有酱香和香料味，牛肉本身不错；酱蛋、豆腐干、辣椒都是拿酱汤泡出来的。",
+        "image": "assets/images/analysis/BV1SrmbYsE1X/dish-dadd6fd04190861cb11d.jpg",
+        "evidence": "酱四宝65，这才65啊，指点最贵的菜是这个；那这酱牛肉呗，可以有酱香味，有香料味，最主要他使这牛肉不错；这个蛋说实话就是煮一锅鸡蛋包了，搁盆里灌两勺酱汤，一泡豆腐干大辣椒",
+        "priceEvidence": "酱四宝65",
+        "sourceTime": 82.0,
+        "imageTime": 82.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 65.0,
+            "currency": "CNY",
+            "time": 83.0,
+            "evidence": "酱四宝65",
+            "source": "speech"
+          },
+          {
+            "price": 65.0,
+            "evidence": "酱四宝65",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 83.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "冰碗冷面",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 119.5,
+        "description": "碗是冰做的，还有更便宜的普通版。博主主要看汤和面，评价面很筋道。",
+        "image": "assets/images/analysis/BV1SrmbYsE1X/dish-51d3337970571c2a2f58.jpg",
+        "evidence": "你先点一个冰碗冷面38；有普通的；我就尝一尝这个汤和这个面啊，看看这面够不够筋道；好劲啊",
+        "priceEvidence": "冰碗冷面38",
+        "sourceTime": 119.5,
+        "imageTime": 119.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 119.5,
+            "evidence": "冰碗冷面38",
+            "source": "speech"
+          },
+          {
+            "price": 38.0,
+            "evidence": "冰碗冷面38",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 119.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1SrmbYsE1X",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "afe850e3c59abc74bef8f0c68561b393eb43c424e80702fbf01dc9eda52ef13c"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.462685+00:00"
+}

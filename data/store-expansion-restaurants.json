@@ -183,7 +183,7 @@
      }
     }
    ],
-   "status": "published",
+   "status": "withdrawn",
    "history": [
     {
      "name": "顺记·浦江荟",
@@ -219,13 +219,48 @@
      "version": 2,
      "status": "withdrawn",
      "updatedAt": "2026-11-12T03:33:58.656148+00:00"
+    },
+    {
+     "name": "顺记·浦江荟",
+     "province": "浙江",
+     "city": "台州",
+     "address": "台州市椒江区葭沚老街2号",
+     "note": "",
+     "locationStatus": "",
+     "specificAddress": false,
+     "coordinates": {
+      "longitude": 121.40748,
+      "latitude": 28.673325,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=372628a76109666a"
+     },
+     "addressEvidence": {
+      "excerpt": "顺记·浦江荟 · 台州市椒江区葭沚老街2号",
+      "url": "https://map.360.cn/?pid=372628a76109666a",
+      "checkedAt": "2026-11-11T15:24:47.003589+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1HG4y1d7cN",
+       "identity": {
+        "excerpt": "台州.顺记浦江荟  厨子探店¥1？66",
+        "url": "https://www.bilibili.com/video/BV1HG4y1d7cN/",
+        "checkedAt": "2026-11-11T15:24:47.003678+00:00"
+       }
+      }
+     ],
+     "status": "published",
+     "id": "70573b01b5684b70a594b7bd048ef8ff",
+     "version": 3,
+     "updatedAt": "2026-11-17T06:08:41.739755+00:00",
+     "statusBeforeRelease": "located",
+     "releasedAt": "2026-11-17T06:09:16.631324+00:00"
     }
    ],
    "id": "70573b01b5684b70a594b7bd048ef8ff",
-   "version": 3,
-   "updatedAt": "2026-11-17T06:08:41.739755+00:00",
-   "statusBeforeRelease": "located",
-   "releasedAt": "2026-11-17T06:09:16.631324+00:00"
+   "version": 4,
+   "updatedAt": "2026-11-20T17:17:49.057080+00:00"
   },
   "558aba5b7e004b42859cbead3344f995": {
    "name": "Le Café Louis Vuitton（三里屯店）",
@@ -749,13 +784,50 @@
      }
     }
    ],
-   "status": "withdrawn",
-   "history": [],
+   "status": "published",
+   "history": [
+    {
+     "name": "顺记·浦江荟",
+     "province": "浙江",
+     "city": "台州",
+     "address": "浙江省台州市椒江区葭沚老街南广场2号楼四合院",
+     "note": "",
+     "locationStatus": "",
+     "specificAddress": false,
+     "coordinates": {
+      "longitude": 121.407717,
+      "latitude": 28.674227,
+      "system": "GCJ-02",
+      "precision": "building",
+      "url": "https://www.amap.com/place/B0IG3H47GU"
+     },
+     "addressEvidence": {
+      "excerpt": "台州市椒江区葭沚老街南广场2号楼四合院",
+      "url": "https://www.amap.com/place/B0IG3H47GU",
+      "checkedAt": "2026-11-12T03:32:16.101113+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1HG4y1d7cN",
+       "identity": {
+        "excerpt": "视频标题明确为台州顺记浦江荟，商户点与该店同名。",
+        "url": "https://www.bilibili.com/video/BV1HG4y1d7cN/",
+        "checkedAt": "2026-11-12T03:32:16.101159+00:00"
+       }
+      }
+     ],
+     "status": "withdrawn",
+     "id": "8d761153ee99432ababc59ccaf43b56c",
+     "version": 2,
+     "updatedAt": "2026-11-18T07:24:38.633147+00:00",
+     "statusBeforeRelease": "located",
+     "releasedAt": "2026-11-13T14:03:57.397669+00:00"
+    }
+   ],
    "id": "8d761153ee99432ababc59ccaf43b56c",
-   "version": 2,
-   "updatedAt": "2026-11-18T07:24:38.633147+00:00",
-   "statusBeforeRelease": "located",
-   "releasedAt": "2026-11-13T14:03:57.397669+00:00"
+   "version": 3,
+   "updatedAt": "2026-11-20T17:17:49.057080+00:00",
+   "publishedAt": "2026-11-20T17:17:49.057080+00:00"
   },
   "122cb8f9357e4764bab8f159df466f37": {
    "name": "丈母娘鸭头（仁德路店）",

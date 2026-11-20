@@ -1,0 +1,138 @@
+{
+  "restaurant": {
+    "id": "video-BV1SoRSBfEX1",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "street-poi",
+    "locationSource": "https://www.so.com/s?q=%E4%B8%89%E4%BA%9A%20%E9%87%91%E7%9B%9B%E6%BD%AD%E7%89%9B%E6%96%87%E6%98%8C%E9%B8%A1%20%E6%96%B0%E6%B0%91%E8%A1%9717%E5%8F%B7",
+    "name": "金盛潭牛文昌鸡（视频菜单名）",
+    "province": "海南",
+    "city": "三亚",
+    "address": "海南省三亚市天涯区新民街17号（近第一市场；视频拍摄时地址）",
+    "addressCandidates": [],
+    "longitude": 109.5073,
+    "latitude": 18.2475,
+    "coverImage": "assets/images/covers/BV1SoRSBfEX1.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 241,
+    "totalSpend": 241,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1SoRSBfEX1",
+    "dishes": [
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "海南鸡饭",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "鸡肉有鸡味，带一点咖喱味。",
+        "image": "assets/images/analysis/BV1SoRSBfEX1/dish-6d1487ec1fc887ba2236.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（139 条数字命中）无任何单菜价；博主原话「这个鸡真的有点肥哦」",
+        "priceEvidence": "",
+        "sourceTime": 106.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老虎虾",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 150.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1SoRSBfEX1/dish-19663f5717776e4ebc47.jpg",
+        "images": [],
+        "evidence": "烧录字幕：老虎虾118",
+        "priceEvidence": "烧录字幕：老虎虾118",
+        "sourceTime": 149.75,
+        "imageTime": 149.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 150.75,
+            "evidence": "烧录字幕：老虎虾118",
+            "source": "ocr"
+          },
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 150.75,
+            "evidence": "烧录字幕：老虎虾118",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "萝卜干煎鸡蛋",
+        "price": 28.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 137.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1SoRSBfEX1/dish-4c856a3d9a927233cbfe.jpg",
+        "images": [],
+        "evidence": "烧录字幕：萝卜干煎鸡蛋28",
+        "priceEvidence": "烧录字幕：萝卜干煎鸡蛋28",
+        "sourceTime": 136.25,
+        "imageTime": 136.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 137.0,
+            "evidence": "烧录字幕：萝卜干煎鸡蛋28",
+            "source": "ocr"
+          },
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 137.0,
+            "evidence": "烧录字幕：萝卜干煎鸡蛋28",
+            "unit": "元"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频菜单画面可读出“金盛潭牛文昌鸡”；公开餐饮资料对应三亚新民街17号附近，历史门店现状可能变化。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1SoRSBfEX1",
+    "verificationNote": "视频标题只写“海南·鸡饭”，店名依据视频菜单画面核对；地址为视频拍摄时公开资料地址，门店现状可能变化。",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "2273471808358d4d2ded0135f8c93796a2fc2f04b6501f1df19dd297fc703329"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.407125+00:00"
+}

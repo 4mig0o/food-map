@@ -1,0 +1,986 @@
+{
+  "restaurant": {
+    "id": "video-BV1mx4y1Z7d5",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/香港%20甘牌烧鹅",
+    "name": "甘牌烧鹅(Kam's Roast Goose)",
+    "province": "香港",
+    "city": "香港",
+    "address": "中国香港湾仔轩尼诗道226号宝华商业中心地下",
+    "addressCandidates": [],
+    "longitude": 114.1755,
+    "latitude": 22.2778,
+    "coverImage": "assets/images/covers/BV1mx4y1Z7d5.jpg",
+    "cuisine": "港式烧腊",
+    "averagePrice": 1200,
+    "totalSpend": 1200,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1mx4y1Z7d5/",
+    "dishes": [
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人10？？（港币）",
+            "time": 13,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000027.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 13.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000028.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 14,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000043.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000044.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000072.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000073.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000074.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 37,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000075.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000079.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000080.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 40,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000081.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000138.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000139.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000140.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 70,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000141.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000183.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000184.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000185.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000186.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000215.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000216.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000217.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000218.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000219.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000220.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？ (港币)",
+            "time": 13.303,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000013250-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.383,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035330-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.883,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035830-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000068770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.323,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069270-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这就港币是1000",
+            "time": 106.6,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "烧肉",
+        "price": 110.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币原价（未折算人民币）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 21.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1mx4y1Z7d5/dish-0265ca0066a251508a61.jpg",
+        "evidence": "烧肉110（港币）",
+        "priceEvidence": "烧肉110（港币）",
+        "sourceTime": 21.0,
+        "imageTime": 21.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 110.0,
+            "currency": "HKD",
+            "time": 21.0,
+            "evidence": "烧肉110（港币）",
+            "source": "ocr"
+          },
+          {
+            "price": 110.0,
+            "currency": "HKD",
+            "time": 20.64,
+            "evidence": "烧肉110",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 110.0,
+            "evidence": "烧肉110（港币）",
+            "unit": "港币原价（未折算人民币）",
+            "currency": "HKD",
+            "time": 21.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人10？？（港币）",
+            "time": 13,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000027.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 13.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000028.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 14,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000043.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000044.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000072.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000073.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000074.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 37,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000075.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000079.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000080.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 40,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000081.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000138.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000139.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000140.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 70,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000141.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000183.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000184.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000185.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000186.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000215.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000216.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000217.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000218.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000219.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000220.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？ (港币)",
+            "time": 13.303,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000013250-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.383,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035330-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.883,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035830-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000068770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.323,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069270-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这就港币是1000",
+            "time": 106.6,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "乳猪拼肥叉烧",
+        "price": 260.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币原价（未折算人民币）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 35.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1mx4y1Z7d5/dish-5d1594e727502a4ed915.jpg",
+        "evidence": "乳猪拼肥叉烧260（港币）",
+        "priceEvidence": "乳猪拼肥叉烧260（港币）",
+        "sourceTime": 35.5,
+        "imageTime": 35.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 260.0,
+            "currency": "HKD",
+            "time": 35.5,
+            "evidence": "乳猪拼肥叉烧260（港币）",
+            "source": "ocr"
+          },
+          {
+            "price": 260.0,
+            "evidence": "乳猪拼肥叉烧260（港币）",
+            "unit": "港币原价（未折算人民币）",
+            "currency": "HKD",
+            "time": 35.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人10？？（港币）",
+            "time": 13,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000027.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 13.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000028.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 14,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000043.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000044.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000072.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000073.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000074.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 37,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000075.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000079.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000080.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 40,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000081.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000138.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000139.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000140.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 70,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000141.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000183.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000184.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000185.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000186.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000215.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000216.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000217.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000218.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000219.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000220.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？ (港币)",
+            "time": 13.303,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000013250-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.383,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035330-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.883,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035830-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000068770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.323,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069270-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这就港币是1000",
+            "time": 106.6,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "烧鹅",
+        "price": 330.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币原价（未折算人民币）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 68.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1mx4y1Z7d5/dish-a24c85764a566fa30c66.jpg",
+        "evidence": "半只烧鹅330（港币）",
+        "priceEvidence": "半只烧鹅330（港币）",
+        "sourceTime": 68.5,
+        "imageTime": 68.5,
+        "variant": "半只",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 330.0,
+            "currency": "HKD",
+            "time": 68.5,
+            "evidence": "半只烧鹅330（港币）",
+            "source": "ocr"
+          },
+          {
+            "price": 330.0,
+            "evidence": "半只烧鹅330（港币）",
+            "unit": "港币原价（未折算人民币）",
+            "currency": "HKD",
+            "time": 68.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人10？？（港币）",
+            "time": 13,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000027.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 13.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000028.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？（港币）",
+            "time": 14,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000043.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "烧肉110（港币）",
+            "time": 21.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000044.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000072.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000073.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 36.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000074.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 37,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000075.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000079.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 39.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000080.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "米饭15（港币）",
+            "time": 40,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000081.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000138.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000139.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000140.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 70,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000141.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000183.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 91.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000184.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000185.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "卤水鹅掌翼110（港币）",
+            "time": 92.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000186.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000215.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 107.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000216.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000217.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 108.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000218.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000219.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是10？？",
+            "time": 109.5,
+            "image": "analysis-work/BV1mx4y1Z7d5/timeline-frames/41e9162351fd8922/frame-000220.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人10？？ (港币)",
+            "time": 13.303,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000013250-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.383,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035330-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "乳猪拼肥叉烧260（港币）",
+            "time": 35.883,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000035830-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 68.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000068770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.323,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069270-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "半只烧鹅330（港币）",
+            "time": 69.823,
+            "image": "analysis-work/BV1mx4y1Z7d5/evidence-frames/request-000069770-327117bc.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这就港币是1000",
+            "time": 106.6,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "卤水鹅掌翼",
+        "price": 110.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币原价（未折算人民币）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 91.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1mx4y1Z7d5/dish-844f642bc61605df920e.jpg",
+        "evidence": "卤水鹅掌翼110（港币）",
+        "priceEvidence": "卤水鹅掌翼110（港币）",
+        "sourceTime": 91.0,
+        "imageTime": 91.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 110.0,
+            "currency": "HKD",
+            "time": 91.0,
+            "evidence": "卤水鹅掌翼110（港币）",
+            "source": "ocr"
+          },
+          {
+            "price": 110.0,
+            "evidence": "卤水鹅掌翼110（港币）",
+            "unit": "港币原价（未折算人民币）",
+            "currency": "HKD",
+            "time": 91.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1mx4y1Z7d5",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "3ceb166e11cb53bb2a7a57780de60b82f4a1e195654b266ba3324fc0ced411bf"
+  },
+  "before": {},
+  "at": "2026-11-01T07:49:57.725352+00:00"
+}

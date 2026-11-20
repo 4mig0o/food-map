@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV1d89mYKE94",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/建水%20大山里的味道",
+    "name": "大山里的味道",
+    "province": "云南",
+    "city": "建水",
+    "address": "云南省红河哈尼族彝族自治州建水县临安镇朝阳北路30号",
+    "addressCandidates": [],
+    "longitude": 102.834422,
+    "latitude": 23.624413,
+    "coverImage": "assets/images/covers/BV1d89mYKE94.jpg",
+    "cuisine": "滇菜/云南菜",
+    "averagePrice": 207,
+    "totalSpend": 207,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1d89mYKE94/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "8秒炒牛肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 20.5,
+        "description": "其实就是小炒黄牛肉的四川火爆做法。",
+        "image": "assets/images/analysis/BV1d89mYKE94/dish-6a50aced0778eb020b31.jpg",
+        "evidence": "八秒炒牛肉48；它其实就是小炒黄牛肉，四川火爆",
+        "priceEvidence": "8秒炒牛肉48块",
+        "sourceTime": 20.5,
+        "imageTime": 20.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 20.5,
+            "evidence": "8秒炒牛肉48块",
+            "source": "speech"
+          },
+          {
+            "price": 48.0,
+            "evidence": "8秒炒牛肉48块",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 20.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "生态鸡",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 58.0,
+        "description": "整鸡炖汤，汤色昏黄、带一点虫草花的颜色；鸡汤喝着鲜甜。",
+        "image": "assets/images/analysis/BV1d89mYKE94/dish-30d5510bae94ef4ee6d8.jpg",
+        "evidence": "生态鸡是88，汤昏黄；他这个昏黄是带有一点点虫草花的颜色；尝尝鸡汤，喝着鲜甜",
+        "priceEvidence": "生态鸡是88",
+        "sourceTime": 58.0,
+        "imageTime": 58.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 58.0,
+            "evidence": "生态鸡是88",
+            "source": "speech"
+          },
+          {
+            "price": 88.0,
+            "evidence": "生态鸡是88",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 58.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "火山排骨",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 95.5,
+        "description": "清水煮的排骨，加了小米椒和柠檬汁，酸辣开胃；博主觉得汤煮得不够浓香。",
+        "image": "assets/images/analysis/BV1d89mYKE94/dish-030534b7b17588cd4611.jpg",
+        "evidence": "火山排骨58；清水煮的排骨，里面加了小米椒、柠檬汁什么的；酸辣开胃；汤煮的不够浓香",
+        "priceEvidence": "火山排骨58",
+        "sourceTime": 95.5,
+        "imageTime": 95.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 95.5,
+            "evidence": "火山排骨58",
+            "source": "speech"
+          },
+          {
+            "price": 58.0,
+            "evidence": "火山排骨58",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 95.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1d89mYKE94",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "69fdd7fe3e48b853105c84e76762ad0a23ad88ffa443fa8e5684e8ddcecb4583"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.925063+00:00"
+}

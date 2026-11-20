@@ -1,0 +1,237 @@
+{
+  "restaurant": {
+    "id": "video-BV16mXnBxECo",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "district-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E6%99%8B%E5%9F%8E%20%E5%BE%B7%E5%8D%8E%E5%85%B4%E5%A4%A7%E9%85%92%E5%BA%97%20%E5%9C%B0%E5%9D%80",
+    "name": "德华兴大酒店（德华兴饭店）",
+    "province": "山西",
+    "city": "晋城",
+    "address": "山西省晋城市城区泽州路1855号",
+    "addressCandidates": [],
+    "longitude": 112.8518,
+    "latitude": 35.4906,
+    "coverImage": "assets/images/covers/BV16mXnBxECo.jpg",
+    "cuisine": "晋菜",
+    "averagePrice": 248,
+    "totalSpend": 248,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV16mXnBxECo",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "糖醋溜丸",
+        "price": 26.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 26.0,
+        "description": "菜品上桌后字幕直接标出糖醋溜丸26。",
+        "image": "assets/images/analysis/BV16mXnBxECo/dish-40a349ad04f0d141e767.jpg",
+        "evidence": "约26秒上菜特写字幕：糖醋溜丸26",
+        "priceEvidence": "烧录字幕：糖醋溜丸26",
+        "sourceTime": 26.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 26.0,
+            "evidence": "烧录字幕：糖醋溜丸26"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "油泼饸饹面",
+        "price": 13.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 75.0,
+        "description": "面不错。",
+        "image": "assets/images/analysis/BV16mXnBxECo/dish-4713829f93f376701d73.jpg",
+        "evidence": "约75秒品尝特写字幕：面不错13块钱",
+        "priceEvidence": "烧录字幕：面不错13块钱",
+        "sourceTime": 75.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 13.0,
+            "currency": "CNY",
+            "time": 75.0,
+            "evidence": "烧录字幕：面不错13块钱"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "晋城毛头丸",
+        "price": 9.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 150.0,
+        "description": "蒸笼上菜特写字幕明确写出晋城毛头丸。",
+        "image": "assets/images/analysis/BV16mXnBxECo/dish-53e830ff2870eab1ed99.jpg",
+        "evidence": "约150秒上菜特写字幕：晋城毛头丸",
+        "priceEvidence": "视频字幕/语音标注9元",
+        "sourceTime": 150.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 9.0,
+            "currency": "CNY",
+            "time": 150.0,
+            "evidence": "视频字幕/语音标注9元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "晋城老式糖醋鱼",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 131.25,
+        "description": "",
+        "image": "assets/images/analysis/BV16mXnBxECo/dish-17ae00609d7b3e35e188.jpg",
+        "evidence": "烧录字幕：晋城老式糖醋鱼128",
+        "priceEvidence": "烧录字幕：晋城老式糖醋鱼128",
+        "sourceTime": 130.25,
+        "imageTime": 130.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 131.25,
+            "evidence": "烧录字幕：晋城老式糖醋鱼128",
+            "source": "ocr"
+          },
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 131.25,
+            "evidence": "烧录字幕：晋城老式糖醋鱼128",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "高平天河蛋",
+        "price": 26.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 44.75,
+        "description": "",
+        "image": "assets/images/analysis/BV16mXnBxECo/dish-4cf34c4ea00ec112c030.jpg",
+        "evidence": "烧录字幕：高平天河蛋26块",
+        "priceEvidence": "烧录字幕：高平天河蛋26块",
+        "sourceTime": 44.75,
+        "imageTime": 44.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 44.75,
+            "evidence": "烧录字幕：高平天河蛋26块",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 44.75,
+            "evidence": "烧录字幕：高平天河蛋26块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "高平核桃肉",
+        "price": 28.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 80.5,
+        "description": "",
+        "image": "assets/images/analysis/BV16mXnBxECo/dish-fc1cb802f57eb84d96ad.jpg",
+        "evidence": "烧录字幕：高平核桃肉 28",
+        "priceEvidence": "烧录字幕：高平核桃肉 28",
+        "sourceTime": 80.283,
+        "imageTime": 80.283,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 80.5,
+            "evidence": "烧录字幕：高平核桃肉 28",
+            "source": "ocr"
+          },
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 80.5,
+            "evidence": "烧录字幕：高平核桃肉 28",
+            "unit": "元"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV16mXnBxECo",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "b2f85ca59892357075d5c070fc34b0b8709cd88c08f7425fcde607c50c4b0240"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.806747+00:00"
+}

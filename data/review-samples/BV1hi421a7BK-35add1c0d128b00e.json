@@ -1,0 +1,246 @@
+{
+  "restaurant": {
+    "id": "video-BV1hi421a7BK",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E9%81%B5%E4%B9%89%20%E6%B4%AA%E6%A1%A5%E7%83%A4%E9%B8%A1",
+    "name": "化工厂洪桥烤鸡(雨水路总店)",
+    "province": "贵州",
+    "city": "遵义",
+    "address": "贵州省遵义市汇川区雨水路和上海路交口南行80米路西",
+    "addressCandidates": [],
+    "longitude": 106.921712,
+    "latitude": 27.709754,
+    "coverImage": "assets/images/covers/BV1hi421a7BK.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 340,
+    "totalSpend": 340,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1hi421a7BK/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炝炒鸡血",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 28.0,
+        "description": "麻辣味特别重，炝锅的味道很冲；鸡血特别嫩。",
+        "image": "assets/images/analysis/BV1hi421a7BK/dish-cd711dcb8834d3e5ee3b.jpg",
+        "evidence": "炝炒鸡血是35；麻辣味特别重，炝锅那种味道很冲；然后鸡血特别嫩",
+        "priceEvidence": "炝炒鸡血是35",
+        "sourceTime": 28.0,
+        "imageTime": 36.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 28.0,
+            "evidence": "炝炒鸡血是35",
+            "source": "speech"
+          },
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 28.0,
+            "evidence": "炝炒鸡血是35",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡肾",
+        "price": 100.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 55.5,
+        "description": "炭烤的烟熏味很香，烤得很嫩；只放了一点盐和一点辣椒。",
+        "image": "assets/images/analysis/BV1hi421a7BK/dish-c4163dcd39cc740678d2.jpg",
+        "evidence": "鸡肾100；这一个100；炭烤那个烟熏的味很香；烤的很嫩；就一点点盐和一点点辣椒",
+        "priceEvidence": "鸡肾100",
+        "sourceTime": 55.5,
+        "imageTime": 55.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 55.5,
+            "evidence": "鸡肾100",
+            "source": "speech"
+          },
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 55.5,
+            "evidence": "鸡肾100",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡胸",
+        "price": 25.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 75.0,
+        "description": "整块鸡胸炭烤，蘸蘸水吃；博主说鸡肉没加过嫩肉粉之类的东西。",
+        "image": "assets/images/analysis/BV1hi421a7BK/dish-3b4215c9c6ae156bca7f.jpg",
+        "evidence": "鸡胸25块钱一个；蘸点蘸水；鸡肉是没有加过那种猪肉粉、嫩肉粉的什么东西",
+        "priceEvidence": "鸡胸25块钱一个",
+        "sourceTime": 75.0,
+        "imageTime": 76.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 75.0,
+            "evidence": "鸡胸25块钱一个",
+            "source": "speech"
+          },
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 75.0,
+            "evidence": "鸡胸25块钱一个",
+            "unit": "元/个"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡胗",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 98.5,
+        "description": "当地叫鸡菌；切块生烤，外层嘎吱嘎吱脆、里边脆弹，味道是咸和糟辣椒的辣。",
+        "image": "assets/images/analysis/BV1hi421a7BK/dish-d210665b150638ea28e5.jpg",
+        "evidence": "鸡胗这边叫鸡菌，35块钱一份；他切块以后生烤；外层嘎吱嘎吱脆，然后里边是脆弹；味道就是咸和那种糟辣椒的味道",
+        "priceEvidence": "35块钱一份",
+        "sourceTime": 96.0,
+        "imageTime": 96.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 98.5,
+            "evidence": "35块钱一份",
+            "source": "speech"
+          },
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 98.5,
+            "evidence": "35块钱一份",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡腿",
+        "price": 26.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 118.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1hi421a7BK/dish-c7a72233d6c6ad885184.jpg",
+        "evidence": "鸡腿26块钱一个",
+        "priceEvidence": "鸡腿26块钱一个",
+        "sourceTime": 118.0,
+        "imageTime": 146.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 118.0,
+            "evidence": "鸡腿26块钱一个",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 118.0,
+            "evidence": "鸡腿26块钱一个",
+            "unit": "元/个"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "掌中宝",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1hi421a7BK/dish-e02bcc2e1a7f8a884aa3.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「哎掌中宝不错哎掌中宝挺好吃一进嘴一嚼觉得肥嫩，然后带一点点脆骨的感觉好吃吃啊别怂啊辣得来回走来回喘气」",
+        "priceEvidence": "",
+        "sourceTime": 184.0,
+        "imageTime": 184.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1hi421a7BK",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "48a0eff29d223d70a8bb97175b4ce6682225ea52c9cffcf68c4af92df2164f7d"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.714480+00:00"
+}

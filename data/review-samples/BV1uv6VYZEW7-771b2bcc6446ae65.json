@@ -1,0 +1,268 @@
+{
+  "restaurant": {
+    "id": "video-BV1uv6VYZEW7",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/太原%20杏花堂",
+    "name": "杏花堂(南中环店)",
+    "province": "山西",
+    "city": "太原",
+    "address": "山西省太原市小店区南中环街426号山西国际金融中心B座2层BF201号",
+    "addressCandidates": [],
+    "longitude": 112.565765,
+    "latitude": 37.799304,
+    "coverImage": "assets/images/covers/BV1uv6VYZEW7.jpg",
+    "cuisine": "晋菜",
+    "averagePrice": 399,
+    "totalSpend": 399,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1uv6VYZEW7/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "王大师过油肉",
+        "price": 49.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 32.0,
+        "description": "点的是传统做法（本来有加海参的版本没点）；木耳配肉片，肉嫩、有弹性。",
+        "image": "assets/images/analysis/BV1uv6VYZEW7/dish-f4f70f645b4ecfad705b.jpg",
+        "evidence": "王大师过油肉49；本来有个加海参的，我没点；人家让我吃传统的；木耳不错，配肉片嫩的弹",
+        "priceEvidence": "王大师过油肉49",
+        "sourceTime": 32.0,
+        "imageTime": 30.733,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 49.0,
+            "currency": "CNY",
+            "time": 32.0,
+            "evidence": "王大师过油肉49",
+            "source": "speech"
+          },
+          {
+            "price": 49.0,
+            "currency": "CNY",
+            "time": 32.0,
+            "evidence": "王大师过油肉49",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "玫瑰汾酒焖锅岚县土豆",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 65.0,
+        "description": "先高压锅压，再拍干淀粉炸；土豆非常软烂细滑。",
+        "image": "assets/images/analysis/BV1uv6VYZEW7/dish-f0dff0734c84402c7a23.jpg",
+        "evidence": "玫瑰汾酒焖锅岚县土豆68；人家说是先拿高压锅压，压完了拍干淀粉炸；土豆非常的软烂细滑",
+        "priceEvidence": "68",
+        "sourceTime": 62.0,
+        "imageTime": 64.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 65.0,
+            "evidence": "68",
+            "source": "speech"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 65.0,
+            "evidence": "68",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "6度陈醋牛肉",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 83.5,
+        "description": "吃到豉油和黑胡椒的味道，带淡淡酒香；调味是小甜酸，应该是提前炖好的。",
+        "image": "assets/images/analysis/BV1uv6VYZEW7/dish-3428282e231c9f56a249.jpg",
+        "evidence": "6度陈醋牛肉118；吃到的是豉油的味道和黑胡椒的味道，确实带有淡淡的酒香；小甜酸的味道；应该就是事先炖好的",
+        "priceEvidence": "6度陈醋牛肉118",
+        "sourceTime": 83.5,
+        "imageTime": 84.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 83.5,
+            "evidence": "6度陈醋牛肉118",
+            "source": "speech"
+          },
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 83.5,
+            "evidence": "6度陈醋牛肉118",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "五台山豆腐丸子",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 126.5,
+        "description": "外皮炸得有点焦、带韧性，里面豆腐软绵；汤吃得很足，回口有点苦。",
+        "image": "assets/images/analysis/BV1uv6VYZEW7/dish-6f874a6338ce2eae53b3.jpg",
+        "evidence": "五台山豆腐丸子78；外皮炸的有一点点焦，有一点韧性；里边那个豆腐软软绵绵的；吃这个汤吃的很足；说实话回口有一点苦",
+        "priceEvidence": "78",
+        "sourceTime": 125.5,
+        "imageTime": 126.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 126.5,
+            "evidence": "78",
+            "source": "speech"
+          },
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 126.5,
+            "evidence": "78",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "关乡大刀面",
+        "price": 18.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 150.0,
+        "description": "一碗分成两碗；油泼面做法，比较干，微辣但不太香，博主说辣椒不够好。",
+        "image": "assets/images/analysis/BV1uv6VYZEW7/dish-ae8e23066aef9eda9848.jpg",
+        "evidence": "关乡大刀面18块；我们这是一碗分两碗；做的是油泼面，比较干；微微有点辣，然后不太香；应该是他使的辣椒没有那么好",
+        "priceEvidence": "18块",
+        "sourceTime": 149.0,
+        "imageTime": 150.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 150.0,
+            "evidence": "18块",
+            "source": "speech"
+          },
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 150.0,
+            "evidence": "18块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "炝锅面",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1uv6VYZEW7/dish-0bafc6608f8428c6f2c9.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「别说他这面还真挺好吃，别说他这面还真挺好吃最后再搁点醋真不错，宜泾还是传统的面好吃」",
+        "priceEvidence": "",
+        "sourceTime": 167.5,
+        "imageTime": 168.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "鱼子酱炒小米",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1uv6VYZEW7/dish-9f61a85e0241e652049f.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「他不是拿醋焖的也可以这菜挺好吃鱼子酱炒小米」",
+        "priceEvidence": "",
+        "sourceTime": 102.5,
+        "imageTime": 104.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1uv6VYZEW7",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "bbc1bbdb8a385602af97c0d7a368da645b60cc0a91a48ae46493d894f7f8c018"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.762029+00:00"
+}

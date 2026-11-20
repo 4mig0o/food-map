@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV14rsUeiEjq",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/攀枝花%20匠香土菜馆",
+    "name": "匠香土菜馆(商业街炳草岗商业步行街店)",
+    "province": "四川",
+    "city": "攀枝花",
+    "address": "四川省攀枝花市东区攀枝花大道东段660号",
+    "addressCandidates": [],
+    "longitude": 101.724116,
+    "latitude": 26.584983,
+    "coverImage": "assets/images/covers/BV14rsUeiEjq.jpg",
+    "cuisine": "川菜",
+    "averagePrice": 227,
+    "totalSpend": 227,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV14rsUeiEjq/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "藤椒舌片",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 30.0,
+        "description": "舌片吃起来脆脆滑滑的，还很弹，挺好吃；剩下是红椒和青辣椒的味道。",
+        "image": "assets/images/analysis/BV14rsUeiEjq/dish-77c2c6388bcbbd0ebba6.jpg",
+        "evidence": "藤椒舌片48",
+        "priceEvidence": "藤椒舌片48",
+        "sourceTime": 30.0,
+        "imageTime": 28.796,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 30.0,
+            "evidence": "藤椒舌片48",
+            "source": "video"
+          },
+          {
+            "price": 48.0,
+            "evidence": "藤椒舌片48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 30.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "红烧坨坨鱼",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 68.5,
+        "description": "鱼肉口感宣软有弹性，鱼比较新鲜。",
+        "image": "assets/images/analysis/BV14rsUeiEjq/dish-6a24826e93599ba6758b.jpg",
+        "evidence": "红烧坨坨鱼58块",
+        "priceEvidence": "红烧坨坨鱼58块",
+        "sourceTime": 68.5,
+        "imageTime": 68.296,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 68.5,
+            "evidence": "红烧坨坨鱼58块",
+            "source": "video"
+          },
+          {
+            "price": 58.0,
+            "evidence": "红烧坨坨鱼58块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 68.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "匠香土鸡块",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 112.5,
+        "description": "像是拍了一层粉再炸、炸完再烧，味道很足，很好吃。",
+        "image": "assets/images/analysis/BV14rsUeiEjq/dish-c811a6302aef11213e32.jpg",
+        "evidence": "匠香土鸡块58块钱",
+        "priceEvidence": "匠香土鸡块58块钱",
+        "sourceTime": 112.5,
+        "imageTime": 112.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 112.5,
+            "evidence": "匠香土鸡块58块钱",
+            "source": "video"
+          },
+          {
+            "price": 58.0,
+            "evidence": "匠香土鸡块58块钱",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 112.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV14rsUeiEjq",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "45327cabf99be86ded9ad14125aa48f90719b8d06106799bdaa03bd029e9f1df"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.521818+00:00"
+}

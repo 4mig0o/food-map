@@ -1,0 +1,210 @@
+{
+  "restaurant": {
+    "id": "video-BV1oS421w7b4",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E5%A4%A7%E5%90%8C%20%E9%BE%99%E8%81%9A%E7%A5%A5%E7%83%A7%E9%BA%A6%E9%A6%86",
+    "name": "龍聚祥烧麦馆(明堂公园店)",
+    "province": "山西",
+    "city": "大同",
+    "address": "山西省大同市平城区明堂公园商铺S4-106",
+    "addressCandidates": [],
+    "longitude": 113.31585,
+    "latitude": 40.069821,
+    "coverImage": "assets/images/covers/BV1oS421w7b4.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 224,
+    "totalSpend": 224,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1oS421w7b4/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "秘制鸡（半只）",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 113.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1oS421w7b4/dish-b5a0e7ce376600873799.jpg",
+        "evidence": "秘制鸡半只36",
+        "priceEvidence": "秘制鸡半只36",
+        "sourceTime": 113.5,
+        "imageTime": 113.8,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 113.5,
+            "evidence": "秘制鸡半只36",
+            "source": "ocr"
+          },
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 113.5,
+            "evidence": "秘制鸡半只36",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老大同什锦锅",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 234.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1oS421w7b4/dish-9c4e8887077d70555c25.jpg",
+        "evidence": "老大同什锦锅118",
+        "priceEvidence": "老大同什锦锅118",
+        "sourceTime": 234.5,
+        "imageTime": 238.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 234.5,
+            "evidence": "老大同什锦锅118",
+            "source": "ocr"
+          },
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 234.5,
+            "evidence": "老大同什锦锅118",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄焖丸子",
+        "price": 29.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 81.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1oS421w7b4/dish-e4de9b8545f0f2e43db8.jpg",
+        "evidence": "黄焖丸子29",
+        "priceEvidence": "黄焖丸子29",
+        "sourceTime": 81.5,
+        "imageTime": 84.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 29.0,
+            "currency": "CNY",
+            "time": 81.5,
+            "evidence": "黄焖丸子29",
+            "source": "ocr"
+          },
+          {
+            "price": 29.0,
+            "currency": "CNY",
+            "time": 81.5,
+            "evidence": "黄焖丸子29",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄米凉糕",
+        "price": 22.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 36.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1oS421w7b4/dish-3defc2f7c51c61ec157a.jpg",
+        "evidence": "黄米凉糕22",
+        "priceEvidence": "黄米凉糕22",
+        "sourceTime": 36.0,
+        "imageTime": 36.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 22.0,
+            "currency": "CNY",
+            "time": 36.0,
+            "evidence": "黄米凉糕22",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 22.0,
+            "currency": "CNY",
+            "time": 36.0,
+            "evidence": "黄米凉糕22",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "两回烧麦",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1oS421w7b4/dish-a99a3d9366edd97296b6.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「烧麦还不错」",
+        "priceEvidence": "",
+        "sourceTime": 225.5,
+        "imageTime": 225.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1oS421w7b4",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "112632a3cee5c4401540885c122428c6afa3635239998470a8971e5d16890945"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.739709+00:00"
+}

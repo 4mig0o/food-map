@@ -1,0 +1,111 @@
+{
+  "restaurant": {
+    "id": "video-BV1VdKg6TEfe",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "hotel-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E4%B8%89%E4%BA%9A%20%E6%B5%B7%E8%A7%92%E8%BD%A9%20%E5%9C%B0%E5%9D%80",
+    "name": "海角轩·三亚文华东方酒店",
+    "province": "海南",
+    "city": "三亚",
+    "address": "海南省三亚市吉阳区榆海路12号三亚文华东方酒店1层（近珊瑚湾海滨）",
+    "addressCandidates": [],
+    "longitude": 109.5462,
+    "latitude": 18.2196,
+    "coverImage": "assets/images/covers/BV1VdKg6TEfe.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": null,
+    "totalSpend": null,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1VdKg6TEfe",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炙烤鱿鱼",
+        "price": 258.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 171.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1VdKg6TEfe/dish-78623752ecedf5fdec27.jpg",
+        "evidence": "炙烤鱿鱼",
+        "priceEvidence": "258",
+        "sourceTime": 30.0,
+        "imageTime": 172.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 258.0,
+            "currency": "CNY",
+            "time": 171.5,
+            "evidence": "258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "evidence": "258",
+            "currency": "CNY",
+            "time": 171.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "冰上海鲜拼盘",
+        "price": 1288.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 94.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1VdKg6TEfe/dish-2e510fe3758181dbeea8.jpg",
+        "evidence": "冰上海鲜拼盘",
+        "priceEvidence": "1,288",
+        "sourceTime": 92.5,
+        "imageTime": 94.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 1288.0,
+            "currency": "CNY",
+            "time": 94.5,
+            "evidence": "1,288",
+            "source": "ocr"
+          },
+          {
+            "price": 1288.0,
+            "evidence": "1,288",
+            "currency": "CNY",
+            "time": 94.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1VdKg6TEfe",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "8123acb7522aeb26b483feb391d40a5b3652372d73a3821eb380f177cfbdde23"
+  },
+  "before": {},
+  "at": "2026-11-02T12:12:21.744899+00:00"
+}

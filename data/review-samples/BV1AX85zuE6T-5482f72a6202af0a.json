@@ -1,0 +1,429 @@
+{
+  "restaurant": {
+    "id": "video-BV1AX85zuE6T",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/厦门%20江师傅",
+    "name": "江师傅·Chef kang's私房菜",
+    "province": "福建",
+    "city": "厦门",
+    "address": "福建省厦门市思明区莲花北路1号201室（磐基莲花里商场2楼）",
+    "addressCandidates": [],
+    "longitude": 118.134361,
+    "latitude": 24.489927,
+    "coverImage": "assets/images/covers/BV1AX85zuE6T.jpg",
+    "cuisine": "闽菜",
+    "averagePrice": 1603,
+    "totalSpend": 1603,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1AX85zuE6T/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "叉烧",
+        "price": 168.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 54.817,
+        "description": "",
+        "image": "assets/images/analysis/BV1AX85zuE6T/dish-9dc61debee53b9258a7c.jpg",
+        "images": [],
+        "evidence": "你知道这点叉烧168",
+        "priceEvidence": "你知道这点叉烧168",
+        "sourceTime": 54.817,
+        "imageTime": 55.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 54.817,
+            "evidence": "你知道这点叉烧168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 54.817,
+            "evidence": "你知道这点叉烧168",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "招牌酥炸五花肉",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 84.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1AX85zuE6T/dish-bdcd12bfd0decac0a5ce.jpg",
+        "images": [],
+        "evidence": "招牌酥炸五花肉小份98",
+        "priceEvidence": "招牌酥炸五花肉小份98",
+        "sourceTime": 84.5,
+        "imageTime": 85.0,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 84.5,
+            "evidence": "招牌酥炸五花肉小份98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 84.5,
+            "evidence": "招牌酥炸五花肉小份98",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "铁板葡汁猪仔扒",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 132.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1AX85zuE6T/dish-ca66a010f20955a369c2.jpg",
+        "images": [],
+        "evidence": "铁板葡汁猪仔扒128",
+        "priceEvidence": "铁板葡汁猪仔扒128",
+        "sourceTime": 132.0,
+        "imageTime": 130.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 132.0,
+            "evidence": "铁板葡汁猪仔扒128",
+            "source": "ocr"
+          },
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 132.0,
+            "evidence": "铁板葡汁猪仔扒128",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "糯米炒龙虾",
+        "price": 698.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 213.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1AX85zuE6T/dish-b93484e29106c20dfa75.jpg",
+        "images": [],
+        "evidence": "糯米炒龙虾698",
+        "priceEvidence": "糯米炒龙虾698",
+        "sourceTime": 213.75,
+        "imageTime": 213.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 213.75,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 213.5,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 213.25,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 213.0,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 212.75,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 212.5,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 212.25,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 212.0,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 211.75,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "UNKNOWN",
+            "time": 211.5,
+            "evidence": "糯米炒龙虾698",
+            "source": "ocr"
+          },
+          {
+            "price": 698.0,
+            "currency": "CNY",
+            "time": 213.75,
+            "evidence": "糯米炒龙虾698",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "镇江汁排骨（小份）",
+        "price": 168.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 185.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1AX85zuE6T/dish-6a2f1ac7da7f7987dbc3.jpg",
+        "images": [],
+        "evidence": "镇江汁排骨小份168",
+        "priceEvidence": "镇江汁排骨小份168",
+        "sourceTime": 185.5,
+        "imageTime": 185.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 185.5,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 185.25,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 185.0,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 184.75,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 184.5,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 184.25,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 184.1,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 184.0,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 183.85,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 183.75,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 183.6,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 183.5,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 183.35,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "UNKNOWN",
+            "time": 183.25,
+            "evidence": "镇江汁排骨小份168",
+            "source": "ocr"
+          },
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 185.5,
+            "evidence": "镇江汁排骨小份168",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "花生",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1AX85zuE6T/dish-c60eebfce8199589c8ac.jpg",
+        "images": [],
+        "evidence": "用户人工复核确认确实没有报价（2026-11-09）；全片 OCR 重扫亦无单菜价；博主原话「这卤的花生挺好吃的，软软的烂烂的绵绵的」",
+        "priceEvidence": "",
+        "sourceTime": 45.0,
+        "imageTime": 45.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "萝卜",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1AX85zuE6T/dish-6bb7fb9179a161f97117.jpg",
+        "images": [],
+        "evidence": "用户人工复核确认确实没有报价（2026-11-09）；全片 OCR 重扫亦无单菜价；博主原话「叉烧很甜但是你进嘴嚼脂肪融化的非常好非常的绵，瘦肉呢就有一点干但是它挂了很透的糖没有显得很柴挺好吃，我的天呐赶紧吧吃两口便宜萝卜免费的使劲吃想起了韩国嗯呐」",
+        "priceEvidence": "",
+        "sourceTime": 78.833,
+        "imageTime": 81.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为厦门·江师傅；公开地图结果对应 Chef kang's 私房菜。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1AX85zuE6T",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "7be74935a6bc0abc8b1fb28cf638ae19fc5a587296fb596d879c95a64d7e9aa5"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.584401+00:00"
+}

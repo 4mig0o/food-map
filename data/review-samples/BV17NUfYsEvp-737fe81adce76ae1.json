@@ -1,0 +1,172 @@
+{
+  "restaurant": {
+    "id": "video-BV17NUfYsEvp",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/福州%20林江福",
+    "name": "林江福·福建砂锅菜·佛跳墙(善化坊店)",
+    "province": "福建",
+    "city": "福州",
+    "address": "福建省福州市鼓楼区鼓西路427号（白马路和鼓西路交叉路口）",
+    "addressCandidates": [],
+    "longitude": 119.29587,
+    "latitude": 26.09308,
+    "coverImage": "assets/images/covers/BV17NUfYsEvp.jpg",
+    "cuisine": "闽菜",
+    "averagePrice": 222,
+    "totalSpend": 222,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV17NUfYsEvp/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "古法坛肉",
+        "price": 27.6,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 28.3,
+        "description": "一小块坛肉扣在米饭上，博主说肉九分烂，按红烧肉的标准炖得还不够。",
+        "image": "assets/images/analysis/BV17NUfYsEvp/dish-670f0612c4d73a6d5426.jpg",
+        "evidence": "古法坛肉27块六",
+        "priceEvidence": "古法坛肉27块六",
+        "sourceTime": 28.3,
+        "imageTime": 29.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 27.6,
+            "currency": "CNY",
+            "time": 28.3,
+            "evidence": "古法坛肉27块六",
+            "source": "video"
+          },
+          {
+            "price": 27.6,
+            "currency": "CNY",
+            "time": 28.3,
+            "evidence": "古法坛肉27块六",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "猪蹄凤爪煲",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 81.8,
+        "description": "砂锅炖的猪蹄和凤爪，博主说这个汁儿没什么味道。",
+        "image": "assets/images/analysis/BV17NUfYsEvp/dish-80f43b54c7ad7e7cbd7f.jpg",
+        "evidence": "猪蹄凤爪煲48",
+        "priceEvidence": "猪蹄凤爪煲48",
+        "sourceTime": 82.0,
+        "imageTime": 82.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 81.8,
+            "evidence": "猪蹄凤爪煲48",
+            "source": "video"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 81.8,
+            "evidence": "猪蹄凤爪煲48",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄油焗皮皮虾",
+        "price": 9.9,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/只",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 114.53,
+        "description": "黄油葱姜焗的皮皮虾，八只起售；博主说肉少，一层皮的感觉。",
+        "image": "assets/images/analysis/BV17NUfYsEvp/dish-78e69236f66b4e560868.jpg",
+        "evidence": "这皮皮虾是九块九一只",
+        "priceEvidence": "这皮皮虾是九块九一只",
+        "sourceTime": 109.28,
+        "imageTime": 110.0,
+        "variant": "八只起售",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 9.9,
+            "currency": "CNY",
+            "time": 114.53,
+            "evidence": "这皮皮虾是九块九一只",
+            "source": "video"
+          },
+          {
+            "price": 9.9,
+            "currency": "CNY",
+            "time": 114.53,
+            "evidence": "这皮皮虾是九块九一只",
+            "unit": "元/只"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "沸腾肥肠煲",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV17NUfYsEvp/dish-2e79173bd29ac7d9df24.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「非常好软烂的程度九分烂嚼着不费劲弹性韧性什么都很好，是新鲜的那种大肠做的不是那种冻货酱香微微带一点点的辣味」",
+        "priceEvidence": "",
+        "sourceTime": 47.5,
+        "imageTime": 48.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV17NUfYsEvp",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ef51b502d28f9a0360c0c92fbc2ce2e0ee2e484e8606f0ad0aceee2e55062a2d"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.692133+00:00"
+}

@@ -1,0 +1,202 @@
+{
+  "restaurant": {
+    "id": "video-BV1wz421B7G5",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E9%98%BF%E6%8B%89%E6%9C%A8%E5%9B%BE%20SANDYQ",
+    "name": "Ресторан SANDYQ",
+    "province": "海外",
+    "city": "阿拉木图",
+    "address": "Abylai Khan Ave 55, Almaty 050000，哈萨克斯坦",
+    "addressCandidates": [],
+    "longitude": 76.939148,
+    "latitude": 43.262749,
+    "coverImage": "assets/images/covers/BV1wz421B7G5.jpg",
+    "cuisine": "清真/西北菜",
+    "averagePrice": 1000,
+    "totalSpend": 1000,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1wz421B7G5/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "餐包",
+        "price": 100.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 27.0,
+        "description": "一大盘小面包，配两种蘸酱；菜单价 6050 坚戈，博主折算约 100 元",
+        "image": "assets/images/analysis/BV1wz421B7G5/dish-42fa9785f72ced4ed846.jpg",
+        "evidence": "这一大盘子餐包6050(坚戈)；就说100（人民币）",
+        "priceEvidence": "就说100（人民币）",
+        "sourceTime": 25.0,
+        "imageTime": 26.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 6050.0,
+            "currency": "unconfirmed-local",
+            "time": 24.74,
+            "evidence": "这一大盘子餐包6050(坚戈)",
+            "source": "字幕"
+          },
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 27.06,
+            "evidence": "就说100",
+            "source": "口播"
+          },
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 27.0,
+            "evidence": "就说100（人民币）",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊排",
+        "price": 100.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 88.0,
+        "description": "炖羊排，配奶香酱汁与碎粒谷物",
+        "image": "assets/images/analysis/BV1wz421B7G5/dish-6bb70c8cf8e602d78e33.jpg",
+        "evidence": "羊排6000块合100人民币",
+        "priceEvidence": "羊排6000块合100人民币",
+        "sourceTime": 87.0,
+        "imageTime": 88.0,
+        "variant": "炖",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 88.0,
+            "evidence": "羊排6000块合100人民币",
+            "source": "口播"
+          },
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 88.0,
+            "evidence": "羊排6000块合100人民币",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "土豆炖马肉",
+        "price": 85.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 185.0,
+        "description": "土豆块与马肉块同炖，洋葱丝与青椒丝点缀；菜单价 5150 坚戈，博主折算 85 元",
+        "image": "assets/images/analysis/BV1wz421B7G5/dish-8b4c4f3f4bde6e6ae992.jpg",
+        "evidence": "土豆炖马肉5150(坚戈)；也是85块钱（人民币）",
+        "priceEvidence": "也是85块钱（人民币）",
+        "sourceTime": 183.0,
+        "imageTime": 184.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 5150.0,
+            "currency": "unconfirmed-local",
+            "time": 182.54,
+            "evidence": "土豆炖马肉五千一百五十九十五也是85块钱",
+            "source": "字幕"
+          },
+          {
+            "price": 85.0,
+            "currency": "CNY",
+            "time": 185.0,
+            "evidence": "也是85块钱（人民币）",
+            "source": "口播"
+          },
+          {
+            "price": 85.0,
+            "currency": "CNY",
+            "time": 185.0,
+            "evidence": "也是85块钱（人民币）",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "牛排骨",
+        "price": 85.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 158.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1wz421B7G5/dish-a116c8dbccdde71cbdb8.jpg",
+        "evidence": "158.0秒「牛排骨5950(坚戈)」；183.0秒「土豆炖马肉5150(坚戈)」→185.0秒「也是85块钱(人民币)」，博主自己把坚戈折成人民币，牛排骨同一档约 85 元",
+        "priceEvidence": "158.0秒「牛排骨5950(坚戈)」；183.0秒「土豆炖马肉5150(坚戈)」→185.0秒「也是85块钱(人民币)」，博主自己把坚戈折成人民币，牛排骨同一档约 85 元",
+        "sourceTime": 158.0,
+        "imageTime": 158.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 85.0,
+            "currency": "CNY",
+            "time": 158.0,
+            "evidence": "158.0秒「牛排骨5950(坚戈)」；183.0秒「土豆炖马肉5150(坚戈)」→185.0秒「也是85块钱(人民币)」，博主自己把坚戈折成人民币，牛排骨同一档约 85 元",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 85.0,
+            "evidence": "158.0秒「牛排骨5950(坚戈)」；183.0秒「土豆炖马肉5150(坚戈)」→185.0秒「也是85块钱(人民币)」，博主自己把坚戈折成人民币，牛排骨同一档约 85 元",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 158.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1wz421B7G5",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "2c1d5cddaaef5a5e8fcc097549b3d5331b8d1da6ce5af322da72c76da6654fd9"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.471445+00:00"
+}

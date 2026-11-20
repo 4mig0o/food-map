@@ -1,0 +1,232 @@
+{
+  "restaurant": {
+    "id": "video-BV1QZ421z7Gt",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/香港%20唐阁",
+    "name": "唐阁(T'ang Court)",
+    "province": "香港",
+    "city": "香港",
+    "address": "中国香港九龙尖沙咀北京道8号朗廷酒店1-2楼",
+    "addressCandidates": [],
+    "longitude": 114.1702,
+    "latitude": 22.2965,
+    "coverImage": "assets/images/covers/BV1QZ421z7Gt.jpg",
+    "cuisine": "粤菜",
+    "averagePrice": 1400,
+    "totalSpend": 1400,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1QZ421z7Gt/",
+    "dishes": [
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "中式煎牛柳",
+        "price": 390.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 134.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1QZ421z7Gt/dish-8dfc5174a7801f56d098.jpg",
+        "evidence": "中式煎牛柳390",
+        "priceEvidence": "中式煎牛柳390",
+        "sourceTime": 134.0,
+        "imageTime": 133.803,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 390.0,
+            "currency": "HKD",
+            "time": 134.0,
+            "evidence": "中式煎牛柳390",
+            "source": "ocr"
+          },
+          {
+            "price": 390.0,
+            "currency": "HKD",
+            "time": 134.0,
+            "evidence": "中式煎牛柳390",
+            "unit": "港币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "阿拉斯加帝王蟹肉炒饭",
+        "price": 480.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 165.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1QZ421z7Gt/dish-b07e595ade21d26d5209.jpg",
+        "evidence": "阿拉斯加帝王蟹肉炒饭480",
+        "priceEvidence": "阿拉斯加帝王蟹肉炒饭480",
+        "sourceTime": 165.5,
+        "imageTime": 163.303,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 480.0,
+            "currency": "HKD",
+            "time": 165.5,
+            "evidence": "阿拉斯加帝王蟹肉炒饭480",
+            "source": "ocr"
+          },
+          {
+            "price": 480.0,
+            "currency": "HKD",
+            "time": 165.5,
+            "evidence": "阿拉斯加帝王蟹肉炒饭480",
+            "unit": "港币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "百花酿蟹钳210一个折素"
+          }
+        ],
+        "name": "百花酿蟹钳",
+        "price": 210.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 45.32,
+        "description": "外层虾肉裹着蟹肉去炸，博主说虾肉有弹性、里边的蟹肉很新鲜，配的姜醋味道很好。",
+        "image": "assets/images/analysis/BV1QZ421z7Gt/dish-e7bcf6970a3ea3f44bd8.jpg",
+        "evidence": "百花酿蟹钳210一个折素",
+        "priceEvidence": "百花酿蟹钳210一个折素",
+        "sourceTime": 45.32,
+        "imageTime": 48.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 210.0,
+            "currency": "HKD",
+            "time": 45.32,
+            "evidence": "百花酿蟹钳210一个折素",
+            "source": "ocr"
+          },
+          {
+            "price": 210.0,
+            "currency": "HKD",
+            "time": 45.32,
+            "evidence": "百花酿蟹钳210一个折素",
+            "unit": "港币/个"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三葱爆龙虾1000"
+          }
+        ],
+        "name": "三葱爆龙虾",
+        "price": 1000.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 89.88,
+        "description": "龙虾肉软而有弹性，博主说头一口带一点点生、反而有点脆，嚼起来是豉油味，后段带红葱头干的香。",
+        "image": "assets/images/analysis/BV1QZ421z7Gt/dish-a53b17edd33141a68746.jpg",
+        "evidence": "三葱爆龙虾1000",
+        "priceEvidence": "三葱爆龙虾1000",
+        "sourceTime": 89.88,
+        "imageTime": 90.303,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 1000.0,
+            "currency": "HKD",
+            "time": 89.88,
+            "evidence": "三葱爆龙虾1000",
+            "source": "ocr"
+          },
+          {
+            "price": 1000.0,
+            "currency": "HKD",
+            "time": 89.88,
+            "evidence": "三葱爆龙虾1000",
+            "unit": "港币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "玫瑰豉油鸡（半只）",
+        "price": 420.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 188.32,
+        "description": "",
+        "image": "assets/images/analysis/BV1QZ421z7Gt/dish-c3d4b7a3e6bb3ced5dd5.jpg",
+        "evidence": "玫瑰豉油鸡半只420",
+        "priceEvidence": "玫瑰豉油鸡半只420",
+        "sourceTime": 188.32,
+        "imageTime": 199.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 420.0,
+            "currency": "UNKNOWN",
+            "time": 188.32,
+            "evidence": "玫瑰豉油鸡半只420",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 420.0,
+            "evidence": "玫瑰豉油鸡半只420",
+            "unit": "港币",
+            "currency": "HKD",
+            "time": 188.32
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1QZ421z7Gt",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "7b06c7e9c1d093c1af3b5c32d0f2dbb5808e0a884dd2c3676dac3360cf62ddc5"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.840245+00:00"
+}

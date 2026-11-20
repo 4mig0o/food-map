@@ -1,5 +1,5 @@
 ﻿$ErrorActionPreference = "Stop"
-$expectedVersion = "food-map-analysis-20261111-57"
+$expectedVersion = "food-map-analysis-20261121-58"
 $stopped = $false
 
 foreach ($port in 4174..4190) {

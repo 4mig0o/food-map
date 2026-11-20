@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV1C3n1zNEwX",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E6%9D%AD%E5%B7%9E%20%E5%B7%9D%E8%8F%9C%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%91%B3",
+    "name": "琂川·经典川菜·二十四味",
+    "province": "浙江",
+    "city": "杭州",
+    "address": "浙江省杭州市萧山区盈丰街道皓月路123号华鸿都会中心一层",
+    "addressCandidates": [],
+    "longitude": 120.26065,
+    "latitude": 30.239059,
+    "coverImage": "assets/images/covers/BV1C3n1zNEwX.jpg",
+    "cuisine": "川菜",
+    "averagePrice": 1456,
+    "totalSpend": 1456,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1C3n1zNEwX/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白玉沙姜猪手",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 17.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1C3n1zNEwX/dish-6089dfea273ecca5e44a.jpg",
+        "evidence": "白玉沙姜猪手98",
+        "priceEvidence": "白玉沙姜猪手98",
+        "sourceTime": 17.5,
+        "imageTime": 17.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 17.5,
+            "evidence": "白玉沙姜猪手98",
+            "source": "speech"
+          },
+          {
+            "price": 98.0,
+            "evidence": "白玉沙姜猪手98",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 17.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "红油蒜泥蛏子",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 39.0,
+        "description": "蛏子非常脆，外边脆、里边嫩，反差很大。",
+        "image": "assets/images/analysis/BV1C3n1zNEwX/dish-b1d61c3e703b23d49337.jpg",
+        "evidence": "红油蒜泥蛏子98；非常非常脆的；外边是脆的，里边是嫩的，口感反差很大",
+        "priceEvidence": "红油蒜泥蛏子啊98",
+        "sourceTime": 39.0,
+        "imageTime": 39.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 39.0,
+            "evidence": "红油蒜泥蛏子啊98",
+            "source": "speech"
+          },
+          {
+            "price": 98.0,
+            "evidence": "红油蒜泥蛏子啊98",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 39.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "泡豇豆烧笋壳鱼",
+        "price": 398.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 60.0,
+        "description": "鱼肉嫩、新鲜，口味很棒；汁里能吃到姜蒜的味道。",
+        "image": "assets/images/analysis/BV1C3n1zNEwX/dish-2706b3ada014b058494f.jpg",
+        "evidence": "泡豇豆烧笋壳鱼398；鱼肉嫩的、新鲜；笋壳鱼的口味非常棒；看上面这个汁，进嘴有姜蒜的味道",
+        "priceEvidence": "泡豇豆烧笋壳鱼398",
+        "sourceTime": 60.0,
+        "imageTime": 57.433,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 398.0,
+            "currency": "CNY",
+            "time": 60.0,
+            "evidence": "泡豇豆烧笋壳鱼398",
+            "source": "speech"
+          },
+          {
+            "price": 398.0,
+            "evidence": "泡豇豆烧笋壳鱼398",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 60.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鲍鱼辣子鸡",
+        "price": 168.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 90.0,
+        "description": "汁很开胃、下饭；鲍鱼 Q 弹、外面挂了一层酥脆，鸡块再一起吃口感更足。",
+        "image": "assets/images/analysis/BV1C3n1zNEwX/dish-3dd71f7023e77c8ace3f.jpg",
+        "evidence": "鲍鱼辣子鸡168；它这个汁很开胃、下饭；鲍鱼Q弹，外面挂了一个酥脆；再一块鸡，尝尝会做进一块儿的感觉",
+        "priceEvidence": "鲍鱼辣子鸡168",
+        "sourceTime": 90.0,
+        "imageTime": 88.333,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 90.0,
+            "evidence": "鲍鱼辣子鸡168",
+            "source": "speech"
+          },
+          {
+            "price": 168.0,
+            "evidence": "鲍鱼辣子鸡168",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 90.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "麻婆豆腐",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 142.017,
+        "description": "豆腐之外，牛肉臊子的香味很足。",
+        "image": "assets/images/analysis/BV1C3n1zNEwX/dish-b69bed5fb4bafc4b528e.jpg",
+        "evidence": "麻婆豆腐128；豆腐不说，牛肉的味道非常香；确实是那种脂肪的香味",
+        "priceEvidence": "128",
+        "sourceTime": 140.017,
+        "imageTime": 140.017,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 142.017,
+            "evidence": "128",
+            "source": "speech"
+          },
+          {
+            "price": 128.0,
+            "evidence": "128",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 142.017
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1C3n1zNEwX",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "8c9452f1cc7742a278ce1c80822b1178f117a3bb59977b8ad5477c9f2c12e209"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.325067+00:00"
+}

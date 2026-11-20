@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1KSxGzfE4w",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E7%83%9F%E5%8F%B0%20%E4%B8%87%E7%9B%9B%E5%92%8C",
+    "name": "万盛合(渔人码头店)",
+    "province": "山东",
+    "city": "烟台",
+    "address": "山东省烟台市莱山区滨海中路渔人码头8号",
+    "addressCandidates": [],
+    "longitude": 121.456295,
+    "latitude": 37.523851,
+    "coverImage": "assets/images/covers/BV1KSxGzfE4w.jpg",
+    "cuisine": "鲁菜",
+    "averagePrice": 847,
+    "totalSpend": 847,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1KSxGzfE4w/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "大白菜炒虾",
+        "price": 268.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 65.0,
+        "description": "4 只海捕大虾配白菜，268 元；虾 67 元一只，博主觉得贵得没道理。",
+        "image": "assets/images/analysis/BV1KSxGzfE4w/dish-5bd88cfe062eff93c583.jpg",
+        "evidence": "大白菜炒虾268；白菜炒虾，4 只虾 268 元；白菜几乎不要钱，虾 67 一只",
+        "priceEvidence": "大白菜炒虾268",
+        "sourceTime": 65.0,
+        "imageTime": 72.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 268.0,
+            "currency": "CNY",
+            "time": 65.0,
+            "evidence": "大白菜炒虾268",
+            "source": "speech"
+          },
+          {
+            "price": 268.0,
+            "evidence": "大白菜炒虾268",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 65.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "九转大肠",
+        "price": 158.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 164.0,
+        "description": "颜色烧得漂亮、外壳焦亮；酸甜苦辣咸都尝到了。",
+        "image": "assets/images/analysis/BV1KSxGzfE4w/dish-0de77a500b11b24f8ed4.jpg",
+        "evidence": "九转大肠158；你是什么好看的颜色，烧得焦亮；酸甜苦辣咸，这道菜里都尝到了",
+        "priceEvidence": "158",
+        "sourceTime": 163.5,
+        "imageTime": 164.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 164.0,
+            "evidence": "158",
+            "source": "speech"
+          },
+          {
+            "price": 158.0,
+            "evidence": "158",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 164.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "爆三样",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 200.0,
+        "description": "相比别的菜便宜；肝切得不算薄、还带一点血水，口感很嫩，腰子也在里面。",
+        "image": "assets/images/analysis/BV1KSxGzfE4w/dish-c9e09cc3ec53440eeff2.jpg",
+        "evidence": "爆三样78；相比之下这道菜便宜；肝切得不薄，还带一点血水；肝很嫩，还有腰子",
+        "priceEvidence": "78",
+        "sourceTime": 198.0,
+        "imageTime": 198.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 200.0,
+            "evidence": "78",
+            "source": "speech"
+          },
+          {
+            "price": 78.0,
+            "evidence": "78",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 200.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "海肠捞饭",
+        "price": 428.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 132.5,
+        "description": "小份 0.7 斤、299.6 元，按 428 元一斤算；海肠配米饭，博主觉得有点腥味。",
+        "image": "assets/images/analysis/BV1KSxGzfE4w/dish-ddc860644ed35b39e088.jpg",
+        "evidence": "海肠捞饭428；我觉得有股腥味；我们这小份是 0.7，299.6",
+        "priceEvidence": "还真的是海肠捞饭428",
+        "sourceTime": 133.5,
+        "imageTime": 134.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 428.0,
+            "currency": "CNY",
+            "time": 132.5,
+            "evidence": "还真的是海肠捞饭428",
+            "source": "speech"
+          },
+          {
+            "price": 428.0,
+            "evidence": "还真的是海肠捞饭428",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 132.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1KSxGzfE4w",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "dbf84cef22e37445ee801ba490a66e95d2b80436bb6c0c4e9fcdbbe16c0c642d"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.699993+00:00"
+}

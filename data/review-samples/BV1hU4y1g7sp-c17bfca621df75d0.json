@@ -1,0 +1,404 @@
+{
+  "restaurant": {
+    "id": "video-BV1hU4y1g7sp",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "district-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%20%E4%BB%BF%E8%86%B3%E9%A5%AD%E5%BA%84%20%E6%96%87%E6%B4%A5%E8%A1%971%E5%8F%B7",
+    "name": "仿膳饭庄",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区文津街1号（北海公园内）",
+    "addressCandidates": [],
+    "longitude": 116.3908,
+    "latitude": 39.9252,
+    "coverImage": "assets/images/covers/BV1hU4y1g7sp.jpg",
+    "cuisine": "闽菜",
+    "averagePrice": 1566,
+    "totalSpend": 1566,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1hU4y1g7sp",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "宫廷香酥鸭",
+        "price": 188.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "上菜后展示整道酥鸭，视频评价外皮和肉的口感。",
+        "image": "assets/images/analysis/BV1hU4y1g7sp/dish-d8e676c2b63be292b606.jpg",
+        "evidence": "约55秒上菜/品尝画面；视频语音与字幕对应宫廷香酥鸭；宫廷香酥鸭188",
+        "priceEvidence": "视频上菜段标注188元",
+        "sourceTime": 55.0,
+        "imageTime": 51.886,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 54.0,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 53.806,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 53.5,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 53.306,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 53.0,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 52.806,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 52.5,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 52.386,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 52.0,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 51.886,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 51.5,
+            "evidence": "宫廷香酥鸭188",
+            "source": "ocr"
+          },
+          {
+            "price": 188.0,
+            "evidence": "视频上菜段标注188元",
+            "currency": "CNY"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "官家佛跳墙",
+        "price": 398.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "官家佛跳墙的上菜画面和价格字幕清晰，保留视频实际称呼。",
+        "image": "assets/images/analysis/BV1hU4y1g7sp/dish-e7e9dcbf7270e2f2866e.jpg",
+        "evidence": "约105秒上菜特写字幕：官家佛跳墙",
+        "priceEvidence": "烧录字幕：官家佛跳墙398",
+        "sourceTime": 105.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 398.0,
+            "evidence": "烧录字幕：官家佛跳墙398",
+            "currency": "CNY"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "乌龙吐珠",
+        "price": 298.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 17.886,
+        "description": "",
+        "image": "assets/images/analysis/BV1hU4y1g7sp/dish-8c773cfe6a74c7a247ec.jpg",
+        "evidence": "乌龙吐珠298",
+        "priceEvidence": "乌龙吐珠298",
+        "sourceTime": 17.886,
+        "imageTime": 18.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 298.0,
+            "currency": "CNY",
+            "time": 17.886,
+            "evidence": "乌龙吐珠298",
+            "source": "ocr"
+          },
+          {
+            "price": 298.0,
+            "evidence": "乌龙吐珠298",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 17.886
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酥皮鲈鱼",
+        "price": 158.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 71.306,
+        "description": "",
+        "image": "assets/images/analysis/BV1hU4y1g7sp/dish-370af221942eea7c1e32.jpg",
+        "evidence": "酥皮鲈鱼158",
+        "priceEvidence": "酥皮鲈鱼158",
+        "sourceTime": 71.306,
+        "imageTime": 70.806,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 71.306,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 71.0,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 70.806,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 70.5,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 70.306,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 70.0,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 69.806,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 69.5,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 69.306,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 69.0,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 68.866,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 68.5,
+            "evidence": "酥皮鲈鱼158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 68.24,
+            "evidence": "酥皮鲈鱼158",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 158.0,
+            "evidence": "酥皮鲈鱼158",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 71.306
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "玉带献宝",
+        "price": 49.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 154.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1hU4y1g7sp/dish-5c38d143855543da7552.jpg",
+        "evidence": "玉带献宝49块一个",
+        "priceEvidence": "玉带献宝49块一个",
+        "sourceTime": 154.0,
+        "imageTime": 157.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 49.0,
+            "currency": "CNY",
+            "time": 154.0,
+            "evidence": "玉带献宝49块一个",
+            "source": "ocr"
+          },
+          {
+            "price": 49.0,
+            "evidence": "玉带献宝49块一个",
+            "unit": "元/个",
+            "currency": "CNY",
+            "time": 154.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "圆梦烧饼",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 178.306,
+        "description": "",
+        "image": "assets/images/analysis/BV1hU4y1g7sp/dish-0880b58c24b3041e0f7e.jpg",
+        "evidence": "现在叫圆梦烧饼",
+        "priceEvidence": "36块一份",
+        "sourceTime": 176.5,
+        "imageTime": 175.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 178.306,
+            "evidence": "36块一份",
+            "source": "ocr"
+          },
+          {
+            "price": 36.0,
+            "evidence": "36块一份",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 178.306
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1hU4y1g7sp",
+    "verificationNote": "地址为北海公园内文津街1号；坐标取饭庄所在北海公园区域附近，非门店级 GPS。",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ad7cf7922cfc55d6dd0a460b49b51e0f6baf8ef4a1f0f06e61954adf49fad59a"
+  },
+  "before": {},
+  "at": "2026-11-02T11:47:16.688501+00:00"
+}

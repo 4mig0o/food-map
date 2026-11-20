@@ -2,7 +2,7 @@
 
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
-$expectedVersion = 'food-map-analysis-20261111-57'
+$expectedVersion = 'food-map-analysis-20261121-58'
 $logDirectory = Join-Path $env:LOCALAPPDATA 'FoodMap\logs'
 New-Item -ItemType Directory -Path $logDirectory -Force | Out-Null
 

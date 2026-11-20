@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV1V24y1Q743",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20福1088",
+    "name": "福1088(Fu 1088)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市静安区镇宁路375号",
+    "addressCandidates": [],
+    "longitude": 121.4332,
+    "latitude": 31.2238,
+    "coverImage": "assets/images/covers/BV1V24y1Q743.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 1208,
+    "totalSpend": 1208,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1V24y1Q743/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "清炒蟹粉配吐司",
+        "price": 398.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 63.5,
+        "description": "配吐司吃，博主说先正常地吃一口吐司。",
+        "image": "assets/images/analysis/BV1V24y1Q743/dish-579918f38235885b0de8.jpg",
+        "evidence": "清炒蟹粉配吐司398",
+        "priceEvidence": "清炒蟹粉配吐司398",
+        "sourceTime": 63.5,
+        "imageTime": 62.746,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 398.0,
+            "currency": "CNY",
+            "time": 63.5,
+            "evidence": "清炒蟹粉配吐司398",
+            "source": "video"
+          },
+          {
+            "price": 398.0,
+            "evidence": "清炒蟹粉配吐司398",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 63.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "招牌红烧肉",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 125.966,
+        "description": "22 块钱一块；汁挂在皮上，绝对不是芡，是糖和胶质。",
+        "image": "assets/images/analysis/BV1V24y1Q743/dish-569cec47b85b33ebec2e.jpg",
+        "evidence": "招牌红烧肉198",
+        "priceEvidence": "招牌红烧肉198",
+        "sourceTime": 125.966,
+        "imageTime": 130.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 125.966,
+            "evidence": "招牌红烧肉198",
+            "source": "video"
+          },
+          {
+            "price": 198.0,
+            "evidence": "招牌红烧肉198",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 125.966
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "藤椒和牛",
+        "price": 300.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/两",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 172.806,
+        "description": "「刚才我没敢说，三百一两」，这一盆 3.8 两。",
+        "image": "assets/images/analysis/BV1V24y1Q743/dish-8355f91a4b25add4979f.jpg",
+        "evidence": "刚才我没敢说三百一两",
+        "priceEvidence": "刚才我没敢说三百一两",
+        "sourceTime": 181.07,
+        "imageTime": 181.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 300.0,
+            "currency": "CNY",
+            "time": 172.806,
+            "evidence": "刚才我没敢说三百一两",
+            "source": "video"
+          },
+          {
+            "price": 300.0,
+            "evidence": "刚才我没敢说三百一两",
+            "unit": "元/两",
+            "currency": "CNY",
+            "time": 172.806
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "传统八宝辣酱",
+        "price": 108.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 212.22,
+        "description": "酱香甜口微辣；就是个下饭菜，里面有杏鲍菇、瘦肉丁。",
+        "image": "assets/images/analysis/BV1V24y1Q743/dish-b5ed609a1014e9dd8719.jpg",
+        "evidence": "传统八宝辣酱108",
+        "priceEvidence": "传统八宝辣酱108",
+        "sourceTime": 212.22,
+        "imageTime": 229.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 212.22,
+            "evidence": "传统八宝辣酱108",
+            "source": "video"
+          },
+          {
+            "price": 108.0,
+            "evidence": "传统八宝辣酱108",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 212.22
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老上海熏鱼",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 26.5,
+        "description": "人家特色是冷菜热吃，博主说可以。",
+        "image": "assets/images/analysis/BV1V24y1Q743/dish-13df28d785b924106196.jpg",
+        "evidence": "老上海熏鱼98块",
+        "priceEvidence": "老上海熏鱼98块",
+        "sourceTime": 26.5,
+        "imageTime": 26.306,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 26.5,
+            "evidence": "老上海熏鱼98块",
+            "source": "video"
+          },
+          {
+            "price": 98.0,
+            "evidence": "老上海熏鱼98块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 26.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1V24y1Q743",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "972978570dbfbe872705bdf7ce7e481265c99e9e2580e63039e924ff4b95f44e"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.820040+00:00"
+}

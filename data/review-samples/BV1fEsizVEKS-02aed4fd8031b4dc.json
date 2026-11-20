@@ -1,0 +1,214 @@
+{
+  "restaurant": {
+    "id": "video-BV1fEsizVEKS",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/香港%20家全七福",
+    "name": "家全七福",
+    "province": "香港",
+    "city": "香港",
+    "address": "家全七福酒家 Seventh Son Restaurant, 57-73 Lockhart Rd, Wan Chai",
+    "addressCandidates": [],
+    "longitude": 114.182715,
+    "latitude": 22.281251,
+    "coverImage": "assets/images/covers/BV1fEsizVEKS.jpg",
+    "cuisine": "港式茶餐厅",
+    "averagePrice": null,
+    "totalSpend": null,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1fEsizVEKS",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "松花蛋",
+        "price": 160.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 60.5,
+        "description": "松花蛋上菜特写和品尝字幕清晰，未给出单道价格。",
+        "image": "assets/images/analysis/BV1fEsizVEKS/dish-d7a8f0bf0f30563c34a7.jpg",
+        "images": [],
+        "evidence": "约50秒上菜/品尝特写字幕：松花蛋",
+        "priceEvidence": "我花160吃松花蛋",
+        "sourceTime": 50.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 160.0,
+            "currency": "CNY",
+            "time": 60.5,
+            "evidence": "我花160吃松花蛋",
+            "source": "ocr"
+          },
+          {
+            "price": 160.0,
+            "evidence": "我花160吃松花蛋",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 60.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "炸子鸡",
+        "price": 380.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 70.0,
+        "description": "外皮酥脆。",
+        "image": "assets/images/analysis/BV1fEsizVEKS/dish-490fc61cabb58ee84bfb.jpg",
+        "images": [],
+        "evidence": "约70秒上菜/品尝阶段；语音：当空炸的一半边三百八",
+        "priceEvidence": "视频语音：半边炸子鸡约380元",
+        "sourceTime": 70.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 380.0,
+            "currency": "HKD",
+            "time": 70.0,
+            "evidence": "视频语音：半边炸子鸡约380元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "陈皮蒸牛肉饼",
+        "price": 380.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 105.0,
+        "description": "蒸牛肉饼上菜特写字幕明确写出陈皮蒸牛肉饼380，视频语音约说三百。按烧录字幕保留380。",
+        "image": "assets/images/analysis/BV1fEsizVEKS/dish-8dac5a6f0130f32fac52.jpg",
+        "images": [],
+        "evidence": "约105秒上菜特写字幕：陈皮蒸牛肉饼380；语音约说三百吧",
+        "priceEvidence": "烧录字幕：陈皮蒸牛肉饼380",
+        "sourceTime": 105.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 380.0,
+            "currency": "HKD",
+            "time": 105.0,
+            "evidence": "烧录字幕：陈皮蒸牛肉饼380"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧云腿大地田鸡片",
+        "price": 420.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 126.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1fEsizVEKS/dish-e0d72134eb2891a9d4a0.jpg",
+        "images": [],
+        "evidence": "烧录字幕：烧云腿大地田鸡片 420",
+        "priceEvidence": "烧录字幕：烧云腿大地田鸡片 420",
+        "sourceTime": 127.5,
+        "imageTime": 127.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 420.0,
+            "currency": "HKD",
+            "time": 126.0,
+            "evidence": "烧录字幕：烧云腿大地田鸡片 420",
+            "source": "ocr"
+          },
+          {
+            "price": 420.0,
+            "currency": "HKD",
+            "time": 126.0,
+            "evidence": "烧录字幕：烧云腿大地田鸡片 420",
+            "unit": "港币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "煎酿鲜蟹盖",
+        "price": 320.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 84.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1fEsizVEKS/dish-a163dcdc61ca47fc42fe.jpg",
+        "images": [],
+        "evidence": "82.5秒「煎酿鲜蟹盖」→83.5秒「一个320」",
+        "priceEvidence": "82.5秒「煎酿鲜蟹盖」→83.5秒「一个320」",
+        "sourceTime": 82.5,
+        "imageTime": 84.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 320.0,
+            "currency": "CNY",
+            "time": 84.0,
+            "evidence": "82.5秒「煎酿鲜蟹盖」→83.5秒「一个320」",
+            "source": "ocr",
+            "unit": "元/个"
+          },
+          {
+            "price": 320.0,
+            "currency": "CNY",
+            "time": 84.0,
+            "evidence": "82.5秒「煎酿鲜蟹盖」→83.5秒「一个320」",
+            "unit": "元/个"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为香港·家全七福；公开地图结果为家全七福酒家。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1fEsizVEKS",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "d091b8d8498479d59f822dfb2ef08a314549bc04024be5ee7b80f31d283fa659"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.885389+00:00"
+}

@@ -1,0 +1,173 @@
+{
+  "restaurant": {
+    "id": "video-BV17Z421L7Yc",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20荣袍",
+    "name": "荣袍(丽思卡尔顿酒店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市朝阳区建国路83号丽思卡尔顿酒店2层205号",
+    "addressCandidates": [],
+    "longitude": 116.486869,
+    "latitude": 39.916358,
+    "coverImage": "assets/images/covers/BV17Z421L7Yc.jpg",
+    "cuisine": "北京菜",
+    "averagePrice": null,
+    "totalSpend": null,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV17Z421L7Yc/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "仔姜牛肉",
+        "price": 158.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 238.0,
+        "description": "",
+        "image": "assets/images/analysis/BV17Z421L7Yc/dish-0e11a015baefd467e9ba.jpg",
+        "evidence": "这里158",
+        "priceEvidence": "这里158",
+        "sourceTime": 215.78,
+        "imageTime": 226.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 238.0,
+            "evidence": "这里158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 238.0,
+            "evidence": "这里158",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "潮汕老鹅头",
+        "price": 268.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 116.92,
+        "description": "",
+        "image": "assets/images/analysis/BV17Z421L7Yc/dish-ee12723e43c9bce2a8a7.jpg",
+        "evidence": "268米",
+        "priceEvidence": "268米",
+        "sourceTime": 95.99,
+        "imageTime": 104.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 268.0,
+            "currency": "CNY",
+            "time": 116.92,
+            "evidence": "268米",
+            "source": "ocr"
+          },
+          {
+            "price": 268.0,
+            "currency": "CNY",
+            "time": 116.92,
+            "evidence": "268米",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "火爆肝腰",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 210.796,
+        "description": "",
+        "image": "assets/images/analysis/BV17Z421L7Yc/dish-b5da9587091dd8408cb5.jpg",
+        "evidence": "（价格）118",
+        "priceEvidence": "（价格）118",
+        "sourceTime": 178.0,
+        "imageTime": 178.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 210.796,
+            "evidence": "（价格）118",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 210.796,
+            "evidence": "（价格）118",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "热呛岩鲤",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV17Z421L7Yc/dish-139723a6ac446042ba0e.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「这个好香啊真的特别特别香，真的特别特别香，这上面这辣椒真香我在努力想它这个辣椒是哪的味道它和」",
+        "priceEvidence": "",
+        "sourceTime": 11.796,
+        "imageTime": 11.796,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV17Z421L7Yc",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "cdbd1f76cff29748388af99865e2014dd3da0826fb1fcff6045e4c85f5d71f0a"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.350502+00:00"
+}

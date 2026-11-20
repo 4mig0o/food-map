@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1t3VBziE7t",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/沧州%20根旺老菜馆",
+    "name": "根旺老菜馆",
+    "province": "河北",
+    "city": "沧州",
+    "address": "河北省沧州市新华区住房和城乡建设局东北侧约110米",
+    "addressCandidates": [],
+    "longitude": 116.875835,
+    "latitude": 38.30812,
+    "coverImage": "assets/images/covers/BV1t3VBziE7t.jpg",
+    "cuisine": "冀菜",
+    "averagePrice": 470,
+    "totalSpend": 470,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1t3VBziE7t/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "红烧丸子",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 9.767,
+        "description": "",
+        "image": "assets/images/analysis/BV1t3VBziE7t/dish-c5d652102d9775646554.jpg",
+        "evidence": "48块钱",
+        "priceEvidence": "48块钱",
+        "sourceTime": 9.267,
+        "imageTime": 10.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 9.767,
+            "evidence": "48块钱",
+            "source": "speech"
+          },
+          {
+            "price": 48.0,
+            "evidence": "48块钱",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 9.767
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "扒牛腩",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 27.267,
+        "description": "整块牛腩烧到酥烂。",
+        "image": "assets/images/analysis/BV1t3VBziE7t/dish-1dfec2a45ac3eb587e64.jpg",
+        "evidence": "扒牛腩88；牛腩整块；最后这一烧，烧得酥了",
+        "priceEvidence": "扒牛腩88",
+        "sourceTime": 27.267,
+        "imageTime": 27.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 27.267,
+            "evidence": "扒牛腩88",
+            "source": "speech"
+          },
+          {
+            "price": 88.0,
+            "evidence": "扒牛腩88",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 27.267
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "虾爆羊腰",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 55.267,
+        "description": "",
+        "image": "assets/images/analysis/BV1t3VBziE7t/dish-3b6ae73d8b07b36dc1ad.jpg",
+        "evidence": "虾爆羊腰118",
+        "priceEvidence": "虾爆羊腰118",
+        "sourceTime": 55.267,
+        "imageTime": 54.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "currency": "CNY",
+            "time": 55.267,
+            "evidence": "虾爆羊腰118",
+            "source": "speech"
+          },
+          {
+            "price": 118.0,
+            "evidence": "虾爆羊腰118",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 55.267
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧大干贝",
+        "price": 188.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 85.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1t3VBziE7t/dish-62f9d97d975c936998dc.jpg",
+        "evidence": "188",
+        "priceEvidence": "188",
+        "sourceTime": 84.0,
+        "imageTime": 84.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 85.0,
+            "evidence": "188",
+            "source": "speech"
+          },
+          {
+            "price": 188.0,
+            "evidence": "188",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 85.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为沧州·根旺老菜馆；公开地图结果同名。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1t3VBziE7t",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "8aa329061a39e9f1e8d35b3cce23d881daa061bf72a4d5d3e7b0390800be2733"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.246317+00:00"
+}

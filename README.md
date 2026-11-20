@@ -4,11 +4,20 @@
 
 ## 启动
 
-双击桌面“美食地图启动.bat”或项目里的start-food-map.bat。等待服务就绪后会打开浏览器；默认入口http://127.0.0.1:4174/，占用时启动器提示备用地址。停止使用stop-food-map.bat。当前版本 food-map-analysis-20261111-57。
+双击桌面“美食地图启动.bat”或项目里的start-food-map.bat。等待服务就绪后会打开浏览器；默认入口http://127.0.0.1:4174/，占用时启动器提示备用地址。停止使用stop-food-map.bat。当前版本 food-map-analysis-20261121-58。
 
 启动器固定用系统 Python 3.14（`py -3`）。语音／画面字幕／视频处理这三项依赖都装在它里面，换成别的解释器起服务，界面上那排分析能力会整排变红（只是缺包，不是坏了）；server.py 启动时会把缺的项和当前解释器路径打在控制台。进页面会自动查一次 B 站登录状态，显示「登录：已验证／未设置 Cookie／Cookie 失效」，不用手点「重新检测」。
 
 已打开的旧页面先保留未保存编辑，再按Ctrl+F5刷新。不要双击index.html，也不要从旧桌面转接副本继续修改项目。移动项目后需重新生成快捷方式。
+
+## 发布与维护
+
+- 已入图的视频若提交了新菜，地图会先展示原菜品和追加预览。确认后，系统按刚读取的版本保存完整清单。草稿里的地址等改动会单独提示。
+- 单视频扩充店可从新增图层的店铺详情发起正式发布。发布成功后，店铺自动切换到原地图，地址队列保留核验证据和历史。
+- 本机投稿导入使用 `python map_admin.py import-discovered 文件.json`。输入为视频数组或含 `videos` 的 JSON 对象。已核对的批次提交可用 `python map_admin.py publish 提交.json`。扩充记录须带 `fromExpansionId` 对应的记录 ID 及 `expansionVersion`。
+- `python rebuild_verified_data.py` 比对历史重建候选。`--output-dir` 可导出到新的独立目录。日常保存以 `data/restaurants.json` 为准，兼容副本与待办通过发布事务更新。
+- 历史修补工具为 `migrate_historical_map.py`。先生成 `preview` 清单，停服后用同一清单 `apply` 或 `revert`。每次操作会按记录版本校验。可运行 `python export_store_expansion_report.py --offline` 复核已完成人工记录。
+- 发布前可运行 `python -X utf8 -m unittest test_update_flow test_store_expansion test_hk_price_save test_subtitle_refresh test_map_migration` 和 `node test_publish_ui.cjs`。浏览器完整回归通过本机服务核对图像、菜品编辑和审核列表。
 
 ## 新增店铺 · 仅地址
 

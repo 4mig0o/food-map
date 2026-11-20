@@ -1,0 +1,210 @@
+{
+  "restaurant": {
+    "id": "video-BV1k1tHefEyf",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/攀枝花%20宋艳华",
+    "name": "宋艳华餐馆(凤凰美食城店)",
+    "province": "四川",
+    "city": "攀枝花",
+    "address": "四川省攀枝花市东区人民街378号",
+    "addressCandidates": [],
+    "longitude": 101.716929,
+    "latitude": 26.585386,
+    "coverImage": "assets/images/covers/BV1k1tHefEyf.jpg",
+    "cuisine": "川菜",
+    "averagePrice": 266,
+    "totalSpend": 266,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1k1tHefEyf/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "豆笙",
+        "price": 11.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 55.25,
+        "description": "新黄豆磨碎做的，打成绿色的糊状上桌。",
+        "image": "assets/images/analysis/BV1k1tHefEyf/dish-a7f311868c73b24127a0.jpg",
+        "evidence": "来一份豆笙11块",
+        "priceEvidence": "来一份豆笙11块",
+        "sourceTime": 55.25,
+        "imageTime": 56.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 11.0,
+            "currency": "CNY",
+            "time": 55.25,
+            "evidence": "来一份豆笙11块",
+            "source": "video"
+          },
+          {
+            "price": 11.0,
+            "currency": "CNY",
+            "time": 55.25,
+            "evidence": "来一份豆笙11块",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "卤猪尾",
+        "price": 79.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 135.05,
+        "description": "卤猪尾切片配干辣椒面，博主说口感八分烂、一啃一嚼合适。",
+        "image": "assets/images/analysis/BV1k1tHefEyf/dish-e6361f653e232e6de4c9.jpg",
+        "evidence": "卤猪尾79",
+        "priceEvidence": "卤猪尾79",
+        "sourceTime": 135.05,
+        "imageTime": 135.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 135.05,
+            "evidence": "卤猪尾79",
+            "source": "video"
+          },
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 135.05,
+            "evidence": "卤猪尾79",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "泡菜罗非鱼",
+        "price": 33.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 157.08,
+        "description": "泡菜汤底煮的罗非鱼，博主这条一斤七两。",
+        "image": "assets/images/analysis/BV1k1tHefEyf/dish-e61f3a966eb40cfae142.jpg",
+        "evidence": "泡菜罗非鱼三十三一斤",
+        "priceEvidence": "泡菜罗非鱼三十三一斤",
+        "sourceTime": 157.08,
+        "imageTime": 157.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 33.0,
+            "currency": "CNY",
+            "time": 157.08,
+            "evidence": "泡菜罗非鱼三十三一斤",
+            "source": "video"
+          },
+          {
+            "price": 33.0,
+            "currency": "CNY",
+            "time": 157.08,
+            "evidence": "泡菜罗非鱼三十三一斤",
+            "unit": "元/斤"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "攀枝花炒油底肉",
+        "price": 59.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 80.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1k1tHefEyf/dish-b3811caaf89527116476.jpg",
+        "evidence": "59",
+        "priceEvidence": "59",
+        "sourceTime": 77.5,
+        "imageTime": 78.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 80.0,
+            "evidence": "59",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 80.0,
+            "evidence": "59",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "板蓝根叶",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1k1tHefEyf/dish-231730260ab7ad165fec.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「卤水的味还挺好挺好吃炒的这个板蓝根叶啊进嘴嚼有点苦」",
+        "priceEvidence": "",
+        "sourceTime": 149.5,
+        "imageTime": 154.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1k1tHefEyf",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "54c76f7e0439650a7820043e839bbec27539164f6d44098901d10791ef97c1aa"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.542584+00:00"
+}

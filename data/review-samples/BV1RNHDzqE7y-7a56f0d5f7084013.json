@@ -1,0 +1,264 @@
+{
+  "restaurant": {
+    "id": "video-BV1RNHDzqE7y",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20毒蛇面馆",
+    "name": "毒蛇面馆(虹口店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市虹口区西宝兴路933号",
+    "addressCandidates": [],
+    "longitude": 121.475159,
+    "latitude": 31.275397,
+    "coverImage": "assets/images/covers/BV1RNHDzqE7y.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 204,
+    "totalSpend": 204,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1RNHDzqE7y/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "南乳炸猪排",
+        "price": 18.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 30.25,
+        "description": "",
+        "image": "assets/images/analysis/BV1RNHDzqE7y/dish-9d648a5a053e4cb7eec5.jpg",
+        "evidence": "南乳炸猪排",
+        "priceEvidence": "18块猪排",
+        "sourceTime": 23.5,
+        "imageTime": 24.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 30.25,
+            "evidence": "18块猪排",
+            "source": "ocr"
+          },
+          {
+            "price": 18.0,
+            "evidence": "18块猪排",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 30.25
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "响油鳝丝拌面",
+        "price": 44.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 76.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1RNHDzqE7y/dish-69bcdbdde50502a79259.jpg",
+        "evidence": "响油鳝丝拌面",
+        "priceEvidence": "44",
+        "sourceTime": 62.5,
+        "imageTime": 64.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 44.0,
+            "currency": "CNY",
+            "time": 76.0,
+            "evidence": "44",
+            "source": "ocr"
+          },
+          {
+            "price": 44.0,
+            "evidence": "44",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 76.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "西宝兴路兜一圈汤面",
+        "price": 80.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 95.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1RNHDzqE7y/dish-604926c5c21c925e12bd.jpg",
+        "evidence": "西宝兴路兜一圈汤面80",
+        "priceEvidence": "西宝兴路兜一圈汤面80",
+        "sourceTime": 95.5,
+        "imageTime": 95.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 95.5,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 95.25,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 95.0,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 94.75,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 94.5,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 94.25,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 94.0,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 93.75,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 93.5,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 93.25,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 93.0,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "currency": "CNY",
+            "time": 92.75,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "source": "ocr"
+          },
+          {
+            "price": 80.0,
+            "evidence": "西宝兴路兜一圈汤面80",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 95.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "辣鳝丝浇头",
+        "price": 42.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 136.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1RNHDzqE7y/dish-fff43c3891f57da8cab6.jpg",
+        "evidence": "辣鳝丝浇头42块",
+        "priceEvidence": "辣鳝丝浇头42块",
+        "sourceTime": 136.0,
+        "imageTime": 136.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 136.0,
+            "evidence": "辣鳝丝浇头42块",
+            "source": "ocr"
+          },
+          {
+            "price": 42.0,
+            "evidence": "辣鳝丝浇头42块",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 136.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为上海·毒蛇面馆；公开地图结果对应虹口店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1RNHDzqE7y",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ad6196a7ca83aecb09cf8d8c73bb0b7f0b69c2e6fc83b54c81eb666d1810e174"
+  },
+  "before": {},
+  "at": "2026-11-03T07:26:04.788110+00:00"
+}

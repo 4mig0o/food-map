@@ -1,0 +1,238 @@
+{
+  "restaurant": {
+    "id": "video-BV1j8YxzeEh6",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/厦门%20熠品佳宴",
+    "name": "熠品佳宴·闽南家宴(禾祥店)",
+    "province": "福建",
+    "city": "厦门",
+    "address": "福建省厦门市思明区禾祥西二路17号（华侨海景城旁）",
+    "addressCandidates": [],
+    "longitude": 118.082259,
+    "latitude": 24.469948,
+    "coverImage": "assets/images/covers/BV1j8YxzeEh6.jpg",
+    "cuisine": "闽菜",
+    "averagePrice": 713,
+    "totalSpend": 713,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1j8YxzeEh6",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "海鲜酥",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 48.0,
+        "description": "手工海鲜酥上菜后品尝，字幕明确标出68元。",
+        "image": "assets/images/analysis/BV1j8YxzeEh6/dish-31d11a9e2ae1d0675763.jpg",
+        "images": [],
+        "evidence": "约48—57秒上菜/品尝字幕：手工海鲜酥68块",
+        "priceEvidence": "烧录字幕：海鲜酥68元",
+        "sourceTime": 48.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 48.0,
+            "evidence": "烧录字幕：海鲜酥68元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "牛腩",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "挺好吃的。",
+        "image": "assets/images/analysis/BV1j8YxzeEh6/dish-be1d2161b3191cc50c56.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（41 条数字命中）±12 秒内无单菜价",
+        "priceEvidence": "",
+        "sourceTime": 105.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "干煸胡椒鸡",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 123.0,
+        "description": "胡椒鸡上菜特写字幕明确标出98元，名称按上菜字幕整理。",
+        "image": "assets/images/analysis/BV1j8YxzeEh6/dish-0b6fe6767abb0634a173.jpg",
+        "images": [],
+        "evidence": "约123秒上菜特写字幕：干煸胡椒鸡98",
+        "priceEvidence": "烧录字幕：干煸胡椒鸡98元",
+        "sourceTime": 123.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 123.0,
+            "evidence": "烧录字幕：干煸胡椒鸡98元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炒米粉",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 75.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1j8YxzeEh6/dish-11473c499569cca9ac26.jpg",
+        "images": [],
+        "evidence": "烧录字幕：这碟子炒米粉78",
+        "priceEvidence": "烧录字幕：这碟子炒米粉78",
+        "sourceTime": 76.5,
+        "imageTime": 76.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 75.5,
+            "evidence": "烧录字幕：这碟子炒米粉78",
+            "source": "ocr"
+          },
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 75.5,
+            "evidence": "烧录字幕：这碟子炒米粉78",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "秘制柠檬鳗鱼",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 81.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1j8YxzeEh6/dish-d1f490139f37578f8a54.jpg",
+        "images": [],
+        "evidence": "秘制柠檬鳗鱼128",
+        "priceEvidence": "秘制柠檬鳗鱼128",
+        "sourceTime": 81.5,
+        "imageTime": 85.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 81.5,
+            "evidence": "秘制柠檬鳗鱼128",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 81.5,
+            "evidence": "秘制柠檬鳗鱼128",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "八仙过海",
+        "price": 168.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 139.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1j8YxzeEh6/dish-179fef55d553112aad47.jpg",
+        "images": [],
+        "evidence": "139.5秒「这菜不错八仙过海小海鲜168呢但我没想到这么大」",
+        "priceEvidence": "139.5秒「这菜不错八仙过海小海鲜168呢但我没想到这么大」",
+        "sourceTime": 139.0,
+        "imageTime": 139.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 139.5,
+            "evidence": "139.5秒「这菜不错八仙过海小海鲜168呢但我没想到这么大」",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 139.5,
+            "evidence": "139.5秒「这菜不错八仙过海小海鲜168呢但我没想到这么大」",
+            "unit": "元"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为厦门·熠品佳宴；公开地图结果对应禾祥店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1j8YxzeEh6",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ebd1cc02a92f2c2d550dd0155e7ca1509f35ec15941c31f77210c9f970481725"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.603690+00:00"
+}

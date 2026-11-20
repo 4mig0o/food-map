@@ -1,0 +1,218 @@
+{
+  "restaurant": {
+    "id": "video-BV1gUje6xEao",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://m.baidu.com/s?word=%E8%80%81%E9%A9%AC%E5%AE%B6%E9%A5%B8%E9%A5%B9%E9%9D%A2%20%E8%AE%B8%E6%98%8C%20%E8%AF%A6%E7%BB%86%E5%9C%B0%E5%9D%80",
+    "name": "老马家饸饹面（兴业路店）",
+    "province": "河南",
+    "city": "许昌",
+    "address": "河南省许昌市魏都区兴业路1985号（水木清华附近，八一路与兴业路交叉口向南约50米路东）",
+    "addressCandidates": [],
+    "longitude": 113.8663152287,
+    "latitude": 34.0344324101,
+    "coverImage": "assets/images/covers/BV1gUje6xEao.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 142,
+    "totalSpend": 142,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1gUje6xEao",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "醋泡变蛋",
+        "price": 8.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 28.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1gUje6xEao/dish-6b0a565e987bb1eca57a.jpg",
+        "evidence": "醋泡变蛋",
+        "priceEvidence": "8块钱",
+        "sourceTime": 27.5,
+        "imageTime": 28.0,
+        "variant": "半份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 28.5,
+            "evidence": "8块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "evidence": "8块钱",
+            "currency": "CNY",
+            "time": 28.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊肉饸饹面",
+        "price": 11.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 35.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1gUje6xEao/dish-711b1570afe652660b32.jpg",
+        "evidence": "羊肉饸饹面",
+        "priceEvidence": "小碗11块钱",
+        "sourceTime": 33.0,
+        "imageTime": 34.0,
+        "variant": "小碗",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 11.0,
+            "currency": "CNY",
+            "time": 35.0,
+            "evidence": "小碗11块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 11.0,
+            "evidence": "小碗11块钱",
+            "currency": "CNY",
+            "time": 35.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "芝麻叶揽豆腐",
+        "price": 26.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "块钱",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 134.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1gUje6xEao/dish-74a8242ef21d17712fbb.jpg",
+        "evidence": "芝麻叶揽豆腐26块钱",
+        "priceEvidence": "芝麻叶揽豆腐26块钱",
+        "sourceTime": 134.5,
+        "imageTime": 132.767,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 134.5,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 134.267,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 134.0,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 133.767,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 133.5,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 133.267,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 133.0,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 132.767,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 132.5,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 132.267,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 132.0,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "evidence": "芝麻叶揽豆腐26块钱",
+            "unit": "块钱",
+            "currency": "CNY",
+            "time": 134.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频开场烧录字幕明确显示“老马家饸饹面”；公开地图资料对应兴业路店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1gUje6xEao",
+    "verificationNote": "视频开场烧录字幕明确写出老马家饸饹面；公开地图资料对应兴业路店。",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "e9bd154b79a5aadca93ae64f8fecdcdc9445e7cb5d9ad75bf3587ba429f7b2ce"
+  },
+  "before": {},
+  "at": "2026-11-01T13:27:23.156602+00:00"
+}

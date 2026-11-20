@@ -1,0 +1,256 @@
+{
+  "restaurant": {
+    "id": "video-BV1ku4y187fe",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/哈尔滨%20老厨家",
+    "name": "老厨家(友谊路总店)",
+    "province": "黑龙江",
+    "city": "哈尔滨",
+    "address": "黑龙江省哈尔滨市道里区友谊路392号",
+    "addressCandidates": [],
+    "longitude": 126.6214,
+    "latitude": 45.7752,
+    "coverImage": "assets/images/covers/BV1ku4y187fe.jpg",
+    "cuisine": "东北菜",
+    "averagePrice": 310,
+    "totalSpend": 310,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1ku4y187fe/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "原创锅包肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 21.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1ku4y187fe/dish-a978a048634dd2163d19.jpg",
+        "evidence": "原创锅包肉48",
+        "priceEvidence": "原创锅包肉48",
+        "sourceTime": 21.0,
+        "imageTime": 20.313,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 21.0,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 20.813,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 20.5,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 20.313,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 20.0,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 19.813,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 19.5,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 19.313,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 19.0,
+            "evidence": "原创锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 18.58,
+            "evidence": "原创锅包肉48",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 48.0,
+            "evidence": "原创锅包肉48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 21.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "官烧羊肉",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 83.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1ku4y187fe/dish-4c1259ef5039a1eb9b39.jpg",
+        "evidence": "官烧羊肉88",
+        "priceEvidence": "官烧羊肉88",
+        "sourceTime": 83.5,
+        "imageTime": 83.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 83.5,
+            "evidence": "官烧羊肉88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "evidence": "官烧羊肉88",
+            "currency": "CNY",
+            "time": 83.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "溜双段",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1ku4y187fe/dish-caff8f4b89937983c0d0.jpg",
+        "evidence": "这个叫溜双段",
+        "priceEvidence": "",
+        "sourceTime": 113.5,
+        "imageTime": 113.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "油炸冰棍",
+        "price": 10.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/根",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 58.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1ku4y187fe/dish-0c309110019c94d52046.jpg",
+        "evidence": "油炸冰棍就是吃个新奇特",
+        "priceEvidence": "炸冰棍10块钱一根",
+        "sourceTime": 191.0,
+        "imageTime": 58.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 10.0,
+            "currency": "CNY",
+            "time": 58.5,
+            "evidence": "炸冰棍10块钱一根",
+            "source": "ocr"
+          },
+          {
+            "price": 10.0,
+            "evidence": "炸冰棍10块钱一根",
+            "unit": "元/根",
+            "currency": "CNY",
+            "time": 58.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "生熇排骨",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1ku4y187fe/dish-74f322747222ce7d273b.jpg",
+        "evidence": "又点了一个叫生熇排骨",
+        "priceEvidence": "",
+        "sourceTime": 210.279,
+        "imageTime": 210.279,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1ku4y187fe",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "55f2d60a9600302095f346f8db8c400ce9e49906fe42ca0ca5b2e639c2b98d57"
+  },
+  "before": {},
+  "at": "2026-11-01T08:25:21.056590+00:00"
+}

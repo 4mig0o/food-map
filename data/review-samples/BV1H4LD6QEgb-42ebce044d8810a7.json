@@ -1,0 +1,249 @@
+{
+  "restaurant": {
+    "id": "video-BV1H4LD6QEgb",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "building-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E6%9B%BC%E8%B0%B7%20Emsphere%20%E6%88%88%E7%99%BB%E9%A4%90%E5%8E%85%20Bread%20Street%20Kitchen%20%E5%9C%B0%E5%9D%80",
+    "name": "Bread Street Kitchen & Bar（The Emsphere）",
+    "province": "海外",
+    "city": "曼谷",
+    "address": "Emsphere G Floor, Khlong Tan, Khlong Toei, Bangkok 10110, Thailand",
+    "addressCandidates": [],
+    "longitude": 100.5699,
+    "latitude": 13.7326,
+    "coverImage": "assets/images/covers/BV1H4LD6QEgb.jpg",
+    "cuisine": "西餐/法餐",
+    "averagePrice": 1500,
+    "totalSpend": 1500,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1H4LD6QEgb",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "扇贝",
+        "price": 550.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 65.0,
+        "description": "视频核验菜品，博主点单推荐。",
+        "image": "assets/images/analysis/BV1H4LD6QEgb/dish-297d1bcc0f61d5936687.jpg",
+        "images": [],
+        "evidence": "约65秒上菜特写字幕：这个扇贝是550泰铢",
+        "priceEvidence": "烧录字幕：扇贝550泰铢",
+        "sourceTime": 65.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 550.0,
+            "currency": "CNY",
+            "time": 65.0,
+            "evidence": "烧录字幕：扇贝550泰铢"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "牛肉三明治",
+        "price": 124.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 2.0,
+        "description": "视频核验菜品，博主点单推荐。",
+        "image": "assets/images/analysis/BV1H4LD6QEgb/dish-a06617f0a7b3da4c6807.jpg",
+        "images": [],
+        "evidence": "约125秒上菜/品尝特写；视频字幕：合124块钱（合计消费，不作为单道价格）",
+        "priceEvidence": "1",
+        "sourceTime": 125.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 124.0,
+            "currency": "CNY",
+            "time": 2.0,
+            "evidence": "1"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "龙虾意面",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "龙虾意面上菜特写清晰，未见单道价格。",
+        "image": "assets/images/analysis/BV1H4LD6QEgb/dish-3b3fc90a82bcba01ae40.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（44 条数字命中）±12 秒内无单菜价",
+        "priceEvidence": "",
+        "sourceTime": 215.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "惠灵顿牛排",
+        "price": 528.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 245.0,
+        "description": "后段牛排上菜和品尝画面，未将套餐或总消费误配为单道价格。",
+        "image": "assets/images/analysis/BV1H4LD6QEgb/dish-e6240f895e0d2561e876.jpg",
+        "images": [],
+        "evidence": "约245秒上菜/品尝特写；视频评价该菜口味；我觉得他这块惠灵顿牛排",
+        "priceEvidence": "合528人民币",
+        "sourceTime": 245.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 528.0,
+            "currency": "CNY",
+            "time": 238.5,
+            "evidence": "合528人民币",
+            "source": "ocr"
+          },
+          {
+            "price": 528.0,
+            "currency": "CNY",
+            "time": 245.0,
+            "evidence": "合528人民币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [],
+        "name": "凯撒沙拉",
+        "price": 73.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 41.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1H4LD6QEgb/dish-a397a16310e5358a60f3.jpg",
+        "images": [],
+        "evidence": "贴字：350泰铢；口播：合73块钱",
+        "priceEvidence": "贴字：350泰铢；口播：合73块钱",
+        "sourceTime": 40.0,
+        "imageTime": 40.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 350.0,
+            "currency": "UNKNOWN",
+            "time": 41.0,
+            "evidence": "350泰铢",
+            "source": "ocr"
+          },
+          {
+            "price": 73.0,
+            "currency": "CNY",
+            "time": 41.0,
+            "evidence": "合73块钱",
+            "source": "asr"
+          },
+          {
+            "price": 73.0,
+            "currency": "CNY",
+            "time": 41.0,
+            "evidence": "贴字：350泰铢；口播：合73块钱",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [],
+        "name": "椒盐鱿鱼",
+        "price": 67.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 110.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1H4LD6QEgb/dish-9231af3581f927b98756.jpg",
+        "images": [],
+        "evidence": "贴字：椒盐鱿鱼320泰铢；口播：合67块钱",
+        "priceEvidence": "贴字：椒盐鱿鱼320泰铢；口播：合67块钱",
+        "sourceTime": 110.0,
+        "imageTime": 110.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 320.0,
+            "currency": "UNKNOWN",
+            "time": 110.5,
+            "evidence": "椒盐鱿鱼320泰铢",
+            "source": "ocr"
+          },
+          {
+            "price": 67.0,
+            "currency": "CNY",
+            "time": 110.5,
+            "evidence": "合67块钱",
+            "source": "asr"
+          },
+          {
+            "price": 67.0,
+            "currency": "CNY",
+            "time": 110.5,
+            "evidence": "贴字：椒盐鱿鱼320泰铢；口播：合67块钱",
+            "unit": "元"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1H4LD6QEgb",
+    "verificationNote": "视频标题写作“曼谷·戈登”；画面与菜单对应 Bread Street Kitchen & Bar 的 The Emsphere 门店。",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ffb8466697470b9d666f8dd0f3f45ce877e348f7e170e3e58179bb27c7fe9240"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.427105+00:00"
+}

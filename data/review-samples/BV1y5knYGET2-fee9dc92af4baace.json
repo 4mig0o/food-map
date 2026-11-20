@@ -1,0 +1,215 @@
+{
+  "restaurant": {
+    "id": "video-BV1y5knYGET2",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/西宁%20马一刀",
+    "name": "马一刀烤肉美食城",
+    "province": "青海",
+    "city": "西宁",
+    "address": "青海省西宁市城西区兴海路5号",
+    "addressCandidates": [],
+    "longitude": 101.781607,
+    "latitude": 36.636321,
+    "coverImage": "assets/images/covers/BV1y5knYGET2.jpg",
+    "cuisine": "清真/西北菜",
+    "averagePrice": 233,
+    "totalSpend": 233,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1y5knYGET2/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炮仗面",
+        "price": 12.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "块",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 56.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1y5knYGET2/dish-feeba1fd4396ec938767.jpg",
+        "evidence": "炮仗面12块",
+        "priceEvidence": "炮仗面12块",
+        "sourceTime": 56.75,
+        "imageTime": 56.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 56.75,
+            "evidence": "炮仗面12块",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 56.5,
+            "evidence": "炮仗面12块",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 56.25,
+            "evidence": "炮仗面12块",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 56.0,
+            "evidence": "炮仗面12块",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 55.75,
+            "evidence": "炮仗面12块",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "evidence": "炮仗面12块",
+            "unit": "块",
+            "currency": "CNY",
+            "time": 56.75
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白条手抓",
+        "price": 90.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 82.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1y5knYGET2/dish-cc8a18a04d81c5d85605.jpg",
+        "evidence": "白条手抓",
+        "priceEvidence": "九十块一斤",
+        "sourceTime": 81.0,
+        "imageTime": 81.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 90.0,
+            "currency": "CNY",
+            "time": 82.0,
+            "evidence": "九十块一斤",
+            "source": "ocr"
+          },
+          {
+            "price": 90.0,
+            "evidence": "九十块一斤",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 82.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊肉串",
+        "price": 3.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/串",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 99.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1y5knYGET2/dish-cab815dc13be607cc4ee.jpg",
+        "evidence": "3块钱一串的羊肉串",
+        "priceEvidence": "3块钱一串的羊肉串",
+        "sourceTime": 99.0,
+        "imageTime": 95.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 3.0,
+            "currency": "CNY",
+            "time": 99.0,
+            "evidence": "3块钱一串的羊肉串",
+            "source": "ocr"
+          },
+          {
+            "price": 3.0,
+            "evidence": "3块钱一串的羊肉串",
+            "unit": "元/串",
+            "currency": "CNY",
+            "time": 99.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊排",
+        "price": 90.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 123.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1y5knYGET2/dish-bdce48a588f0e220b1fb.jpg",
+        "evidence": "羊排",
+        "priceEvidence": "90块1斤",
+        "sourceTime": 122.5,
+        "imageTime": 122.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 90.0,
+            "currency": "CNY",
+            "time": 123.0,
+            "evidence": "90块1斤",
+            "source": "ocr"
+          },
+          {
+            "price": 90.0,
+            "evidence": "90块1斤",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 123.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1y5knYGET2",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "74f36bbd1120b232e48577b13f744d7e3828a77a9107d9f2ad8e3a56cf22ae35"
+  },
+  "before": {},
+  "at": "2026-11-01T08:46:16.847708+00:00"
+}

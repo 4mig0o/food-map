@@ -1,0 +1,172 @@
+{
+  "restaurant": {
+    "id": "video-BV1HU411S7iA",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E9%94%A6%E5%B7%9E%20%E5%BF%A0%E6%84%8F%E7%83%80%E9%A5%BC",
+    "name": "忠意烀饼",
+    "province": "辽宁",
+    "city": "锦州",
+    "address": "辽宁省锦州市古塔区北京路2段1-99号石化学院对面路南",
+    "addressCandidates": [],
+    "longitude": 121.128413,
+    "latitude": 41.140083,
+    "coverImage": "assets/images/covers/BV1HU411S7iA.jpg",
+    "cuisine": "东北菜",
+    "averagePrice": 182,
+    "totalSpend": 182,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1HU411S7iA/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "锅包肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 19.25,
+        "description": "",
+        "image": "assets/images/analysis/BV1HU411S7iA/dish-934b707d97dc9a442b05.jpg",
+        "evidence": "锅包肉48",
+        "priceEvidence": "锅包肉48",
+        "sourceTime": 19.25,
+        "imageTime": 19.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 19.25,
+            "evidence": "锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 19.0,
+            "evidence": "锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 18.75,
+            "evidence": "锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 18.5,
+            "evidence": "锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 18.25,
+            "evidence": "锅包肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "evidence": "锅包肉48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 19.25
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炝红蚶子",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 65.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1HU411S7iA/dish-691e88bc0e64f119c0f6.jpg",
+        "evidence": "炝红蚶子",
+        "priceEvidence": "48",
+        "sourceTime": 63.5,
+        "imageTime": 63.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 65.0,
+            "evidence": "48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "evidence": "48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 65.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "烀饼",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/锅",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1HU411S7iA/dish-5a69d57521decb11ccb6.jpg",
+        "evidence": "烀饼58",
+        "priceEvidence": "",
+        "sourceTime": 97.25,
+        "imageTime": 97.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 99.0,
+            "evidence": "这锅58",
+            "source": "ocr",
+            "verification": "amount-or-name-association-unconfirmed"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1HU411S7iA",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "f2965b7f524da761b8943543283bca4908e19fa1accdd24f80be7093d8dc2fee"
+  },
+  "before": {},
+  "at": "2026-11-01T08:51:09.312550+00:00"
+}

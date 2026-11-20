@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV1aXHhesEhw",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E6%B9%9B%E6%B1%9F%20%E7%95%85%E4%BE%83%E5%86%9C%E5%AE%B6%E9%99%A2",
+    "name": "畅侃农家菜馆(烧鸡)",
+    "province": "广东",
+    "city": "湛江",
+    "address": "广东省湛江市麻章区麻章镇湖光农场志满圩铁路桥",
+    "addressCandidates": [],
+    "longitude": 110.25712,
+    "latitude": 21.195854,
+    "coverImage": "assets/images/covers/BV1aXHhesEhw.jpg",
+    "cuisine": "粤菜",
+    "averagePrice": 518,
+    "totalSpend": 518,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1aXHhesEhw/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "反沙芋头",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 92.5,
+        "description": "拍粉炸过再炒糖。",
+        "image": "assets/images/analysis/BV1aXHhesEhw/dish-cbfff232a8711dac07ab.jpg",
+        "evidence": "反沙芋头38块",
+        "priceEvidence": "反沙芋头38块",
+        "sourceTime": 92.5,
+        "imageTime": 90.79,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 92.5,
+            "evidence": "反沙芋头38块",
+            "source": "video"
+          },
+          {
+            "price": 38.0,
+            "evidence": "反沙芋头38块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 92.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧鸡",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/只",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 117.0,
+        "description": "外面挂了一层糖，吃起来不是特别甜。",
+        "image": "assets/images/analysis/BV1aXHhesEhw/dish-c63146df36eba5296ccf.jpg",
+        "evidence": "烧鸡88一只啊",
+        "priceEvidence": "烧鸡88一只啊",
+        "sourceTime": 117.0,
+        "imageTime": 117.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 117.0,
+            "evidence": "烧鸡88一只啊",
+            "source": "video"
+          },
+          {
+            "price": 88.0,
+            "evidence": "烧鸡88一只啊",
+            "unit": "元/只",
+            "currency": "CNY",
+            "time": 117.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧猪",
+        "price": 371.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 36.5,
+        "description": "皮很酥脆，很香；这是四分之一只，371 元。",
+        "image": "assets/images/analysis/BV1aXHhesEhw/dish-da5eb17a0eb890438a86.jpg",
+        "evidence": "我这1/4只371",
+        "priceEvidence": "我这1/4只371",
+        "sourceTime": 38.0,
+        "imageTime": 38.0,
+        "variant": "1/4只",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 371.0,
+            "currency": "CNY",
+            "time": 36.5,
+            "evidence": "我这1/4只371",
+            "source": "video"
+          },
+          {
+            "price": 371.0,
+            "evidence": "我这1/4只371",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 36.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1aXHhesEhw",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "5bb65ba984ae97a95ce6609f7d7d24cc0d356c15b955e692adebf22a1840b361"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.035188+00:00"
+}

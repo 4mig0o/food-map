@@ -1,0 +1,93 @@
+{
+  "restaurant": {
+    "id": "video-BV1DEEX61EJm",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://www.so.com/s?q=%E5%AE%89%E9%A6%99%E9%A5%AD%E5%BA%97%20%E6%B9%9B%E6%B1%9F%20%E5%8C%97%E4%BA%91%E8%B7%AF%20%E5%A1%98%E5%B0%BE%E6%9D%91%20%E5%9C%B0%E5%9D%80",
+    "name": "安乡饭店（公开地图多写作安香饭店）",
+    "province": "广东",
+    "city": "湛江",
+    "address": "广东省湛江市赤坎区北云路东山塘尾村",
+    "addressCandidates": [],
+    "longitude": 110.364263,
+    "latitude": 21.306641,
+    "coverImage": "assets/images/covers/BV1DEEX61EJm.jpg",
+    "cuisine": "粤港菜",
+    "averagePrice": 99.5,
+    "totalSpend": 199,
+    "people": 2,
+    "rating": null,
+    "review": "食材整体新鲜，视频重点评价了白切鹅、蛋黄焗番茄和银鱼等上菜后的味道；两个人合计199元，人均约99.5元。",
+    "videoUrl": "https://www.bilibili.com/video/BV1DEEX61EJm",
+    "dishes": [
+      {
+        "name": "白切鹅",
+        "price": "24元/斤",
+        "description": "鹅肉新鲜，皮肉口感紧实。",
+        "image": "assets/images/analysis/BV1DEEX61EJm/dish-whitecut.jpg",
+        "evidence": "约上菜/品尝段；视频字幕与语音标注约24元/斤",
+        "sourceTime": 0,
+        "priceEvidence": "视频上菜段标注约24元/斤",
+        "verificationStatus": "needs-review"
+      },
+      {
+        "name": "蛋黄焗番茄",
+        "price": 38,
+        "description": "番茄配咸蛋黄，味道不错。",
+        "image": "assets/images/analysis/BV1DEEX61EJm/dish-tomato.jpg",
+        "evidence": "约上菜/品尝段；视频字幕标注38元",
+        "sourceTime": 96,
+        "priceEvidence": "视频字幕/上菜段标注38元",
+        "verificationStatus": "needs-review"
+      },
+      {
+        "name": "银鱼",
+        "price": 48,
+        "description": "银鱼鲜嫩。",
+        "image": "assets/images/analysis/BV1DEEX61EJm/dish-silverfish.jpg",
+        "evidence": "约上菜/品尝段；视频字幕标注48元",
+        "sourceTime": 140,
+        "priceEvidence": "视频字幕/上菜段标注48元",
+        "verificationStatus": "needs-review"
+      },
+      {
+        "name": "姜酒焗鸡子牛肉",
+        "price": null,
+        "description": "汤底鲜香，带有姜酒风味。",
+        "image": "assets/images/analysis/BV1DEEX61EJm/dish-jiangjiu-beef.jpg",
+        "evidence": "约172秒字幕/语音对应姜酒、鸡子、牛肉；图片取约210秒上菜品尝特写",
+        "sourceTime": 172,
+        "priceEvidence": "",
+        "verificationStatus": "needs-review"
+      },
+      {
+        "name": "嘎捞饭",
+        "price": null,
+        "description": "米饭偏软，带有特别的香味。",
+        "image": "assets/images/analysis/BV1DEEX61EJm/dish-galao-rice.jpg",
+        "evidence": "约210秒语音/字幕对应两碗嘎捞饭；图片取约220秒端上桌后的米饭画面",
+        "sourceTime": 210,
+        "priceEvidence": "",
+        "verificationStatus": "needs-review"
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1DEEX61EJm",
+    "verificationNote": "视频口述为安乡饭店，公开地图/商户资料普遍写作安香饭店。"
+  },
+  "before": {
+    "state": "completed",
+    "completedAt": "2026-11-02T04:39:14.500662+00:00",
+    "dishVersion": "4f3d04f96a5abb25415e28f3488c77bde2fff630055e503d4ab0ecc4ec3d2165",
+    "revision": "3c1ae1695aac149a3a05cf2cd6083b1d97792dddb2add4c871aa8848ce719393",
+    "snapshot": "3c1ae1695aac149a"
+  },
+  "at": "2026-11-02T04:39:18.893825+00:00"
+}

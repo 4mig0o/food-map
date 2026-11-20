@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV1PoyFBnETT",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/武汉%20藕汤印象",
+    "name": "汪掌柜·藕汤印象(新洲店)",
+    "province": "湖北",
+    "city": "武汉",
+    "address": "湖北省武汉市新洲区邾城街龙腾大道48号",
+    "addressCandidates": [],
+    "longitude": 114.800749,
+    "latitude": 30.831551,
+    "coverImage": "assets/images/covers/BV1PoyFBnETT.jpg",
+    "cuisine": "鄂菜",
+    "averagePrice": 204,
+    "totalSpend": 204,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1PoyFBnETT/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蔡甸藕汤",
+        "price": 39.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/锅",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 25.0,
+        "description": "小锅 39 元。藕粉面、滑，味道更像板栗。",
+        "image": "assets/images/analysis/BV1PoyFBnETT/dish-89d554ece3fd5b5a9bd8.jpg",
+        "evidence": "蔡甸藕汤；这小锅39；藕，面，滑如丝；味道更像板栗",
+        "priceEvidence": "这小锅39",
+        "sourceTime": 24.0,
+        "imageTime": 24.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 39.0,
+            "currency": "CNY",
+            "time": 25.0,
+            "evidence": "这小锅39",
+            "source": "speech"
+          },
+          {
+            "price": 39.0,
+            "evidence": "这小锅39",
+            "unit": "元/锅",
+            "currency": "CNY",
+            "time": 25.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "火爆鳝丝捞面",
+        "price": 59.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 57.0,
+        "description": "武汉做法；鳝丝软嫩新鲜，味道偏甜，带一点酱油香。",
+        "image": "assets/images/analysis/BV1PoyFBnETT/dish-4c21e5f65d2f5e4a87fe.jpg",
+        "evidence": "火爆鳝丝捞面59；想起了热干面，对，这是武汉的；鳝丝软嫩，很新鲜；味道偏甜一点，带一点酱油香",
+        "priceEvidence": "火爆鳝丝捞面59",
+        "sourceTime": 57.0,
+        "imageTime": 55.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 57.0,
+            "evidence": "火爆鳝丝捞面59",
+            "source": "speech"
+          },
+          {
+            "price": 59.0,
+            "evidence": "火爆鳝丝捞面59",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 57.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "油爆吊笼牛肉",
+        "price": 59.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 78.5,
+        "description": "博主觉得牛肉腌得太狠：口感像棉花，能吃出嫩肉粉、松肉粉，吃不到肉的质感。",
+        "image": "assets/images/analysis/BV1PoyFBnETT/dish-7159a1757162b8a44604.jpg",
+        "evidence": "油爆吊笼牛肉，59；牛肉腌得太多，口感像棉花；嫩肉粉、松肉粉这些东西太多了，吃不到肉的质感",
+        "priceEvidence": "59呢",
+        "sourceTime": 77.5,
+        "imageTime": 78.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 78.5,
+            "evidence": "59呢",
+            "source": "speech"
+          },
+          {
+            "price": 59.0,
+            "evidence": "59呢",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 78.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "腊肉脆笋",
+        "price": 29.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 91.5,
+        "description": "29 元。博主吐槽几乎找不到腊肉，只有一片；笋有腊肉味，但煮久了味道就没了。",
+        "image": "assets/images/analysis/BV1PoyFBnETT/dish-073e990f019351e15196.jpg",
+        "evidence": "腊肉脆笋29；看到了脆笋，但腊肉在哪？只有一片；有腊肉的味道，但是煮久了之后就没有味道了",
+        "priceEvidence": "腊肉脆笋29",
+        "sourceTime": 91.5,
+        "imageTime": 91.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 29.0,
+            "currency": "CNY",
+            "time": 91.5,
+            "evidence": "腊肉脆笋29",
+            "source": "speech"
+          },
+          {
+            "price": 29.0,
+            "evidence": "腊肉脆笋29",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 91.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "下饭虾渣",
+        "price": 13.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 123.0,
+        "description": "13 元。油亮、虾酱味重，闻着有点臭，很下饭。",
+        "image": "assets/images/analysis/BV1PoyFBnETT/dish-3b7149d200354aa33e9f.jpg",
+        "evidence": "下饭虾渣13；你看这油亮的；虾渣很下饭；确实有点臭，有那种虾酱的臭味",
+        "priceEvidence": "下饭虾渣13",
+        "sourceTime": 123.0,
+        "imageTime": 124.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 13.0,
+            "currency": "CNY",
+            "time": 123.0,
+            "evidence": "下饭虾渣13",
+            "source": "speech"
+          },
+          {
+            "price": 13.0,
+            "evidence": "下饭虾渣13",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 123.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为武汉·藕汤印象；公开地图结果对应汪掌柜·藕汤印象（新洲店）。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1PoyFBnETT",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "8d4bacec4fcdc4340ba12e5077d672c0a8c0e87af065632036aa4706f70eefdc"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.495576+00:00"
+}

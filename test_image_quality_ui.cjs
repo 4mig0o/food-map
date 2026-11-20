@@ -1,11 +1,23 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
+const fixture=new Map(Object.entries({"BV1SoRSBfEX1": true}));
+// Exercise the candidate panel before these stores enter the review archive.
+const restaurants=require('./data/restaurants.json').map(row=>fixture.has(row.sourceVideoId)
+  ? {...row,dishes:[]} : row);
 (async()=>{
+ const reportPath='./data/dish-backfill-report.json';
+ const report=require('node:fs').existsSync(reportPath) ? require(reportPath)
+   : await (await fetch('http://127.0.0.1:4174/api/dishes/backfill')).json();
+ const reviewReport={...report,restaurants:report.restaurants.map(row=>fixture.has(row.id)
+   ? {...row,reviewState:'pending',analysisValid:fixture.get(row.id)} : row)};
  const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
  try{for(const width of [1440,390]){
   const page=await browser.newPage({viewport:{width,height:900}});const errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/api/**',route=>route.request().method()==='GET'?route.continue():route.abort());
+  await page.route('**/api/dishes/backfill',route=>route.fulfill({json:reviewReport}));
+  await page.route('**/data/restaurants.json*',route=>route.fulfill({json:restaurants}));
+  await page.route(url=>url.origin!=='http://127.0.0.1:4174',route=>route.abort());
   await page.goto('http://127.0.0.1:4174/',{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForFunction(()=>document.querySelector('#app')?.__vue_app__ && !document.body.innerText.includes('{{'),{},{timeout:60000});
   if(width===390)await page.getByRole('button',{name:'展开工具栏'}).click();
@@ -13,7 +25,7 @@ const assert=require('node:assert/strict');
   await page.locator('.backfill-row').first().waitFor();
   await page.getByPlaceholder('输入店名或视频标题').fill('金盛');
   const store=page.locator('.backfill-row').filter({hasText:'金盛'});await store.waitFor();
-  await store.getByRole('button',{name:/核对候选|核对菜品|^菜品$/}).click();
+  await store.getByRole('button',{name:/核对候选|核对菜品|^菜品$|^查看菜品$/}).click();
   const dish=page.locator('.review-dish-row').filter({has:page.locator('strong',{hasText:'萝卜干煎鸡蛋'})});
   await dish.waitFor();
   assert.match(await dish.locator('img').first().getAttribute('src'),/000136250/);

@@ -1,0 +1,236 @@
+{
+  "restaurant": {
+    "id": "video-BV17ZexzuEPJ",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "building-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E6%89%BF%E5%BE%B7%20%E6%96%B0%E4%B9%BE%E9%9A%86%E9%85%92%E6%A5%BC%20%E5%9C%B0%E5%9D%80",
+    "name": "新乾隆酒楼",
+    "province": "河北",
+    "city": "承德",
+    "address": "河北省承德市双桥区新华路帝景园大厦1楼底商",
+    "addressCandidates": [],
+    "longitude": 117.941447,
+    "latitude": 40.969091,
+    "coverImage": "assets/images/covers/BV17ZexzuEPJ.jpg",
+    "cuisine": "冀菜",
+    "averagePrice": 488,
+    "totalSpend": 488,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV17ZexzuEPJ",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白菇炒鸡蛋",
+        "price": 69.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 20.0,
+        "description": "",
+        "image": "assets/images/analysis/BV17ZexzuEPJ/dish-1a69d143793e076efdf7.jpg",
+        "evidence": "白菇炒鸡蛋",
+        "priceEvidence": "69",
+        "sourceTime": 19.0,
+        "imageTime": 31.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 69.0,
+            "currency": "CNY",
+            "time": 20.0,
+            "evidence": "69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "evidence": "69",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 20.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "宫廷改刀肉",
+        "price": 79.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 3.0,
+        "description": "",
+        "image": "assets/images/analysis/BV17ZexzuEPJ/dish-cf46095de0dbeb894568.jpg",
+        "evidence": "宫廷改刀肉",
+        "priceEvidence": "1",
+        "sourceTime": 36.5,
+        "imageTime": 36.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 79.0,
+            "evidence": "1",
+            "currency": "CNY",
+            "time": 3.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "京葱爆鹿肉",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 22.0,
+        "description": "",
+        "image": "assets/images/analysis/BV17ZexzuEPJ/dish-f1739756ea12029ef827.jpg",
+        "evidence": "京葱爆鹿肉",
+        "priceEvidence": "1",
+        "sourceTime": 70.0,
+        "imageTime": 70.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 71.5,
+            "evidence": "鹿肉贵198呢",
+            "source": "ocr",
+            "verification": "amount-or-name-association-unconfirmed"
+          },
+          {
+            "price": 198.0,
+            "evidence": "1",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 22.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蹄筋泡饭",
+        "price": 142.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 116.767,
+        "description": "",
+        "image": "assets/images/analysis/BV17ZexzuEPJ/dish-22d4750c50e429c6d022.jpg",
+        "evidence": "蹄筋泡饭142",
+        "priceEvidence": "蹄筋泡饭142",
+        "sourceTime": 116.767,
+        "imageTime": 115.767,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 116.767,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 116.5,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 116.267,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 116.0,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 115.767,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 115.5,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 115.267,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 115.0,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "currency": "CNY",
+            "time": 114.767,
+            "evidence": "蹄筋泡饭142",
+            "source": "ocr"
+          },
+          {
+            "price": 142.0,
+            "evidence": "蹄筋泡饭142",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 116.767
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV17ZexzuEPJ",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "b83fb339a8fc2493840030a1485968aefd08aad06932f6df0fd246295f9fc143"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.222904+00:00"
+}

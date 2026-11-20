@@ -528,6 +528,129 @@ class FlowTests(unittest.TestCase):
             rows, _, _ = rebuild.build()
         self.assertEqual(rows, [row])
 
+    def test_conflicting_confirmation_can_append_with_version(self):
+        from PIL import Image
+
+        path = self.root / "analysis-work" / VID / "new.jpg"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        Image.new("RGB", (12, 12)).save(path)
+        first = self.draft()
+        dish = {"name": "旧菜", "priceStatus": "known", "price": 12, "priceCurrency": "MOP",
+                "priceEvidence": "旧菜十二澳门币", "sourceTime": 0, "imageTime": 0,
+                "evidence": "字幕：旧菜十二澳门币", "image": path.relative_to(self.root).as_posix()}
+        first["restaurant"].update(dishes=[{**dish, "name": "旧菜" + str(i)} for i in range(3)],
+                                   averagePrice=20, totalSpend=60, people=3)
+        self.assertEqual(self.post("/api/confirm", first)[0], 200)
+        self.assertTrue(self.post("/api/confirm", first)[1]["duplicate"])
+        before = self.load("restaurants.json")[0]
+        self.assertEqual([before[k] for k in ("averagePrice", "totalSpend", "people")], [20, 60, 3])
+        self.save("pending-videos.json", {"videos": [VIDEO]})
+        new = {**dish, "name": "新菜", "price": None, "priceStatus": "not_mentioned",
+               "priceReviewConfirmed": True, "priceEvidence": "", "priceCurrency": "THB"}
+        changed = copy.deepcopy(first)
+        changed["restaurant"]["dishes"].append(new)
+        changed["restaurant"]["address"] += " new"
+        status, response = self.post("/api/confirm", changed)
+        self.assertEqual(status, 409)
+        self.assertEqual(set(response["changedFields"]), {"address", "dishes"})
+        self.assertEqual(self.load("pending-videos.json")["videos"], [VIDEO])
+        route = f"/api/restaurants/{VID}/dishes"
+        status, current = self.get(route)
+        self.assertEqual(status, 200)
+        self.assertEqual(current["restaurant"], before)
+        body = {"expectedVersion": response["restaurantVersion"], "preserveExisting": True,
+                "dishes": before["dishes"] + [new]}
+        status, result = self.post(route, body)
+        self.assertEqual(status, 200, result)
+        after = self.load("restaurants.json")[0]
+        self.assertEqual(after["dishes"][:3], before["dishes"])
+        self.assertIsNone(after["dishes"][3]["priceCurrency"])
+        self.assertEqual(len(after["dishes"]), 4)
+        self.assertEqual(self.load("pending-videos.json")["videos"], [])
+        self.assertEqual(self.post(route, body)[0], 409)
+        self.assertEqual(self.load("confirmed-restaurants.json")[VID], after)
+
+    def test_expansion_publish_recovers_after_each_interrupted_replacement(self):
+        import restaurant_storage
+
+        store_id = "a" * 32
+        first = self.draft()
+        first.update(fromExpansionId=store_id, expansionVersion=3)
+        first["restaurant"]["province"] = "北京"
+        located = dict(first["restaurant"], status="located", version=3, id=store_id,
+                       coordinates={"longitude": 116.4, "latitude": 39.9, "system": "WGS84",
+                                    "precision": "shop", "url": "https://example.test/point"},
+                       addressEvidence={"url": "https://example.test/address"}, videos=[{"id": VID}])
+        expected = {"restaurants.json", "confirmed-restaurants.json", "pending-videos.json",
+                    "store-expansion-restaurants.json"}
+        actual_write = restaurant_storage.write_json
+        for interrupted in expected:
+            with self.subTest(file=interrupted):
+                self.save("restaurants.json", [])
+                self.save("confirmed-restaurants.json", {})
+                self.save("pending-videos.json", {"videos": [VIDEO]})
+                self.save("store-expansion-restaurants.json", {"restaurants": {store_id: located}})
+                stale = {**first, "expansionVersion": 2}
+                self.assertEqual(self.post("/api/confirm", stale)[0], 409)
+
+                def write(path, payload):
+                    if path.name == interrupted:
+                        raise OSError("simulated failure before os.replace")
+                    actual_write(path, payload)
+
+                with patch.object(restaurant_storage, "write_json", side_effect=write):
+                    self.assertEqual(self.post("/api/confirm", first)[0], 500)
+                self.assertTrue((self.root / restaurant_storage.TRANSACTION).exists())
+                self.assertEqual(server.recover_confirmed_dish_updates(), 1)
+                row, = self.load("restaurants.json")
+                self.assertEqual(row["coordinateSystem"], "wgs84")
+                self.assertEqual(row["coordinatePrecision"], "shop")
+                self.assertEqual(row["coordinateSourceUrl"], "https://example.test/point")
+                self.assertEqual(row, self.load("confirmed-restaurants.json")[VID])
+                replay = self.post("/api/confirm", first)
+                self.assertEqual(replay[0], 200, replay)
+                self.assertTrue(replay[1]["duplicate"])
+                self.assertEqual(self.load("pending-videos.json")["videos"], [])
+                expansion = self.load("store-expansion-restaurants.json")["restaurants"][store_id]
+                self.assertEqual((expansion["status"], expansion["version"]), ("published", 4))
+                rendered = server.with_projected_point(row)
+                self.assertNotEqual(rendered["mapLongitude"], row["longitude"])
+                self.assertIn("amap.com", rendered["mapRouteUrl"])
+                self.assertIn("google.com", server.with_projected_point(
+                    {**row, "province": "海外", "longitude": 100.5, "latitude": 13.7})["mapRouteUrl"])
+                self.assertIsNone(server.with_projected_point({**row, "coordinatePrecision": "building"})["mapRouteUrl"])
+                self.assertNotIn("mapRouteUrl", server.with_projected_point({**row, "coordinateSystem": "unknown"}))
+
+    def test_http_ingress_and_discovered_import(self):
+        from concurrent.futures import ThreadPoolExecutor
+
+        route = "/api/import-discovered"
+        self.assertEqual(self.get(route)[0], 405)
+        self.save("discovered-videos.json", [])
+        with ThreadPoolExecutor(4) as pool:
+            results = list(pool.map(lambda i: self.post(route, {"videos": [{
+                "id": f"BV{i:010}", "title": "fixture"}]}), range(1, 9)))
+        self.assertTrue(all(status == 200 for status, _ in results))
+        ids = {r["id"] for r in self.load("discovered-videos.json")}
+        self.assertEqual(ids, {f"BV{i:010}" for i in range(1, 9)})
+        for headers, status in [
+            ({"Host": "other.test", "Content-Type": "application/json"}, 400),
+            ({"Origin": "http://other.test", "Content-Type": "application/json"}, 403),
+            ({"Sec-Fetch-Site": "cross-site", "Content-Type": "application/json"}, 403),
+            ({"Content-Type": "text/plain"}, 415),
+        ]:
+            req = Request(self.base + route, data=b'{}', headers=headers)
+            with self.assertRaises(HTTPError) as err:
+                urlopen(req, timeout=3)
+            self.assertEqual(err.exception.code, status)
+            err.exception.close()
+        for path in ("/data/discovered-videos.json", "/data/backups", "/server.py"):
+            with self.assertRaises(HTTPError) as err:
+                urlopen(self.base + path, timeout=3)
+            self.assertEqual(err.exception.code, 404)
+            err.exception.close()
+
+
     def test_invalid_coordinates_and_missing_address_no_write(self):
         for value in (999, "", True, float("nan")):
             body = self.draft()

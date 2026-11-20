@@ -1,0 +1,229 @@
+{
+  "restaurant": {
+    "id": "video-BV1u24y1U76G",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20甬府",
+    "name": "甬府(锦江饭店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市黄浦区茂名南路59号锦江饭店锦北楼12楼",
+    "addressCandidates": [],
+    "longitude": 121.4608,
+    "latitude": 31.2201,
+    "coverImage": "assets/images/covers/BV1u24y1U76G.jpg",
+    "cuisine": "宁波菜",
+    "averagePrice": 1169,
+    "totalSpend": 1169,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1u24y1U76G/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "渔家沙鳗鲞",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 29.7,
+        "description": "闻着有点腥，吃着外酥里嫩、肥肥的，有点咸；就像家里刚炸的鱼",
+        "image": "assets/images/analysis/BV1u24y1U76G/dish-3e48a763ab36c97c2936.jpg",
+        "evidence": "渔家沙鳗鲞198；闻着有点腥；这东西好吃，外酥里嫩，肥肥的；有点咸啊；就像家里刚炸那鱼",
+        "priceEvidence": "渔家沙鳗鲞198",
+        "sourceTime": 29.7,
+        "imageTime": 30.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 29.7,
+            "evidence": "渔家沙鳗鲞198",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 198.0,
+            "evidence": "渔家沙鳗鲞198",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 29.7
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "芋艿羹",
+        "price": 28.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 58.4,
+        "description": "芋头味道滑滑的顺顺的，有肉香；猪油渣和芋头熬的，真的就是芋头汤",
+        "image": "assets/images/analysis/BV1u24y1U76G/dish-ea380ea2a50c8847396d.jpg",
+        "evidence": "芋艿羹；28块钱一碗；芋头好吃；芋头的味道滑滑的顺顺的；这个真的是芋头汤；猪油渣和芋头熬着",
+        "priceEvidence": "28块钱一碗",
+        "sourceTime": 57.4,
+        "imageTime": 58.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 58.4,
+            "evidence": "28块钱一碗",
+            "source": "ocr",
+            "unit": "元/碗"
+          },
+          {
+            "price": 28.0,
+            "evidence": "28块钱一碗",
+            "unit": "元/碗",
+            "currency": "CNY",
+            "time": 58.4
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄鱼鱼籽冻",
+        "price": 298.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 101.4,
+        "description": "像头天炖的鱼放冰箱结的鱼冻，上面飘着一层鱼子；没啥味道、很清淡，一进嘴滑溜溜就化了，口感很神奇",
+        "image": "assets/images/analysis/BV1u24y1U76G/dish-9ca466fef1994a3d5db2.jpg",
+        "evidence": "黄鱼鱼籽冻298；就是你头天炖了锅鱼没吃完，扔到冰箱里拿出来吃，那个鱼冻上感觉，然后上面还飘着一层鱼子；没啥味道，很清淡；一进嘴就滑溜溜的，就化了；好神奇的口感",
+        "priceEvidence": "298",
+        "sourceTime": 96.9,
+        "imageTime": 97.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 298.0,
+            "currency": "CNY",
+            "time": 101.4,
+            "evidence": "298",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 298.0,
+            "evidence": "298",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 101.4
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "清蒸抱腌大鲳鱼",
+        "price": 880.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 128.8,
+        "description": "八两五，七百四十八；抱腌是新鲜鲳鱼改刀后用盐腌十几分钟再蒸；肥嫩滑弹，没有腥味臭味，嚼着有一点点韧性",
+        "image": "assets/images/analysis/BV1u24y1U76G/dish-8d5902a44fb9089f56b2.jpg",
+        "evidence": "清蒸抱腌大鲳鱼八百八一斤；这是八两五，七百四十八；抱腌就是拿新鲜的鲳鱼改改刀，拿盐腌一下，腌个十几分钟，然后再去蒸；肥嫩滑弹；一点不好的那种腥味、臭味都没有；嚼到最后还有一点点韧性",
+        "priceEvidence": "清蒸抱腌大鲳鱼880一斤",
+        "sourceTime": 128.8,
+        "imageTime": 130.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 880.0,
+            "currency": "CNY",
+            "time": 128.8,
+            "evidence": "清蒸抱腌大鲳鱼880一斤",
+            "source": "ocr",
+            "unit": "元/斤"
+          },
+          {
+            "price": 880.0,
+            "evidence": "清蒸抱腌大鲳鱼880一斤",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 128.8
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "甬府猪手",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 171.0,
+        "description": "现点现做，看着不赖，要等一个多小时",
+        "image": "assets/images/analysis/BV1u24y1U76G/dish-14a4519252558497620b.jpg",
+        "evidence": "甬府猪手128；看着不赖呀；这猪蹄子你现点现做的，要等一个多小时",
+        "priceEvidence": "甬府猪手128",
+        "sourceTime": 171.0,
+        "imageTime": 170.306,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 171.0,
+            "evidence": "甬府猪手128",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 128.0,
+            "evidence": "甬府猪手128",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 171.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1u24y1U76G",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ccbd374dec1560be572eb1301e474d67c4c9fc19b91f847a22f6a3de17b2bb77"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.778789+00:00"
+}

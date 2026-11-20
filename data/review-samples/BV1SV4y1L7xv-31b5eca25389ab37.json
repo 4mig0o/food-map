@@ -1,0 +1,232 @@
+{
+  "restaurant": {
+    "id": "video-BV1SV4y1L7xv",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://cn.bing.com/search?q=%E4%BD%B3%E4%BD%B3%E9%BA%BB%E8%BE%A3%E7%83%A7%E8%8F%9C%E9%A6%86%20%E8%93%BC%E6%B4%B2%E8%A1%9748%E5%8F%B7%20%E5%9D%90%E6%A0%87",
+    "name": "佳佳麻辣烧菜馆（蓼洲街店）",
+    "province": "江西",
+    "city": "南昌",
+    "address": "江西省南昌市西湖区蓼洲街48号",
+    "addressCandidates": [],
+    "longitude": 115.88767242432,
+    "latitude": 28.66891098022,
+    "coverImage": "assets/images/covers/BV1SV4y1L7xv.jpg",
+    "cuisine": "赣菜",
+    "averagePrice": 193,
+    "totalSpend": 193,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1SV4y1L7xv",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "鸡脚",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "视频核验菜品，博主点单推荐。",
+        "image": "assets/images/analysis/BV1SV4y1L7xv/dish-f0d74cab72eb721af299.jpg",
+        "evidence": "约42秒短句：鸡脚三十两；图片取约115秒上菜/品尝阶段；鸡脚36",
+        "priceEvidence": "鸡脚36",
+        "sourceTime": 115.0,
+        "imageTime": 41.813,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 42.879,
+            "evidence": "鸡脚36",
+            "source": "ocr"
+          },
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 42.5,
+            "evidence": "鸡脚36",
+            "source": "ocr"
+          },
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 42.379,
+            "evidence": "鸡脚36",
+            "source": "ocr"
+          },
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 42.0,
+            "evidence": "鸡脚36",
+            "source": "ocr"
+          },
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 41.813,
+            "evidence": "鸡脚36",
+            "source": "ocr"
+          },
+          {
+            "price": 36.0,
+            "evidence": "鸡脚36",
+            "currency": "CNY"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "油浸鱼",
+        "price": 42.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 80.313,
+        "description": "",
+        "image": "assets/images/analysis/BV1SV4y1L7xv/dish-00b90beeca89c50cceb1.jpg",
+        "evidence": "油浸鱼是42",
+        "priceEvidence": "油浸鱼是42",
+        "sourceTime": 80.313,
+        "imageTime": 79.313,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 80.313,
+            "evidence": "油浸鱼是42",
+            "source": "ocr"
+          },
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 80.0,
+            "evidence": "油浸鱼是42",
+            "source": "ocr"
+          },
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 79.813,
+            "evidence": "油浸鱼是42",
+            "source": "ocr"
+          },
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 79.5,
+            "evidence": "油浸鱼是42",
+            "source": "ocr"
+          },
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 79.313,
+            "evidence": "油浸鱼是42",
+            "source": "ocr"
+          },
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 79.0,
+            "evidence": "油浸鱼是42",
+            "source": "ocr"
+          },
+          {
+            "price": 42.0,
+            "evidence": "油浸鱼是42",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 80.313
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡翅",
+        "price": 46.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 132.313,
+        "description": "",
+        "image": "assets/images/analysis/BV1SV4y1L7xv/dish-ba14e793fb374484d434.jpg",
+        "evidence": "鸡翅46",
+        "priceEvidence": "鸡翅46",
+        "sourceTime": 132.313,
+        "imageTime": 132.313,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 132.313,
+            "evidence": "鸡翅46",
+            "source": "ocr"
+          },
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 132.0,
+            "evidence": "鸡翅46",
+            "source": "ocr"
+          },
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 131.813,
+            "evidence": "鸡翅46",
+            "source": "ocr"
+          },
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 131.5,
+            "evidence": "鸡翅46",
+            "source": "ocr"
+          },
+          {
+            "price": 46.0,
+            "evidence": "鸡翅46",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 132.313
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题明确为南昌佳佳麻辣烧菜馆；公开地图、百科和餐饮资料均对应蓼洲街48号。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1SV4y1L7xv",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "7320526960ab1c74ee747efb7e3404c0a012ce59942f1641fd4dd3e1ea82723a"
+  },
+  "before": {},
+  "at": "2026-11-02T11:43:44.283258+00:00"
+}

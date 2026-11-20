@@ -1,0 +1,43 @@
+{
+  "restaurant": {
+    "id": "video-BV1GU4y1F7qU",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20巴依老爷%20魏公村",
+    "name": "巴依老爷新疆美食(魏公村店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市海淀区中关村南大街乙12号天行健商务大厦1楼",
+    "addressCandidates": [],
+    "longitude": 116.3211,
+    "latitude": 39.9576,
+    "coverImage": "assets/images/covers/BV1GU4y1F7qU.jpg",
+    "cuisine": "新疆菜",
+    "averagePrice": 413,
+    "totalSpend": 413,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1GU4y1F7qU/",
+    "dishes": [],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1GU4y1F7qU",
+    "verificationNote": "",
+    "dishVerificationStatus": "pending"
+  },
+  "before": {
+    "state": "completed",
+    "completedAt": "2026-11-03T07:10:42.575439+00:00",
+    "dishVersion": "2818ad1cf011775cf41e3617050a08e6f96433cb7d88088b7b1255cf470c7db6",
+    "revision": "e475cde9899a1350e46a17d4d899698ce430da8b219110ddf22a24554f7b55f8",
+    "snapshot": "e475cde9899a1350"
+  },
+  "at": "2026-11-03T07:10:57.893711+00:00"
+}

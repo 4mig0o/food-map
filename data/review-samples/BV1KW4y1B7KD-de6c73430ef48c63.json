@@ -1,0 +1,217 @@
+{
+  "restaurant": {
+    "id": "video-BV1KW4y1B7KD",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E5%A4%A9%E6%B4%A5%20%E8%B5%B7%E5%A3%AB%E6%9E%97%E5%A4%A7%E9%A5%AD%E5%BA%97%20%E6%B5%99%E6%B1%9F%E8%B7%AF33%E5%8F%B7",
+    "name": "起士林大饭店",
+    "province": "天津",
+    "city": "天津",
+    "address": "天津市和平区浙江路33号",
+    "addressCandidates": [],
+    "longitude": 117.215426,
+    "latitude": 39.116339,
+    "coverImage": "assets/images/covers/BV1KW4y1B7KD.jpg",
+    "cuisine": "天津菜",
+    "averagePrice": 798,
+    "totalSpend": 798,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1KW4y1B7KD",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "罐焖牛肉",
+        "price": 108.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 133.0,
+        "description": "罐焖牛肉以砂锅上菜，视频评价肉质和酱汁。",
+        "image": "assets/images/analysis/BV1KW4y1B7KD/dish-89fd4277b5b05f5de7a3.jpg",
+        "images": [],
+        "evidence": "约133秒上菜特写字幕：罐焖牛肉108",
+        "priceEvidence": "烧录字幕：罐焖牛肉108",
+        "sourceTime": 133.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 133.0,
+            "evidence": "烧录字幕：罐焖牛肉108"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "进口牛肋排",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "上菜特写字幕明确写出进口牛肋排，视频未给出可确认的单道价格。",
+        "image": "assets/images/analysis/BV1KW4y1B7KD/dish-229b94f077073e784c9e.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（90 条数字命中）无任何单菜价；博主原话「不奢求您使那进口牛肋排」",
+        "priceEvidence": "",
+        "sourceTime": 154.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "肘子",
+        "price": 158.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 74.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1KW4y1B7KD/dish-1b11a0ce46a60c8810c8.jpg",
+        "images": [],
+        "evidence": "烧录字幕：肘子158",
+        "priceEvidence": "烧录字幕：肘子158",
+        "sourceTime": 73.796,
+        "imageTime": 73.796,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 74.0,
+            "evidence": "烧录字幕：肘子158",
+            "source": "ocr"
+          },
+          {
+            "price": 158.0,
+            "currency": "CNY",
+            "time": 74.0,
+            "evidence": "烧录字幕：肘子158",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "澳洲安格斯眼肉",
+        "price": 328.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 48.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1KW4y1B7KD/dish-5e0b68f9f7009d29bf34.jpg",
+        "images": [],
+        "evidence": "澳洲安格斯眼肉是328",
+        "priceEvidence": "澳洲安格斯眼肉是328",
+        "sourceTime": 48.5,
+        "imageTime": 48.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 48.5,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 48.0,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 47.5,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 47.229,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 47.0,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 46.813,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 46.729,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "UNKNOWN",
+            "time": 46.5,
+            "evidence": "澳洲安格斯眼肉是328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "currency": "CNY",
+            "time": 48.5,
+            "evidence": "澳洲安格斯眼肉是328",
+            "unit": "元"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1KW4y1B7KD",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "821ba5b9ec03a280a475b771abe59634e9afa1b71f0a44d64a53fd2e276cadc8"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.682468+00:00"
+}

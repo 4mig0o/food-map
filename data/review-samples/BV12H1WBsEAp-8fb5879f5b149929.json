@@ -1,0 +1,858 @@
+{
+  "restaurant": {
+    "id": "video-BV12H1WBsEAp",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/香港%20金东大",
+    "name": "金东大小厨",
+    "province": "香港",
+    "city": "香港",
+    "address": "香港东区筲箕湾东大街59-99号东威大厦地下五号铺",
+    "addressCandidates": [],
+    "longitude": 114.241105,
+    "latitude": 22.283257,
+    "coverImage": "assets/images/covers/BV12H1WBsEAp.jpg",
+    "cuisine": "港式茶餐厅",
+    "averagePrice": null,
+    "totalSpend": null,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV12H1WBsEAp/",
+    "dishes": [
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000495.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000496.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000497.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000498.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 249,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000499.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000500.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000501.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000502.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000248750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250750-8d63d49b.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "猪润炒蚬",
+        "price": 218.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/半份",
+        "quantity": 0.5,
+        "quantityUnit": "份",
+        "priceTime": 28.0,
+        "description": "",
+        "image": "assets/images/analysis/BV12H1WBsEAp/dish-013dba9f77d9419b8ce6.jpg",
+        "evidence": "猪润炒蚬半份啊",
+        "priceEvidence": "218",
+        "sourceTime": 26.0,
+        "imageTime": 26.0,
+        "variant": "半份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 218.0,
+            "currency": "HKD",
+            "time": 28.0,
+            "evidence": "218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "evidence": "218",
+            "unit": "港币/半份",
+            "quantity": 0.5,
+            "quantityUnit": "份",
+            "currency": "HKD",
+            "time": 28.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000495.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000496.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000497.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000498.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 249,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000499.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000500.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000501.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000502.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000248750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250750-8d63d49b.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "手撕鸳鸯肶",
+        "price": 238.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/组合份（一条鸡腿＋一条鸭腿）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 92.0,
+        "description": "",
+        "image": "assets/images/analysis/BV12H1WBsEAp/dish-b09123316312f54852ff.jpg",
+        "evidence": "手撕鸳鸯肶",
+        "priceEvidence": "一条鸡腿一条鸭腿238",
+        "sourceTime": 91.5,
+        "imageTime": 91.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 238.0,
+            "currency": "HKD",
+            "time": 92.0,
+            "evidence": "一条鸡腿一条鸭腿238",
+            "source": "ocr"
+          },
+          {
+            "price": 238.0,
+            "evidence": "一条鸡腿一条鸭腿238",
+            "unit": "港币/组合份（一条鸡腿＋一条鸭腿）",
+            "currency": "HKD",
+            "time": 92.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000495.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000496.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000497.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000498.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 249,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000499.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000500.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000501.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000502.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000248750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250750-8d63d49b.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "金葱豉油皇濑尿虾",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/锅（虾与肠粉为同菜）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV12H1WBsEAp/dish-c969cc480885d2fa79cc.jpg",
+        "evidence": "金葱豉油皇濑尿虾",
+        "priceEvidence": "",
+        "sourceTime": 117.5,
+        "imageTime": 117.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 498.0,
+            "currency": "HKD",
+            "time": 120.5,
+            "evidence": "炒肠粉498",
+            "source": "ocr",
+            "verification": "amount-or-name-association-unconfirmed"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000495.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000496.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000497.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000498.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 249,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000499.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000500.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000501.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000502.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000248750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250750-8d63d49b.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "油盐焗腌仔蟹",
+        "price": 680.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/份（当日实价）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 174.5,
+        "description": "",
+        "image": "assets/images/analysis/BV12H1WBsEAp/dish-59fe550ff0d37839d0ad.jpg",
+        "evidence": "油盐焗腌仔蟹680",
+        "priceEvidence": "油盐焗腌仔蟹680",
+        "sourceTime": 174.5,
+        "imageTime": 174.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 680.0,
+            "currency": "HKD",
+            "time": 174.5,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 174.5,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 175.0,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 175.5,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 176.0,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 174.75,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 175.25,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 175.75,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "currency": "UNKNOWN",
+            "time": 176.25,
+            "evidence": "油盐焗腌仔蟹680",
+            "source": "ocr"
+          },
+          {
+            "price": 680.0,
+            "evidence": "油盐焗腌仔蟹680",
+            "unit": "港币/份（当日实价）",
+            "currency": "HKD",
+            "time": 174.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000495.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000496.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000497.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000498.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 249,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000499.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000500.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000501.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000502.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000248750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250750-8d63d49b.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "海鱼粽",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV12H1WBsEAp/dish-e0c98fc70eb77812e18d.jpg",
+        "evidence": "名字叫海鱼粽",
+        "priceEvidence": "",
+        "sourceTime": 194.5,
+        "imageTime": 195.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000495.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000496.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000497.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000498.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 249,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000499.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000500.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000501.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000502.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000248750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250750-8d63d49b.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "大菜膏",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "视频赠送；单独售价未知",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV12H1WBsEAp/dish-e3ffe891b38db5f9d45a.jpg",
+        "evidence": "大菜膏",
+        "priceEvidence": "",
+        "sourceTime": 279.5,
+        "imageTime": 279.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000495.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 247.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000496.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000497.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000498.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 249,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000499.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000500.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000501.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.5,
+            "image": "analysis-work/BV12H1WBsEAp/timeline-frames/50f43594638bbc7a/frame-000502.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿是*206（港币）",
+            "time": 248.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000248750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 249.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000249750-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.25,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250250-8d63d49b.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币就是*023",
+            "time": 250.75,
+            "image": "analysis-work/BV12H1WBsEAp/evidence-frames/request-000250750-8d63d49b.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "年糕冰淇凌",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "视频赠送；单独售价未知",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV12H1WBsEAp/dish-0438272e2c9bbc948956.jpg",
+        "evidence": "年糕冰淇凌",
+        "priceEvidence": "",
+        "sourceTime": 305.0,
+        "imageTime": 305.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为香港·金东大；公开地图结果对应金东大小厨。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV12H1WBsEAp",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "bd926ba87ec498de0ca2aa5ba02a44b550de4c40035329e556b40e63465f768c"
+  },
+  "before": {},
+  "at": "2026-11-01T07:54:11.534319+00:00"
+}

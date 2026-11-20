@@ -1,0 +1,232 @@
+{
+  "restaurant": {
+    "id": "video-BV15yHNz5E1H",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20我家餐厅",
+    "name": "我家餐厅(华山路店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市静安区华山路229弄7号（近延安西路）",
+    "addressCandidates": [],
+    "longitude": 121.452702,
+    "latitude": 31.226465,
+    "coverImage": "assets/images/covers/BV15yHNz5E1H.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 191,
+    "totalSpend": 191,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV15yHNz5E1H/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "我家鸡翅",
+        "price": 45.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 94.25,
+        "description": "",
+        "image": "assets/images/analysis/BV15yHNz5E1H/dish-d7b811b6a10723e37a7d.jpg",
+        "evidence": "45",
+        "priceEvidence": "45",
+        "sourceTime": 94.25,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 45.0,
+            "currency": "CNY",
+            "time": 94.25,
+            "evidence": "45",
+            "source": "ocr"
+          },
+          {
+            "price": 45.0,
+            "currency": "CNY",
+            "time": 94.25,
+            "evidence": "45",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "狮子头菜底",
+        "price": 55.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 67.5,
+        "description": "",
+        "image": "assets/images/analysis/BV15yHNz5E1H/dish-cf2a8a72b0d12faf7baa.jpg",
+        "evidence": "55",
+        "priceEvidence": "55",
+        "sourceTime": 67.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 67.5,
+            "evidence": "55",
+            "source": "ocr"
+          },
+          {
+            "price": 55.0,
+            "currency": "CNY",
+            "time": 67.5,
+            "evidence": "55",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "糖醋肋条",
+        "price": 45.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 102.25,
+        "description": "",
+        "image": "assets/images/analysis/BV15yHNz5E1H/dish-ab699c321ed7fbb6de5b.jpg",
+        "evidence": "45",
+        "priceEvidence": "45",
+        "sourceTime": 102.25,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 45.0,
+            "currency": "CNY",
+            "time": 102.25,
+            "evidence": "45",
+            "source": "ocr"
+          },
+          {
+            "price": 45.0,
+            "currency": "CNY",
+            "time": 102.25,
+            "evidence": "45",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "葱油面",
+        "price": 16.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/两碗合计",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 131.0,
+        "description": "",
+        "image": "assets/images/analysis/BV15yHNz5E1H/dish-13ac6a642124d3e4167f.jpg",
+        "evidence": "葱油面2碗16",
+        "priceEvidence": "葱油面2碗16",
+        "sourceTime": 131.0,
+        "imageTime": 131.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 16.0,
+            "currency": "UNKNOWN",
+            "time": 131.0,
+            "evidence": "葱油面2碗16",
+            "source": "ocr"
+          },
+          {
+            "price": 16.0,
+            "currency": "UNKNOWN",
+            "time": 130.75,
+            "evidence": "葱油面2碗16",
+            "source": "ocr"
+          },
+          {
+            "price": 16.0,
+            "currency": "CNY",
+            "time": 131.0,
+            "evidence": "葱油面2碗16",
+            "unit": "元/两碗合计"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "沙拉",
+        "price": 30.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 24.0,
+        "description": "",
+        "image": "assets/images/analysis/BV15yHNz5E1H/dish-da16e29649a1b5a2c332.jpg",
+        "evidence": "23.5秒「（之前朋友说）这个沙拉」→27.5秒「我告诉你可不便宜」→28.5秒「这好像30块钱呢」",
+        "priceEvidence": "23.5秒「（之前朋友说）这个沙拉」→27.5秒「我告诉你可不便宜」→28.5秒「这好像30块钱呢」",
+        "sourceTime": 23.5,
+        "imageTime": 24.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 30.0,
+            "currency": "CNY",
+            "time": 24.0,
+            "evidence": "23.5秒「（之前朋友说）这个沙拉」→27.5秒「我告诉你可不便宜」→28.5秒「这好像30块钱呢」",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 30.0,
+            "evidence": "23.5秒「（之前朋友说）这个沙拉」→27.5秒「我告诉你可不便宜」→28.5秒「这好像30块钱呢」",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 24.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为上海·我家餐厅；公开地图结果对应华山路店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV15yHNz5E1H",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "6085b6afe7ec847d9a64b5376cb36b79c2990f896646529019cd44459b5af8c6"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.712333+00:00"
+}

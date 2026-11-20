@@ -1,0 +1,265 @@
+{
+  "restaurant": {
+    "id": "video-BV1694y1e7sD",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20一楼一饭店",
+    "name": "一楼一饭店",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市东城区东四北大街107号天元饭店底商",
+    "addressCandidates": [],
+    "longitude": 116.4172,
+    "latitude": 39.9328,
+    "coverImage": "assets/images/covers/BV1694y1e7sD.jpg",
+    "cuisine": "北京菜",
+    "averagePrice": 168,
+    "totalSpend": 168,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1694y1e7sD/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "雪蚶",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 35.5,
+        "description": "雪蚶确实很新鲜，口感味道都挺好；生腌汁比较轻，下手没那么狠",
+        "image": "assets/images/analysis/BV1694y1e7sD/dish-fe5c1afb50ecae8dd883.jpg",
+        "evidence": "生腌的这个雪蚶是48",
+        "priceEvidence": "生腌的这个雪蚶是48",
+        "sourceTime": 36.0,
+        "imageTime": 36.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 35.5,
+            "evidence": "生腌的这个雪蚶是48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "evidence": "生腌的这个雪蚶是48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 35.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "甜虾",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 51.0,
+        "description": "虾肉绵滑有弹性，虾的质量还是比较好的；生腌汁味道轻，吃的基本是虾原始的味道",
+        "image": "assets/images/analysis/BV1694y1e7sD/dish-bd8c3e09f37c7cec8d17.jpg",
+        "evidence": "甜虾98……9块8一只10块钱一个",
+        "priceEvidence": "甜虾98",
+        "sourceTime": 58.5,
+        "imageTime": 58.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 51.0,
+            "evidence": "甜虾98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "evidence": "甜虾98",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 51.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "避风塘大肉蟹",
+        "price": 567.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": 1.5,
+        "quantityUnit": "斤",
+        "priceTime": 100.5,
+        "description": "蟹肉特别鲜甜，弹性口感都好；避风塘的蒜焦香很香、微微辣，炒得好吃，蒜焦香还没苦",
+        "image": "assets/images/analysis/BV1694y1e7sD/dish-f4d84ef7c3e7a4567bc4.jpg",
+        "evidence": "避风塘大肉蟹一斤半567",
+        "priceEvidence": "避风塘大肉蟹一斤半567",
+        "sourceTime": 121.5,
+        "imageTime": 121.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 567.0,
+            "currency": "CNY",
+            "time": 100.5,
+            "evidence": "避风塘大肉蟹一斤半567",
+            "source": "ocr"
+          },
+          {
+            "price": 567.0,
+            "evidence": "避风塘大肉蟹一斤半567",
+            "unit": "元",
+            "quantity": 1.5,
+            "quantityUnit": "斤",
+            "currency": "CNY",
+            "time": 100.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "妙龄炸乳鸽",
+        "price": 156.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": 3.0,
+        "quantityUnit": "只",
+        "priceTime": 144.6,
+        "description": "皮酥肉嫩，肉是我吃过最嫩的；皮像北京烤鸭那种酥，不是潮汕玻璃皮那种咔咔脆；味道腌得不太透，胸肉没什么味，但特别嫩",
+        "image": "assets/images/analysis/BV1694y1e7sD/dish-f297b845a8ac4196a85f.jpg",
+        "evidence": "妙龄炸乳鸽3只156",
+        "priceEvidence": "妙龄炸乳鸽3只156",
+        "sourceTime": 157.5,
+        "imageTime": 157.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 156.0,
+            "currency": "CNY",
+            "time": 144.6,
+            "evidence": "妙龄炸乳鸽3只156",
+            "source": "ocr"
+          },
+          {
+            "price": 156.0,
+            "evidence": "妙龄炸乳鸽3只156",
+            "unit": "元",
+            "quantity": 3.0,
+            "quantityUnit": "只",
+            "currency": "CNY",
+            "time": 144.6
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "卤水鹅肝拼鹅肠",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 185.5,
+        "description": "鹅肠脆嫩弹，淡淡卤水的香味；鹅肝细嫩滑，但不是潮汕那种，更像西餐用的鹅肝，卤水很一般",
+        "image": "assets/images/analysis/BV1694y1e7sD/dish-cb1e8612578dd1d2878e.jpg",
+        "evidence": "卤水鹅肝拼鹅肠128……128我天呐",
+        "priceEvidence": "卤水鹅肝拼鹅肠128",
+        "sourceTime": 189.0,
+        "imageTime": 189.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 185.5,
+            "evidence": "卤水鹅肝拼鹅肠128",
+            "source": "ocr"
+          },
+          {
+            "price": 128.0,
+            "evidence": "卤水鹅肝拼鹅肠128",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 185.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "普宁炸豆腐",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 223.5,
+        "description": "和我在潮州汕头吃的不太一样，不是普宁那个口感；你卖38我就忍了，外来的和尚会念经嘛",
+        "image": "assets/images/analysis/BV1694y1e7sD/dish-ffdbbff8c74d72fc04d3.jpg",
+        "evidence": "普宁炸豆腐38",
+        "priceEvidence": "普宁炸豆腐38",
+        "sourceTime": 225.0,
+        "imageTime": 225.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 223.5,
+            "evidence": "普宁炸豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "evidence": "普宁炸豆腐38",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 223.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1694y1e7sD",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "36addf336560d3dc6116009c3a155ae7889592a1a4259758dc8f907acc533130"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.088423+00:00"
+}

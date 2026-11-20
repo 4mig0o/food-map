@@ -1,0 +1,260 @@
+{
+  "restaurant": {
+    "id": "video-BV1fsRrBUEPp",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "hotel-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E4%B8%89%E4%BA%9A%20%E6%88%88%E7%99%BB%E9%A4%90%E5%8E%85%20%E5%9C%B0%E5%9D%80",
+    "name": "Gordon Ramsay Bread Street Kitchen（三亚亚特兰蒂斯）",
+    "province": "海南",
+    "city": "三亚",
+    "address": "海南省三亚市海棠区海棠北路36号三亚亚特兰蒂斯酒店内",
+    "addressCandidates": [],
+    "longitude": 109.2678,
+    "latitude": 18.3191,
+    "coverImage": "assets/images/covers/BV1fsRrBUEPp.jpg",
+    "cuisine": "西餐/法餐",
+    "averagePrice": 1730,
+    "totalSpend": 1730,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1fsRrBUEPp",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "惠灵顿牛排",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "酥皮偏薄，口感一般。",
+        "image": "assets/images/analysis/BV1fsRrBUEPp/dish-4792bb21794377841eb3.jpg",
+        "evidence": "约130秒上菜/品尝特写；语音明确惠灵顿牛排",
+        "priceEvidence": "",
+        "sourceTime": 130.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "M6肉眼牛排",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "脂肪香气不足。",
+        "image": "assets/images/analysis/BV1fsRrBUEPp/dish-cf59352f98bbe8537469.jpg",
+        "evidence": "约190秒上菜/品尝阶段；未见清晰单道价格",
+        "priceEvidence": "",
+        "sourceTime": 190.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "炸鱼薯条",
+        "price": 438.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "炸鱼薯条味道不错。",
+        "image": "assets/images/analysis/BV1fsRrBUEPp/dish-a5f4ef5f0a3084012b20.jpg",
+        "evidence": "约280秒上菜/品尝特写；语音明确炸鱼薯条；炸鱼薯条438",
+        "priceEvidence": "炸鱼薯条438",
+        "sourceTime": 280.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 238.05,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 237.817,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 237.55,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 237.317,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 237.05,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 236.817,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 236.55,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 236.317,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "currency": "CNY",
+            "time": 236.05,
+            "evidence": "炸鱼薯条438",
+            "source": "ocr"
+          },
+          {
+            "price": 438.0,
+            "evidence": "炸鱼薯条438",
+            "currency": "CNY"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香煎扇贝",
+        "price": 218.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 55.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1fsRrBUEPp/dish-0aa135e9816da96a3c6b.jpg",
+        "evidence": "香煎扇贝218",
+        "priceEvidence": "香煎扇贝218",
+        "sourceTime": 55.5,
+        "imageTime": 54.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 55.5,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 55.267,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 55.0,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 54.767,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 54.5,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 54.267,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 54.0,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 53.767,
+            "evidence": "香煎扇贝218",
+            "source": "ocr"
+          },
+          {
+            "price": 218.0,
+            "evidence": "香煎扇贝218",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 55.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1fsRrBUEPp",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "cb4c2c229d5e8ea83ae3b8c7f89f7a71befef2610fe6d89aa502784fa0143f34"
+  },
+  "before": {},
+  "at": "2026-11-06T06:48:25.204683+00:00"
+}

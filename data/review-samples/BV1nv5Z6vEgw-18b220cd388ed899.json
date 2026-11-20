@@ -1,0 +1,289 @@
+{
+  "restaurant": {
+    "id": "video-BV1nv5Z6vEgw",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "scenic-area-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E7%8E%89%E6%9E%97%20%E5%87%89%E4%BA%AD%E6%B0%B4%E8%92%B8%E9%B8%A1%20%E5%8C%97%E6%B5%81%20%E5%9C%B0%E5%9D%80",
+    "name": "北流凉亭美食城（水蒸凉亭鸡）",
+    "province": "广西",
+    "city": "玉林",
+    "address": "广西玉林市北流市勾漏洞风景区一级路口凉亭美食城",
+    "addressCandidates": [],
+    "longitude": 110.3532,
+    "latitude": 22.7089,
+    "coverImage": "assets/images/covers/BV1nv5Z6vEgw.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 194,
+    "totalSpend": 194,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1nv5Z6vEgw",
+    "dishes": [
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "水蒸鸡",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "鸡肉新鲜，有鸡味。",
+        "image": "assets/images/analysis/BV1nv5Z6vEgw/dish-90f6fd00925274a0aab5.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（29 条数字命中）±12 秒内无单菜价",
+        "priceEvidence": "",
+        "sourceTime": 85.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "排骨",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "点菜阶段短句明确报出排骨；图片使用上菜后的餐桌画面，未确认单道价格。",
+        "image": "assets/images/analysis/BV1nv5Z6vEgw/dish-2e523e7d63a1977d484a.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（29 条数字命中）±12 秒内无单菜价",
+        "priceEvidence": "",
+        "sourceTime": 256.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "扣肉",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "点菜阶段两次明确出现扣肉；视频未给出可确认的单道价格。",
+        "image": "assets/images/analysis/BV1nv5Z6vEgw/dish-9592ef56e9e75318f4fd.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（29 条数字命中）±12 秒内无单菜价",
+        "priceEvidence": "",
+        "sourceTime": 255.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "柠檬姜葱炒鸡肾",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 150.433,
+        "description": "",
+        "image": "assets/images/analysis/BV1nv5Z6vEgw/dish-1a6b2e745edcd706f29f.jpg",
+        "images": [],
+        "evidence": "柠檬姜葱炒鸡肾48",
+        "priceEvidence": "柠檬姜葱炒鸡肾48",
+        "sourceTime": 150.433,
+        "imageTime": 150.183,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 150.433,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 150.25,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 150.183,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 150.0,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 149.75,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 149.683,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 149.5,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 149.433,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 149.25,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 149.183,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 149.0,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 148.933,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 148.75,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 148.5,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 148.25,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 148.0,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 150.433,
+            "evidence": "柠檬姜葱炒鸡肾48",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "焖猪脚",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 200.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1nv5Z6vEgw/dish-c22109ffc721581b58d3.jpg",
+        "images": [],
+        "evidence": "78块",
+        "priceEvidence": "78块",
+        "sourceTime": 200.25,
+        "imageTime": 200.24,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "UNKNOWN",
+            "time": 200.5,
+            "evidence": "78块",
+            "source": "ocr"
+          },
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 200.5,
+            "evidence": "78块",
+            "unit": "元"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1nv5Z6vEgw",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "bf5c729fbb47a9c98f16c5d2bfe7212dd1f9b40a6d1f160528dee8780604cfbc"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.094596+00:00"
+}

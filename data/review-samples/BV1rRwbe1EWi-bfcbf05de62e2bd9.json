@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1rRwbe1EWi",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20雄华饮食",
+    "name": "雄华饮食(洞北小区店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市松江区沪松公路2951号",
+    "addressCandidates": [],
+    "longitude": 121.280227,
+    "latitude": 31.113764,
+    "coverImage": "assets/images/covers/BV1rRwbe1EWi.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 126,
+    "totalSpend": 126,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1rRwbe1EWi/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白切大肠",
+        "price": 30.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 26.25,
+        "description": "大肠口感脆弹，用的是新鲜货不是冻品；30 元。",
+        "image": "assets/images/analysis/BV1rRwbe1EWi/dish-8503033a4ddeed3b5055.jpg",
+        "evidence": "白切大肠30啊；大肠口感非常好，非常有弹性；他使的是很新鲜的感觉，不是那种冻货",
+        "priceEvidence": "白切大肠30",
+        "sourceTime": 26.25,
+        "imageTime": 25.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 30.0,
+            "currency": "CNY",
+            "time": 26.25,
+            "evidence": "白切大肠30",
+            "source": "speech"
+          },
+          {
+            "price": 30.0,
+            "evidence": "白切大肠30",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 26.25
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "红烧方肉",
+        "price": 30.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 69.0,
+        "description": "一整块五花肉，30 元不贵；红烧味正，海派做法甜味偏轻。",
+        "image": "assets/images/analysis/BV1rRwbe1EWi/dish-1a348a9d77f8eb68d183.jpg",
+        "evidence": "红烧方肉；这是一块五花肉啊；这30真不贵，可以说很便宜；红烧的味道，但是正常海派做烧肉甜味要轻很多",
+        "priceEvidence": "这30真不贵",
+        "sourceTime": 66.5,
+        "imageTime": 67.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 30.0,
+            "currency": "CNY",
+            "time": 69.0,
+            "evidence": "这30真不贵",
+            "source": "speech"
+          },
+          {
+            "price": 30.0,
+            "evidence": "这30真不贵",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 69.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "椒盐肋条",
+        "price": 25.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 85.32,
+        "description": "像北方的软炸里脊，味道适合北方人；但最后油温偏低，外壳没酥。",
+        "image": "assets/images/analysis/BV1rRwbe1EWi/dish-02bf91f893a398584cd7.jpg",
+        "evidence": "椒盐肋条25；味道蛮适合我一个北方人；基本上就是北方的软炸里脊；但是最后那点油温度有点低，没酥",
+        "priceEvidence": "椒盐肋条25",
+        "sourceTime": 85.5,
+        "imageTime": 85.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 85.32,
+            "evidence": "椒盐肋条25",
+            "source": "speech"
+          },
+          {
+            "price": 25.0,
+            "evidence": "椒盐肋条25",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 85.32
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "田螺塞肉",
+        "price": 25.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 109.5,
+        "description": "田螺里塞肉馅，鲜味很浓、带一点田螺特有的臭味，爱的人很爱。",
+        "image": "assets/images/analysis/BV1rRwbe1EWi/dish-e03b2d1faabf895b8915.jpg",
+        "evidence": "田螺塞肉25；我觉得那种很浓郁的一种鲜味，和带着一丁点的臭味；有的人就很喜欢田螺的那种味道",
+        "priceEvidence": "田螺塞肉25",
+        "sourceTime": 109.5,
+        "imageTime": 108.833,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 109.5,
+            "evidence": "田螺塞肉25",
+            "source": "speech"
+          },
+          {
+            "price": 25.0,
+            "evidence": "田螺塞肉25",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 109.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1rRwbe1EWi",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "e637a4c9ab57c057ad2492ed133c444aef64005a75fb5f7a71174e90699a4500"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.902108+00:00"
+}

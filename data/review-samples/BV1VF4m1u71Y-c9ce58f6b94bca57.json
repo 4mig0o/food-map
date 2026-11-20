@@ -1,0 +1,157 @@
+{
+  "restaurant": {
+    "id": "video-BV1VF4m1u71Y",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/沈阳%20馅饼羊汤",
+    "name": "老边饺子馆·馅饼羊汤",
+    "province": "辽宁",
+    "city": "沈阳",
+    "address": "辽宁省沈阳市和平区民主路",
+    "addressCandidates": [],
+    "longitude": 123.4072,
+    "latitude": 41.7915,
+    "coverImage": "assets/images/covers/BV1VF4m1u71Y.jpg",
+    "cuisine": "东北小吃",
+    "averagePrice": 48,
+    "totalSpend": 48,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1VF4m1u71Y/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊汤",
+        "price": 5.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 22.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1VF4m1u71Y/dish-a89a1688adc961b1c1ae.jpg",
+        "evidence": "羊汤5块",
+        "priceEvidence": "羊汤5块",
+        "sourceTime": 22.5,
+        "imageTime": 22.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 22.5,
+            "evidence": "羊汤5块",
+            "source": "ocr"
+          },
+          {
+            "price": 5.0,
+            "evidence": "羊汤5块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 22.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "馅饼",
+        "price": 3.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 69.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1VF4m1u71Y/dish-9f919bf49bca4c04cec8.jpg",
+        "evidence": "馅饼三块",
+        "priceEvidence": "馅饼三块",
+        "sourceTime": 69.0,
+        "imageTime": 68.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 3.0,
+            "currency": "CNY",
+            "time": 69.0,
+            "evidence": "馅饼三块",
+            "source": "ocr"
+          },
+          {
+            "price": 3.0,
+            "evidence": "馅饼三块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 69.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炖肉",
+        "price": 23.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 92.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1VF4m1u71Y/dish-47b556667054826f0491.jpg",
+        "evidence": "炖肉23",
+        "priceEvidence": "炖肉23",
+        "sourceTime": 92.0,
+        "imageTime": 91.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 23.0,
+            "currency": "CNY",
+            "time": 92.0,
+            "evidence": "炖肉23",
+            "source": "ocr"
+          },
+          {
+            "price": 23.0,
+            "currency": "CNY",
+            "time": 91.5,
+            "evidence": "炖肉23",
+            "source": "ocr"
+          },
+          {
+            "price": 23.0,
+            "evidence": "炖肉23",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 92.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1VF4m1u71Y",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "70e416177f830eaef93540e431efec58f4f14ba5164d20c04db8da5f7ce0dbeb"
+  },
+  "before": {},
+  "at": "2026-11-01T07:54:50.225942+00:00"
+}

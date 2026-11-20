@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV1H94y1d7ht",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/广州%20建业酒家",
+    "name": "建业酒家(越秀店)",
+    "province": "广东",
+    "city": "广州",
+    "address": "广东省广州市越秀区建基路66号",
+    "addressCandidates": [],
+    "longitude": 113.2764,
+    "latitude": 23.1165,
+    "coverImage": "assets/images/covers/BV1H94y1d7ht.jpg",
+    "cuisine": "粤菜",
+    "averagePrice": 1069,
+    "totalSpend": 1069,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1H94y1d7ht/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老鹅掌",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/只",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 86.5,
+        "description": "30 年老卤，鹅掌上桌看不到汤汁，吃完嘴里还留着卤水的鲜香。",
+        "image": "assets/images/analysis/BV1H94y1d7ht/dish-bf1cc63ebe87e3172438.jpg",
+        "evidence": "这只鹅掌是68；看这个鹅掌，你上面看不到汤汁，吃下去了，你咂摸你自己那个舌头，满嘴还是这个卤水，就是鲜香味",
+        "priceEvidence": "这只鹅掌是68",
+        "sourceTime": 86.5,
+        "imageTime": 121.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 86.5,
+            "evidence": "这只鹅掌是68",
+            "source": "speech"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 86.5,
+            "evidence": "这只鹅掌是68",
+            "unit": "元/只"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鹅肝",
+        "price": 18.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/块",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 89.6,
+        "description": "18 元一块、三块 54 元。酱卤味很香、味道透，口感有弹性且细，卤水微甜。",
+        "image": "assets/images/analysis/BV1H94y1d7ht/dish-126f3fcc45dddce2ab1d.jpg",
+        "evidence": "这三块鹅肝是54；鹅肝是18块钱一块；这鹅肝那个酱卤的那种味道很香啊；这个鹅肝的味道很透，然后卤水的香味也很香，口味有弹性很细；他们家这个卤水是微微带甜口的",
+        "priceEvidence": "鹅肝是18块钱一块",
+        "sourceTime": 89.6,
+        "imageTime": 90.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 89.6,
+            "evidence": "鹅肝是18块钱一块",
+            "source": "speech"
+          },
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 89.6,
+            "evidence": "鹅肝是18块钱一块",
+            "unit": "元/块"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鳗鱼",
+        "price": 160.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 168.0,
+        "description": "八两重，红烧。配五花肉和香菇，调味偏轻；腐竹吸饱汤汁，博主觉得比鳗鱼还好吃。",
+        "image": "assets/images/analysis/BV1H94y1d7ht/dish-7fa1f18d31979356ab98.jpg",
+        "evidence": "鳗鱼八两（重）红烧是160；五花肉鳗鱼烧的没啥味啊，其实烧的不错就是口轻；这腐竹都吃了很浓的这个汤的味道，腐竹比鳗鱼好吃",
+        "priceEvidence": "鳗鱼八两（重）红烧是160",
+        "sourceTime": 168.0,
+        "imageTime": 171.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 160.0,
+            "currency": "CNY",
+            "time": 168.0,
+            "evidence": "鳗鱼八两（重）红烧是160",
+            "source": "speech"
+          },
+          {
+            "price": 160.0,
+            "currency": "CNY",
+            "time": 168.0,
+            "evidence": "鳗鱼八两（重）红烧是160",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "榄仁炒鸟肉",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 218.5,
+        "description": "所谓鸟肉其实是鸭肉，配榄仁（橄榄仁）同炒，口味是简单的咸鲜。",
+        "image": "assets/images/analysis/BV1H94y1d7ht/dish-e8ca59701d95aef0f4ab.jpg",
+        "evidence": "榄仁炒鸟肉88；这个鸟肉就是鸭子肉；榄仁你刚吃的是榄仁，橄榄仁；一样简单的咸鲜",
+        "priceEvidence": "榄仁炒鸟肉88",
+        "sourceTime": 218.5,
+        "imageTime": 220.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 218.5,
+            "evidence": "榄仁炒鸟肉88",
+            "source": "speech"
+          },
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 218.5,
+            "evidence": "榄仁炒鸟肉88",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蒜香儿食",
+        "price": 138.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 197.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1H94y1d7ht/dish-de5101b866ed1e8ea1a7.jpg",
+        "evidence": "哦这是一斤138",
+        "priceEvidence": "哦这是一斤138",
+        "sourceTime": 196.0,
+        "imageTime": 196.0,
+        "variant": "菜名按画面音译",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 138.0,
+            "currency": "CNY",
+            "time": 197.5,
+            "evidence": "哦这是一斤138",
+            "source": "ocr"
+          },
+          {
+            "price": 138.0,
+            "evidence": "哦这是一斤138",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 197.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1H94y1d7ht",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "67603447bb93d6123bb1d9b9b28e73f264b980b5391bd83bb083d9d69ee3d93a"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.930569+00:00"
+}

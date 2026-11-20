@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV1nb4y167fG",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20烤肉宛",
+    "name": "烤肉宛饭庄(南礼士路总店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区南礼士路58号",
+    "addressCandidates": [],
+    "longitude": 116.3532,
+    "latitude": 39.9175,
+    "coverImage": "assets/images/covers/BV1nb4y167fG.jpg",
+    "cuisine": "清真烤肉",
+    "averagePrice": 771,
+    "totalSpend": 771,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1nb4y167fG/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蹄筋牛舌",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 45.76,
+        "description": "牛肉完全炒熟、炒得比较干，但香味很冲；蹄筋烧得很烂乎，带一点点甜。",
+        "image": "assets/images/analysis/BV1nb4y167fG/dish-380c431eb3708a69a1a9.jpg",
+        "evidence": "一份88块钱，蹄筋烧的好烂乎",
+        "priceEvidence": "一份88块钱，蹄筋烧的好烂乎",
+        "sourceTime": 44.72,
+        "imageTime": 44.72,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 45.76,
+            "evidence": "一份88块钱，蹄筋烧的好烂乎",
+            "source": "video"
+          },
+          {
+            "price": 88.0,
+            "evidence": "一份88块钱，蹄筋烧的好烂乎",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 45.76
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "精品羊肉",
+        "price": 148.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 65.98,
+        "description": "羊肉更香，因为肥、里面有肥油。",
+        "image": "assets/images/analysis/BV1nb4y167fG/dish-423d090ec689f81cdb5d.jpg",
+        "evidence": "他写了个一斤是148",
+        "priceEvidence": "他写了个一斤是148",
+        "sourceTime": 65.0,
+        "imageTime": 65.366,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 148.0,
+            "currency": "CNY",
+            "time": 65.98,
+            "evidence": "他写了个一斤是148",
+            "source": "video"
+          },
+          {
+            "price": 148.0,
+            "evidence": "他写了个一斤是148",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 65.98
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "南煎丸子",
+        "price": 39.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 155.766,
+        "description": "里面有一股五香粉的味道，博主在辨是牛肉还是羊肉。",
+        "image": "assets/images/analysis/BV1nb4y167fG/dish-ea3c5fbff23a86f282cf.jpg",
+        "evidence": "小份南煎丸子39块",
+        "priceEvidence": "小份南煎丸子39块",
+        "sourceTime": 155.766,
+        "imageTime": 155.766,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 39.0,
+            "currency": "CNY",
+            "time": 155.766,
+            "evidence": "小份南煎丸子39块",
+            "source": "video"
+          },
+          {
+            "price": 39.0,
+            "evidence": "小份南煎丸子39块",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 155.766
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1nb4y167fG",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "62845e6bf9d229443401c4411f85bf082e10bebb60d607a9a0b9be6e02957960"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.275617+00:00"
+}

@@ -1,0 +1,115 @@
+{
+  "restaurant": {
+    "id": "video-BV1T34y1X7Ae",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20蟹老宋",
+    "name": "蟹老宋香锅(朝阳路店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市朝阳区朝阳路红庙向西100米",
+    "addressCandidates": [],
+    "longitude": 116.4801,
+    "latitude": 39.9178,
+    "coverImage": "assets/images/covers/BV1T34y1X7Ae.jpg",
+    "cuisine": "湖北香锅",
+    "averagePrice": 699,
+    "totalSpend": 699,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1T34y1X7Ae/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "大肉蟹",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 100.36,
+        "description": "",
+        "image": "assets/images/analysis/BV1T34y1X7Ae/dish-8d17fd2cb7e546335e27.jpg",
+        "evidence": "198一斤",
+        "priceEvidence": "198一斤",
+        "sourceTime": 97.76,
+        "imageTime": 98.28,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 100.36,
+            "evidence": "198一斤",
+            "source": "ocr",
+            "unit": "元/斤"
+          },
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 100.36,
+            "evidence": "198一斤",
+            "unit": "元/斤"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "小龙虾",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 36.69,
+        "description": "",
+        "image": "assets/images/analysis/BV1T34y1X7Ae/dish-13b20c4bace2e0196354.jpg",
+        "evidence": "他们家小龙虾是小份128",
+        "priceEvidence": "他们家小龙虾是小份128",
+        "sourceTime": 36.61,
+        "imageTime": 36.61,
+        "variant": "小份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 36.69,
+            "evidence": "他们家小龙虾是小份128",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 128.0,
+            "evidence": "他们家小龙虾是小份128",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 36.69
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1T34y1X7Ae",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "bcad6b8b403b8950dfb25d15c5f3738eae26f559478c0072e368103df11fc762"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.373312+00:00"
+}

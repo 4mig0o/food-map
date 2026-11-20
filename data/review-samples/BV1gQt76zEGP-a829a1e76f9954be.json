@@ -1,0 +1,217 @@
+{
+  "restaurant": {
+    "id": "video-BV1gQt76zEGP",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/广安%20志洪特色菜庄",
+    "name": "志洪特色菜庄",
+    "province": "四川",
+    "city": "广安",
+    "address": "四川省广安市武胜县中心镇迎宾大道",
+    "addressCandidates": [],
+    "longitude": 106.2891,
+    "latitude": 30.3478,
+    "coverImage": "assets/images/covers/BV1gQt76zEGP.jpg",
+    "cuisine": "川菜",
+    "averagePrice": 245,
+    "totalSpend": 245,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1gQt76zEGP/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "土豆烧肥肠",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 31.25,
+        "description": "",
+        "image": "assets/images/analysis/BV1gQt76zEGP/dish-6623a0fa338fa1f788fd.jpg",
+        "evidence": "土豆烧肥肠58",
+        "priceEvidence": "土豆烧肥肠58",
+        "sourceTime": 31.25,
+        "imageTime": 31.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 31.25,
+            "evidence": "土豆烧肥肠58",
+            "source": "ocr"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 31.25,
+            "evidence": "土豆烧肥肠58",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "盐煎肉",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 160.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1gQt76zEGP/dish-4d4b1bd6cfcd49f55d65.jpg",
+        "evidence": "盐煎肉35",
+        "priceEvidence": "盐煎肉35",
+        "sourceTime": 160.75,
+        "imageTime": 159.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "UNKNOWN",
+            "time": 160.75,
+            "evidence": "盐煎肉35",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "UNKNOWN",
+            "time": 160.5,
+            "evidence": "盐煎肉35",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "UNKNOWN",
+            "time": 160.25,
+            "evidence": "盐煎肉35",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "UNKNOWN",
+            "time": 160.0,
+            "evidence": "盐煎肉35",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "UNKNOWN",
+            "time": 159.75,
+            "evidence": "盐煎肉35",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 160.75,
+            "evidence": "盐煎肉35",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白油肚头",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 119.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1gQt76zEGP/dish-83bbf1c7225890e380cd.jpg",
+        "evidence": "119.0秒画面烧录字幕「白油肚头58」；126.5秒「肚头进嘴一嚼」",
+        "priceEvidence": "119.0秒画面烧录字幕「白油肚头58」；126.5秒「肚头进嘴一嚼」、128.0秒「脆、嫩、滑、弹」",
+        "sourceTime": 119.0,
+        "imageTime": 119.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 119.0,
+            "evidence": "119.0秒画面烧录字幕「白油肚头58」",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 58.0,
+            "evidence": "119.0秒画面烧录字幕「白油肚头58」；126.5秒「肚头进嘴一嚼」、128.0秒「脆、嫩、滑、弹」",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 119.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [],
+        "name": "霸王肘子",
+        "price": 94.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 217.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1gQt76zEGP/dish-1576be29d4c4471f7112.jpg",
+        "evidence": "推算：整餐总价 245（视频标题「厨子探店¥245」，216.75–218.25秒字幕「今这顿是245」）− 土豆烧肥肠 58（30.0秒「土豆烧肥肠58」）− 白油肚头 58（119.0秒「白油肚头58」）− 盐煎肉 35（159.75秒「盐煎肉35」）= 94。霸王肘子是这家唯一没有独立报价的菜，按总价倒减得出；若 245 含米饭/餐具等，此值会偏高。",
+        "priceEvidence": "推算：整餐总价 245（视频标题「厨子探店¥245」，216.75–218.25秒字幕「今这顿是245」）− 土豆烧肥肠 58（30.0秒「土豆烧肥肠58」）− 白油肚头 58（119.0秒「白油肚头58」）− 盐煎肉 35（159.75秒「盐煎肉35」）= 94。霸王肘子是这家唯一没有独立报价的菜，按总价倒减得出；若 245 含米饭/餐具等，此值会偏高。",
+        "sourceTime": 63.0,
+        "imageTime": 63.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 94.0,
+            "currency": "CNY",
+            "time": 217.0,
+            "evidence": "推算：整餐总价 245（视频标题「厨子探店¥245」，216.75–218.25秒字幕「今这顿是245」）− 土豆烧肥肠 58（30.0秒「土豆烧肥肠58」）− 白油肚头 58（119.0秒「白油肚头58」）− 盐煎肉 35（159.75秒「盐煎肉35」）= 94。霸王肘子是这家唯一没有独立报价的菜，按总价倒减得出；若 245 含米饭/餐具等，此值会偏高。",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 94.0,
+            "evidence": "推算：整餐总价 245（视频标题「厨子探店¥245」，216.75–218.25秒字幕「今这顿是245」）− 土豆烧肥肠 58（30.0秒「土豆烧肥肠58」）− 白油肚头 58（119.0秒「白油肚头58」）− 盐煎肉 35（159.75秒「盐煎肉35」）= 94。霸王肘子是这家唯一没有独立报价的菜，按总价倒减得出；若 245 含米饭/餐具等，此值会偏高。",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 217.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1gQt76zEGP",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "c3b4bef543e4bb74949fa3b39fbf691415180155611b219cf94b2e3731289312"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.500990+00:00"
+}

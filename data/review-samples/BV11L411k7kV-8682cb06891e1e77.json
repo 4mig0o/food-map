@@ -1,0 +1,250 @@
+{
+  "restaurant": {
+    "id": "video-BV11L411k7kV",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20隐厨",
+    "name": "隐厨·中国菜馆(三里屯店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市朝阳区南三里屯路1号通盈中心4层",
+    "addressCandidates": [],
+    "longitude": 116.4533,
+    "latitude": 39.9327,
+    "coverImage": "assets/images/covers/BV11L411k7kV.jpg",
+    "cuisine": "湘菜",
+    "averagePrice": 632,
+    "totalSpend": 632,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV11L411k7kV/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鹅肝猪手冻",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 34.24,
+        "description": "猪蹄肉和鹅肝压在一起的冻，上面点了几粒芥末籽；博主说跟图片不太符。",
+        "image": "assets/images/analysis/BV11L411k7kV/dish-5fff3a54aa604b6cd3b3.jpg",
+        "evidence": "鹅肝猪手冻68",
+        "priceEvidence": "鹅肝猪手冻68",
+        "sourceTime": 34.24,
+        "imageTime": 35.806,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 34.24,
+            "evidence": "鹅肝猪手冻68",
+            "source": "video"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 34.24,
+            "evidence": "鹅肝猪手冻68",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "18秒茶油生炒黄牛肉",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 62.62,
+        "description": "茶油生炒的黄牛肉，博主说炒得不干、比较软嫩有韧性。",
+        "image": "assets/images/analysis/BV11L411k7kV/dish-44ab5a99a0460d9cb3e4.jpg",
+        "evidence": "18秒 茶油生炒黄牛肉 128",
+        "priceEvidence": "18秒 茶油生炒黄牛肉 128",
+        "sourceTime": 59.78,
+        "imageTime": 63.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 62.62,
+            "evidence": "18秒 茶油生炒黄牛肉 128",
+            "source": "video"
+          },
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 62.62,
+            "evidence": "18秒 茶油生炒黄牛肉 128",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧汁鲜虾茄盒",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 121.29,
+        "description": "茄盒切得很薄，浇偏酸甜的烧汁，里面是虾仁和猪肉打成的馅。",
+        "image": "assets/images/analysis/BV11L411k7kV/dish-48848da48af58920ea85.jpg",
+        "evidence": "烧汁鲜虾茄盒78",
+        "priceEvidence": "烧汁鲜虾茄盒78",
+        "sourceTime": 121.29,
+        "imageTime": 123.306,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 121.29,
+            "evidence": "烧汁鲜虾茄盒78",
+            "source": "video"
+          },
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 121.29,
+            "evidence": "烧汁鲜虾茄盒78",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "江南富贵神仙鸡",
+        "price": 178.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 154.0,
+        "description": "",
+        "image": "assets/images/analysis/BV11L411k7kV/dish-68e3e8661e18a88749cc.jpg",
+        "evidence": "江南富贵神仙鸡178",
+        "priceEvidence": "江南富贵神仙鸡178",
+        "sourceTime": 154.0,
+        "imageTime": 153.806,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 154.0,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 153.806,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 153.5,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 153.306,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 153.0,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 152.806,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 152.5,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 152.306,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 152.0,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "currency": "UNKNOWN",
+            "time": 151.806,
+            "evidence": "江南富贵神仙鸡178",
+            "source": "ocr"
+          },
+          {
+            "price": 178.0,
+            "evidence": "江南富贵神仙鸡178",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 154.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV11L411k7kV",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "8ee502a1b0bf400e0b748eb5c49f6692f9bd61f7b1c8c0a241a51824fda86139"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.416325+00:00"
+}

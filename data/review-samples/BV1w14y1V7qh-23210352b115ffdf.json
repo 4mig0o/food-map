@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV1w14y1V7qh",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/杭州%20龙井草堂",
+    "name": "龙井草堂",
+    "province": "浙江",
+    "city": "杭州",
+    "address": "浙江省杭州市西湖区龙井路外鸡笼山10号",
+    "addressCandidates": [],
+    "longitude": 120.1192,
+    "latitude": 30.2294,
+    "coverImage": "assets/images/covers/BV1w14y1V7qh.jpg",
+    "cuisine": "杭帮私房菜",
+    "averagePrice": 1192,
+    "totalSpend": 1192,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1w14y1V7qh/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "遗园蟹股",
+        "price": 100.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/位",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 53.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1w14y1V7qh/dish-20b6e5678cb0b0a7a8c1.jpg",
+        "evidence": "遗园蟹股100一位",
+        "priceEvidence": "遗园蟹股100一位",
+        "sourceTime": 53.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 100.0,
+            "currency": "CNY",
+            "time": 53.5,
+            "evidence": "遗园蟹股100一位",
+            "source": "ocr"
+          },
+          {
+            "price": 100.0,
+            "evidence": "遗园蟹股100一位",
+            "unit": "元/位",
+            "currency": "CNY",
+            "time": 53.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "舍得",
+        "price": 228.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 94.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1w14y1V7qh/dish-ccdb013dad6dddfe52b2.jpg",
+        "evidence": "228",
+        "priceEvidence": "228",
+        "sourceTime": 92.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 228.0,
+            "currency": "CNY",
+            "time": 94.0,
+            "evidence": "228",
+            "source": "ocr"
+          },
+          {
+            "price": 228.0,
+            "evidence": "228",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 94.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "对酒当歌",
+        "price": 328.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 121.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1w14y1V7qh/dish-9dce6dd090b748d83bac.jpg",
+        "evidence": "对酒当歌328",
+        "priceEvidence": "对酒当歌328",
+        "sourceTime": 121.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 328.0,
+            "currency": "CNY",
+            "time": 121.5,
+            "evidence": "对酒当歌328",
+            "source": "ocr"
+          },
+          {
+            "price": 328.0,
+            "evidence": "对酒当歌328",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 121.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1w14y1V7qh",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "9403f61787ed70da4659bcc72f68af69abef64b852109fb93fa956acf67465e7"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.364801+00:00"
+}

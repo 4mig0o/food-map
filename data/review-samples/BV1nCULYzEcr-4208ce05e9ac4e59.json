@@ -1,0 +1,83 @@
+{
+  "restaurant": {
+    "id": "video-BV1nCULYzEcr",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E4%B8%89%E6%98%8E%20%E9%98%BF%E7%8B%97%E7%83%A7%E9%BA%A6",
+    "name": "阿狗烧麦(交通局店)",
+    "province": "福建",
+    "city": "三明",
+    "address": "福建省三明市沙县区三官堂路49-4号",
+    "addressCandidates": [],
+    "longitude": 117.793005,
+    "latitude": 26.400029,
+    "coverImage": "assets/images/covers/BV1nCULYzEcr.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 60,
+    "totalSpend": 60,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1nCULYzEcr/",
+    "dishes": [
+      {
+        "name": "水晶烧麦",
+        "price": 6.0,
+        "description": "水晶烧麦六块",
+        "image": "assets/images/analysis/BV1nCULYzEcr/dish-7998fd0755746e939d66.jpg",
+        "evidence": "水晶烧麦六块",
+        "priceEvidence": "水晶烧麦六块",
+        "sourceTime": 26.0,
+        "variant": "",
+        "verificationStatus": "verified"
+      },
+      {
+        "name": "金包银",
+        "price": null,
+        "description": "金包银",
+        "image": "assets/images/analysis/BV1nCULYzEcr/dish-d50fb18ff797e3da7b93.jpg",
+        "evidence": "金包银",
+        "priceEvidence": "",
+        "sourceTime": 78.0,
+        "variant": "",
+        "verificationStatus": "verified"
+      },
+      {
+        "name": "拌鸭血",
+        "price": 4.0,
+        "description": "好吃拌鸭血四块钱嗯嗯还有点辣味",
+        "image": "assets/images/analysis/BV1nCULYzEcr/dish-af7e18759dccd37e0beb.jpg",
+        "evidence": "好吃拌鸭血四块钱嗯嗯还有点辣味",
+        "priceEvidence": "好吃拌鸭血四块钱嗯嗯还有点辣味",
+        "sourceTime": 63.4,
+        "variant": "",
+        "verificationStatus": "verified"
+      },
+      {
+        "name": "拌面（小份）",
+        "price": 4.0,
+        "description": "拌面我这是小份的",
+        "image": "assets/images/analysis/BV1nCULYzEcr/dish-8adaa3c3030809756b6b.jpg",
+        "evidence": "拌面我这是小份的",
+        "priceEvidence": "四块钱啊",
+        "sourceTime": 48.8,
+        "variant": "",
+        "verificationStatus": "verified"
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1nCULYzEcr",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "5259cdcbbeedf9eafe32b1ca6bc13022a4a15c33d2cc15bc25ba839356ad9a80"
+  },
+  "before": {},
+  "at": "2026-10-22T13:31:14.284363+00:00"
+}

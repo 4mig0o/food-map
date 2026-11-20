@@ -1,0 +1,235 @@
+{
+  "restaurant": {
+    "id": "video-BV1vP411Y73P",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://cn.bing.com/search?q=%E4%B8%8A%E6%B5%B7%20%E6%99%93%E5%B9%B3%E9%A5%AD%E5%BA%97%20%E5%9C%B0%E5%9D%80",
+    "name": "晓平饭店（嘉善路店）",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市徐汇区嘉善路202号（近永嘉路）",
+    "addressCandidates": [],
+    "longitude": 121.45942687988,
+    "latitude": 31.20923042297,
+    "coverImage": "assets/images/covers/BV1vP411Y73P.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 592,
+    "totalSpend": 592,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1vP411Y73P",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "红烧肉",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "肉质偏嫩。",
+        "image": "assets/images/analysis/BV1vP411Y73P/dish-16f3700edd151fa9dafd.jpg",
+        "evidence": "约15秒上菜特写字幕：红烧肉98；图片取上菜阶段；红烧肉98",
+        "priceEvidence": "烧录字幕：红烧肉98",
+        "sourceTime": 15.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 15.796,
+            "evidence": "红烧肉98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 15.5,
+            "evidence": "红烧肉98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 15.296,
+            "evidence": "红烧肉98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 15.0,
+            "evidence": "红烧肉98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "evidence": "烧录字幕：红烧肉98",
+            "currency": "CNY"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "葱油鲜黄贝",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "有鲜味。",
+        "image": "assets/images/analysis/BV1vP411Y73P/dish-ae838bcfa1e95ad3b85b.jpg",
+        "evidence": "约40秒上菜近景；菜名按视频语音整理；葱油鲜黄贝",
+        "priceEvidence": "68",
+        "sourceTime": 40.0,
+        "imageTime": 36.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 36.0,
+            "evidence": "68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "evidence": "68",
+            "currency": "CNY"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "八宝辣酱",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "肉丁口感偏嫩。",
+        "image": "assets/images/analysis/BV1vP411Y73P/dish-74bdca2320ba380d765a.jpg",
+        "evidence": "约100秒上菜/品尝特写；字幕与语音对应八宝辣酱；八宝辣酱48",
+        "priceEvidence": "视频上菜段标注48元",
+        "sourceTime": 100.0,
+        "imageTime": 94.463,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 95.0,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 94.796,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 94.713,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 94.5,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 94.463,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 94.296,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 94.213,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 94.0,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 93.963,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 93.796,
+            "evidence": "八宝辣酱48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 93.5,
+            "evidence": "八宝辣酱48",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 48.0,
+            "evidence": "视频上菜段标注48元",
+            "currency": "CNY"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题明确为上海晓平饭店；公开地图及百科结果对应嘉善路202号门店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1vP411Y73P",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "b5cac0181e8a9b3330722038d4bb4c9f76a063fcaf58c409dcb5a5f6a304321a"
+  },
+  "before": {},
+  "at": "2026-11-01T08:53:17.585639+00:00"
+}

@@ -1,0 +1,267 @@
+{
+  "restaurant": {
+    "id": "video-BV18N411K7iF",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/天津%20九河居",
+    "name": "九河居(河西店)",
+    "province": "天津",
+    "city": "天津",
+    "address": "天津市河西区黑牛城道与泰山路交口太湖家园底商",
+    "addressCandidates": [],
+    "longitude": 117.2285,
+    "latitude": 39.0762,
+    "coverImage": "assets/images/covers/BV18N411K7iF.jpg",
+    "cuisine": "天津菜",
+    "averagePrice": 161,
+    "totalSpend": 161,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV18N411K7iF/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "肉丝小香干",
+        "price": 26.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 27.273,
+        "description": "一炒菜，肉丝炒香干，还炒了韭菜和豆芽，挺好吃的",
+        "image": "assets/images/analysis/BV18N411K7iF/dish-1faf5b4206172e8e6268.jpg",
+        "evidence": "就是他肉丝小香干26；一炒菜肉丝炒香干，炒点韭菜豆芽挺好吃的",
+        "priceEvidence": "肉丝小香干26",
+        "sourceTime": 27.273,
+        "imageTime": 27.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 27.273,
+            "evidence": "肉丝小香干26",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 26.0,
+            "evidence": "肉丝小香干26",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 27.273
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "肉末醋卤",
+        "price": 20.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 45.5,
+        "description": "肉沫真不少，本来打算拌面吃；卤子就炒了点肉沫、酱油，带一点点酸味，味道还行",
+        "image": "assets/images/analysis/BV18N411K7iF/dish-0135944065088d386a54.jpg",
+        "evidence": "肉沫醋卤20；我的肉沫真不少，因为打算拌面吃；就炒了点肉沫，酱油什么的，有一点点的酸味，味道还行",
+        "priceEvidence": "肉沫醋卤20",
+        "sourceTime": 45.5,
+        "imageTime": 72.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 20.0,
+            "currency": "CNY",
+            "time": 45.5,
+            "evidence": "肉沫醋卤20",
+            "source": "ocr",
+            "unit": "元/碗"
+          },
+          {
+            "price": 20.0,
+            "evidence": "肉沫醋卤20",
+            "unit": "元/碗",
+            "currency": "CNY",
+            "time": 45.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "三鲜打卤",
+        "price": 20.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 94.0,
+        "description": "口感不错，出锅给的是香油，香油的味道很明显",
+        "image": "assets/images/analysis/BV18N411K7iF/dish-0bcfb1fa036f64c0ad95.jpg",
+        "evidence": "三鲜打卤（画面字样）；都是20；口感不错；它出锅应该给的是那个香油，香油的味道很明显",
+        "priceEvidence": "三鲜打卤 都是20",
+        "sourceTime": 94.0,
+        "imageTime": 94.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 20.0,
+            "currency": "CNY",
+            "time": 94.0,
+            "evidence": "三鲜打卤 都是20",
+            "source": "ocr",
+            "unit": "元/碗"
+          },
+          {
+            "price": 20.0,
+            "evidence": "三鲜打卤 都是20",
+            "unit": "元/碗",
+            "currency": "CNY",
+            "time": 94.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香辣炸酱",
+        "price": 20.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 95.5,
+        "description": "跟北京那个炸酱完全不一样，使的酱不一样，香和辣为主，带一点点酱香，微甜",
+        "image": "assets/images/analysis/BV18N411K7iF/dish-735eba36259ba9c80dfa.jpg",
+        "evidence": "香辣炸酱 都是20；他是香辣炸酱，跟北京那个炸酱就完全不一样，他使的酱不一样，香和辣为主，一点点的酱香，微甜的口味",
+        "priceEvidence": "香辣炸酱 都是20",
+        "sourceTime": 95.5,
+        "imageTime": 121.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 20.0,
+            "currency": "CNY",
+            "time": 95.5,
+            "evidence": "香辣炸酱 都是20",
+            "source": "ocr",
+            "unit": "元/碗"
+          },
+          {
+            "price": 20.0,
+            "evidence": "香辣炸酱 都是20",
+            "unit": "元/碗",
+            "currency": "CNY",
+            "time": 95.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "拌虾米皮",
+        "price": 14.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 131.573,
+        "description": "香菜、辣椒油、花椒油，虾皮是拿热水泡的，就这一拌，挺好吃，倍儿香",
+        "image": "assets/images/analysis/BV18N411K7iF/dish-cc75dd6d7badb4879d71.jpg",
+        "evidence": "拌虾米皮14元；香菜、辣椒油、花椒油，虾皮拿热水泡的，就这一拌，挺好吃，倍儿香",
+        "priceEvidence": "拌虾米皮14",
+        "sourceTime": 131.573,
+        "imageTime": 132.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 14.0,
+            "currency": "CNY",
+            "time": 131.573,
+            "evidence": "拌虾米皮14",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 14.0,
+            "evidence": "拌虾米皮14",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 131.573
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "滑溜里脊",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 143.0,
+        "description": "特别滑特别嫩，简单的咸甜口，挺好吃的；肉片口感嫩，师傅打芡打得薄",
+        "image": "assets/images/analysis/BV18N411K7iF/dish-8e8b5e04539048d2507a.jpg",
+        "evidence": "滑溜里脊36元；特别滑特别嫩，简单的咸甜口挺好吃的；肉片口感嫩，他师傅打芡，这个芡薄一点",
+        "priceEvidence": "滑溜里脊36",
+        "sourceTime": 143.0,
+        "imageTime": 143.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 143.0,
+            "evidence": "滑溜里脊36",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 36.0,
+            "evidence": "滑溜里脊36",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 143.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV18N411K7iF",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "d9674028844fbc4be89a46f3da2a4186d701894f43e8e45ff7f6c9ffe5c3d504"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.624290+00:00"
+}

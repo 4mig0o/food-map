@@ -86,74 +86,12 @@ def address_only_video_ids(root):
     return linked
 
 
-def mark_published(root, video_id, write, backup):
-    """把某视频对应的地址队列记录标为 `published`（菜品已入图）。
-
-    发布接口成功后调用。找不到对应记录时静默返回 None（不是所有视频都在队列里）。
-    只改 status，保留地址与证据，方便追溯。
-    """
-    doc = load_stores(root)
-    hit = None
-    for row in doc["restaurants"].values():
-        if row.get("status") != "located":
-            continue
-        if any(link.get("id") == video_id for link in row.get("videos") or []):
-            row["status"] = "published"
-            row["publishedAt"] = timestamp()
-            hit = row
-            break
-    if hit is None:
-        return None
-    backup(root / STORE_FILE)
-    write(root / STORE_FILE, doc)
-    return hit
+def release_for_publish(*args, **kwargs):
+    raise ExpansionError("请通过 /api/confirm 提交 fromExpansionId 与 expansionVersion。", 409)
 
 
-def release_for_publish(root, video_ids, write, backup):
-    """把指定视频的地址队列记录从 `located` 改为 `published`，**发布前**调用。
-
-    **为什么发布前就要改**：`/api/restaurants` 在入口处用
-    `address_only_video_ids()` 拦截队列视频，等发布成功后再标记就死锁了。
-    所以流程是：先 release（解除拦截）→ 再发布 → 失败则 restore 回 located。
-
-    返回被改动的记录列表（供失败时回滚）。
-    """
-    doc = load_stores(root)
-    changed = []
-    ids = set(video_ids)
-    for row in doc["restaurants"].values():
-        if row.get("status") != "located":
-            continue
-        hits = [link.get("id") for link in (row.get("videos") or []) if link.get("id") in ids]
-        if not hits:
-            continue
-        row["statusBeforeRelease"] = "located"
-        row["status"] = "published"
-        row["releasedAt"] = timestamp()
-        changed.append({"id": row.get("id"), "videos": hits})
-    if changed:
-        backup(root / STORE_FILE)
-        write(root / STORE_FILE, doc)
-    return changed
-
-
-def restore_released(root, changed, write, backup):
-    """发布失败时把 release 过的记录改回 located。"""
-    if not changed:
-        return 0
-    doc = load_stores(root)
-    want = {c["id"] for c in changed}
-    n = 0
-    for row in doc["restaurants"].values():
-        if row.get("id") in want and row.get("status") == "published":
-            row["status"] = "located"
-            row.pop("statusBeforeRelease", None)
-            row.pop("releasedAt", None)
-            n += 1
-    if n:
-        backup(root / STORE_FILE)
-        write(root / STORE_FILE, doc)
-    return n
+def restore_released(*args, **kwargs):
+    raise ExpansionError("请通过历史数据迁移工具复核悬挂地址记录。", 409)
 
 
 def original_stores(root):
@@ -350,7 +288,13 @@ def save_store(root, store_id, body, write, backup):
         new_fields = body.get("restaurant") if action == "save" else existing
         if not isinstance(new_fields, dict):
             raise ExpansionError("请填写门店信息")
-        fields = validate_store(new_fields, load_videos(root)["videos"])
+        videos = load_videos(root)["videos"]
+        fields = validate_store(new_fields, videos)
+        single = {link["id"] for link in fields["videos"] if videos[link["id"]].get("status") != "multi"}
+        if any(key != store_id and row.get("status") in {"located", "published"} and
+               any(link.get("id") in single for link in row.get("videos", []))
+               for key, row in rows.items()):
+            raise ExpansionError("此单店视频已关联其他扩充门店，请打开原记录。", 409)
         if any(same_store(row, fields) for row in original_stores(root)):
             raise ExpansionError("该地址已有正式地图门店，请关联原点位", 409)
         if any(key != store_id and same_store(row, fields) for key, row in rows.items()):
@@ -378,7 +322,8 @@ def point_on_map(row):
         r = math.hypot(x, y) - .00002 * math.sin(y * factor)
         theta = math.atan2(y, x) - .000003 * math.cos(x * factor)
         lon, lat = r * math.cos(theta), r * math.sin(theta)
-    elif point["system"] == "WGS84" and row["province"] not in {"海外", "香港", "澳门", "台湾"}:
+    elif (point["system"] == "WGS84" and row["province"] not in {"海外", "香港", "澳门", "台湾"}
+          and 72 <= lon <= 138 and 0 < lat < 56):
         x, y = lon - 105, lat - 35
         dlat = -100 + 2*x + 3*y + .2*y*y + .1*x*y + .2*math.sqrt(abs(x))
         dlon = 300 + x + 2*y + .1*x*x + .1*x*y + .1*math.sqrt(abs(x))
@@ -389,7 +334,8 @@ def point_on_map(row):
         magic = 1 - .006693421622965943 * math.sin(rad)**2
         lat += dlat*180/(6335552.717000426/magic**1.5*math.pi)
         lon += dlon*180/(6378245/math.sqrt(magic)*math.cos(rad)*math.pi)
-    if point["system"] == "WGS84" and row["province"] in {"海外", "香港", "澳门", "台湾"}:
+    if point["system"] == "WGS84" and (row["province"] in {"海外", "香港", "澳门", "台湾"}
+                                       or not (72 <= lon <= 138 and 0 < lat < 56)):
         route = "https://www.google.com/maps/dir/?" + urlencode({"api": 1, "destination": f"{lat},{lon}"})
     else:
         route = "https://uri.amap.com/navigation?" + urlencode({"to": f"{lon:.7f},{lat:.7f},{row['name']}", "coordinate": "gaode"})

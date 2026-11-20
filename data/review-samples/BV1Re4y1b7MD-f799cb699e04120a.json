@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1Re4y1b7MD",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/天津%20巷子深",
+    "name": "巷子深(爱民道店)",
+    "province": "天津",
+    "city": "天津",
+    "address": "天津市河北区爱民道39号",
+    "addressCandidates": [],
+    "longitude": 117.2021,
+    "latitude": 39.1554,
+    "coverImage": "assets/images/covers/BV1Re4y1b7MD.jpg",
+    "cuisine": "天津家常菜",
+    "averagePrice": 286,
+    "totalSpend": 286,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1Re4y1b7MD/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "孟氏皇家肘子",
+        "price": 90.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 23.0,
+        "description": "整只肘子 90 元；博主先片皮吃，吃到里面还有两块肉。",
+        "image": "assets/images/analysis/BV1Re4y1b7MD/dish-0e5e3a3ccab2f3e62250.jpg",
+        "evidence": "孟氏皇家肘子；90，吃肘子先刀皮吗；一点一点发现里面还有两块",
+        "priceEvidence": "孟氏皇家肘子90",
+        "sourceTime": 23.0,
+        "imageTime": 23.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 90.0,
+            "currency": "CNY",
+            "time": 23.0,
+            "evidence": "孟氏皇家肘子90",
+            "source": "speech"
+          },
+          {
+            "price": 90.0,
+            "evidence": "孟氏皇家肘子90",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 23.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香辣龙骨",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 50.5,
+        "description": "名字叫龙骨，实际是皮皮虾肉；口味偏甜，博主觉得味道不错。",
+        "image": "assets/images/analysis/BV1Re4y1b7MD/dish-fec7a189b3ea2dd07107.jpg",
+        "evidence": "香辣龙骨78；口味偏甜，味道还不错；在我的认知里的龙骨是指猪脊骨，结果这应该是皮皮虾肉；确实都是皮皮虾肉",
+        "priceEvidence": "香辣龙骨78",
+        "sourceTime": 50.5,
+        "imageTime": 49.806,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 50.5,
+            "evidence": "香辣龙骨78",
+            "source": "speech"
+          },
+          {
+            "price": 78.0,
+            "evidence": "香辣龙骨78",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 50.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "尖椒肥肠",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 72.806,
+        "description": "肥肠口感特别好，嚼的时候还带一点脆。",
+        "image": "assets/images/analysis/BV1Re4y1b7MD/dish-375b1b4d803cae38b6e8.jpg",
+        "evidence": "尖椒肥肠68；肥肠口感特别好；嚼时微微还带一点脆",
+        "priceEvidence": "尖椒肥肠68",
+        "sourceTime": 72.806,
+        "imageTime": 72.806,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 72.806,
+            "evidence": "尖椒肥肠68",
+            "source": "speech"
+          },
+          {
+            "price": 68.0,
+            "evidence": "尖椒肥肠68",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 72.806
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酱爆圆白菜",
+        "price": 20.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 95.0,
+        "description": "20 元一份；博主说这家炒得跟别家一模一样。",
+        "image": "assets/images/analysis/BV1Re4y1b7MD/dish-8bbe15d138f939374b0c.jpg",
+        "evidence": "酱爆圆白菜20；这家的炒得跟别家一模一样",
+        "priceEvidence": "酱爆圆白菜20",
+        "sourceTime": 95.0,
+        "imageTime": 94.226,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 20.0,
+            "currency": "CNY",
+            "time": 95.0,
+            "evidence": "酱爆圆白菜20",
+            "source": "speech"
+          },
+          {
+            "price": 20.0,
+            "evidence": "酱爆圆白菜20",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 95.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1Re4y1b7MD",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "893161eb1c3ad48128980af76b2c36c4a36afb79dbc8c3e565f5a0fdc73c95de"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.643706+00:00"
+}

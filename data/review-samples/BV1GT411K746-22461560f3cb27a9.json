@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1GT411K746",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/广州%20乡下饭庄%20白云",
+    "name": "乡下饭庄(白云店)",
+    "province": "广东",
+    "city": "广州",
+    "address": "广东省广州市白云区太和镇大来北路",
+    "addressCandidates": [],
+    "longitude": 113.3642,
+    "latitude": 23.2751,
+    "coverImage": "assets/images/covers/BV1GT411K746.jpg",
+    "cuisine": "粤菜",
+    "averagePrice": 364,
+    "totalSpend": 364,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1GT411K746/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白切笨猪手",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 42.5,
+        "description": "白切做法本身没什么味，靠底下蘸汁和小米椒拌着吃；辣度在粤菜里算高的。",
+        "image": "assets/images/analysis/BV1GT411K746/dish-95dc82668fb906b9fb53.jpg",
+        "evidence": "白切笨猪手68；他真的是白切，啥味儿都没有；是不是让你们自己拌的，底下有汁；小米椒很辣",
+        "priceEvidence": "白切笨猪手68",
+        "sourceTime": 42.29,
+        "imageTime": 54.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 42.5,
+            "evidence": "白切笨猪手68",
+            "source": "speech"
+          },
+          {
+            "price": 68.0,
+            "evidence": "白切笨猪手68",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 42.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄泥灶果木叉烧",
+        "price": 59.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 90.5,
+        "description": "果木烤的，闻着有焦糖香，也带一点焦糖的苦味；调味不咸、比较清淡。",
+        "image": "assets/images/analysis/BV1GT411K746/dish-cedf2a1f092606e6afbe.jpg",
+        "evidence": "黄泥灶果木叉烧59；闻着有股焦糖的味道；不光有焦糖的香味，也有焦糖的苦味；人家拌的那个味道比较清淡，不是不咸",
+        "priceEvidence": "黄泥灶果木叉烧59",
+        "sourceTime": 90.5,
+        "imageTime": 103.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 59.0,
+            "currency": "CNY",
+            "time": 90.5,
+            "evidence": "黄泥灶果木叉烧59",
+            "source": "speech"
+          },
+          {
+            "price": 59.0,
+            "evidence": "黄泥灶果木叉烧59",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 90.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白切爬山鸡",
+        "price": 75.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 119.0,
+        "description": "皮脆、肉嫩、有弹性。",
+        "image": "assets/images/analysis/BV1GT411K746/dish-f92ad6a39fcf9309c00c.jpg",
+        "evidence": "爬山鸡75；皮脆肉嫩有弹性",
+        "priceEvidence": "白切爬山鸡75",
+        "sourceTime": 119.0,
+        "imageTime": 126.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 75.0,
+            "currency": "CNY",
+            "time": 119.0,
+            "evidence": "白切爬山鸡75",
+            "source": "speech"
+          },
+          {
+            "price": 75.0,
+            "evidence": "白切爬山鸡75",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 119.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "传统八宝冬瓜盅",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 163.5,
+        "description": "整只冬瓜做盅，里面是瘦肉、火腿、百合、银耳、西米、莲子。",
+        "image": "assets/images/analysis/BV1GT411K746/dish-470a831e4df50754e213.jpg",
+        "evidence": "传统八宝冬瓜盅68；瘦肉、火腿、百合、银耳、西米、莲子",
+        "priceEvidence": "传统八宝冬瓜盅68",
+        "sourceTime": 163.5,
+        "imageTime": 166.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 163.5,
+            "evidence": "传统八宝冬瓜盅68",
+            "source": "speech"
+          },
+          {
+            "price": 68.0,
+            "evidence": "传统八宝冬瓜盅68",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 163.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1GT411K746",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "eada69a765f756f171100fe4abca68de1c8b99700b00b87e6b9179cce6328ce5"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.862813+00:00"
+}

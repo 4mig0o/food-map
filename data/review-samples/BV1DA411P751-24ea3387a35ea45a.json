@@ -1,0 +1,209 @@
+{
+  "restaurant": {
+    "id": "video-BV1DA411P751",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20庆云楼",
+    "name": "庆云楼饭庄",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区地安门外大街前海东沿22号",
+    "addressCandidates": [],
+    "longitude": 116.3962,
+    "latitude": 39.9392,
+    "coverImage": "assets/images/covers/BV1DA411P751.jpg",
+    "cuisine": "鲁菜",
+    "averagePrice": 1278,
+    "totalSpend": 1278,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1DA411P751/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "干烧鳜鱼",
+        "price": 218.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 52.47,
+        "description": "咸口、带一点点辣味；博主挑底下的鱼骨，说这块好进味儿。整体不算惊艳但可以吃。",
+        "image": "assets/images/analysis/BV1DA411P751/dish-bef7c8e2ec6c8359578e.jpg",
+        "evidence": "干烧鳜鱼218",
+        "priceEvidence": "干烧鳜鱼218",
+        "sourceTime": 52.47,
+        "imageTime": 53.04,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 52.47,
+            "evidence": "干烧鳜鱼218",
+            "source": "video"
+          },
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 52.47,
+            "evidence": "干烧鳜鱼218",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烤鸭子",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/套",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 78.326,
+        "description": "鸭子偏淡口，不咸。",
+        "image": "assets/images/analysis/BV1DA411P751/dish-9ad0a3a7d7cfa35ba936.jpg",
+        "evidence": "他家这烤鸭子是198",
+        "priceEvidence": "他家这烤鸭子是198",
+        "sourceTime": 78.326,
+        "imageTime": 79.326,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 78.326,
+            "evidence": "他家这烤鸭子是198",
+            "source": "video"
+          },
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 78.326,
+            "evidence": "他家这烤鸭子是198",
+            "unit": "元/套"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "爆三样儿",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 105.886,
+        "description": "肉片带一点点酸味和腥味，腰花有点干。",
+        "image": "assets/images/analysis/BV1DA411P751/dish-6d803dbb44ae3937831d.jpg",
+        "evidence": "这个是78块",
+        "priceEvidence": "这个是78块",
+        "sourceTime": 105.04,
+        "imageTime": 107.64,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 105.886,
+            "evidence": "这个是78块",
+            "source": "video"
+          },
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 105.886,
+            "evidence": "这个是78块",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香酥鸡",
+        "price": 108.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 137.566,
+        "description": "博主尝的是鸡胸那个部位。",
+        "image": "assets/images/analysis/BV1DA411P751/dish-29114483e45c71596d6e.jpg",
+        "evidence": "香酥鸡108",
+        "priceEvidence": "香酥鸡108",
+        "sourceTime": 137.566,
+        "imageTime": 136.606,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 137.566,
+            "evidence": "香酥鸡108",
+            "source": "video"
+          },
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 137.566,
+            "evidence": "香酥鸡108",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "焦溜肉片",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1DA411P751/dish-892aa2cd8dd50b27ecc7.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「这肉片带着一点点酸味带着一点点腥味腰花」",
+        "priceEvidence": "",
+        "sourceTime": 124.28,
+        "imageTime": 124.28,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1DA411P751",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "c7de9a1dc2954f562133aaf86a7dcf93124df0637762136a36aa131e6c222f37"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.148144+00:00"
+}

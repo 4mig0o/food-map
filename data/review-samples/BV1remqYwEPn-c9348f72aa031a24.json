@@ -1,0 +1,113 @@
+{
+  "restaurant": {
+    "id": "video-BV1remqYwEPn",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E6%A6%86%E6%AC%A1%20%E5%AE%8F%E5%9B%9B%E6%A1%83%E8%8A%B1%E9%9D%A2",
+    "name": "四宏刀拨面桃花面",
+    "province": "山西",
+    "city": "榆次",
+    "address": "山西省晋中市榆次区使赵街与赵荣路交叉口西100米",
+    "addressCandidates": [],
+    "longitude": 112.718477,
+    "latitude": 37.713644,
+    "coverImage": "assets/images/covers/BV1remqYwEPn.jpg",
+    "cuisine": "晋菜",
+    "averagePrice": 36,
+    "totalSpend": 36,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1remqYwEPn/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "桃花面",
+        "price": 12.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 97.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1remqYwEPn/dish-ba275d18ea361f556ce1.jpg",
+        "evidence": "这小碗12",
+        "priceEvidence": "这小碗12",
+        "sourceTime": 101.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 97.0,
+            "evidence": "这小碗12",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "evidence": "这小碗12",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 97.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酸汤灌肠",
+        "price": 12.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 81.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1remqYwEPn/dish-f3c0e7729272af1f103a.jpg",
+        "evidence": "才12块钱",
+        "priceEvidence": "才12块钱",
+        "sourceTime": 32.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 81.0,
+            "evidence": "才12块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "evidence": "才12块钱",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 81.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1remqYwEPn",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "a809de1677c664dab3885fba2c9753363e45af3fc5d1293ace209f5965f72e37"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.823973+00:00"
+}

@@ -1,0 +1,1591 @@
+{
+  "restaurant": {
+    "id": "video-BV14J4m1479M",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/香港%20爱文生大排档",
+    "name": "爱文生大排档(Oi Man Sang)",
+    "province": "香港",
+    "city": "香港",
+    "address": "中国香港九龙深水埗石硖尾街156-158号耀东大厦地下",
+    "addressCandidates": [],
+    "longitude": 114.1643,
+    "latitude": 22.332,
+    "coverImage": "assets/images/covers/BV14J4m1479M.jpg",
+    "cuisine": "港式大排档",
+    "averagePrice": 812,
+    "totalSpend": 812,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV14J4m1479M/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三个人港币887",
+            "time": 15,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000033.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000034.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000035.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000391.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000392.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000393.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000394.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000395.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000396.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000397.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000398.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 14.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000014750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000017250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195140-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195390-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195640-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195890-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.779,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196730-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196639-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 197.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887人民币",
+            "time": 14.86,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "这个港币是887",
+            "time": 194.89,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "人民币是八八",
+            "time": 197.639,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "乳鸽",
+        "price": 71.7,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "原币￥/只（币种待核）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 41.0,
+        "description": "",
+        "image": "assets/images/analysis/BV14J4m1479M/dish-77163cd17e56e1299bb6.jpg",
+        "evidence": "乳鸽71.7￥一只",
+        "priceEvidence": "乳鸽71.7￥一只",
+        "sourceTime": 41.0,
+        "imageTime": 41.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 71.7,
+            "currency": "CNY",
+            "time": 41.0,
+            "evidence": "乳鸽71.7￥一只",
+            "source": "ocr"
+          },
+          {
+            "price": 71.7,
+            "currency": "CNY",
+            "time": 41.5,
+            "evidence": "乳鸽71.7￥一只",
+            "source": "ocr"
+          },
+          {
+            "price": 71.7,
+            "currency": "CNY",
+            "time": 40.796,
+            "evidence": "乳鸽71.7￥一只",
+            "source": "ocr"
+          },
+          {
+            "price": 71.7,
+            "currency": "CNY",
+            "time": 41.296,
+            "evidence": "乳鸽71.7￥一只",
+            "source": "ocr"
+          },
+          {
+            "price": 71.7,
+            "evidence": "乳鸽71.7￥一只",
+            "unit": "原币￥/只（币种待核）",
+            "currency": "CNY",
+            "time": 41.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三个人港币887",
+            "time": 15,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000033.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000034.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000035.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000391.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000392.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000393.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000394.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000395.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000396.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000397.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000398.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 14.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000014750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000017250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195140-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195390-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195640-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195890-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.779,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196730-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196639-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 197.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887人民币",
+            "time": 14.86,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "这个港币是887",
+            "time": 194.89,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "人民币是八八",
+            "time": 197.639,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "金牌炸大肠",
+        "price": 126.9,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/份（口述原价）；另存画面￥报价",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 63.0,
+        "description": "",
+        "image": "assets/images/analysis/BV14J4m1479M/dish-3487386967f17fa6a9ee.jpg",
+        "evidence": "金牌炸大肠126.9￥",
+        "priceEvidence": "金牌炸大肠126.9￥",
+        "sourceTime": 63.0,
+        "imageTime": 63.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 138.0,
+            "currency": "HKD",
+            "time": 62.18,
+            "evidence": "金牌炸大肠138",
+            "source": "bilibili-subtitle",
+            "basis": "香港本店CC口述原价语境，非人民币"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 63.0,
+            "evidence": "金牌炸大肠126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 62.5,
+            "evidence": "金牌炸大肠126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 63.5,
+            "evidence": "金牌炸大肠126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 62.329,
+            "evidence": "金牌炸大肠126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 62.729,
+            "evidence": "金牌炸大肠126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 63.229,
+            "evidence": "金牌炸大肠126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 138.0,
+            "currency": "UNKNOWN",
+            "time": 62.18,
+            "evidence": "金牌炸大肠138",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 126.9,
+            "evidence": "金牌炸大肠126.9￥",
+            "unit": "港币/份（口述原价）；另存画面￥报价",
+            "currency": "CNY",
+            "time": 63.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三个人港币887",
+            "time": 15,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000033.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000034.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000035.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000391.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000392.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000393.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000394.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000395.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000396.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000397.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000398.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 14.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000014750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000017250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195140-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195390-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195640-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195890-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.779,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196730-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196639-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 197.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887人民币",
+            "time": 14.86,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "这个港币是887",
+            "time": 194.89,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "人民币是八八",
+            "time": 197.639,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "黑椒薯仔牛肉粒",
+        "price": 126.9,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/份（口述原价）；另存画面￥报价",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 85.5,
+        "description": "",
+        "image": "assets/images/analysis/BV14J4m1479M/dish-1b20046e2ce2466d8b43.jpg",
+        "evidence": "黑椒薯仔牛肉粒126.9￥",
+        "priceEvidence": "黑椒薯仔牛肉粒126.9￥",
+        "sourceTime": 85.5,
+        "imageTime": 85.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 138.0,
+            "currency": "HKD",
+            "time": 79.18,
+            "evidence": "好好一般买黑椒薯仔牛肉粒138",
+            "source": "bilibili-subtitle",
+            "basis": "香港本店CC口述原价语境，CC前缀错词不入菜名"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 85.5,
+            "evidence": "黑椒薯仔牛肉粒126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 85.0,
+            "evidence": "黑椒薯仔牛肉粒126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 86.0,
+            "evidence": "黑椒薯仔牛肉粒126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 86.5,
+            "evidence": "黑椒薯仔牛肉粒126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "currency": "CNY",
+            "time": 87.0,
+            "evidence": "黑椒薯仔牛肉粒126.9￥",
+            "source": "ocr"
+          },
+          {
+            "price": 126.9,
+            "evidence": "黑椒薯仔牛肉粒126.9￥",
+            "unit": "港币/份（口述原价）；另存画面￥报价",
+            "currency": "CNY",
+            "time": 85.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三个人港币887",
+            "time": 15,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000033.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000034.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000035.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000391.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000392.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000393.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000394.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000395.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000396.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000397.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000398.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 14.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000014750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000017250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195140-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195390-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195640-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195890-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.779,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196730-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196639-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 197.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887人民币",
+            "time": 14.86,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "这个港币是887",
+            "time": 194.89,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "人民币是八八",
+            "time": 197.639,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "咕噜肉",
+        "price": 90.1,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "原币/份（CC原价港币语境；画面￥币种待核）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 123.0,
+        "description": "",
+        "image": "assets/images/analysis/BV14J4m1479M/dish-4dc312a257ea6e1dfb86.jpg",
+        "evidence": "咕噜肉90.1￥",
+        "priceEvidence": "咕噜肉90.1￥",
+        "sourceTime": 123.0,
+        "imageTime": 123.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 90.1,
+            "currency": "CNY",
+            "time": 123.0,
+            "evidence": "咕噜肉90.1￥",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "HKD",
+            "time": 122.86,
+            "evidence": "胡萝卜98",
+            "source": "bilibili-subtitle",
+            "basis": "香港本店CC原价语境；菜名胡萝卜为错识，报价仅作待核线索",
+            "verification": "CC-name-misrecognition"
+          },
+          {
+            "price": 90.1,
+            "currency": "CNY",
+            "time": 123.5,
+            "evidence": "咕噜肉90.1￥",
+            "source": "ocr"
+          },
+          {
+            "price": 90.1,
+            "currency": "CNY",
+            "time": 124.0,
+            "evidence": "咕噜肉90.1￥",
+            "source": "ocr"
+          },
+          {
+            "price": 90.1,
+            "currency": "CNY",
+            "time": 123.163,
+            "evidence": "咕噜肉90.1￥",
+            "source": "ocr"
+          },
+          {
+            "price": 90.1,
+            "currency": "CNY",
+            "time": 123.413,
+            "evidence": "咕噜肉90.1￥",
+            "source": "ocr"
+          },
+          {
+            "price": 90.1,
+            "currency": "CNY",
+            "time": 123.663,
+            "evidence": "咕噜肉90.1￥",
+            "source": "ocr"
+          },
+          {
+            "price": 90.1,
+            "currency": "CNY",
+            "time": 123.913,
+            "evidence": "咕噜肉90.1￥",
+            "source": "ocr"
+          },
+          {
+            "price": 90.1,
+            "evidence": "咕噜肉90.1￥",
+            "unit": "原币/份（CC原价港币语境；画面￥币种待核）",
+            "currency": "CNY",
+            "time": 123.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-converted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三个人港币887",
+            "time": 15,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000033.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000034.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000035.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000391.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000392.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000393.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000394.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000395.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000396.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000397.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.5,
+            "image": "analysis-work/BV14J4m1479M/timeline-frames/328480414c7e7c0d/frame-000398.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 14.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000014750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 15.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000015750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887",
+            "time": 16.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 16.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000016750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币812",
+            "time": 17.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000017250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195140-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195390-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195640-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195890-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 195.796,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000195750-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.779,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196730-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.296,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198250-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.696,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196639-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 196.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000196889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "这顿港币是887",
+            "time": 197.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 197.946,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000197889-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.196,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198139-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "人民币是812",
+            "time": 198.446,
+            "image": "analysis-work/BV14J4m1479M/evidence-frames/request-000198389-31e54889.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三个人港币887人民币",
+            "time": 14.86,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "这个港币是887",
+            "time": 194.89,
+            "source": "bilibili-subtitle"
+          },
+          {
+            "text": "人民币是八八",
+            "time": 197.639,
+            "source": "bilibili-subtitle"
+          }
+        ],
+        "name": "避风塘炒蟹",
+        "price": 248.4,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/份（口述原价）；另存画面￥报价",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 137.0,
+        "description": "",
+        "image": "assets/images/analysis/BV14J4m1479M/dish-a6675002284fd0b51ef5.jpg",
+        "evidence": "避风塘炒蟹248.4￥",
+        "priceEvidence": "避风塘炒蟹248.4￥",
+        "sourceTime": 137.0,
+        "imageTime": 137.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 270.0,
+            "currency": "HKD",
+            "time": 136.32,
+            "evidence": "避风塘炒蟹270自由一点",
+            "source": "bilibili-subtitle",
+            "basis": "香港本店CC口述原价语境；尾部错词不入菜名"
+          },
+          {
+            "price": 248.4,
+            "currency": "CNY",
+            "time": 137.0,
+            "evidence": "避风塘炒蟹248.4￥",
+            "source": "ocr"
+          },
+          {
+            "price": 248.4,
+            "currency": "CNY",
+            "time": 136.5,
+            "evidence": "避风塘炒蟹248.4￥",
+            "source": "ocr"
+          },
+          {
+            "price": 248.4,
+            "currency": "CNY",
+            "time": 137.5,
+            "evidence": "避风塘炒蟹248.4￥",
+            "source": "ocr"
+          },
+          {
+            "price": 248.4,
+            "currency": "CNY",
+            "time": 138.0,
+            "evidence": "避风塘炒蟹248.4￥",
+            "source": "ocr"
+          },
+          {
+            "price": 248.4,
+            "currency": "CNY",
+            "time": 136.879,
+            "evidence": "避风塘炒蟹248.4￥",
+            "source": "ocr"
+          },
+          {
+            "price": 248.4,
+            "currency": "CNY",
+            "time": 137.379,
+            "evidence": "避风塘炒蟹248.4￥",
+            "source": "ocr"
+          },
+          {
+            "price": 248.4,
+            "evidence": "避风塘炒蟹248.4￥",
+            "unit": "港币/份（口述原价）；另存画面￥报价",
+            "currency": "CNY",
+            "time": 137.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV14J4m1479M",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "d0a63947f15b467ffa0abf26034097a5d6d9edcbcb48b86f3963a85d034eef3b"
+  },
+  "before": {
+    "state": "pending",
+    "completedAt": null,
+    "dishVersion": "0a874c7a214d14bcf65c60cfe2bd2bb1af26f864ab00e463a9528eaa3f5c84f9",
+    "revision": "592b044df40ecd22b2b40f0cdd547ba3f60f15685c63d750d09a68bdd16c694a",
+    "snapshot": "592b044df40ecd22"
+  },
+  "at": "2026-11-01T07:49:22.057747+00:00"
+}

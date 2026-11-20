@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1EM4y1c79V",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20都一处",
+    "name": "都一处烧麦馆(前门总店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市东城区前门大街38号",
+    "addressCandidates": [],
+    "longitude": 116.398,
+    "latitude": 39.8972,
+    "coverImage": "assets/images/covers/BV1EM4y1c79V.jpg",
+    "cuisine": "北京小吃",
+    "averagePrice": 368,
+    "totalSpend": 368,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1EM4y1c79V/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "京味三拼",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 42.0,
+        "description": "蜜汁小枣、肉皮冻、芥末墩三样拼一盘，另配一碗蘸汁；博主觉得小凉菜味挺正，芥末够冲。",
+        "image": "assets/images/analysis/BV1EM4y1c79V/dish-24d990efac41988d70fc.jpg",
+        "evidence": "京味三拼36啊；芥末墩儿，这芥末都能活；小凉菜可以，味挺正",
+        "priceEvidence": "京味三拼36啊",
+        "sourceTime": 42.0,
+        "imageTime": 72.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 42.0,
+            "evidence": "京味三拼36啊",
+            "source": "speech"
+          },
+          {
+            "price": 36.0,
+            "evidence": "京味三拼36啊",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 42.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "极品蟹黄烧麦",
+        "price": 128.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/屉",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 74.5,
+        "description": "一屉六个，单配蟹黄蘸料，馅是肉馅。",
+        "image": "assets/images/analysis/BV1EM4y1c79V/dish-407a6fe2634b333aec91.jpg",
+        "evidence": "极品蟹黄烧卖；一屉六个128；蟹黄那个烧卖单给配的蘸料；它里面的肉馅啊",
+        "priceEvidence": "一屉六个128",
+        "sourceTime": 73.5,
+        "imageTime": 76.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 128.0,
+            "currency": "CNY",
+            "time": 74.5,
+            "evidence": "一屉六个128",
+            "source": "speech"
+          },
+          {
+            "price": 128.0,
+            "evidence": "一屉六个128",
+            "unit": "元/屉",
+            "currency": "CNY",
+            "time": 74.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "马莲肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 17.0,
+        "description": "肉酥烂，一进嘴肉化了、汁水足。",
+        "image": "assets/images/analysis/BV1EM4y1c79V/dish-fa12422f8570d1283f76.jpg",
+        "evidence": "马莲肉48块钱；肉酥烂；一进嘴肉化了汁",
+        "priceEvidence": "马莲肉48块",
+        "sourceTime": 17.0,
+        "imageTime": 18.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 17.0,
+            "evidence": "马莲肉48块",
+            "source": "speech"
+          },
+          {
+            "price": 48.0,
+            "evidence": "马莲肉48块",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 17.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊肉大葱",
+        "price": 52.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 108.0,
+        "description": "皮用的是买来的烧饼皮，肉馅现捏，整体不错。",
+        "image": "assets/images/analysis/BV1EM4y1c79V/dish-06990977b73c8c8959a6.jpg",
+        "evidence": "一个羊肉大葱52块钱；这个花啊就是少买的皮；那么大家烧饼皮自己肉馅一捏；整体是不错",
+        "priceEvidence": "羊肉大葱52块",
+        "sourceTime": 108.0,
+        "imageTime": 107.146,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 52.0,
+            "currency": "CNY",
+            "time": 108.0,
+            "evidence": "羊肉大葱52块",
+            "source": "speech"
+          },
+          {
+            "price": 52.0,
+            "evidence": "羊肉大葱52块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 108.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1EM4y1c79V",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "fe100d7030d94a4be172633b84c9dedd61ed822faa33f80de2dc9a8c4c4ebb3b"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.393287+00:00"
+}

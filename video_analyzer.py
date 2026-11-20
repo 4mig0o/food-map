@@ -22,7 +22,7 @@ from pathlib import Path
 from urllib.parse import urlencode, urljoin, urlparse
 from urllib.request import Request, urlopen
 from analysis_jobs import AnalysisCancelled, AnalysisJobManager
-from bilibili_client import auth_headers, get_cookie, sign_params
+from bilibili_client import BilibiliError, auth_headers, get_cookie, sign_params
 
 try:
     import requests
@@ -69,9 +69,9 @@ CITY_PROVINCE = {
 }
 
 ANALYSIS_VERSION = "2026-10-27-v59-verbatim-name-recall"
-SUBTITLE_RULE_VERSION = "bilibili-subtitle-wbi-auth-fallback-v3"
 _SUBTITLE_CACHE = {}
-_SUBTITLE_NAV_CACHE = {"expires": 0.0, "data": None}
+SUBTITLE_RULE_VERSION = 2
+_SUBTITLE_NAV_CACHE = {"expires": 0.0, "data": None, "session": None}
 _WHISPER_MODELS = {}
 _OCR_ENGINE = None
 
@@ -370,53 +370,95 @@ def _subtitle_response_json(response):
 
 
 def _is_chinese_track(lan: str) -> bool:
-    """判断字幕轨是否为中文（含 B 站 AI 中文轨 ai-zh）。
-
-    B 站 AI 轨的 lan 形如 ai-zh / ai-en / ai-ar，直接 startswith("zh") 会漏掉 ai-zh，
-    导致 ai-zh 与 ai-ar 等一起排到后面、再按字母序选中 ai-ar（阿拉伯语）。
-    """
-    value = str(lan or "").strip().lower()
-    if value.startswith(("zh", "ai-zh")):
-        return True
-    # 兜底：ai-zh-Hans / zh-CN / ai-zh-hans 之类
-    return value.split("-", 1)[-1].startswith("zh") if value.startswith("ai-") else False
+    return bool(re.fullmatch(r"(?:ai-)?zh(?:[-_][a-z0-9]+)*", str(lan or "").strip().lower()))
 
 
-def _subtitle_navigation(video_url):
-    if _SUBTITLE_NAV_CACHE["expires"] > time.monotonic() and _SUBTITLE_NAV_CACHE["data"] is not None:
-        return _SUBTITLE_NAV_CACHE["data"]
+def subtitle_language_is_chinese(subtitle: dict) -> bool:
+    code = subtitle.get("languageCode")
+    if code:
+        return _is_chinese_track(code)
+    language = str(subtitle.get("language") or "")
+    return _is_chinese_track(language) or language.startswith(("中文", "简体中文", "繁體中文"))
+
+
+def subtitle_cache_policy() -> dict:
+    try:
+        auth_configured = bool(get_cookie())
+    except BilibiliError:
+        auth_configured = False
+    return {"selectionVersion": SUBTITLE_RULE_VERSION, "authConfigured": auth_configured}
+
+
+def subtitle_refresh_reason(subtitle: dict, policy: dict) -> str:
+    previous = subtitle.get("cachePolicy") or {}
+    status = subtitle.get("status")
+    if status == "auth-required":
+        return "auth-available" if policy["authConfigured"] else ""
+    if subtitle.get("language") and status in {"ok", "unverified"} and not subtitle_language_is_chinese(subtitle):
+        # This can be the best available track after a current-policy fetch. Retry
+        # older selections or when credentials become available.
+        if previous != policy:
+            return "foreign-track"
+    if not previous and status == "no-track" and policy["authConfigured"] and subtitle.get("loginState") != "valid":
+        return "auth-available"
+    if previous and previous.get("selectionVersion") != policy["selectionVersion"]:
+        return "selection-changed"
+    if status == "no-track" and previous and not previous.get("authConfigured") and policy["authConfigured"]:
+        return "auth-available"
+    return ""
+
+
+def _subtitle_navigation(video_url, cookie_key):
+    cached = dict(_SUBTITLE_NAV_CACHE)
+    if cached["session"] == cookie_key and cached["expires"] > time.monotonic() and cached["data"] is not None:
+        return cached["data"]
     url = "https://api.bilibili.com" + "/x/web-interface/nav"
     payload = _subtitle_response_json(_subtitle_request(url, video_url))
     data = payload.get("data") if isinstance(payload, dict) else None
     if isinstance(data, dict) and payload.get("code") == 0:
-        _SUBTITLE_NAV_CACHE.update(expires=time.monotonic() + 60, data=data)
+        _SUBTITLE_NAV_CACHE.update(expires=time.monotonic() + 60, data=data, session=cookie_key)
         return data
     return {"isLogin": False, "requestCode": payload.get("code") if isinstance(payload, dict) else None}
 
 
-def fetch_bilibili_subtitles(content: str, video_url: str, workdir: Path) -> dict:
-    result = {"status": "unavailable", "reasonCode": "unknown", "source": "", "language": "", "cues": [], "warnings": []}
-    bvid, cid = _video_bvid(content, video_url), resolve_content_id(content, video_url)
+def _subtitle_rate_limited(error):
+    code = getattr(getattr(error, "response", None), "status_code", None) or getattr(error, "code", None)
+    return code in (412, 429)
+
+
+def fetch_bilibili_subtitles(content: str, video_url: str, workdir: Path, *, cid_hint=None, save=True) -> dict:
+    result = {"status": "unavailable", "reasonCode": "unknown", "source": "", "language": "", "cues": [],
+              "warnings": [], "cachePolicy": subtitle_cache_policy()}
+    bvid = _video_bvid(content, video_url)
+    cid = str(cid_hint) if re.fullmatch(r"[0-9]+", str(cid_hint or "")) else resolve_content_id(content, video_url)
     if not bvid or not cid:
         result.update(status="invalid-payload", reasonCode="invalid-payload")
         result["warnings"].append("页面没有找到有效的视频编号，无法读取字幕。")
         return result
     try:
         cookie_key = hashlib.sha256(get_cookie().encode("utf-8")).hexdigest()
-    except Exception:
+    except BilibiliError:
         cookie_key = "unavailable"
-    cache_key = (bvid, str(cid), cookie_key)
+    cache_key = (bvid, str(cid), cookie_key, SUBTITLE_RULE_VERSION)
     cached = _SUBTITLE_CACHE.get(cache_key)
     if cached and cached["expires"] > time.monotonic():
         return dict(cached["result"])
     try:
-        nav = _subtitle_navigation(video_url)
-    except Exception:
-        nav = {"isLogin": False}
+        nav = _subtitle_navigation(video_url, cookie_key)
+    except Exception as error:
+        nav = {"isLogin": False, "requestCode": 412 if _subtitle_rate_limited(error) else None}
+    if nav.get("requestCode") in (-352, -412, -509, 412, 429):
+        result.update(status="rate-limited", reasonCode="rate-limited")
+        result["warnings"].append("B 站暂时限制了字幕请求；已停止重复请求。")
+        return result
     endpoints = []
     if isinstance(nav.get("wbi_img"), dict):
-        signed = sign_params({"bvid": bvid, "cid": cid}, nav["wbi_img"])
-        endpoints.append("https://api.bilibili.com" + "/x/player/wbi/v2?" + urlencode(signed))
+        try:
+            signed = sign_params({"bvid": bvid, "cid": cid}, nav["wbi_img"])
+        except BilibiliError:
+            pass
+        else:
+            endpoints.append("https://api.bilibili.com" + "/x/player/wbi/v2?" + urlencode(signed))
     endpoints.append("https://api.bilibili.com" + f"/x/player/v2?bvid={bvid}&cid={cid}")
     tracks, need_login, limited, bad_payload, network_error = [], False, False, False, False
 
@@ -454,8 +496,7 @@ def fetch_bilibili_subtitles(content: str, video_url: str, workdir: Path) -> dic
                 ))
                 break
         except Exception as exc:
-            response = getattr(exc, "response", None)
-            if getattr(response, "status_code", None) in (412, 429):
+            if _subtitle_rate_limited(exc):
                 limited = True
                 break
             network_error = True
@@ -501,12 +542,17 @@ def fetch_bilibili_subtitles(content: str, video_url: str, workdir: Path) -> dic
             result["warnings"].append("字幕轨道为空或格式无法识别；仍会继续识别烧录字幕。")
             return result
         result.update(status="ok", reasonCode="", source="bilibili-subtitle",
-                      language=str(selected.get("lan_doc") or selected.get("lan") or "zh"), cues=cues)
-        workdir.mkdir(parents=True, exist_ok=True)
-        AnalysisJobManager._write(workdir / "subtitle.json", result)
-    except Exception:
-        result.update(status="network-error", reasonCode="network-error")
-        result["warnings"].append("下载字幕内容失败；仍会继续识别烧录字幕。")
+                      language=str(selected.get("lan_doc") or selected.get("lan") or ""),
+                      languageCode=str(selected.get("lan") or ""), cues=cues)
+        if save:
+            AnalysisJobManager._write(workdir / "subtitle.json", result)
+    except Exception as error:
+        if _subtitle_rate_limited(error):
+            result.update(status="rate-limited", reasonCode="rate-limited")
+            result["warnings"].append("B 站暂时限制了字幕请求；已停止重复请求。")
+        else:
+            result.update(status="network-error", reasonCode="network-error")
+            result["warnings"].append("下载字幕内容失败；仍会继续识别烧录字幕。")
     return result
 
 
@@ -2582,6 +2628,46 @@ def run_media(url: str, page: str, workdir: Path, progress_callback=None, cancel
     return result
 
 
+def filter_store_and_location_candidates(candidates, filtered_mentions, fields, root):
+    kept, rejections = [], []
+    filtered = list(filtered_mentions)
+    store_name = normalize_dish_name(fields.get("name", ""))
+    for candidate in candidates:
+        name = candidate.get("name", "")
+        if is_location_name_candidate(name, fields):
+            reason, message = "location-name-not-dish", "店铺所在省市名不是菜品"
+        elif store_name and normalize_dish_name(name) == store_name:
+            quote = candidate.get("price") is not None and bool(candidate.get("priceEvidence")) and not candidate.get("priceConflict")
+            close_up = any(
+                isinstance(image, dict) and image.get("image")
+                and image.get("relation") == "visible-text"
+                and image.get("inCurrentPresentation")
+                and image.get("kind") == "detail-candidate"
+                and (root / image["image"]).is_file()
+                for image in candidate.get("imageCandidates", [])
+            )
+            if quote or close_up:
+                kept.append({**candidate, "reviewTier": "clue", "autoSelectable": False, "selected": False,
+                             "manualReviewRequired": True,
+                             "reviewReasons": [*(candidate.get("reviewReasons") or []), "store-name-dish-review"]})
+                continue
+            reason, message = "store-name-not-dish", "视频标题店名需要独立报价或菜品特写"
+        else:
+            kept.append(candidate)
+            continue
+        filtered.append({"name": name, "reason": reason, "text": message})
+        rejections.append({"name": name, "reason": reason})
+    return kept, filtered, rejections
+
+
+def read_analysis_result(path):
+    try:
+        result = json.loads(path.read_text(encoding="utf-8-sig"))
+        return result if isinstance(result, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
 def analyze_video(video: dict, root: Path | None = None, progress_callback=None, cancel_event=None) -> dict:
     def progress(stage, message):
         check_cancelled(cancel_event)
@@ -2593,23 +2679,36 @@ def analyze_video(video: dict, root: Path | None = None, progress_callback=None,
     video_id = str(video.get("id") or "unknown")
     workdir = root / "analysis-work" / video_id
     cache_file = workdir / "result.json"
-    saved = {}
-    try:
-        if cache_file.is_file():
-            saved = json.loads(cache_file.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        saved = {}
+    review_file = root / "analysis-results" / f"{video_id}.json"
+    saved = read_analysis_result(cache_file)
+    review_copy = read_analysis_result(review_file)
     if not saved:
-        saved_path = root / "analysis-results" / f"{video_id}.json"
-        try:
-            if saved_path.is_file():
-                saved = json.loads(saved_path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
-            saved = {}
+        saved = review_copy
     parts = fingerprint_parts(root)
     fingerprint = analysis_fingerprint(root, parts)
-    if not video.get("forceAnalysis") and saved.get("analysisVersion") == ANALYSIS_VERSION and saved.get("analysisComplete") and saved.get("analysisFingerprint") == fingerprint:
-        return saved
+    if not video.get("forceAnalysis") and saved.get("analysisComplete"):
+        subtitle = saved.get("subtitle") or {}
+        reason = subtitle_refresh_reason(subtitle, subtitle_cache_policy())
+        if reason and isinstance(saved.get("ocr"), dict) and saved["ocr"].get("items"):
+            from refresh_cached_subtitles import refresh_result
+            progress("subtitle", "正在复用烧录字幕 OCR，仅重读 B 站字幕轨道")
+            # Review tools can curate analysis-results independently of the
+            # working copy. Replay against what the reviewer actually sees.
+            reviewed_ocr = review_copy.get("ocr")
+            review_base = review_copy if isinstance(reviewed_ocr, dict) and reviewed_ocr.get("items") else saved
+            review_subtitle = review_base.get("subtitle") or {}
+            if review_subtitle.get("usableForDishes") and subtitle_language_is_chinese(review_subtitle):
+                return review_base
+            refreshed, outcome = refresh_result(root, video_id, review_base)
+            check_cancelled(cancel_event)
+            if refreshed is not None:
+                AnalysisJobManager._write(cache_file, refreshed)
+                AnalysisJobManager._write(workdir / "subtitle.json", refreshed["subtitle"])
+                return refreshed
+            return {**review_base, "warnings": [*review_base.get("warnings", []),
+                                                f"字幕刷新未通过（{outcome['status']}），已保留原分析候选。"]}
+        if saved.get("analysisVersion") == ANALYSIS_VERSION and saved.get("analysisFingerprint") == fingerprint:
+            return saved
     local_video = workdir / "video.m4s"
     local_audio = workdir / "audio.m4s"
     page = ""
@@ -2632,21 +2731,9 @@ def analyze_video(video: dict, root: Path | None = None, progress_callback=None,
     title = title or video.get("title", "")
     fields = title_fields(title, root)
     media = run_media(url, page, workdir, progress, cancel_event)
-    dish_candidates = []
-    filtered_mentions = list(media.get("filteredMentions", []))
-    candidate_rejections = []
-    store_name_key = normalize_dish_name(fields.get("name", ""))
-    for candidate in media.get("dishCandidates", []):
-        candidate_key = normalize_dish_name(candidate.get("name", "")) if isinstance(candidate, dict) else ""
-        if store_name_key and candidate_key == store_name_key:
-            filtered_mentions.append({"name": candidate.get("name", ""), "reason": "store-name-not-dish", "text": "视频标题店名不能直接作为菜品"})
-            candidate_rejections.append({"name": candidate.get("name", ""), "reason": "store-name-not-dish"})
-            continue
-        if is_location_name_candidate(candidate.get("name", ""), fields):
-            filtered_mentions.append({"name": candidate.get("name", ""), "reason": "location-name-not-dish", "text": "店铺所在省市名不是菜品"})
-            candidate_rejections.append({"name": candidate.get("name", ""), "reason": "location-name-not-dish"})
-            continue
-        dish_candidates.append(candidate)
+    dish_candidates, filtered_mentions, candidate_rejections = filter_store_and_location_candidates(
+        media.get("dishCandidates", []), media.get("filteredMentions", []), fields, root
+    )
     store_candidates = list(media.get("storeCandidates", []))
     title_candidate = title_store_candidate(title, fields)
     if title_candidate and not any(item.get("name") == title_candidate.get("name") for item in store_candidates):
@@ -2704,7 +2791,8 @@ def analyze_video(video: dict, root: Path | None = None, progress_callback=None,
     try:
         from dish_images import LocalFrameScorer
         from dish_pick import PICK_VERSION, harvest_data
-        picked, _, _ = harvest_data(result, shop=fields.get("name", ""),
+        automatic = [item for item in result["dishCandidates"] if not item.get("manualReviewRequired")]
+        picked, _, _ = harvest_data({**result, "dishCandidates": automatic}, shop=fields.get("name", ""),
                                     scorer=LocalFrameScorer(root), workdir=workdir)
         result["pickedDishes"] = picked
         result["pickedSummary"] = {
@@ -2752,7 +2840,7 @@ def analyze_video(video: dict, root: Path | None = None, progress_callback=None,
     result["analysisRevision"] = hashlib.sha256(json.dumps(revision_payload, sort_keys=True, separators=(",", ":")).encode("utf-8")).hexdigest()
     workdir.mkdir(parents=True, exist_ok=True)
     if result["analysisComplete"] or result["screenshots"] or result["ocr"].get("items"):
-        cache_file.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        AnalysisJobManager._write(cache_file, result)
     return result
 
 

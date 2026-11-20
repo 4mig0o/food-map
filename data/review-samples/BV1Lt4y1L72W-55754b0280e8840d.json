@@ -1,0 +1,261 @@
+{
+  "restaurant": {
+    "id": "video-BV1Lt4y1L72W",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/杭州%20杭州酒家",
+    "name": "杭州酒家(延安路总店)",
+    "province": "浙江",
+    "city": "杭州",
+    "address": "浙江省杭州市上城区延安路205号1-3层",
+    "addressCandidates": [],
+    "longitude": 120.1638,
+    "latitude": 30.2476,
+    "coverImage": "assets/images/covers/BV1Lt4y1L72W.jpg",
+    "cuisine": "杭帮菜",
+    "averagePrice": 186,
+    "totalSpend": 186,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1Lt4y1L72W/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "干菜东坡肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 33.313,
+        "description": "",
+        "image": "assets/images/analysis/BV1Lt4y1L72W/dish-e49a9fc8f854286e1d46.jpg",
+        "evidence": "干菜东坡肉48",
+        "priceEvidence": "干菜东坡肉48",
+        "sourceTime": 33.313,
+        "imageTime": 33.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 33.313,
+            "evidence": "干菜东坡肉48",
+            "source": "speech"
+          },
+          {
+            "price": 48.0,
+            "evidence": "干菜东坡肉48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 33.313
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "手撕香酥鸭",
+        "price": 46.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 64.813,
+        "description": "手撕成一盘，皮很薄；博主说吃的是那个味儿，带一点酒香。",
+        "image": "assets/images/analysis/BV1Lt4y1L72W/dish-8b2dc043af901e73f4f2.jpg",
+        "evidence": "手撕香酥鸭；撕的一盘薄的一块皮；吃的是那个味儿，你也在有那个花点儿的香味",
+        "priceEvidence": "手撕香酥鸭46",
+        "sourceTime": 64.813,
+        "imageTime": 64.313,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 64.813,
+            "evidence": "手撕香酥鸭46",
+            "source": "speech"
+          },
+          {
+            "price": 46.0,
+            "evidence": "手撕香酥鸭46",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 64.813
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "肉酱蒸蛋",
+        "price": 19.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 98.0,
+        "description": "蒸得很嫩的鸡蛋糕，上面只有一点肉酱；19 元。",
+        "image": "assets/images/analysis/BV1Lt4y1L72W/dish-d1acd536ee7ff0336630.jpg",
+        "evidence": "这个叫肉酱蒸蛋；也十九块钱；这光有蛋，肉酱呢；就是蒸了个鸡蛋糕",
+        "priceEvidence": "也19",
+        "sourceTime": 96.0,
+        "imageTime": 96.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 19.0,
+            "currency": "CNY",
+            "time": 98.0,
+            "evidence": "也19",
+            "source": "speech"
+          },
+          {
+            "price": 19.0,
+            "evidence": "也19",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 98.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "盐水门腔",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 131.813,
+        "description": "门腔就是猪舌，盐水白切，夹一筷子蘸底下汁吃。",
+        "image": "assets/images/analysis/BV1Lt4y1L72W/dish-48b16976d2e494a1095b.jpg",
+        "evidence": "盐水门腔36；而且门腔就是舌头；弄一筷子底下蘸点汁的",
+        "priceEvidence": "盐水门腔36",
+        "sourceTime": 131.813,
+        "imageTime": 139.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 131.813,
+            "evidence": "盐水门腔36",
+            "source": "speech"
+          },
+          {
+            "price": 36.0,
+            "evidence": "盐水门腔36",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 131.813
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "松丝汤包",
+        "price": 18.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/屉",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 154.813,
+        "description": "18 元一屉，松针（松丝）垫底；博主说就是个普普通通的小笼。",
+        "image": "assets/images/analysis/BV1Lt4y1L72W/dish-ec15fb463e2c1327569d.jpg",
+        "evidence": "松丝汤包18；它叫松丝汤包，松丝就是这个；这不就是个普普通通的小笼吗；小龙就是小龙，为什么叫汤包呢",
+        "priceEvidence": "18",
+        "sourceTime": 150.0,
+        "imageTime": 150.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 154.813,
+            "evidence": "18",
+            "source": "speech"
+          },
+          {
+            "price": 18.0,
+            "evidence": "18",
+            "unit": "元/屉",
+            "currency": "CNY",
+            "time": 154.813
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "杭州熏鱼",
+        "price": 19.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 14.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1Lt4y1L72W/dish-1d1a104e78ebe6dc2e9d.jpg",
+        "evidence": "杭州熏鱼19",
+        "priceEvidence": "杭州熏鱼19",
+        "sourceTime": 14.0,
+        "imageTime": 12.813,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 19.0,
+            "currency": "CNY",
+            "time": 14.0,
+            "evidence": "杭州熏鱼19",
+            "source": "speech"
+          },
+          {
+            "price": 19.0,
+            "evidence": "杭州熏鱼19",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 14.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1Lt4y1L72W",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "c1a12dd68df51cbbc391cb48807d0a9eb92a48d431469a74c7488691d09584cd"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.302665+00:00"
+}

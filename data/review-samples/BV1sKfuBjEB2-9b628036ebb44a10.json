@@ -1,0 +1,203 @@
+{
+  "restaurant": {
+    "id": "video-BV1sKfuBjEB2",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%20%E6%BE%B3%E6%B4%B2%E7%89%9B%E5%A5%B6%E5%85%AC%E5%8F%B8%20%E5%9C%B0%E5%9D%80",
+    "name": "澳洲牛奶公司",
+    "province": "香港",
+    "city": "香港",
+    "address": "香港九龙佐敦白加士街47–49号地下",
+    "addressCandidates": [],
+    "longitude": 114.1718,
+    "latitude": 22.3051,
+    "coverImage": "assets/images/covers/BV1sKfuBjEB2.jpg",
+    "cuisine": "港式茶餐厅",
+    "averagePrice": 110,
+    "totalSpend": 110,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1sKfuBjEB2",
+    "dishes": [
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "35块"
+          }
+        ],
+        "name": "蛋白炖鲜奶",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 71.0,
+        "description": "有奶香，带甜味。",
+        "image": "assets/images/analysis/BV1sKfuBjEB2/dish-92ec62322d302263e66a.jpg",
+        "evidence": "约70秒烧录字幕：这个叫蛋白炖鲜奶；图片取甜品特写",
+        "priceEvidence": "35块",
+        "sourceTime": 70.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "HKD",
+            "time": 71.0,
+            "evidence": "35块",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "HKD",
+            "time": 115.25,
+            "evidence": "蛋白燉鮮奶 35元（墙面海报）",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "HKD",
+            "time": 71.0,
+            "evidence": "35块",
+            "unit": "港币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "鮮油多士/方飽 22.00"
+          }
+        ],
+        "name": "方包",
+        "price": 22.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 115.25,
+        "description": "品尝阶段明确说明方包夹黄油，图片取方包上桌和掰开后的近景。",
+        "image": "assets/images/analysis/BV1sKfuBjEB2/dish-f467f2a5e53932d577a4.jpg",
+        "evidence": "约99—113秒烧录字幕/语音：方包里面加了一片黄油；图片取上桌近景",
+        "priceEvidence": "鮮油多士/方飽 22.00",
+        "sourceTime": 113.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 22.0,
+            "currency": "HKD",
+            "time": 115.25,
+            "evidence": "鮮油多士/方飽 22.00",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "HKD",
+            "time": 115.25,
+            "evidence": "鮮油多士/方飽 22.00",
+            "unit": "港币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "杏汁炖鸡蛋",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 151.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1sKfuBjEB2/dish-a4ac33b910dd48de1284.jpg",
+        "evidence": "烧录字幕：杏汁炖鸡蛋35块",
+        "priceEvidence": "烧录字幕：杏汁炖鸡蛋35块",
+        "sourceTime": 152.5,
+        "imageTime": 152.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "HKD",
+            "time": 151.5,
+            "evidence": "烧录字幕：杏汁炖鸡蛋35块",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "currency": "HKD",
+            "time": 151.5,
+            "evidence": "烧录字幕：杏汁炖鸡蛋35块",
+            "unit": "港币"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鲜油多士",
+        "price": 22.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 115.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1sKfuBjEB2/dish-d245251ab0a48b4b543f.jpg",
+        "evidence": "115.5秒菜单牌「鲜油多士/方飽 .. 22.00」，博主手指正指这一行，字幕「22块」",
+        "priceEvidence": "115.5秒菜单牌「鲜油多士/方飽 .. 22.00」，博主手指正指这一行，字幕「22块」",
+        "sourceTime": 91.5,
+        "imageTime": 115.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 22.0,
+            "currency": "CNY",
+            "time": 115.5,
+            "evidence": "115.5秒菜单牌「鲜油多士/方飽 .. 22.00」，博主手指正指这一行，字幕「22块」",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 22.0,
+            "evidence": "115.5秒菜单牌「鲜油多士/方飽 .. 22.00」，博主手指正指这一行，字幕「22块」",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 115.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1sKfuBjEB2",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "90d34adf1d297b992c34efddc1e0d12e379b1a960cdade708205cebd02533bec"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.905253+00:00"
+}

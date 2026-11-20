@@ -1,0 +1,121 @@
+{
+  "restaurant": {
+    "id": "video-BV1NQ4y1w74V",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/沈阳%20老四季抻面%20十三纬路",
+    "name": "老四季抻面(十三纬路店)",
+    "province": "辽宁",
+    "city": "沈阳",
+    "address": "辽宁省沈阳市和平区十三纬路20号",
+    "addressCandidates": [],
+    "longitude": 123.4241,
+    "latitude": 41.7876,
+    "coverImage": "assets/images/covers/BV1NQ4y1w74V.jpg",
+    "cuisine": "东北面食",
+    "averagePrice": 27,
+    "totalSpend": 27,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1NQ4y1w74V/",
+    "dishes": [
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "鸡架",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1NQ4y1w74V/dish-1c23c375de3cca2cc6b6.jpg",
+        "evidence": "大鸡架就是两",
+        "priceEvidence": "",
+        "sourceTime": 25.0,
+        "imageTime": 26.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 8.0,
+            "currency": "UNKNOWN",
+            "time": 26.5,
+            "evidence": "大的8块小的7块",
+            "source": "ocr",
+            "verification": "amount-or-name-association-unconfirmed",
+            "variant": "大",
+            "quantity": 2.0
+          },
+          {
+            "price": 7.0,
+            "currency": "UNKNOWN",
+            "time": 26.5,
+            "evidence": "大的8块小的7块",
+            "source": "ocr",
+            "verification": "amount-or-name-association-unconfirmed",
+            "quantityUnit": "个",
+            "variant": "小",
+            "quantity": 1.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡汤面",
+        "price": 5.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 63.303,
+        "description": "",
+        "image": "assets/images/analysis/BV1NQ4y1w74V/dish-4f7b0eb5775cfdf6040b.jpg",
+        "evidence": "鸡汤面5",
+        "priceEvidence": "鸡汤面5",
+        "sourceTime": 63.303,
+        "imageTime": 64.803,
+        "variant": "二细",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 63.303,
+            "evidence": "鸡汤面5",
+            "source": "ocr",
+            "variant": "二细"
+          },
+          {
+            "price": 5.0,
+            "evidence": "鸡汤面5",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 63.303
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1NQ4y1w74V",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "cf1454d415073bcf5d7dcf15f4e40a477ce5f9c4981b89972645182db31a5c30"
+  },
+  "before": {},
+  "at": "2026-11-01T08:32:58.723232+00:00"
+}

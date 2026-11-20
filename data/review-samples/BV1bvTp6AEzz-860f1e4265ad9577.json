@@ -1,0 +1,306 @@
+{
+  "restaurant": {
+    "id": "video-BV1bvTp6AEzz",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://www.so.com/s?q=%E7%8E%89%E6%9E%97%20%E7%A6%8F%E7%BB%B5%E9%B8%AD",
+    "name": "黄弟福绵鸭粥（新桥总店）",
+    "province": "广西",
+    "city": "玉林",
+    "address": "广西玉林市福绵区X406号丽江商贸城西北侧约70米",
+    "addressCandidates": [],
+    "longitude": 110.106194,
+    "latitude": 22.526441,
+    "coverImage": "assets/images/covers/BV1bvTp6AEzz.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 166,
+    "totalSpend": 166,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1bvTp6AEzz",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "咸萝卜炒大肠",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 100.5,
+        "description": "小菜炒得不错。",
+        "image": "assets/images/analysis/BV1bvTp6AEzz/dish-0ff3755fa98ff204834e.jpg",
+        "images": [],
+        "evidence": "约99秒上菜特写烧录字幕：咸萝卜炒大肠；图片取该菜品近景",
+        "priceEvidence": "38块",
+        "sourceTime": 99.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 100.5,
+            "evidence": "38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 100.5,
+            "evidence": "38块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "炸肉",
+        "price": null,
+        "priceStatus": "unknown",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "口感酥，带有鲜味。",
+        "image": "assets/images/analysis/BV1bvTp6AEzz/dish-3d30bff553f885f90a6c.jpg",
+        "images": [],
+        "evidence": "约63—71秒上菜/品尝阶段明确出现炸肉；图片取上桌菜品画面",
+        "priceEvidence": "",
+        "sourceTime": 198.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "叉烧牛脾炸肉扣肉皮",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 35.767,
+        "description": "",
+        "image": "assets/images/analysis/BV1bvTp6AEzz/dish-3c3117538fae2cdfe415.jpg",
+        "images": [],
+        "evidence": "叉烧牛脾炸肉扣肉皮38块",
+        "priceEvidence": "叉烧牛脾炸肉扣肉皮38块",
+        "sourceTime": 35.767,
+        "imageTime": 32.767,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 35.767,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 35.5,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 35.267,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 35.0,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 34.767,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 34.5,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 34.267,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 34.0,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 33.767,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 33.5,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 33.267,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 33.0,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "UNKNOWN",
+            "time": 32.767,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 35.767,
+            "evidence": "叉烧牛脾炸肉扣肉皮38块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "福绵鸭",
+        "price": 41.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 127.017,
+        "description": "",
+        "image": "assets/images/analysis/BV1bvTp6AEzz/dish-1117a0450fea7c4d8970.jpg",
+        "images": [],
+        "evidence": "福绵鸭哈；点的是一斤哦；41块",
+        "priceEvidence": "41块",
+        "sourceTime": 125.5,
+        "imageTime": 127.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 41.0,
+            "currency": "CNY",
+            "time": 127.017,
+            "evidence": "41块",
+            "source": "ocr",
+            "unit": "元/斤"
+          },
+          {
+            "price": 41.0,
+            "currency": "CNY",
+            "time": 127.017,
+            "evidence": "41块",
+            "unit": "元/斤"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "隔山肉猪大肠小肚",
+        "price": 65.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 190.55,
+        "description": "",
+        "image": "assets/images/analysis/BV1bvTp6AEzz/dish-33e1e0ae4af25d9cd7d7.jpg",
+        "images": [],
+        "evidence": "隔山肉猪大肠小肚；65块一斤；我这是半斤",
+        "priceEvidence": "65块一斤",
+        "sourceTime": 190.05,
+        "imageTime": 189.05,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 65.0,
+            "currency": "CNY",
+            "time": 190.55,
+            "evidence": "65块一斤",
+            "source": "ocr",
+            "unit": "元/斤"
+          },
+          {
+            "price": 65.0,
+            "evidence": "65块一斤",
+            "unit": "元/斤",
+            "currency": "CNY",
+            "time": 190.55
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1bvTp6AEzz",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "e1fe34fc9cbb35840bba6dc177964b49144f9a3b94d46cf384b37974d17547a0"
+  },
+  "before": {
+    "state": "pending",
+    "completedAt": null,
+    "dishVersion": "f787c5e7bf6146853b029aacd43e1c78ebb570365daf60cfd4f2c84518a9a1ef",
+    "revision": "2caa07d6d46920ee1fdecae4b37eac6879181bb62112ccdbf3482085e5c12733",
+    "snapshot": "2caa07d6d46920ee"
+  },
+  "at": "2026-11-17T01:39:54.273857+00:00"
+}

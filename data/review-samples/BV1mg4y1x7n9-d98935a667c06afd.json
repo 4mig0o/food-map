@@ -1,0 +1,385 @@
+{
+  "restaurant": {
+    "id": "video-BV1mg4y1x7n9",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20新荣记%20金融街",
+    "name": "新荣记(金融街店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区太平桥大街25号华融大厦1层",
+    "addressCandidates": [],
+    "longitude": 116.3619,
+    "latitude": 39.9126,
+    "coverImage": "assets/images/covers/BV1mg4y1x7n9.jpg",
+    "cuisine": "台州菜",
+    "averagePrice": 1130,
+    "totalSpend": 1130,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1mg4y1x7n9/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄金脆带鱼",
+        "price": 188.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 102.8,
+        "description": "好吃；家里炸不出这个感觉来；不如台州总店，但确实是目前吃过最好吃的带鱼",
+        "image": "assets/images/analysis/BV1mg4y1x7n9/dish-e3f795de003a4f996538.jpg",
+        "evidence": "黄金脆带鱼188好吃吗；好吃；但是这个口味感觉家里炸不出这个感觉来；这个远不如他台州总店，但确实是我目前这辈子吃过最好吃的带鱼",
+        "priceEvidence": "黄金脆带鱼188",
+        "sourceTime": 102.8,
+        "imageTime": 104.796,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 102.8,
+            "evidence": "黄金脆带鱼188",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 188.0,
+            "currency": "CNY",
+            "time": 102.8,
+            "evidence": "黄金脆带鱼188",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香椿川豆瓣",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 118.1,
+        "description": "豆瓣有股香椿的味道；有人不喜欢，觉得味道怪；小时候不吃，岁数大了才吃",
+        "image": "assets/images/analysis/BV1mg4y1x7n9/dish-e90728171bf9631f42bc.jpg",
+        "evidence": "香椿川豆瓣198；这豆瓣味道确实有股香椿的味道；有的人不喜欢这个味道，觉得比较怪；小时候我也不吃，后来岁数大了再吃",
+        "priceEvidence": "香椿川豆瓣198",
+        "sourceTime": 118.1,
+        "imageTime": 118.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 118.1,
+            "evidence": "香椿川豆瓣198",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 118.1,
+            "evidence": "香椿川豆瓣198",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "脆皮妙龄鸽",
+        "price": 294.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 134.1,
+        "description": "鸽子挺香的，是目前吃过最好的烤乳鸽",
+        "image": "assets/images/analysis/BV1mg4y1x7n9/dish-960fc6bbe472c89e1210.jpg",
+        "evidence": "脆皮妙龄鸽294；这鸽子挺香的；这个也确实是我目前吃过最好的烤乳鸽",
+        "priceEvidence": "脆皮妙龄鸽294",
+        "sourceTime": 134.1,
+        "imageTime": 135.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 294.0,
+            "currency": "CNY",
+            "time": 134.1,
+            "evidence": "脆皮妙龄鸽294",
+            "source": "ocr",
+            "unit": "元/份"
+          },
+          {
+            "price": 294.0,
+            "currency": "CNY",
+            "time": 134.1,
+            "evidence": "脆皮妙龄鸽294",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "黄鱼",
+        "price": 1980.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/斤",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 77.8,
+        "description": "就是四个字，太好吃了；北方吃的黄花鱼多是冻货，和活鱼差得远；第一次吃品质这么高的黄鱼",
+        "image": "assets/images/analysis/BV1mg4y1x7n9/dish-cd6ed294012f2bd39f40.jpg",
+        "evidence": "它是1980一斤；就是四个字，太好吃了；北方人吃的黄花鱼都是重冻货，和这活鱼相差忒大；我第一次吃品质这么高的黄鱼",
+        "priceEvidence": "它是1980一斤",
+        "sourceTime": 152.0,
+        "imageTime": 153.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 1980.0,
+            "currency": "CNY",
+            "time": 77.8,
+            "evidence": "它是1980一斤",
+            "source": "ocr",
+            "unit": "元/斤"
+          },
+          {
+            "price": 1980.0,
+            "currency": "CNY",
+            "time": 77.8,
+            "evidence": "它是1980一斤",
+            "unit": "元/斤"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "春笋红烧牛肉",
+        "price": 798.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 171.2,
+        "description": "一共八块，合100块一块；牛肉品质很好；有点凉，热吃会更好",
+        "image": "assets/images/analysis/BV1mg4y1x7n9/dish-bde8e4ac2a88930eca79.jpg",
+        "evidence": "春笋红烧牛肉798；100块钱一块；牛肉确实就是品质很好；有点凉，我感觉热吃会好一点",
+        "priceEvidence": "春笋红烧牛肉798",
+        "sourceTime": 171.2,
+        "imageTime": 173.296,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 798.0,
+            "currency": "CNY",
+            "time": 171.2,
+            "evidence": "春笋红烧牛肉798",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 798.0,
+            "currency": "CNY",
+            "time": 171.2,
+            "evidence": "春笋红烧牛肉798",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "冬去春来饭",
+        "price": 258.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 190.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1mg4y1x7n9/dish-a9a2f2ff619066d0b83d.jpg",
+        "evidence": "冬去春来饭258",
+        "priceEvidence": "冬去春来饭258",
+        "sourceTime": 190.5,
+        "imageTime": 190.129,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 190.5,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 190.379,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 190.296,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 190.129,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 190.0,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.879,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.796,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.629,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.5,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.396,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.296,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.213,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 189.0,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 188.963,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 188.796,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 188.713,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 188.5,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "currency": "UNKNOWN",
+            "time": 188.463,
+            "evidence": "冬去春来饭258",
+            "source": "ocr"
+          },
+          {
+            "price": 258.0,
+            "evidence": "冬去春来饭258",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 190.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1mg4y1x7n9",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ea2d1aff9c9c6f06ef4fe84e262850bcb935316fa8f5db386a87c44d6adc4d15"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.211658+00:00"
+}

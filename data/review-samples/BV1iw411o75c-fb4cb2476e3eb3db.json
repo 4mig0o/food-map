@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1iw411o75c",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20杏园餐厅",
+    "name": "杏园餐厅",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区西四北大街68号",
+    "addressCandidates": [],
+    "longitude": 116.3721,
+    "latitude": 39.9272,
+    "coverImage": "assets/images/covers/BV1iw411o75c.jpg",
+    "cuisine": "京味小吃",
+    "averagePrice": 204,
+    "totalSpend": 204,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1iw411o75c/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "糖醋里脊",
+        "price": 56.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 17.16,
+        "description": "外面挂的糊不是特别焦。",
+        "image": "assets/images/analysis/BV1iw411o75c/dish-3fe2bdc714fbd8fb073c.jpg",
+        "evidence": "糖醋里脊56块",
+        "priceEvidence": "糖醋里脊56块",
+        "sourceTime": 17.16,
+        "imageTime": 15.926,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 56.0,
+            "currency": "CNY",
+            "time": 17.16,
+            "evidence": "糖醋里脊56块",
+            "source": "video"
+          },
+          {
+            "price": 56.0,
+            "evidence": "糖醋里脊56块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 17.16
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "干炸丸子",
+        "price": 46.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 40.326,
+        "description": "不算外焦里嫩，吃起来没有肉味；蘸点料挺不错。",
+        "image": "assets/images/analysis/BV1iw411o75c/dish-e9bc6383fce5c3bd55d3.jpg",
+        "evidence": "干炸丸子46块",
+        "priceEvidence": "干炸丸子46块",
+        "sourceTime": 40.326,
+        "imageTime": 39.326,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 40.326,
+            "evidence": "干炸丸子46块",
+            "source": "video"
+          },
+          {
+            "price": 46.0,
+            "evidence": "干炸丸子46块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 40.326
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酱牛肉",
+        "price": 23.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 87.88,
+        "description": "23 块钱，但没几片。",
+        "image": "assets/images/analysis/BV1iw411o75c/dish-4963a7056de2b5ba3114.jpg",
+        "evidence": "酱牛肉23但没几片",
+        "priceEvidence": "酱牛肉23但没几片",
+        "sourceTime": 87.88,
+        "imageTime": 88.92,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 23.0,
+            "currency": "CNY",
+            "time": 87.88,
+            "evidence": "酱牛肉23但没几片",
+            "source": "video"
+          },
+          {
+            "price": 23.0,
+            "evidence": "酱牛肉23但没几片",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 87.88
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "过油肉",
+        "price": 49.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 60.32,
+        "description": "博主说这菜不赖，一看就是自己磨的花椒；过油肉里还放了海参。",
+        "image": "assets/images/analysis/BV1iw411o75c/dish-f46542641682e5dccbfb.jpg",
+        "evidence": "过油肉49啊",
+        "priceEvidence": "过油肉49啊",
+        "sourceTime": 60.32,
+        "imageTime": 61.36,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 49.0,
+            "currency": "CNY",
+            "time": 60.32,
+            "evidence": "过油肉49啊",
+            "source": "video"
+          },
+          {
+            "price": 49.0,
+            "evidence": "过油肉49啊",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 60.32
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1iw411o75c",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "39ad94712f7bb43d98fe7cdb1f8d53d52c04c1abd57e91f0167347b152dd1c00"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.235126+00:00"
+}

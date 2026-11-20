@@ -1,0 +1,113 @@
+{
+  "restaurant": {
+    "id": "video-BV1tbudzVELk",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/邯郸%20涛的饭店",
+    "name": "涛的饭店(有阁刘店)",
+    "province": "河北",
+    "city": "邯郸",
+    "address": "河北省邯郸市临漳县丛峰线柏鹤集乡人民政府北侧约220米",
+    "addressCandidates": [],
+    "longitude": 114.714736,
+    "latitude": 36.296426,
+    "coverImage": "assets/images/covers/BV1tbudzVELk.jpg",
+    "cuisine": "冀菜",
+    "averagePrice": 50,
+    "totalSpend": 50,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1tbudzVELk/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "皮渣鸡蛋",
+        "price": 15.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 68.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1tbudzVELk/dish-73c86cb802769e5785c3.jpg",
+        "evidence": "这个是15（皮渣鸡蛋）",
+        "priceEvidence": "这个是15（皮渣鸡蛋）",
+        "sourceTime": 36.0,
+        "imageTime": 36.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 15.0,
+            "currency": "CNY",
+            "time": 68.5,
+            "evidence": "这个是15（皮渣鸡蛋）",
+            "source": "ocr"
+          },
+          {
+            "price": 15.0,
+            "evidence": "这个是15（皮渣鸡蛋）",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 68.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烩酥肉",
+        "price": 35.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 70.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1tbudzVELk/dish-f94716cba341cc3f6238.jpg",
+        "evidence": "这个35（小酥肉）",
+        "priceEvidence": "这个35（小酥肉）",
+        "sourceTime": 17.5,
+        "imageTime": 80.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 35.0,
+            "currency": "CNY",
+            "time": 70.0,
+            "evidence": "这个35（小酥肉）",
+            "source": "ocr"
+          },
+          {
+            "price": 35.0,
+            "evidence": "这个35（小酥肉）",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 70.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为邯郸·涛的饭店；公开地图结果对应有阁刘店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1tbudzVELk",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "42c2707c2cbe54ca988f37c46579f3d4d0b47e6eb7efcf736ebc3253a9dec3eb"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.283334+00:00"
+}

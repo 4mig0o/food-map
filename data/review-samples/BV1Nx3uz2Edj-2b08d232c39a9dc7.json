@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV1Nx3uz2Edj",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/长沙%20水库十五栋",
+    "name": "水库十五栋饭店(桂花路店)",
+    "province": "湖南",
+    "city": "长沙",
+    "address": "湖南省长沙市雨花区桂花路桂花公园往东100米罗莎蛋糕路口内10米",
+    "addressCandidates": [],
+    "longitude": 113.011325,
+    "latitude": 28.176781,
+    "coverImage": "assets/images/covers/BV1Nx3uz2Edj.jpg",
+    "cuisine": "湘菜",
+    "averagePrice": 210,
+    "totalSpend": 210,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1Nx3uz2Edj/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "猫鱼蒸肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 36.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1Nx3uz2Edj/dish-1298700669931098182a.jpg",
+        "evidence": "叫猫鱼蒸肉48",
+        "priceEvidence": "叫猫鱼蒸肉48",
+        "sourceTime": 36.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 36.5,
+            "evidence": "叫猫鱼蒸肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "evidence": "叫猫鱼蒸肉48",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 36.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炒腰花",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 74.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1Nx3uz2Edj/dish-41ccd7813fa4c87d339a.jpg",
+        "evidence": "炒腰花58",
+        "priceEvidence": "炒腰花58",
+        "sourceTime": 74.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 74.0,
+            "evidence": "炒腰花58",
+            "source": "ocr"
+          },
+          {
+            "price": 58.0,
+            "evidence": "炒腰花58",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 74.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "白辣椒炒风吹肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 115.917,
+        "description": "",
+        "image": "assets/images/analysis/BV1Nx3uz2Edj/dish-ece1bff27a04b6d7de29.jpg",
+        "evidence": "白辣椒炒风吹肉48",
+        "priceEvidence": "白辣椒炒风吹肉48",
+        "sourceTime": 115.917,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 115.917,
+            "evidence": "白辣椒炒风吹肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "evidence": "白辣椒炒风吹肉48",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 115.917
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为长沙·水库十五栋；公开地图结果对应水库十五栋饭店。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1Nx3uz2Edj",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "c34e6533b48053d68c6407e8429ee015f545ad03adfdb6c4769d5f505713b8fb"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.542361+00:00"
+}

@@ -1,0 +1,224 @@
+{
+  "restaurant": {
+    "id": "video-BV12L411B76Y",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/长沙%20四方坪三十栋饭店",
+    "name": "四方坪三十栋饭店",
+    "province": "湖南",
+    "city": "长沙",
+    "address": "湖南省长沙市开福区四方坪商贸城30栋",
+    "addressCandidates": [],
+    "longitude": 113.0102,
+    "latitude": 28.2341,
+    "coverImage": "assets/images/covers/BV12L411B76Y.jpg",
+    "cuisine": "湘菜",
+    "averagePrice": 167,
+    "totalSpend": 167,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV12L411B76Y/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "三十栋炒卤肉",
+        "price": 37.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 48.5,
+        "description": "博主说这是湘菜版回锅肉，加工方法和川菜回锅肉一样。",
+        "image": "assets/images/analysis/BV12L411B76Y/dish-9c13afcce68e11595a31.jpg",
+        "evidence": "三十栋炒卤肉37；这个可以解释成为湘菜版的回锅肉，基本加工方法和回锅肉是一样的，非常像川菜那个回锅肉",
+        "priceEvidence": "三十栋炒卤肉37",
+        "sourceTime": 48.5,
+        "imageTime": 68.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 37.0,
+            "currency": "CNY",
+            "time": 48.5,
+            "evidence": "三十栋炒卤肉37",
+            "source": "speech"
+          },
+          {
+            "price": 37.0,
+            "evidence": "三十栋炒卤肉37",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 48.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "萝卜酸菜炒粉皮",
+        "price": 19.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 74.0,
+        "description": "19 元。博主说里面其实是萝卜干，不是酸菜，配粉皮炒。",
+        "image": "assets/images/analysis/BV12L411B76Y/dish-59228a8eb785f6f7834f.jpg",
+        "evidence": "萝卜干菜炒粉皮19；这不萝卜干吗，不是什么酸菜",
+        "priceEvidence": "萝卜酸菜炒粉皮19",
+        "sourceTime": 74.0,
+        "imageTime": 74.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 19.0,
+            "currency": "CNY",
+            "time": 74.0,
+            "evidence": "萝卜酸菜炒粉皮19",
+            "source": "speech"
+          },
+          {
+            "price": 19.0,
+            "evidence": "萝卜酸菜炒粉皮19",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 74.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酸包菜肉泥",
+        "price": 20.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 101.003,
+        "description": "博主觉得这菜只是不难吃；肉末给得太少，几乎吃不出肉味。",
+        "image": "assets/images/analysis/BV12L411B76Y/dish-265a5733d6fdf6c97ec3.jpg",
+        "evidence": "酸包菜肉泥20；没有很特殊，这菜不难吃，只是不难吃；说实话我都没吃出来肉味；肉末太少了",
+        "priceEvidence": "酸包菜肉泥20",
+        "sourceTime": 101.003,
+        "imageTime": 100.303,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 20.0,
+            "currency": "CNY",
+            "time": 101.003,
+            "evidence": "酸包菜肉泥20",
+            "source": "speech"
+          },
+          {
+            "price": 20.0,
+            "evidence": "酸包菜肉泥20",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 101.003
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "醋蒸鸡",
+        "price": 31.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 119.0,
+        "description": "鸡砍得比较碎，肉紧实有弹性，醋味明显，还放了野山椒。",
+        "image": "assets/images/analysis/BV12L411B76Y/dish-e3c4a67018ae28a7931b.jpg",
+        "evidence": "醋蒸鸡31；他家鸡砍的比较碎；肉紧实有弹性；他家这个有醋味；放野山椒",
+        "priceEvidence": "醋蒸鸡31",
+        "sourceTime": 119.0,
+        "imageTime": 119.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 31.0,
+            "currency": "CNY",
+            "time": 119.0,
+            "evidence": "醋蒸鸡31",
+            "source": "speech"
+          },
+          {
+            "price": 31.0,
+            "evidence": "醋蒸鸡31",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 119.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "大刀牛肉",
+        "price": 45.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 17.5,
+        "description": "小份 45 元；用的是牛腱，说白了就是卤牛肉切片。",
+        "image": "assets/images/analysis/BV12L411B76Y/dish-c49964f38fb15487f923.jpg",
+        "evidence": "大刀牛肉45，小份的；确实都是牛腱；说白了就是把酱牛肉、卤牛肉切成片",
+        "priceEvidence": "大刀牛肉45/小份",
+        "sourceTime": 17.5,
+        "imageTime": 18.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 45.0,
+            "currency": "CNY",
+            "time": 17.5,
+            "evidence": "大刀牛肉45/小份",
+            "source": "speech"
+          },
+          {
+            "price": 45.0,
+            "evidence": "大刀牛肉45/小份",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 17.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV12L411B76Y",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "0c3e99a312fd014fc5b03e10cf7b335302bca2d4b099fdd68c53c8d34f2b855c"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.518652+00:00"
+}

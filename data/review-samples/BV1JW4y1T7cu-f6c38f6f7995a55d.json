@@ -1,0 +1,142 @@
+{
+  "restaurant": {
+    "id": "video-BV1JW4y1T7cu",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20云和面馆",
+    "name": "云和面馆(华山路店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市长宁区华山路1603号",
+    "addressCandidates": [],
+    "longitude": 121.4361,
+    "latitude": 31.2065,
+    "coverImage": "assets/images/covers/BV1JW4y1T7cu.jpg",
+    "cuisine": "苏帮面",
+    "averagePrice": 148,
+    "totalSpend": 148,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1JW4y1T7cu/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "四喜烤麸",
+        "price": 28.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 91.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1JW4y1T7cu/dish-17b8b9c524ee8f8b0c6c.jpg",
+        "evidence": "四喜烤麸28",
+        "priceEvidence": "四喜烤麸28",
+        "sourceTime": 91.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 91.0,
+            "evidence": "四喜烤麸28",
+            "source": "ocr"
+          },
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 91.0,
+            "evidence": "四喜烤麸28",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "家乡咸鸡",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/大份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 49.74,
+        "description": "",
+        "image": "assets/images/analysis/BV1JW4y1T7cu/dish-10c7b9d53d746f10afb4.jpg",
+        "evidence": "家乡咸鸡大份98",
+        "priceEvidence": "家乡咸鸡大份98",
+        "sourceTime": 51.5,
+        "imageTime": null,
+        "variant": "大份",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 49.74,
+            "evidence": "家乡咸鸡大份98",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 52.99,
+            "evidence": "小份48半只鸡",
+            "source": "asr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 49.74,
+            "evidence": "家乡咸鸡大份98",
+            "unit": "元/大份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "澳龙秃黄油面",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1JW4y1T7cu/dish-3da156af6297bf55e16d.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价",
+        "priceEvidence": "",
+        "sourceTime": 119.0,
+        "imageTime": 121.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1JW4y1T7cu",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "67ac15d63df374a0e4c44892f84a1e0ac47b135120a29ab9c0f72f578eb2fff2"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.614667+00:00"
+}

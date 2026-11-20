@@ -1,0 +1,290 @@
+{
+  "restaurant": {
+    "id": "video-BV1fBmsBJENq",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20桑迪克",
+    "name": "SANDYQ桑迪克哈萨克民族餐厅",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市朝阳区亮马桥路甲40号1幢1层北段",
+    "addressCandidates": [],
+    "longitude": 116.480581,
+    "latitude": 39.957297,
+    "coverImage": "assets/images/covers/BV1fBmsBJENq.jpg",
+    "cuisine": "清真/西北菜",
+    "averagePrice": 714,
+    "totalSpend": 714,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1fBmsBJENq/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "牛骨髓",
+        "price": 129.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 117.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1fBmsBJENq/dish-9a9d45670dcbb34bbe74.jpg",
+        "evidence": "牛骨髓129",
+        "priceEvidence": "牛骨髓129",
+        "sourceTime": 117.75,
+        "imageTime": 116.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 129.0,
+            "currency": "CNY",
+            "time": 117.75,
+            "evidence": "牛骨髓129",
+            "source": "ocr"
+          },
+          {
+            "price": 129.0,
+            "currency": "CNY",
+            "time": 117.75,
+            "evidence": "牛骨髓129",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "家制奶酪馅包尔扎克",
+        "price": 69.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 67.25,
+        "description": "",
+        "image": "assets/images/analysis/BV1fBmsBJENq/dish-b181275f72a5dea7d5cc.jpg",
+        "evidence": "家制奶酪馅包尔扎克69",
+        "priceEvidence": "家制奶酪馅包尔扎克69",
+        "sourceTime": 67.25,
+        "imageTime": 67.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 67.25,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 67.0,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 66.95,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 66.75,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 66.5,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 66.45,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 66.25,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 66.0,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 65.75,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 65.5,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 65.25,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 65.0,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "currency": "UNKNOWN",
+            "time": 64.5,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "source": "ocr"
+          },
+          {
+            "price": 69.0,
+            "evidence": "家制奶酪馅包尔扎克69",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 67.25
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "马肉纳仁",
+        "price": 139.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 202.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1fBmsBJENq/dish-c1f8df715b0201c9b31d.jpg",
+        "evidence": "马肉纳仁139",
+        "priceEvidence": "马肉纳仁139",
+        "sourceTime": 202.5,
+        "imageTime": 201.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 202.5,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 202.25,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 202.0,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 201.833,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 201.75,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 201.5,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 201.25,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 201.0,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "currency": "UNKNOWN",
+            "time": 200.75,
+            "evidence": "马肉纳仁139",
+            "source": "ocr"
+          },
+          {
+            "price": 139.0,
+            "evidence": "马肉纳仁139",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 202.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为北京·桑迪克；公开地图结果对应 SANDYQ 桑迪克哈萨克民族餐厅。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1fBmsBJENq",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "40ddcf03b4a90ec8c689f39eda030c896f1ac6df79fa434d7857f180434192ff"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.068251+00:00"
+}

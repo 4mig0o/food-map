@@ -1,0 +1,215 @@
+{
+  "restaurant": {
+    "id": "video-BV1dG411j7eg",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/南昌%20私人D制",
+    "name": "私人D制(象山南路店)",
+    "province": "江西",
+    "city": "南昌",
+    "address": "江西省南昌市西湖区象山南路162号",
+    "addressCandidates": [],
+    "longitude": 115.8906,
+    "latitude": 28.6721,
+    "coverImage": "assets/images/covers/BV1dG411j7eg.jpg",
+    "cuisine": "赣菜",
+    "averagePrice": 238,
+    "totalSpend": 238,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1dG411j7eg/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "肉沫豆腐蒸蛋",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 51.313,
+        "description": "",
+        "image": "assets/images/analysis/BV1dG411j7eg/dish-20fd8e559f70ab9ce62d.jpg",
+        "evidence": "肉沫豆腐蒸蛋38",
+        "priceEvidence": "肉沫豆腐蒸蛋38",
+        "sourceTime": 51.313,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 51.313,
+            "evidence": "肉沫豆腐蒸蛋38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 51.313,
+            "evidence": "肉沫豆腐蒸蛋38",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鲫鱼仔",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 77.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1dG411j7eg/dish-79748659dd900eeda916.jpg",
+        "evidence": "鲫鱼仔68",
+        "priceEvidence": "鲫鱼仔68",
+        "sourceTime": 77.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 77.5,
+            "evidence": "鲫鱼仔68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 77.5,
+            "evidence": "鲫鱼仔68",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "茶树菇蒸扣肉",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 111.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1dG411j7eg/dish-cb299741561488998d4e.jpg",
+        "evidence": "茶树菇蒸扣肉58",
+        "priceEvidence": "茶树菇蒸扣肉58",
+        "sourceTime": 111.5,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 111.5,
+            "evidence": "茶树菇蒸扣肉58",
+            "source": "ocr"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 111.5,
+            "evidence": "茶树菇蒸扣肉58",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "小炒黄牛肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 30.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1dG411j7eg/dish-eec3cc3768050dfedb53.jpg",
+        "evidence": "小炒黄牛肉48",
+        "priceEvidence": "小炒黄牛肉48",
+        "sourceTime": 30.0,
+        "imageTime": 29.813,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 30.0,
+            "evidence": "小炒黄牛肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 29.813,
+            "evidence": "小炒黄牛肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 29.5,
+            "evidence": "小炒黄牛肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 29.313,
+            "evidence": "小炒黄牛肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "currency": "UNKNOWN",
+            "time": 29.0,
+            "evidence": "小炒黄牛肉48",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "evidence": "小炒黄牛肉48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 30.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1dG411j7eg",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "d221bdbb5546eff7b09335687fb2a37b7c52627f857dd2e52d0a70d9808f5f6f"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.156096+00:00"
+}

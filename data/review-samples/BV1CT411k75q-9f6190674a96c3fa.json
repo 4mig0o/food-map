@@ -1,0 +1,359 @@
+{
+  "restaurant": {
+    "id": "video-BV1CT411k75q",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20提督",
+    "name": "提督·TIDU(前门坊店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市东城区前门大街前门坊B2层",
+    "addressCandidates": [],
+    "longitude": 116.3985,
+    "latitude": 39.8973,
+    "coverImage": "assets/images/covers/BV1CT411k75q.jpg",
+    "cuisine": "北京菜",
+    "averagePrice": 928,
+    "totalSpend": 928,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1CT411k75q/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "宫爆Q弹明虾球",
+        "price": 189.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 27.306,
+        "description": "大虾球裹汁，博主说非常软嫩、虾仁 Q 弹。",
+        "image": "assets/images/analysis/BV1CT411k75q/dish-82f7aa719b2cd82f273e.jpg",
+        "images": [],
+        "evidence": "宫爆Q弹明虾球189",
+        "priceEvidence": "宫爆Q弹明虾球189",
+        "sourceTime": 27.306,
+        "imageTime": 27.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 189.0,
+            "currency": "CNY",
+            "time": 27.306,
+            "evidence": "宫爆Q弹明虾球189",
+            "source": "video"
+          },
+          {
+            "price": 189.0,
+            "currency": "CNY",
+            "time": 27.306,
+            "evidence": "宫爆Q弹明虾球189",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "招牌黑松露猪蹄煲",
+        "price": 149.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 50.79,
+        "description": "黑松露汁炖的猪蹄，博主说猪蹄也挺好吃。",
+        "image": "assets/images/analysis/BV1CT411k75q/dish-f4940284bc22335de6c4.jpg",
+        "images": [],
+        "evidence": "招牌黑松露猪蹄煲149",
+        "priceEvidence": "招牌黑松露猪蹄煲149",
+        "sourceTime": 50.79,
+        "imageTime": 54.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 149.0,
+            "currency": "CNY",
+            "time": 50.79,
+            "evidence": "招牌黑松露猪蹄煲149",
+            "source": "video"
+          },
+          {
+            "price": 149.0,
+            "currency": "CNY",
+            "time": 50.79,
+            "evidence": "招牌黑松露猪蹄煲149",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "主厨招牌荷香牛肋排",
+        "price": 299.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 87.0,
+        "description": "荷叶垫底的牛肋排，博主说有一点点松露的味道。",
+        "image": "assets/images/analysis/BV1CT411k75q/dish-f1666e0adf7a687ef99c.jpg",
+        "images": [],
+        "evidence": "主厨招牌荷香牛肋排299",
+        "priceEvidence": "主厨招牌荷香牛肋排299",
+        "sourceTime": 87.0,
+        "imageTime": 90.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 299.0,
+            "currency": "CNY",
+            "time": 87.0,
+            "evidence": "主厨招牌荷香牛肋排299",
+            "source": "video"
+          },
+          {
+            "price": 299.0,
+            "currency": "CNY",
+            "time": 87.0,
+            "evidence": "主厨招牌荷香牛肋排299",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "一口酥海鲜炸春卷",
+        "price": 79.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/四个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 166.07,
+        "description": "炸春卷四个配甜辣酱，博主说合 20 块钱一个。",
+        "image": "assets/images/analysis/BV1CT411k75q/dish-3a881f99ec56ced3e4a6.jpg",
+        "images": [],
+        "evidence": "一口酥海鲜炸春卷79 四个",
+        "priceEvidence": "一口酥海鲜炸春卷79 四个",
+        "sourceTime": 166.07,
+        "imageTime": 170.0,
+        "variant": "四个",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 166.07,
+            "evidence": "一口酥海鲜炸春卷79 四个",
+            "source": "video"
+          },
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 166.07,
+            "evidence": "一口酥海鲜炸春卷79 四个",
+            "unit": "元/四个"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "糖油饼",
+        "price": 22.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 189.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1CT411k75q/dish-a7c1899a89d8cd35ba24.jpg",
+        "images": [],
+        "evidence": "糖油饼22",
+        "priceEvidence": "糖油饼22",
+        "sourceTime": 189.0,
+        "imageTime": 188.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 189.0,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 188.806,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 188.706,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 188.5,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 188.466,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 188.306,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 188.206,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 188.0,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 187.966,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "UNKNOWN",
+            "time": 187.806,
+            "evidence": "糖油饼22",
+            "source": "ocr"
+          },
+          {
+            "price": 22.0,
+            "currency": "CNY",
+            "time": 189.0,
+            "evidence": "糖油饼22",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "半只鸭子五味三吃",
+        "price": 209.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": true,
+        "priceUnit": "元/半只",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 122.0,
+        "description": "半只鸭子五味三吃：第一吃鱼子酱烤鸭、第二吃传统鸭肉卷饼、第三吃魔芋烩酸萝卜鸭丝；半套 6 个卷 6 块皮",
+        "image": "assets/images/analysis/BV1CT411k75q/dish-3cc015a60435d69a384b.jpg",
+        "images": [
+          "assets/images/analysis/BV1CT411k75q/dish-716c2a2d0a747637651a.jpg",
+          "assets/images/analysis/BV1CT411k75q/dish-5e2427aa9f89534c8fe6.jpg",
+          "assets/images/analysis/BV1CT411k75q/dish-c9237d4d2f0157a8d80b.jpg",
+          "assets/images/analysis/BV1CT411k75q/dish-8fb64fdd1b8be4443332.jpg"
+        ],
+        "evidence": "122.0秒「五味三吃这半只鸭子是209」；124.5秒「半套鸭子就6个卷啊」；127.5秒「第一吃鱼子酱烤鸭」；161.5秒「第三吃魔芋烩酸萝卜鸭丝」",
+        "priceEvidence": "122.0秒「五味三吃这半只鸭子是209」；124.5秒「半套鸭子就6个卷啊」；127.5秒「第一吃鱼子酱烤鸭」；161.5秒「第三吃魔芋烩酸萝卜鸭丝」",
+        "sourceTime": 122.0,
+        "imageTime": 127.5,
+        "variant": "五味三吃（半只）",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 209.0,
+            "currency": "CNY",
+            "time": 122.0,
+            "evidence": "122.0秒「五味三吃这半只鸭子是209」；124.5秒「半套鸭子就6个卷啊」；127.5秒「第一吃鱼子酱烤鸭」；161.5秒「第三吃魔芋烩酸萝卜鸭丝」",
+            "source": "ocr",
+            "unit": "元/半只"
+          },
+          {
+            "price": 209.0,
+            "currency": "CNY",
+            "time": 122.0,
+            "evidence": "122.0秒「五味三吃这半只鸭子是209」；124.5秒「半套鸭子就6个卷啊」；127.5秒「第一吃鱼子酱烤鸭」；161.5秒「第三吃魔芋烩酸萝卜鸭丝」",
+            "unit": "元/半只"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "魔芋烩酸萝卜鸭丝",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1CT411k75q/dish-c9237d4d2f0157a8d80b.jpg",
+        "images": [],
+        "evidence": "161.5秒「第三吃魔芋烩酸萝卜鸭丝」——属「半只鸭子五味三吃」套餐（209 元），无独立报价",
+        "priceEvidence": "",
+        "sourceTime": 161.5,
+        "imageTime": 161.5,
+        "variant": "五味三吃之第三吃",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1CT411k75q",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "4780e7e529283ad5e1c88ec9d359bae8ffe8ac5dad91f618b2daed132595f8a8"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.172111+00:00"
+}

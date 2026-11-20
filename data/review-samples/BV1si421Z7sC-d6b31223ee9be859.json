@@ -1,0 +1,209 @@
+{
+  "restaurant": {
+    "id": "video-BV1si421Z7sC",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E8%BF%90%E5%9F%8E%20%E9%A9%AC%E5%B8%88%E9%85%92%E6%A5%BC",
+    "name": "马师酒楼(人民南路店)",
+    "province": "山西",
+    "city": "运城",
+    "address": "山西省运城市盐湖区中城街道人民南路30号（人民南路与府东街交汇处西北角）",
+    "addressCandidates": [],
+    "longitude": 111.01529,
+    "latitude": 35.02457,
+    "coverImage": "assets/images/covers/BV1si421Z7sC.jpg",
+    "cuisine": "晋菜",
+    "averagePrice": 127,
+    "totalSpend": 127,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1si421Z7sC/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "小酥肉",
+        "price": 32.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 27.813,
+        "description": "博主说这是从北京来的小酥肉。",
+        "image": "assets/images/analysis/BV1si421Z7sC/dish-8e76bbbb5addeb068513.jpg",
+        "evidence": "小酥肉32",
+        "priceEvidence": "小酥肉32",
+        "sourceTime": 27.813,
+        "imageTime": 67.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 32.0,
+            "currency": "CNY",
+            "time": 27.813,
+            "evidence": "小酥肉32",
+            "source": "video"
+          },
+          {
+            "price": 32.0,
+            "currency": "CNY",
+            "time": 27.813,
+            "evidence": "小酥肉32",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "双丝烩肉丸",
+        "price": 32.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 77.813,
+        "description": "配的是炸豆腐切的丝和海带丝；肉丸里掺的淀粉比较多。",
+        "image": "assets/images/analysis/BV1si421Z7sC/dish-5509815876ae41aff40b.jpg",
+        "evidence": "双丝烩肉丸32",
+        "priceEvidence": "双丝烩肉丸32",
+        "sourceTime": 77.813,
+        "imageTime": 77.813,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 32.0,
+            "currency": "CNY",
+            "time": 77.813,
+            "evidence": "双丝烩肉丸32",
+            "source": "video"
+          },
+          {
+            "price": 32.0,
+            "currency": "CNY",
+            "time": 77.813,
+            "evidence": "双丝烩肉丸32",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡丝水饺",
+        "price": 8.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 157.313,
+        "description": "店家最有名的菜之一；鸡丝用的是煮鸡汤的鸡、鸡架上的肉，配紫菜和香菜。",
+        "image": "assets/images/analysis/BV1si421Z7sC/dish-19af9735ca5308ac4dd1.jpg",
+        "evidence": "8块钱一碗",
+        "priceEvidence": "8块钱一碗",
+        "sourceTime": 155.81,
+        "imageTime": 162.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 157.313,
+            "evidence": "8块钱一碗",
+            "source": "video"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 157.313,
+            "evidence": "8块钱一碗",
+            "unit": "元/碗"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "风味鸡翅中",
+        "price": 5.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 201.879,
+        "description": "",
+        "image": "assets/images/analysis/BV1si421Z7sC/dish-7ce45967d635e36f8384.jpg",
+        "evidence": "五块钱一个",
+        "priceEvidence": "五块钱一个",
+        "sourceTime": 200.879,
+        "imageTime": 201.82,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 201.879,
+            "evidence": "五块钱一个",
+            "source": "ocr"
+          },
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 201.879,
+            "evidence": "五块钱一个",
+            "unit": "元/个"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "风葫芦",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1si421Z7sC/dish-b3675b481344e4709ade.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「海带的鲜味足微微有点那个」",
+        "priceEvidence": "",
+        "sourceTime": 113.0,
+        "imageTime": 113.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1si421Z7sC",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "0e0489b518fac51f4c457dacb2ffe7983e6f1ef05e55a45adf41da44d1386115"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.846047+00:00"
+}

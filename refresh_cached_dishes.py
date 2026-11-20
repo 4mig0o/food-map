@@ -36,8 +36,8 @@ from dish_table import aggregate as table_windows, extract as table_frames, pric
 from dish_tier import TIERS_VERSION, settle
 from evidence_buckets import build as build_buckets
 from review_progress import completed
-from video_analyzer import (ANALYSIS_VERSION, analysis_fingerprint, fingerprint_parts, is_location_name_candidate,
-                            normalize_dish_name, prepare_subtitle_candidate_for_review,
+from video_analyzer import (ANALYSIS_VERSION, analysis_fingerprint, filter_store_and_location_candidates, fingerprint_parts,
+                            prepare_subtitle_candidate_for_review,
                             scaled_frame_height, source_items)
 
 
@@ -51,7 +51,7 @@ def rebuild(data):
     return source_items("", visual, [], cues), visual
 
 
-def reextract(records, visual, fields):
+def reextract(records, visual, fields, root=None):
     """Extractor only: no frame scoring, so a replay stays cheap and stable."""
     result = extract_dish_evidence(records)
     # returns (candidates, reconciled_count) - the second value is an int, not a list
@@ -60,11 +60,10 @@ def reextract(records, visual, fields):
         if "bilibili-subtitle" in item.get("evidenceSource", ""):
             prepare_subtitle_candidate_for_review(item, visual)
     candidates, merged_ambiguous = merge_ambiguous_ocr_name_variants(candidates)
-    store = normalize_dish_name(fields.get("name", ""))
-    candidates = [c for c in candidates
-                  if not is_location_name_candidate(c.get("name", ""), fields)
-                  and normalize_dish_name(c.get("name", "")) != store]
-    result["candidates"] = candidates
+    result["candidates"], result["filteredMentions"], rejected = filter_store_and_location_candidates(
+        candidates, result["filteredMentions"], fields, root or Path(__file__).resolve().parent
+    )
+    result["candidateAudit"]["rejected"] = [*result["candidateAudit"].get("rejected", []), *rejected]
     result["reconciled"] = reconciled
     result["mergedAmbiguous"] = merged_ambiguous
     return result
@@ -236,6 +235,8 @@ def store(root, path, data, result, candidates, records, fingerprint, scorer, ba
     tier_tally = Counter()
     for item in candidates:
         bucket, _ = settle(item, groups, frames_scored=bool(profiles))
+        if item.get("manualReviewRequired"):
+            item["reviewTier"] = "clue"
         tier_tally[bucket] += 1
     for item in candidates:
         if item.get("reviewTier") == "clue":
@@ -245,7 +246,7 @@ def store(root, path, data, result, candidates, records, fingerprint, scorer, ba
                                   stored=None)
     # Same published list production builds, from the same inputs.
     from dish_pick import PICK_VERSION, harvest_data
-    picked, _, _ = harvest_data({**data, "dishCandidates": candidates},
+    picked, _, _ = harvest_data({**data, "dishCandidates": [c for c in candidates if not c.get("manualReviewRequired")]},
                                 shop=(data.get("fields") or {}).get("name", ""),
                                 scorer=scorer, workdir=work)
     data.update(analysisVersion=ANALYSIS_VERSION, analysisFingerprint=fingerprint,
@@ -303,7 +304,7 @@ def run(root, write=False, limit=None, ids=None, report=None):
             continue
         try:
             records, visual = rebuild(data)
-            result = reextract(records, visual, data.get("fields") or {})
+            result = reextract(records, visual, data.get("fields") or {}, root=root)
             candidates = result["candidates"]
             tables = summarise_tables(tables_of(data, records))
             stored = data.get("dishCandidates") or []

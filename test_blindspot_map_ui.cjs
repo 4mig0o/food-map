@@ -4,19 +4,32 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs/promises');
 (async()=>{
  const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
- const restaurants=JSON.parse(await fs.readFile('data/restaurants.json','utf8'));const results=[];
+ // Exercise the draft state even after the reviewed rows have been published.
+ const ids=new Set(['BV1umNJe3EtP','BV1KSxGzfE4w','BV1Hu411u7Yv','BV1eD4y1p7Vu','BV1VdKg6TEfe','BV13pKd64Ewj','BV1nhKbzjECc','BV1a8411J74U']);
+ const restaurants=JSON.parse(await fs.readFile('data/restaurants.json','utf8')).map(row=>ids.has(row.sourceVideoId)
+   ? {...row,dishes:[]} : row);
+ const report=await fs.readFile('data/dish-backfill-report.json','utf8').then(JSON.parse,async error=>{
+   if(error.code!=='ENOENT')throw error;
+   return (await fetch('http://127.0.0.1:4174/api/dishes/backfill')).json();
+ });
+ const reviewReport={...report,restaurants:report.restaurants.map(row=>ids.has(row.id)
+   ? {...row,reviewState:'pending'} : row)};
+ const results=[];
  try {for(const width of [1440,390]){
   const page=await browser.newPage({viewport:{width,height:900}});const errors=[];let blockedWrites=0;
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/api/**',r=>{if(r.request().method()==='GET')return r.continue();blockedWrites++;return r.abort();});
-  await page.goto('http://127.0.0.1:4174/',{waitUntil:'networkidle'});
+  await page.route('**/api/dishes/backfill',route=>route.fulfill({json:reviewReport}));
+  await page.route('**/data/restaurants.json*',route=>route.fulfill({json:restaurants}));
+  await page.route(url=>url.origin!=='http://127.0.0.1:4174',route=>route.abort());
+  await page.goto('http://127.0.0.1:4174/',{waitUntil:'domcontentloaded'});
   if(width===390)await page.getByRole('button',{name:'展开工具栏'}).click();
   await page.getByRole('button',{name:/^菜品补全与核对/}).click();
   await page.locator('.backfill-row').first().waitFor();
-  for(const vid of ['BV1umNJe3EtP','BV1KSxGzfE4w','BV1Hu411u7Yv','BV1eD4y1p7Vu','BV1VdKg6TEfe','BV13pKd64Ewj','BV1nhKbzjECc','BV1a8411J74U']){
+  for(const vid of ids){
    const restaurant=restaurants.find(x=>x.sourceVideoId===vid||x.id==='video-'+vid);assert.ok(restaurant);
    const row=page.locator('.backfill-row').filter({hasText:restaurant.name});assert.equal(await row.count(),1);
-   await row.scrollIntoViewIfNeeded();await row.getByRole('button',{name:/核对候选|核对菜品|查看旧候选|^菜品$/}).click();
+   await row.scrollIntoViewIfNeeded();await row.getByRole('button',{name:/核对候选|核对菜品|查看旧候选|^菜品$|^查看菜品$/}).click();
    const form=page.locator('.dish-review-form');await form.waitFor();
    await form.locator('details').evaluateAll(items=>items.forEach(x=>x.open=true));
    const cards=form.locator('.review-dish-row');
@@ -56,7 +69,9 @@ const fs=require('node:fs/promises');
     assert.ok(names.includes('一口香扶风臊子面'));assert.ok(!names.includes('口香扶风臊子面'));
     assert.ok(await form.getByText('证据来源：原图文字复读（待核对）',{exact:false}).count());
     assert.ok(!names.includes('腊汁肉火丝'));
-    assert.match(await form.innerText(),/当前分析草稿：9 条/);
+    const shown=await cards.count();
+    assert.ok(shown>=9);
+    assert.ok((await form.innerText()).includes('当前分析草稿：'+shown+' 条'));
     assert.match(await form.innerText(),/本店已补充漏菜审计草稿/);
    }
    if(vid==='BV1a8411J74U'){

@@ -1,0 +1,138 @@
+"""Durable transactions for the published restaurant data and its companion files."""
+
+import json
+import os
+import re
+import shutil
+import tempfile
+from contextlib import contextmanager
+from datetime import datetime
+from pathlib import Path
+
+TRANSACTION = "data/.restaurant-transaction.json"
+COMPANION_FILES = (
+    "dish-review-history.json",
+    "review-completion-intents.json",
+    "dish-review-progress.json",
+    "pending-videos.json",
+    "store-expansion-restaurants.json",
+)
+TRANSACTION_FILES = ("restaurants.json", "confirmed-restaurants.json", *COMPANION_FILES)
+
+
+def read_json(path):
+    if not path.is_file():
+        return None
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def write_json(path, data):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            "w", encoding="utf-8", dir=path.parent, prefix=f".{path.name}.",
+            suffix=".tmp", delete=False,
+        ) as handle:
+            temporary = Path(handle.name)
+            indent = 1 if path.name == "store-expansion-restaurants.json" else 2
+            json.dump(data, handle, ensure_ascii=False, indent=indent)
+            handle.write("\n")
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+
+
+def backup_file(root, path):
+    path = Path(path)
+    if not path.is_file():
+        return None
+    directory = root / "data/backups"
+    directory.mkdir(parents=True, exist_ok=True)
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+    backup = directory / f"{path.stem}-{stamp}{path.suffix}"
+    shutil.copy2(path, backup)
+    return backup
+
+
+@contextmanager
+def write_session(root):
+    """A server or an offline maintenance command owns the workspace writer."""
+    lock_path = root / "data/.food-map-write.lock"
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with lock_path.open("a+b") as handle:
+        if os.name == "nt":
+            import msvcrt
+            handle.seek(0)
+            acquire = lambda: msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+            release = lambda: msvcrt.locking(handle.fileno(), msvcrt.LK_UNLCK, 1)
+        else:
+            import fcntl
+            acquire = lambda: fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            release = lambda: fcntl.flock(handle, fcntl.LOCK_UN)
+        try:
+            acquire()
+        except OSError as error:
+            raise RuntimeError("Stop the Food Map server before running offline maintenance.") from error
+        try:
+            yield
+        finally:
+            handle.seek(0)
+            release()
+
+
+def compatibility_copy(rows):
+    if not isinstance(rows, list):
+        raise ValueError("restaurants.json must contain a list")
+    by_video = {}
+    for row in rows:
+        video_id = row.get("sourceVideoId")
+        if not isinstance(video_id, str) or not re.fullmatch(r"BV[A-Za-z0-9]{10}", video_id):
+            raise ValueError("Invalid published restaurant ID")
+        if video_id in by_video:
+            raise ValueError(f"Duplicate published restaurant {video_id}")
+        by_video[video_id] = row
+    return by_video
+
+
+def recover(root):
+    """Replay the entire prepared transaction. Replaying after a second interruption is safe."""
+    journal = root / TRANSACTION
+    if not journal.exists():
+        return False
+    documents = read_json(journal)
+    if (not isinstance(documents, dict) or not documents
+            or set(documents).difference(TRANSACTION_FILES)):
+        raise RuntimeError("Invalid restaurant transaction journal")
+    for name, value in documents.items():
+        write_json(root / "data" / name, value)
+    journal.unlink()
+    return True
+
+
+def save_restaurants(root, rows, extras=None):
+    """Call with the workspace writer reserved and from within the service data lock."""
+    extras = dict(extras or {})
+    if set(extras).difference(COMPANION_FILES):
+        raise ValueError("Unsupported restaurant transaction companion file")
+    recover(root)
+    canonical = compatibility_copy(rows)
+    prior = read_json(root / "data/confirmed-restaurants.json")
+    if isinstance(prior, dict):
+        projected = {key: canonical[key] for key in prior if key in canonical}
+        projected.update(canonical)
+    else:
+        projected = canonical
+    documents = {"restaurants.json": rows, "confirmed-restaurants.json": projected, **extras}
+    changes = {name: value for name, value in documents.items() if
+               not (root / "data" / name).is_file() or read_json(root / "data" / name) != value}
+    if changes:
+        for name in changes:
+            backup_file(root, root / "data" / name)
+        write_json(root / TRANSACTION, changes)
+        recover(root)
+    return tuple(changes)

@@ -1,0 +1,139 @@
+{
+  "restaurant": {
+    "id": "video-BV1SZybBGERm",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://cn.bing.com/search?q=%E6%9D%8E%E8%AE%B0%E8%80%81%E5%8D%97%E5%B2%97%E5%9D%9B%E8%82%89%E7%B1%B3%E9%A5%AD%20%E4%B8%89%E5%A5%BD%E8%A1%97%E5%BA%97%20%E5%9D%90%E6%A0%87",
+    "name": "李记老南岗坛肉米饭（三好街店）",
+    "province": "辽宁",
+    "city": "沈阳",
+    "address": "辽宁省沈阳市和平区三好街96号同方广场22商铺",
+    "addressCandidates": [],
+    "longitude": 123.4267349243,
+    "latitude": 41.7634124756,
+    "coverImage": "assets/images/covers/BV1SZybBGERm.jpg",
+    "cuisine": "东北菜",
+    "averagePrice": 82,
+    "totalSpend": 82,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1SZybBGERm",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蒸猪血",
+        "price": 10.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 105.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1SZybBGERm/dish-5935c834845a42c95205.jpg",
+        "images": [],
+        "evidence": "10块钱",
+        "priceEvidence": "10块钱",
+        "sourceTime": 103.5,
+        "imageTime": 103.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 10.0,
+            "currency": "CNY",
+            "time": 105.0,
+            "evidence": "10块钱",
+            "source": "ocr"
+          },
+          {
+            "price": 10.0,
+            "currency": "CNY",
+            "time": 105.0,
+            "evidence": "10块钱",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "坛肉米饭",
+        "price": 23.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/套餐",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 34.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1SZybBGERm/dish-0f20c700c0b86570f1fb.jpg",
+        "images": [],
+        "evidence": "我这23块钱",
+        "priceEvidence": "我这23块钱",
+        "sourceTime": 145.5,
+        "imageTime": 145.5,
+        "variant": "套餐",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 23.0,
+            "currency": "CNY",
+            "time": 34.5,
+            "evidence": "我这23块钱",
+            "source": "ocr",
+            "unit": "元/套餐"
+          },
+          {
+            "price": 23.0,
+            "currency": "CNY",
+            "time": 34.5,
+            "evidence": "我这23块钱",
+            "unit": "元/套餐"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "狮子头",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1SZybBGERm/dish-86360ca2d053d2761013.jpg",
+        "images": [],
+        "evidence": "用户人工复核确认确实没有报价（2026-11-09）；全片 OCR 重扫亦无单菜价；博主原话「干香一嚼里边松散Ll肉香十足这狮子头相当不错」",
+        "priceEvidence": "",
+        "sourceTime": 65.0,
+        "imageTime": 65.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题明确为沈阳李记老南岗坛肉砂锅；公开地图结果对应李记老南岗坛肉米饭（三好街店）。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1SZybBGERm",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ed07b51a999f256fa1ec877c01611dd7c7a2251770a851083b9ccae2328ce128"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.757099+00:00"
+}

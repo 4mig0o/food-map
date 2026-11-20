@@ -1,0 +1,105 @@
+{
+  "restaurant": {
+    "id": "video-BV1SksreQEtP",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E7%AE%80%E9%98%B3%20%E8%80%81%E5%91%B3%E9%81%93%E5%AE%B6%E5%AE%B4%E9%A6%86",
+    "name": "老味道(家宴馆)",
+    "province": "四川",
+    "city": "简阳",
+    "address": "四川省成都市简阳市建设中路678号戢氏老味道家宴馆",
+    "addressCandidates": [],
+    "longitude": 104.549107,
+    "latitude": 30.386644,
+    "coverImage": "assets/images/covers/BV1SksreQEtP.jpg",
+    "cuisine": "川菜",
+    "averagePrice": 216,
+    "totalSpend": 216,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1SksreQEtP/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "爆炒鼻筋",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 90.78,
+        "description": "",
+        "image": "assets/images/analysis/BV1SksreQEtP/dish-81ad52657e9f522d193b.jpg",
+        "evidence": "90.78秒「点的58的这个东西」；92.72秒「猪鼻筋你们都没见过吗」；画面贴字「爆炒鼻筋」",
+        "priceEvidence": "90.78秒「点的58的这个东西」；前后77–99秒全程在讲猪鼻筋（92.72秒「猪鼻筋你们都没见过吗」），画面贴字「爆炒鼻筋」",
+        "sourceTime": 58.7,
+        "imageTime": 76.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 90.78,
+            "evidence": "点的58的这个东西",
+            "source": "ocr"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 90.78,
+            "evidence": "点的58的这个东西",
+            "unit": "元"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 90.78,
+            "evidence": "90.78秒「点的58的这个东西」；前后77–99秒全程在讲猪鼻筋（92.72秒「猪鼻筋你们都没见过吗」），画面贴字「爆炒鼻筋」",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "盐菜回锅肉",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1SksreQEtP/dish-60498e87119b29d56753.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「也是非常香，麻辣的味道味，又麻又辣配这最后跟着大芸豆一起烧味」",
+        "priceEvidence": "",
+        "sourceTime": 29.0,
+        "imageTime": 30.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1SksreQEtP",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "b669e6c527bc087a7b76cd90811b51b2fd3d63dcde723207861b3f2e7fa0ff9d"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.584580+00:00"
+}

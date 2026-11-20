@@ -1,0 +1,151 @@
+{
+  "restaurant": {
+    "id": "video-BV1Vu411K72H",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20沪西老弄堂",
+    "name": "沪西老弄堂面馆(广东路店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市黄浦区广东路500号世界贸易大厦1楼",
+    "addressCandidates": [],
+    "longitude": 121.4829,
+    "latitude": 31.2332,
+    "coverImage": "assets/images/covers/BV1Vu411K72H.jpg",
+    "cuisine": "本帮面",
+    "averagePrice": 176,
+    "totalSpend": 176,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1Vu411K72H/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炸猪排",
+        "price": 18.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 150.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1Vu411K72H/dish-ecad082f2505774b377c.jpg",
+        "evidence": "炸猪排18块",
+        "priceEvidence": "炸猪排18块",
+        "sourceTime": 150.0,
+        "imageTime": 150.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 150.0,
+            "evidence": "炸猪排18块",
+            "source": "ocr"
+          },
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 150.0,
+            "evidence": "炸猪排18块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "猪肝加辣肉汤面",
+        "price": 51.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 45.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1Vu411K72H/dish-cc07dfbe45f7f0fa2f45.jpg",
+        "evidence": "猪肝加辣肉汤面51",
+        "priceEvidence": "猪肝加辣肉汤面51",
+        "sourceTime": 45.0,
+        "imageTime": 45.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 51.0,
+            "currency": "CNY",
+            "time": 45.0,
+            "evidence": "猪肝加辣肉汤面51",
+            "source": "ocr"
+          },
+          {
+            "price": 51.0,
+            "currency": "CNY",
+            "time": 45.0,
+            "evidence": "猪肝加辣肉汤面51",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "辣肉拌面",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 120.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1Vu411K72H/dish-6bd099a083f7b1d7dd44.jpg",
+        "evidence": "然后36块",
+        "priceEvidence": "然后36块",
+        "sourceTime": 112.5,
+        "imageTime": 117.0,
+        "variant": "加雪菜肉丝毛豆",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 120.5,
+            "evidence": "然后36块",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 36.0,
+            "evidence": "然后36块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 120.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1Vu411K72H",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "54f1f04d7ff0fafe42ffce8da6c71a51cbf3d3b973e5cd85d04cc3c7bf9ea6d0"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.733028+00:00"
+}

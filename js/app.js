@@ -18,6 +18,34 @@ function currencyShort(code) {
   return CURRENCY_SHORT[code] ?? "";
 }
 
+function restaurantMapPoint(restaurant) {
+  const lat = restaurant.mapLatitude ?? restaurant.latitude;
+  const lon = restaurant.mapLongitude ?? restaurant.longitude;
+  if (lat == null || lat === "" || lon == null || lon === "") return null;
+  const point = [Number(lat), Number(lon)];
+  return point.every(Number.isFinite) && Math.abs(point[0]) <= 90 && Math.abs(point[1]) <= 180 ? point : null;
+}
+
+function draftDishKey(dish) {
+  return JSON.stringify([dish?.name, dish?.variant || ""].map(text =>
+    String(text ?? "").normalize("NFKC").replace(/\s+/g, "").toLowerCase()));
+}
+
+function dishNameWithVariant(dish) {
+  return dish.variant ? dish.name + "（" + dish.variant + "）" : dish.name;
+}
+
+const DRAFT_FIELD_LABELS = {
+  name: "店名", province: "省份", city: "城市", address: "地址", longitude: "经度",
+  latitude: "纬度", coordinateSystem: "坐标系", coordinatePrecision: "定位精度",
+  coordinateSourceUrl: "坐标来源", averagePrice: "人均消费", totalSpend: "总消费",
+  people: "用餐人数", cuisine: "菜系", coverImage: "封面", review: "评价", rating: "评分"
+};
+
+function jsonPost(body = {}) {
+  return { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) };
+}
+
 
 createApp({
   setup() {
@@ -407,7 +435,7 @@ createApp({
     let pointerCache = new Map();
     let pinchDistance = 0;
     let hasFittedInitialView = false;
-    const APP_VERSION = "food-map-analysis-20261111-57";
+    const APP_VERSION = "food-map-analysis-20261121-58";
     const DATA_VERSION = APP_VERSION;
 
     const mapRestaurants = computed(() => showCandidates.value ? [...restaurants.value, ...candidateRestaurants.value] : restaurants.value);
@@ -564,9 +592,8 @@ createApp({
       const dimensions = markerSize();
       const desired = new Map();
       for (const restaurant of filteredRestaurants.value) {
-        if (!restaurant?.id) continue;
-        if (!Number.isFinite(Number(restaurant.latitude)) || !Number.isFinite(Number(restaurant.longitude))) continue;
-        desired.set(restaurant.id, restaurant);
+        const point = restaurant?.id && restaurantMapPoint(restaurant);
+        if (point) desired.set(restaurant.id, { restaurant, point });
       }
 
       // 增量更新图层，不再在筛选/数据响应时 clearLayers()。旧实现清空后
@@ -577,15 +604,15 @@ createApp({
           markerIndex.delete(id);
         }
       }
-      for (const [id, restaurant] of desired) {
+      for (const [id, { restaurant, point }] of desired) {
         const existing = markerIndex.get(id);
         if (existing) {
           existing.restaurant = restaurant;
-          existing.marker.setLatLng([restaurant.latitude, restaurant.longitude]);
+          existing.marker.setLatLng(point);
           existing.marker.setIcon(markerIcon(restaurant, dimensions));
           continue;
         }
-        const marker = L.marker([restaurant.latitude, restaurant.longitude], {
+        const marker = L.marker(point, {
           riseOnHover: true,
           icon: markerIcon(restaurant, dimensions)
         });
@@ -596,7 +623,7 @@ createApp({
           expansion.selected = null;
           selected.value = current;
           copied.value = false;
-          map.panTo([current.latitude, current.longitude], { animate: true });
+          map.panTo(marker.getLatLng(), { animate: true });
           updateMarkerIcons();
         });
         marker.addTo(markerLayer);
@@ -606,13 +633,12 @@ createApp({
 
     function zoomToSelected(zoomLevel = 17) {
       if (!selected.value || !map) return;
-      map.flyTo([selected.value.latitude, selected.value.longitude], zoomLevel, { duration: 0.8 });
+      const point = restaurantMapPoint(selected.value);
+      if (point) map.flyTo(point, zoomLevel, { duration: 0.8 });
     }
 
     function fitRestaurants() {
-      const points = filteredRestaurants.value
-        .filter((item) => Number.isFinite(Number(item.latitude)) && Number.isFinite(Number(item.longitude)))
-        .map((item) => [Number(item.latitude), Number(item.longitude)]);
+      const points = filteredRestaurants.value.map(restaurantMapPoint).filter(Boolean);
       if (points.length) map.fitBounds(L.latLngBounds(points).pad(0.22), { maxZoom: 9 });
     }
 
@@ -627,7 +653,9 @@ createApp({
       const restaurantData = await restaurantResponse.json();
       const candidateData = candidateResponse.ok ? await candidateResponse.json() : [];
       restaurants.value = Array.isArray(restaurantData) ? restaurantData.map(normalizeRestaurant) : [];
-      candidateRestaurants.value = Array.isArray(candidateData) ? candidateData.map(normalizeRestaurant) : [];
+      candidateRestaurants.value = Array.isArray(candidateData)
+        ? candidateData.map(item => normalizeRestaurant({ ...item, previewCandidate: true }))
+        : [];
       const pending = await pendingResponse.json();
       pendingVideos.value = pending.videos || [];
       analysisIndex.value = analysisResponse.ok ? (await analysisResponse.json()) : {};
@@ -674,14 +702,16 @@ createApp({
       filters.price = "";
     }
 
-    function amapRouteUrl(restaurant) {
-      if (restaurant.coordinateSystem !== "gcj02") return amapSearchUrl(restaurant);
+    function directRouteUrl(restaurant) {
+      if (restaurant.approximateLocation || restaurant.coordinatePrecision === "building") return null;
+      if (restaurant.mapRouteUrl) return restaurant.mapRouteUrl;
+      if (String(restaurant.coordinateSystem || "").toLowerCase().replace(/-/g, "") !== "gcj02") return null;
       const target = `${restaurant.longitude},${restaurant.latitude},${restaurant.name}`;
       return `https://uri.amap.com/navigation?to=${encodeURIComponent(target)}&mode=car&policy=1&src=food-map&coordinate=gaode`;
     }
 
     function amapSearchUrl(restaurant) {
-      const keyword = [restaurant.province, restaurant.city, restaurant.name].filter(Boolean).join(" ");
+      const keyword = [restaurant.province, restaurant.city, restaurant.name, restaurant.address].filter(Boolean).join(" ");
       return `https://www.amap.com/search?query=${encodeURIComponent(keyword)}`;
     }
 
@@ -814,7 +844,7 @@ createApp({
 
     async function cancelAnalysisJob() {
       if (!analysisJob.value?.id) return;
-      await fetch(`/api/analysis-jobs/${encodeURIComponent(analysisJob.value.id)}/cancel`, { method: "POST" });
+      await fetch(`/api/analysis-jobs/${encodeURIComponent(analysisJob.value.id)}/cancel`, jsonPost());
       analysisJob.value = await pollAnalysisJob(analysisJob.value.id);
     }
 
@@ -862,7 +892,7 @@ createApp({
 
     async function downloadWhisperBase() {
       try {
-        const response = await fetch("/api/analysis-model/download", { method: "POST" });
+        const response = await fetch("/api/analysis-model/download", jsonPost());
         const result = await parseApiResponse(response, "无法准备 Whisper 模型");
         if (result.ready) {
           await refreshAnalysisCapabilities();
@@ -949,7 +979,7 @@ createApp({
 
     async function resumeAnalysisJob() {
       if (!analysisJob.value?.id) return;
-      const response = await fetch(`/api/analysis-jobs/${encodeURIComponent(analysisJob.value.id)}/resume`, { method: "POST" });
+      const response = await fetch(`/api/analysis-jobs/${encodeURIComponent(analysisJob.value.id)}/resume`, jsonPost());
       const state = await parseApiResponse(response, "任务无法继续");
       if (!state.id) throw new Error("服务没有返回有效任务编号，请重新启动美食地图。");
       analysisJob.value = state;
@@ -1521,7 +1551,7 @@ createApp({
       updateError.value = false;
       updateMessage.value = "";
       try {
-        const response = await fetch("/api/update", { method: "POST" });
+        const response = await fetch("/api/update", jsonPost());
         const result = await response.json();
         if (!response.ok) throw new Error(result.error || "更新失败");
         updateError.value = result.source !== "live";
@@ -1541,21 +1571,29 @@ createApp({
       }
     }
 
-    async function startDraft(video) {
+    async function startDraft(video, expansionRow = null) {
       const inferred = inferVideoFields(video.title);
+      const point = expansionRow?.coordinates;
       draftForm.value = {
         video,
         title: video.title,
-        name: inferred.name,
-        province: inferred.province,
-        city: inferred.city,
-        address: "",
-        longitude: "",
-        latitude: "",
+        name: expansionRow?.name ?? inferred.name,
+        province: expansionRow?.province ?? inferred.province,
+        city: expansionRow?.city ?? inferred.city,
+        address: expansionRow?.address ?? "",
+        longitude: point?.longitude ?? "",
+        latitude: point?.latitude ?? "",
+        coordinateSystem: point?.system ?? "",
+        coordinatePrecision: point?.precision ?? "shop",
+        coordinateSourceUrl: point?.url ?? "",
+        fromExpansionId: expansionRow?.id,
+        expansionVersion: expansionRow?.version,
         cuisine: "",
         averagePrice: null,
+        totalSpend: null,
+        people: null,
         rating: null,
-        editedFields: [],
+        editedFields: expansionRow ? ["name", "province", "city"] : [],
         singleStoreVerified: false,
         review: "",
         dishesJson: "[]",
@@ -1596,6 +1634,21 @@ createApp({
       }
     }
 
+    function startExpansionDraft(row) {
+      if (saving.value || row.status !== "located" || row.videos?.length !== 1) return;
+      const link = row.videos[0];
+      const video = expansion.data?.videos?.find(item => item.id === link.id) || {};
+      expansion.open = false;
+      expansion.selected = null;
+      draftOpen.value = true;
+      startDraft({
+        ...video,
+        id: link.id,
+        title: video.title || link.title || row.name,
+        url: `https://www.bilibili.com/video/${encodeURIComponent(link.id)}/`
+      }, row);
+    }
+
     async function analyzePending() {
       if (!canUseUpdateApi.value) {
         updateError.value = true;
@@ -1633,10 +1686,12 @@ createApp({
       if (fields.name && fields.name !== fields.city && !edited.includes("name")) draftForm.value.name = fields.name;
       if (fields.province && !edited.includes("province")) draftForm.value.province = fields.province;
       if (fields.city && !edited.includes("city")) draftForm.value.city = fields.city;
+      const priceContext = FoodMapPrices.context(result, draftForm.value);
       draftForm.value.analysisAllCandidates = mergeAnalysisCandidates((result.dishCandidates || []).filter((item) => item.confidence !== "comment" && !item.evidenceOnly)).map((item) => {
         const sourceImage = normalizeAnalysisImagePath(item.image);
         return {
           ...item,
+          ...FoodMapPrices.suggest(item, priceContext),
           image: isAvailable(sourceImage) ? sourceImage : "",
           imageUnavailable: Boolean(sourceImage && !isAvailable(sourceImage))
         };
@@ -1697,22 +1752,32 @@ createApp({
 
     function useAnalysisDishes() {
       if (!draftForm.value?.analysisCandidates?.length) return;
-      draftForm.value.dishesJson = JSON.stringify(draftForm.value.analysisCandidates.map((item) => ({
-        name: item.name,
-        variant: item.variant || "",
-        price: item.priceConflict ? null : item.price,
+      draftForm.value.dishesJson = JSON.stringify(draftForm.value.analysisCandidates.map(dishCandidateDraft), null, 2);
+    }
+
+    function dishCandidateDraft(item) {
+      const price = item.priceConflict ? null : (item.price ?? null);
+      return {
+        name: item.name, variant: item.variant || "", price,
+        priceStatus: price === null ? "unknown" : "known",
+        priceCurrency: price !== null && PRICE_CURRENCIES.includes(item.priceCurrency) ? item.priceCurrency : null,
+        priceEvidence: price === null ? "" : (item.priceEvidence || ""),
+        priceTime: price === null ? null : (item.priceTime ?? null),
+        priceBasis: price === null ? null : (item.priceBasis || "manual"),
+        priceObservations: item.priceObservations || [],
+        priceCurrencyEvidence: item.priceCurrencyEvidence || [],
         description: item.description || "",
         image: item.image || "",
+        imageTime: item.imageTime ?? null,
         evidence: Array.isArray(item.evidence) ? item.evidence.join("；") : (item.evidence || ""),
-        priceEvidence: item.priceEvidence || "",
         sourceTime: item.sourceTime,
         context: item.context || "mentioned",
         evidenceOnly: Boolean(item.evidenceOnly)
-      })), null, 2);
+      };
     }
 
     function chooseStoreCandidate(candidate) {
-      if (!draftForm.value || !candidate) return;
+      if (!draftForm.value || draftForm.value.fromExpansionId || !candidate) return;
       draftForm.value.storeChoice = candidate.name;
       draftForm.value.name = candidate.name;
       const firstEvidence = candidate.evidence?.[0] || "";
@@ -1724,21 +1789,82 @@ createApp({
         const nearby = all.filter((dish) => dish.selected !== false && dish.image && !dish.imageUnavailable && (dish.sourceTime === null || dish.sourceTime === undefined || Math.abs(Number(dish.sourceTime) - stamp) <= 100));
         if (nearby.length) {
           draftForm.value.analysisCandidates = nearby;
-          draftForm.value.dishesJson = JSON.stringify(nearby.map((item) => ({
-            name: item.name, price: item.price, description: item.description || "视频识别候选，请人工核对", image: item.image || "",
-            evidence: item.evidence || [], sourceTime: item.sourceTime, context: item.context || "mentioned"
-          })), null, 2);
+          draftForm.value.dishesJson = JSON.stringify(nearby.map(dishCandidateDraft), null, 2);
         }
       }
     }
 
     function chooseLocationCandidate(candidate) {
-      if (!draftForm.value || !candidate) return;
+      if (!draftForm.value || draftForm.value.fromExpansionId || !candidate) return;
       draftForm.value.address = `${draftForm.value.province || ""}${draftForm.value.city || ""}${candidate.name}`;
     }
 
+    async function previewDraftMerge(form, proposedDishes, changedFields) {
+      const url = `/api/restaurants/${encodeURIComponent(form.video.id)}/dishes`;
+      const snapshot = await parseApiResponse(await fetch(url, { cache: "no-store" }), "读取正式菜品失败");
+      if (draftForm.value !== form) return;
+      const current = snapshot.restaurant;
+      if (!current || current.sourceVideoId !== form.video.id || current.name !== form.name.trim() ||
+          !Array.isArray(current.dishes) || !snapshot.restaurantVersion) {
+        throw new Error("正式门店已变化，请核对视频与分店后重试");
+      }
+      const currentKeys = new Set(current.dishes.map(draftDishKey));
+      form.mergePreview = {
+        restaurant: current,
+        version: snapshot.restaurantVersion,
+        changedFields: Array.isArray(changedFields)
+          ? changedFields.map(field => String(field).replace(/^restaurant\./, "")).filter(field => field !== "dishes")
+          : [],
+        additions: proposedDishes.filter(dish => !currentKeys.has(draftDishKey(dish))),
+        matching: proposedDishes.filter(dish => currentKeys.has(draftDishKey(dish))),
+        stale: false
+      };
+      actionMessage.value = "";
+    }
+
+    async function finishDraft(videoId, message) {
+      draftForm.value = null;
+      draftOpen.value = false;
+      updateMessage.value = message;
+      updateError.value = false;
+      try {
+        await Promise.all([loadData(), expansion.refresh()]);
+        selected.value = restaurants.value.find(item => item.sourceVideoId === videoId) || null;
+      } catch {
+        updateMessage.value += " 地图刷新失败，请重新载入页面。";
+      }
+    }
+
+    async function saveDraftMerge() {
+      const form = draftForm.value;
+      const preview = form?.mergePreview;
+      if (saving.value || !preview || !preview.additions.length || preview.stale) return;
+      saving.value = true;
+      actionMessage.value = "";
+      try {
+        const response = await fetch(`/api/restaurants/${encodeURIComponent(form.video.id)}/dishes`,
+          jsonPost({
+            expectedVersion: preview.version,
+            dishes: [...preview.restaurant.dishes, ...preview.additions],
+            preserveExisting: true,
+            priceContractVersion: 1
+          }));
+        const result = await response.json();
+        if (response.status === 409) {
+          preview.stale = true;
+          throw new Error((result.error || "正式菜品已有更新") + "。请返回草稿重新打开合并预览。");
+        }
+        if (!response.ok) throw new Error([result.error || "补菜失败", ...Object.values(result.fields || {})].join("；"));
+        await finishDraft(form.video.id, `已保存 ${result.dishes} 道菜。`);
+      } catch (error) {
+        actionMessage.value = error.message;
+      } finally {
+        saving.value = false;
+      }
+    }
+
     async function confirmDraft() {
-      if (saving.value) return;
+      if (saving.value || draftForm.value?.mergePreview) return;
       saving.value = true;
       actionMessage.value = "";
       try {
@@ -1760,26 +1886,33 @@ createApp({
           address: form.address,
           longitude: form.longitude,
           latitude: form.latitude,
+          ...(form.coordinateSystem ? {
+            coordinateSystem: form.coordinateSystem,
+            coordinatePrecision: form.coordinatePrecision,
+            coordinateSourceUrl: form.coordinateSourceUrl
+          } : {}),
           coverImage: form.coverImage || form.video.cover,
           cuisine: form.cuisine,
           averagePrice: form.averagePrice,
+          totalSpend: form.totalSpend,
+          people: form.people,
           rating: form.rating,
           review: form.review,
           videoUrl: form.video.url,
           sourceVideoId: form.video.id,
           dishes
         };
-        const response = await fetch("/api/confirm", {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({ video: form.video, restaurant, singleStoreVerified: form.singleStoreVerified })
-        });
+        const response = await fetch("/api/confirm", jsonPost({
+          video: form.video, restaurant, singleStoreVerified: form.singleStoreVerified,
+          fromExpansionId: form.fromExpansionId, expansionVersion: form.expansionVersion
+        }));
         const result = await response.json();
+        if (response.status === 409 && result.code === "restaurant-exists") {
+          await previewDraftMerge(form, dishes, result.changedFields);
+          return;
+        }
         if (!response.ok) throw new Error([result.error || "确认失败", ...Object.values(result.fields || {})].join("；"));
-        draftForm.value = null;
-        await loadData();
-        draftOpen.value = false;
-        selected.value = restaurants.value.find(item => item.sourceVideoId === form.video.id) || null;
+        await finishDraft(form.video.id, `已确认 ${result.confirmed || form.name} 入图。`);
       } catch (error) {
         actionMessage.value = error.message;
       } finally {
@@ -1825,15 +1958,13 @@ createApp({
       }
       const serviceReady = await verifyLocalService();
       if (serviceReady) {
-        await refreshAnalysisCapabilities();
-        // 登录状态一开始是 "unknown"，不主动查就一直显示成红色的「状态未知」，
-        // 看着像坏了；进页面先按已有 Cookie 检一次（不点「重新检测」也能看到真实状态）。
-        await refreshBilibiliAuth();
-        await refreshPendingAnalysisIndex();
-        try { await refreshDishBackfill(); } catch (error) {
+        void refreshAnalysisCapabilities();
+        void refreshBilibiliAuth();
+        void refreshPendingAnalysisIndex();
+        void refreshDishBackfill().catch(error => {
           dishBackfillError.value = error.message;
           actionMessage.value = error.message;
-        }
+        });
       } else if (canUseUpdateApi.value) {
         dishBackfillError.value = serviceStatus.value.message;
       }
@@ -1849,7 +1980,7 @@ createApp({
       reviewPane, activeReviewRow, overallReviewInline, openRowOverallReview, switchReviewPane, closeReviewPanes,
       addOverallReviewSegment, addOverallReviewSentence, addOverallReviewRange, markOverallReviewEdited,
       saveOverallReview, refreshOverallReviewAfterSave, cueOverallReviewAudio,
-      formatDishPrice: (dish) => FoodMapPrices.format(dish, /香港/.test(selected.value?.province || "")),
+      formatDishPrice: (dish) => FoodMapPrices.format(dish, /香港|澳门|澳門|海外|台湾|臺灣/.test(selected.value?.province || "")),
       reviewUndo, setReviewState, useRecommendations,
       mapElement, restaurants, candidateRestaurants, pendingVideos, analysisIndex, selected, toolbarCollapsed, detailExpanded, showCandidates,
       draftOpen, draftForm, updating, batchAnalyzing, updateMessage, updateError, copied, filters, lightbox, actionMessage, analyzing, saving, analyzeDraft,
@@ -1860,10 +1991,11 @@ createApp({
       askCompleteAllReviews, cancelCompleteAllReviews, confirmCompleteAllReviews,
       whisperModelPath, saveWhisperModelPath, downloadWhisperBase, openDishBackfill, openDishBackfillForSelected, startDishBackfill, cancelAnalysisJob, resumeAnalysisJob,
       analyzeBackfillStore, openDishReview, addManualDish, saveReviewedDishes, generateReviewFrames, dishStatusLabel, overallReviewRowLabel, markDraftField,
-      provinces, cuisines, canUseUpdateApi, filteredRestaurants, resetFilters, amapRouteUrl, amapSearchUrl, zoomToSelected, copyAddress,
+      provinces, cuisines, canUseUpdateApi, filteredRestaurants, resetFilters, directRouteUrl, amapSearchUrl, zoomToSelected, copyAddress,
       openImage, closeLightbox, zoomImage, lightboxWheel, lightboxPointerDown, useAnalysisDishes, chooseStoreCandidate, chooseLocationCandidate,
       dishEvidenceLabel, chooseReviewImage, showMoreReviewImages, onPriceStatusChange, reviewImageLabel,
-      lightboxPointerMove, lightboxPointerUp, updateVideos, analyzePending, startDraft, confirmDraft, closeDetail,
+      lightboxPointerMove, lightboxPointerUp, updateVideos, analyzePending, startDraft, startExpansionDraft, confirmDraft, closeDetail,
+      saveDraftMerge, dishNameWithVariant, draftFieldLabel: (field) => DRAFT_FIELD_LABELS[field] || field,
       // 币种下拉（2026-11-20 新增泰铢 / 澳门币 / 其他）
       currencyLabel, currencyShort, PRICE_CURRENCIES
     };

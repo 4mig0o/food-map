@@ -1,0 +1,268 @@
+{
+  "restaurant": {
+    "id": "video-BV1ax4y1b7ZT",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E6%B3%89%E5%B7%9E%20%E6%96%87%E9%98%BF%E6%B0%B4%E4%B8%B8",
+    "name": "车桥头文阿水丸(中山路店)",
+    "province": "福建",
+    "city": "泉州",
+    "address": "福建省泉州市鲤城区打锡街9号",
+    "addressCandidates": [],
+    "longitude": 118.59609,
+    "latitude": 24.912996,
+    "coverImage": "assets/images/covers/BV1ax4y1b7ZT.jpg",
+    "cuisine": "闽菜",
+    "averagePrice": 200,
+    "totalSpend": 200,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1ax4y1b7ZT/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "水丸汤",
+        "price": 12.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 148.417,
+        "description": "几种丸子一样一个，都打成丸看不出原料；口感都 Q 弹，汤像煮丸子的水。",
+        "image": "assets/images/analysis/BV1ax4y1b7ZT/dish-0d4ee91f080efcc33315.jpg",
+        "evidence": "水丸汤12块；几种丸一样一个，这都打成丸了，我也看不出来是什么了；这汤我觉得他真的有可能就是煮丸子那个水；就各种丸都很Q弹，口感很好不错",
+        "priceEvidence": "水丸汤12块",
+        "sourceTime": 148.417,
+        "imageTime": 147.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 148.417,
+            "evidence": "水丸汤12块",
+            "source": "speech"
+          },
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 148.417,
+            "evidence": "水丸汤12块",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炸醋肉",
+        "price": 15.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 179.25,
+        "description": "泉州有名的小吃，像炸小酥肉但裹粉更少、口感更软，味道小甜带一点醋香，香味偏淡。",
+        "image": "assets/images/analysis/BV1ax4y1b7ZT/dish-53906be27a0e02e38411.jpg",
+        "evidence": "炸醋肉15块；这边很有名的小吃；有一点像炸小酥肉，它上面的粉子比小酥肉要少；口感比小酥肉要软；味道上呢小小的甜带微微的有一种醋香；说实话那个香味有点淡",
+        "priceEvidence": "炸醋肉15块",
+        "sourceTime": 179.25,
+        "imageTime": 180.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 15.0,
+            "currency": "CNY",
+            "time": 179.25,
+            "evidence": "炸醋肉15块",
+            "source": "speech"
+          },
+          {
+            "price": 15.0,
+            "currency": "CNY",
+            "time": 179.25,
+            "evidence": "炸醋肉15块",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酱香肉肠",
+        "price": 16.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 95.5,
+        "description": "广告说香肠里有茅台酒，确实带一点白酒的酱香、微甜；肉很扎实，没有淀粉的粉感。",
+        "image": "assets/images/analysis/BV1ax4y1b7ZT/dish-66dd26050e0734289835.jpg",
+        "evidence": "这点要16块；广告上说这个香肠里边有茅台酒；这他还真有点那个酒的那个酱香味微甜；香肠的肉很扎实，没有淀粉纯肉的感觉",
+        "priceEvidence": "这点要16块",
+        "sourceTime": 95.5,
+        "imageTime": 95.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 16.0,
+            "currency": "CNY",
+            "time": 95.5,
+            "evidence": "这点要16块",
+            "source": "speech"
+          },
+          {
+            "price": 16.0,
+            "currency": "CNY",
+            "time": 95.5,
+            "evidence": "这点要16块",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "山海粽",
+        "price": 16.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/个",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 198.25,
+        "description": "浇的是本地甜辣酱、花生酱加蒜碎；里面料不算丰富：莲子、芋丸、鹌鹑蛋，还有博主猜的螺肉。",
+        "image": "assets/images/analysis/BV1ax4y1b7ZT/dish-c01fee96d84dcc6b1f5c.jpg",
+        "evidence": "山海粽16块；上面这是这边特有的甜辣酱，花生酱蒜碎；这馅不够丰富，莲子、芋丸、鹌鹑蛋；我猜是某种螺肉",
+        "priceEvidence": "山海粽16块",
+        "sourceTime": 198.25,
+        "imageTime": 199.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 16.0,
+            "currency": "CNY",
+            "time": 198.25,
+            "evidence": "山海粽16块",
+            "source": "speech"
+          },
+          {
+            "price": 16.0,
+            "currency": "CNY",
+            "time": 198.25,
+            "evidence": "山海粽16块",
+            "unit": "元/个"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "海鲜面",
+        "price": 28.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 39.25,
+        "description": "",
+        "image": "assets/images/analysis/BV1ax4y1b7ZT/dish-31a7859e2b54fb0a7444.jpg",
+        "evidence": "最贵的28块啊",
+        "priceEvidence": "最贵的28块啊",
+        "sourceTime": 38.0,
+        "imageTime": 40.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 39.25,
+            "evidence": "最贵的28块啊",
+            "source": "ocr"
+          },
+          {
+            "price": 28.0,
+            "currency": "CNY",
+            "time": 39.25,
+            "evidence": "最贵的28块啊",
+            "unit": "元/碗"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "炸鱼卷",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1ax4y1b7ZT/dish-3df19e86f3a8622ea7d1.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「感觉挺好吃的这个东西」",
+        "priceEvidence": "",
+        "sourceTime": 29.5,
+        "imageTime": 139.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "炸鸡卷",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1ax4y1b7ZT/dish-5fd23cc0227d010e6def.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「感觉挺好吃的这个东西」",
+        "priceEvidence": "",
+        "sourceTime": 28.5,
+        "imageTime": 132.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1ax4y1b7ZT",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "f431ea94b5c1c05e7f7bad6e9f814de3bc21edc6bb3b8a59c381abffd99ca611"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.667161+00:00"
+}

@@ -620,37 +620,28 @@ def build() -> tuple[list[dict], dict, list[str]]:
     return restaurants, index, skipped
 
 
-def prune_pending(included: list[str]) -> int:
-    """Remove videos already classified as included or intentionally excluded.
-
-    This keeps the local review queue meaningful after rebuilding the verified
-    dataset, while preserving genuinely new/unreviewed videos fetched later.
-    """
-    pending = read_json(PENDING_FILE, {})
-    if not isinstance(pending, dict) or not isinstance(pending.get("videos"), list):
-        return 0
-    excluded_rows = read_json(EXCLUDED_FILE, [])
-    excluded = {
-        row.get("id") for row in excluded_rows
-        if isinstance(row, dict) and row.get("id")
-    }
-    done = set(included) | excluded
-    before = len(pending["videos"])
-    pending["videos"] = [item for item in pending["videos"] if item.get("id") not in done]
-    pending["updatedAt"] = datetime.now(timezone.utc).isoformat()
-    PENDING_FILE.write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    return before - len(pending["videos"])
-
-
 def main() -> None:
+    import argparse
+    from restaurant_storage import write_json
+
+    parser = argparse.ArgumentParser(description="Compare historical rebuild output to the published map.")
+    parser.add_argument("--output-dir", type=Path, help="Optional new directory for candidate export")
+    args = parser.parse_args()
     restaurants, index, _ = build()
-    data_dir = ROOT / "data"
-    data_dir.mkdir(parents=True, exist_ok=True)
-    (data_dir / "restaurants.json").write_text(json.dumps(restaurants, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (data_dir / "candidate-restaurants.json").write_text("[]\n", encoding="utf-8")
-    (data_dir / "analysis-index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    removed_pending = prune_pending([item["sourceVideoId"] for item in restaurants])
-    print(json.dumps({"restaurants": len(restaurants), "candidateRestaurants": 0, "videos": len(restaurants), "removedPending": removed_pending}, ensure_ascii=False))
+    published = {row["sourceVideoId"]: row for row in read_json(ROOT / "data/restaurants.json", [])}
+    proposed = {row["sourceVideoId"]: row for row in restaurants}
+    result = {"added": sorted(proposed.keys() - published.keys()),
+              "missing": sorted(published.keys() - proposed.keys()),
+              "changed": sorted(k for k in proposed.keys() & published.keys() if proposed[k] != published[k])}
+    if args.output_dir:
+        output = args.output_dir.resolve()
+        if output.is_relative_to((ROOT / "data").resolve()):
+            parser.error("--output-dir must be outside the production data directory")
+        output.mkdir(parents=True, exist_ok=False)
+        write_json(output / "restaurants.json", restaurants)
+        write_json(output / "candidate-restaurants.json", [])
+        write_json(output / "analysis-index.json", index)
+    print(json.dumps(result, ensure_ascii=False))
 
 
 if __name__ == "__main__":

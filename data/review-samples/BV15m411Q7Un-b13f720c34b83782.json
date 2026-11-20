@@ -1,0 +1,1107 @@
+{
+  "restaurant": {
+    "id": "video-BV15m411Q7Un",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/香港%20荣记粉面",
+    "name": "荣记粉面(Wing Kee Noodle)",
+    "province": "香港",
+    "city": "香港",
+    "address": "中国香港铜锣湾糖街27号A地下",
+    "addressCandidates": [],
+    "longitude": 114.1866,
+    "latitude": 22.2801,
+    "coverImage": "assets/images/covers/BV15m411Q7Un.jpg",
+    "cuisine": "港式粉面",
+    "averagePrice": 369,
+    "totalSpend": 369,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV15m411Q7Un/",
+    "dishes": [
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人369（港币）",
+            "time": 5.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000012.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000013.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000014.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000036.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000037.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000038.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 19,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000039.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000210.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000211.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000282.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000283.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000284.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000327.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000328.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000329.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000330.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000015250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000017680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮 23（港币）/一碟",
+            "time": 18.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.383,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104339-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.643,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104589-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.883,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104839-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.143,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105089-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000141320-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163310-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.863,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163810-a664f246.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "炸鱼皮",
+        "price": 23.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币/碟",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 18.0,
+        "description": "",
+        "image": "assets/images/analysis/BV15m411Q7Un/dish-da04fbeb2a9320a458cf.jpg",
+        "evidence": "炸鱼皮（每碟）",
+        "priceEvidence": "鱼皮23（港币）/一碟",
+        "sourceTime": 15.5,
+        "imageTime": 18.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 23.0,
+            "currency": "HKD",
+            "time": 18.0,
+            "evidence": "鱼皮23（港币）/一碟",
+            "source": "ocr"
+          },
+          {
+            "price": 23.0,
+            "evidence": "鱼皮23（港币）/一碟",
+            "unit": "港币/碟",
+            "currency": "HKD",
+            "time": 18.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人369（港币）",
+            "time": 5.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000012.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000013.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000014.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000036.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000037.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000038.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 19,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000039.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000210.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000211.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000282.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000283.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000284.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000327.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000328.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000329.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000330.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000015250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000017680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮 23（港币）/一碟",
+            "time": 18.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.383,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104339-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.643,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104589-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.883,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104839-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.143,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105089-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000141320-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163310-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.863,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163810-a664f246.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "辣汁",
+        "price": 3.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币（单点，计价单位未明）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 29.5,
+        "description": "",
+        "image": "assets/images/analysis/BV15m411Q7Un/dish-ac3b81f361dd23f2b76e.jpg",
+        "evidence": "3块钱单点的辣汁",
+        "priceEvidence": "3块钱单点的辣汁",
+        "sourceTime": 29.5,
+        "imageTime": 29.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 3.0,
+            "currency": "HKD",
+            "time": 29.5,
+            "evidence": "3块钱单点的辣汁",
+            "source": "ocr"
+          },
+          {
+            "price": 3.0,
+            "evidence": "3块钱单点的辣汁",
+            "unit": "港币（单点，计价单位未明）",
+            "currency": "HKD",
+            "time": 29.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人369（港币）",
+            "time": 5.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000012.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000013.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000014.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000036.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000037.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000038.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 19,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000039.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000210.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000211.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000282.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000283.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000284.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000327.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000328.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000329.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000330.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000015250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000017680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮 23（港币）/一碟",
+            "time": 18.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.383,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104339-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.643,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104589-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.883,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104839-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.143,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105089-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000141320-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163310-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.863,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163810-a664f246.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "大杂",
+        "price": 54.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币（原文未标计价单位）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 39.0,
+        "description": "",
+        "image": "assets/images/analysis/BV15m411Q7Un/dish-780ecfa5cf659a407eae.jpg",
+        "evidence": "大杂54",
+        "priceEvidence": "大杂54",
+        "sourceTime": 39.0,
+        "imageTime": 39.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 54.0,
+            "currency": "HKD",
+            "time": 39.0,
+            "evidence": "大杂54",
+            "source": "ocr"
+          },
+          {
+            "price": 54.0,
+            "currency": "HKD",
+            "time": 37.5,
+            "evidence": "大杂54",
+            "source": "ocr"
+          },
+          {
+            "price": 54.0,
+            "currency": "HKD",
+            "time": 38.0,
+            "evidence": "大杂54",
+            "source": "ocr"
+          },
+          {
+            "price": 54.0,
+            "currency": "HKD",
+            "time": 38.5,
+            "evidence": "大杂54",
+            "source": "ocr"
+          },
+          {
+            "price": 54.0,
+            "currency": "HKD",
+            "time": 37.45,
+            "evidence": "大杂54块",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 54.0,
+            "evidence": "大杂54",
+            "unit": "港币（原文未标计价单位）",
+            "currency": "HKD",
+            "time": 39.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "HKD",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [
+          {
+            "text": "三人369（港币）",
+            "time": 5.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000012.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000013.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "三人369（港币）",
+            "time": 6.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000014.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000029.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000030.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000031.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000032.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000036.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000037.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000038.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 19,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000039.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000210.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000211.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000282.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000283.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000284.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000327.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000328.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000329.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 164.5,
+            "image": "analysis-work/BV15m411Q7Un/timeline-frames/ab1daefc0ae79eee/frame-000330.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 14.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000014750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "我要一个70（港币）那碗",
+            "time": 15.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000015250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 17.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000017680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮23（港币）/一碟",
+            "time": 18.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鱼皮 23（港币）/一碟",
+            "time": 18.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000018750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.383,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104339-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.643,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104589-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.883,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104839-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.143,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105089-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 104.723,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000104680-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "鸡翅尖30（港币）",
+            "time": 105.223,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000105180-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.303,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140250-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 140.803,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000140750-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "做总结369（港币）",
+            "time": 141.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000141320-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.363,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163310-a664f246.jpg",
+            "source": "ocr"
+          },
+          {
+            "text": "芝士汉堡75（港币）",
+            "time": 163.863,
+            "image": "analysis-work/BV15m411Q7Un/evidence-frames/request-000163810-a664f246.jpg",
+            "source": "ocr"
+          }
+        ],
+        "name": "鸡翅尖",
+        "price": 30.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "港币（计价单位未明）",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 104.5,
+        "description": "",
+        "image": "assets/images/analysis/BV15m411Q7Un/dish-faa02906f687302be2ee.jpg",
+        "evidence": "鸡翅尖30（港币）",
+        "priceEvidence": "鸡翅尖30（港币）",
+        "sourceTime": 104.5,
+        "imageTime": 104.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 30.0,
+            "currency": "HKD",
+            "time": 104.5,
+            "evidence": "鸡翅尖30（港币）",
+            "source": "ocr"
+          },
+          {
+            "price": 30.0,
+            "evidence": "鸡翅尖30（港币）",
+            "unit": "港币（计价单位未明）",
+            "currency": "HKD",
+            "time": 104.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV15m411Q7Un",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "7f7e10b4e920454571ea7c60f733dd36f3baa73c2e0c92c77c246931b7d5c3f5"
+  },
+  "before": {},
+  "at": "2026-11-01T08:46:55.454383+00:00"
+}

@@ -1,0 +1,135 @@
+{
+  "restaurant": {
+    "id": "video-BV1vnPjeMECG",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/蒙自%20哈尼饭庄",
+    "name": "红河哈尼饭庄",
+    "province": "云南",
+    "city": "蒙自",
+    "address": "云南省红河哈尼族彝族自治州蒙自市文澜街道文澜路68号",
+    "addressCandidates": [],
+    "longitude": 103.393168,
+    "latitude": 23.369471,
+    "coverImage": "assets/images/covers/BV1vnPjeMECG.jpg",
+    "cuisine": "滇菜/云南菜",
+    "averagePrice": 190,
+    "totalSpend": 190,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1vnPjeMECG/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "砸干巴",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 26.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1vnPjeMECG/dish-8381c327f79c3a9ca8bc.jpg",
+        "evidence": "68快钱",
+        "priceEvidence": "68快钱",
+        "sourceTime": 26.5,
+        "imageTime": 27.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 26.0,
+            "evidence": "68快钱",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 26.0,
+            "evidence": "68快钱",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "皮菜",
+        "price": 46.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 64.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1vnPjeMECG/dish-65de5d166db59ae4b3ae.jpg",
+        "evidence": "46呢这个",
+        "priceEvidence": "46呢这个",
+        "sourceTime": 62.0,
+        "imageTime": 64.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 64.5,
+            "evidence": "46呢这个",
+            "source": "ocr"
+          },
+          {
+            "price": 46.0,
+            "currency": "CNY",
+            "time": 64.5,
+            "evidence": "46呢这个",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "玉荷花洋芋泥",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1vnPjeMECG/dish-e8489beb319ad3db00d0.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「不行不行不行牛肉的味道不错你嚼着挺香的但是吧，它不是干巴这根本就一点都不干巴，没吃过肯定觉得挺好吃」",
+        "priceEvidence": "",
+        "sourceTime": 44.5,
+        "imageTime": 46.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1vnPjeMECG",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "c68308e2c1ba52809038e01c383db7bf37ba57d86ce5f46fa6552fe6c0450f78"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.025681+00:00"
+}

@@ -1,0 +1,343 @@
+{
+  "restaurant": {
+    "id": "video-BV1a8411J74U",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20遇外滩",
+    "name": "遇外滩(BFC外滩金融中心店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市黄浦区中山东二路600号BFC外滩金融中心南区5层",
+    "addressCandidates": [],
+    "longitude": 121.5012,
+    "latitude": 31.2294,
+    "coverImage": "assets/images/covers/BV1a8411J74U.jpg",
+    "cuisine": "闽南菜",
+    "averagePrice": 1165,
+    "totalSpend": 1165,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1a8411J74U/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香卤九转小肠",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 13.296,
+        "description": "小肠盘成一圈卤好上桌，博主说紧实有弹性、带一点酱卤的脏气味。",
+        "image": "assets/images/analysis/BV1a8411J74U/dish-129f41bfa408f75b50d8.jpg",
+        "evidence": "香卤九转小肠88",
+        "priceEvidence": "香卤九转小肠88",
+        "sourceTime": 13.296,
+        "imageTime": 13.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 13.296,
+            "evidence": "香卤九转小肠88",
+            "source": "video"
+          },
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 13.296,
+            "evidence": "香卤九转小肠88",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "宫保虾球",
+        "price": 168.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 96.5,
+        "description": "虾仁挂脆皮糊炸过、配草莓浇酸甜汁，博主说用的是粤菜那种脆皮糊。",
+        "image": "assets/images/analysis/BV1a8411J74U/dish-63d4338526ebccf199cb.jpg",
+        "evidence": "宫保虾球168",
+        "priceEvidence": "宫保虾球168",
+        "sourceTime": 96.5,
+        "imageTime": 96.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 96.5,
+            "evidence": "宫保虾球168",
+            "source": "video"
+          },
+          {
+            "price": 168.0,
+            "currency": "CNY",
+            "time": 96.5,
+            "evidence": "宫保虾球168",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "猪油渣香煎柴火豆腐",
+        "price": 108.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 153.5,
+        "description": "八块煎豆腐撒猪油渣和葱花，108 元。",
+        "image": "assets/images/analysis/BV1a8411J74U/dish-f787ada8c0467703d4e2.jpg",
+        "evidence": "108八块豆腐",
+        "priceEvidence": "108八块豆腐",
+        "sourceTime": 151.0,
+        "imageTime": 153.0,
+        "variant": "八块",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 153.5,
+            "evidence": "108八块豆腐",
+            "source": "video"
+          },
+          {
+            "price": 108.0,
+            "currency": "CNY",
+            "time": 153.5,
+            "evidence": "108八块豆腐",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "龙虾汤沁花心白",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 177.296,
+        "description": "",
+        "image": "assets/images/analysis/BV1a8411J74U/dish-0ac7b3fc6454e027648b.jpg",
+        "evidence": "龙虾汤沁花心白88",
+        "priceEvidence": "龙虾汤沁花心白88",
+        "sourceTime": 177.296,
+        "imageTime": 175.296,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 177.296,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 177.0,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 176.796,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 176.5,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 176.296,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 176.0,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 175.796,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 175.5,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 175.296,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 175.0,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "UNKNOWN",
+            "time": 174.796,
+            "evidence": "龙虾汤沁花心白88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 177.296,
+            "evidence": "龙虾汤沁花心白88",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "佛跳墙",
+        "price": 398.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 35.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1a8411J74U/dish-b5775632465657ee0d45.jpg",
+        "evidence": "佛跳墙398",
+        "priceEvidence": "佛跳墙398",
+        "sourceTime": 35.5,
+        "imageTime": 41.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 35.5,
+            "evidence": "佛跳墙398",
+            "source": "ocr"
+          },
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 35.0,
+            "evidence": "佛跳墙398",
+            "source": "ocr"
+          },
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 34.5,
+            "evidence": "佛跳墙398",
+            "source": "ocr"
+          },
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 34.296,
+            "evidence": "佛跳墙398",
+            "source": "ocr"
+          },
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 34.0,
+            "evidence": "佛跳墙398",
+            "source": "ocr"
+          },
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 33.796,
+            "evidence": "佛跳墙398",
+            "source": "ocr"
+          },
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 33.5,
+            "evidence": "佛跳墙398",
+            "source": "ocr"
+          },
+          {
+            "price": 398.0,
+            "currency": "UNKNOWN",
+            "time": 33.65,
+            "evidence": "佛跳墙398",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 398.0,
+            "evidence": "佛跳墙398",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 35.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1a8411J74U",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "02184513bbe54a6cd01020e05a12cf0a637591eea7a7531c0df75b63e3747d76"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.861781+00:00"
+}

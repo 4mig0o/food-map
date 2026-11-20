@@ -1,0 +1,290 @@
+{
+  "restaurant": {
+    "id": "video-BV1JqZVBmEkA",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E6%B3%B0%E5%B7%9E%20%E4%B8%B0%E5%BE%B7%E5%9B%AD%20%E5%9C%B0%E5%9D%80",
+    "name": "丰德园",
+    "province": "江苏",
+    "city": "泰州",
+    "address": "江苏省泰州市海陵区迎春西路1号",
+    "addressCandidates": [],
+    "longitude": 119.9069,
+    "latitude": 32.4916,
+    "coverImage": "assets/images/covers/BV1JqZVBmEkA.jpg",
+    "cuisine": "苏菜",
+    "averagePrice": 206,
+    "totalSpend": 206,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1JqZVBmEkA",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "鲜肉包",
+        "price": 4.5,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "馅料鲜，口感嫩。",
+        "image": "assets/images/analysis/BV1JqZVBmEkA/dish-176b9dad2c504f0aeda2.jpg",
+        "evidence": "约232秒烧录字幕：鲜肉包4块5；图片取掰开后的包子近景；鲜肉包和秧草包",
+        "priceEvidence": "烧录字幕：鲜肉包4块5",
+        "sourceTime": 232.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 4.5,
+            "currency": "CNY",
+            "time": 231.5,
+            "evidence": "鲜肉包4块5",
+            "source": "ocr"
+          },
+          {
+            "price": 4.5,
+            "evidence": "烧录字幕：鲜肉包4块5",
+            "currency": "CNY"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "长鱼面",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "块",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 157.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1JqZVBmEkA/dish-267bc5ce4664413240fc.jpg",
+        "evidence": "长鱼面38块",
+        "priceEvidence": "长鱼面38块",
+        "sourceTime": 157.5,
+        "imageTime": 156.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 157.5,
+            "evidence": "长鱼面38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 157.25,
+            "evidence": "长鱼面38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 157.0,
+            "evidence": "长鱼面38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 156.75,
+            "evidence": "长鱼面38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 156.5,
+            "evidence": "长鱼面38块",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "evidence": "长鱼面38块",
+            "unit": "块",
+            "currency": "CNY",
+            "time": 157.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "秧草包",
+        "price": 7.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "块",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 234.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1JqZVBmEkA/dish-d02cf8a73f40c87beee4.jpg",
+        "evidence": "秧草包7块",
+        "priceEvidence": "秧草包7块",
+        "sourceTime": 234.0,
+        "imageTime": 234.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 234.0,
+            "evidence": "秧草包7块",
+            "source": "ocr"
+          },
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 233.75,
+            "evidence": "秧草包7块",
+            "source": "ocr"
+          },
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 233.5,
+            "evidence": "秧草包7块",
+            "source": "ocr"
+          },
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 233.25,
+            "evidence": "秧草包7块",
+            "source": "ocr"
+          },
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 233.0,
+            "evidence": "秧草包7块",
+            "source": "ocr"
+          },
+          {
+            "price": 7.0,
+            "evidence": "秧草包7块",
+            "unit": "块",
+            "currency": "CNY",
+            "time": 234.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烫干丝",
+        "price": 8.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "块",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 274.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1JqZVBmEkA/dish-ea96734759ea8f0a2dd7.jpg",
+        "evidence": "烫干丝8块",
+        "priceEvidence": "烫干丝8块",
+        "sourceTime": 274.75,
+        "imageTime": 273.9,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 274.75,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 274.65,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 274.5,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 274.4,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 274.25,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 274.15,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 274.0,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "currency": "CNY",
+            "time": 273.9,
+            "evidence": "烫干丝8块",
+            "source": "ocr"
+          },
+          {
+            "price": 8.0,
+            "evidence": "烫干丝8块",
+            "unit": "块",
+            "currency": "CNY",
+            "time": 274.75
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1JqZVBmEkA",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "ee275dae2faaf76ddb4217da893099b424d7e75293379be954a26e55907e2c2c"
+  },
+  "before": {},
+  "at": "2026-11-01T13:19:57.999917+00:00"
+}

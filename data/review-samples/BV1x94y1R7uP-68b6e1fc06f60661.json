@@ -1,0 +1,181 @@
+{
+  "restaurant": {
+    "id": "video-BV1x94y1R7uP",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E4%B8%87%E5%B7%9E%E7%83%A4%E9%B1%BC%E5%8D%9A%E8%A7%88%E9%A6%86%20%E5%8C%97%E6%BB%A8%E5%A4%A7%E9%81%93%E4%B8%89%E6%AE%B5%2058%E5%8F%B7",
+    "name": "万州烤鱼博览馆",
+    "province": "重庆",
+    "city": "重庆",
+    "address": "重庆市万州区北滨大道三段58号",
+    "addressCandidates": [],
+    "longitude": 108.388801,
+    "latitude": 30.818551,
+    "coverImage": "assets/images/covers/BV1x94y1R7uP.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 217,
+    "totalSpend": 217,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1x94y1R7uP",
+    "dishes": [
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "烤鱼",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "烤鱼整盘上菜及品尝阶段特写，视频未明确单道价格。",
+        "image": "assets/images/analysis/BV1x94y1R7uP/dish-bfde8bcb5c54db0b764b.jpg",
+        "images": [],
+        "evidence": "全片 OCR 重扫（52 条数字命中）±12 秒内无单菜价",
+        "priceEvidence": "",
+        "sourceTime": 230.0,
+        "imageTime": null,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "羊肉串",
+        "price": 5.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/串",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 52.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1x94y1R7uP/dish-1f8a6da94c4af530ab64.jpg",
+        "images": [],
+        "evidence": "羊肉串5一个啊",
+        "priceEvidence": "羊肉串5一个啊",
+        "sourceTime": 52.5,
+        "imageTime": 52.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 52.5,
+            "evidence": "羊肉串5一个啊",
+            "source": "ocr",
+            "unit": "元/串"
+          },
+          {
+            "price": 5.0,
+            "currency": "CNY",
+            "time": 52.5,
+            "evidence": "羊肉串5一个啊",
+            "unit": "元/串"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "风味茄子",
+        "price": 26.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 33.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1x94y1R7uP/dish-f6a8cde255b6a9cd387c.jpg",
+        "images": [],
+        "evidence": "风味茄子26",
+        "priceEvidence": "风味茄子26",
+        "sourceTime": 33.5,
+        "imageTime": 33.306,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 26.0,
+            "currency": "UNKNOWN",
+            "time": 33.5,
+            "evidence": "风味茄子26",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "UNKNOWN",
+            "time": 33.306,
+            "evidence": "风味茄子26",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "UNKNOWN",
+            "time": 33.0,
+            "evidence": "风味茄子26",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "UNKNOWN",
+            "time": 32.746,
+            "evidence": "风味茄子26",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "UNKNOWN",
+            "time": 32.5,
+            "evidence": "风味茄子26",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "UNKNOWN",
+            "time": 32.246,
+            "evidence": "风味茄子26",
+            "source": "ocr"
+          },
+          {
+            "price": 26.0,
+            "currency": "UNKNOWN",
+            "time": 31.94,
+            "evidence": "风味茄子26块钱两张",
+            "source": "bilibili-subtitle"
+          },
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 33.5,
+            "evidence": "风味茄子26",
+            "unit": "元"
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1x94y1R7uP",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "95ce94fe610f1a51c6309056b6ad96bdcc1298f800d20f10e2d17243647c9bf7"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.778363+00:00"
+}

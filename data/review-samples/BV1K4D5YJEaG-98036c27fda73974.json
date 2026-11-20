@@ -1,0 +1,192 @@
+{
+  "restaurant": {
+    "id": "video-BV1K4D5YJEaG",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/苏州%20松鹤楼",
+    "name": "松鹤楼",
+    "province": "江苏",
+    "city": "苏州",
+    "address": "江苏省苏州市相城区西塘河路与春秋路交叉口北280米",
+    "addressCandidates": [],
+    "longitude": 120.549905,
+    "latitude": 31.437212,
+    "coverImage": "assets/images/covers/BV1K4D5YJEaG.jpg",
+    "cuisine": "苏帮菜",
+    "averagePrice": 572,
+    "totalSpend": 572,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1K4D5YJEaG/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蟹粉小笼汤包",
+        "price": 24.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": 4.0,
+        "quantityUnit": "只",
+        "priceTime": 170.5,
+        "description": "二是猪肉的那种味道挺好吃的",
+        "image": "assets/images/analysis/BV1K4D5YJEaG/dish-39f4037f68faacf6c4fa.jpg",
+        "evidence": "蟹粉小笼汤包4只24",
+        "priceEvidence": "蟹粉小笼汤包4只24",
+        "sourceTime": 170.5,
+        "imageTime": 170.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 24.0,
+            "currency": "CNY",
+            "time": 170.5,
+            "evidence": "蟹粉小笼汤包4只24",
+            "source": "ocr",
+            "quantityUnit": "只",
+            "quantity": 4.0
+          },
+          {
+            "price": 24.0,
+            "currency": "CNY",
+            "time": 170.5,
+            "evidence": "蟹粉小笼汤包4只24",
+            "unit": "元",
+            "quantityUnit": "只",
+            "quantity": 4.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "松鼠桂鱼",
+        "price": 258.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 96.813,
+        "description": "整条桂鱼改刀炸制，浇酸甜汁",
+        "image": "assets/images/analysis/BV1K4D5YJEaG/dish-3e4f249a3f7a04cdb75b.jpg",
+        "evidence": "松鼠桂鱼258（画面烧录字幕）",
+        "priceEvidence": "松鼠桂鱼258",
+        "sourceTime": 96.813,
+        "imageTime": 96.313,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 258.0,
+            "currency": "CNY",
+            "time": 96.813,
+            "evidence": "松鼠桂鱼258",
+            "source": "口播"
+          },
+          {
+            "price": 258.0,
+            "currency": "CNY",
+            "time": 96.813,
+            "evidence": "松鼠桂鱼258",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "田螺面筋镶肉",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 193.5,
+        "description": "田螺壳内镶肉馅与面筋，带汤汁",
+        "image": "assets/images/analysis/BV1K4D5YJEaG/dish-b74e15c8f5910dd85e42.jpg",
+        "evidence": "田螺面筋镶肉；五个小份的，48（画面烧录字幕「小份的48」）",
+        "priceEvidence": "小份的48",
+        "sourceTime": 191.0,
+        "imageTime": 194.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 193.5,
+            "evidence": "小份的48",
+            "source": "口播"
+          },
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 193.5,
+            "evidence": "小份的48",
+            "unit": "元/份"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "香煎鹅肝配溏心蛋",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 78.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1K4D5YJEaG/dish-23d32321d4668b7fc7a2.jpg",
+        "evidence": "一个凉菜98",
+        "priceEvidence": "一个凉菜98",
+        "sourceTime": 77.313,
+        "imageTime": 75.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 78.0,
+            "evidence": "一个凉菜98",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 98.0,
+            "evidence": "一个凉菜98",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 78.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1K4D5YJEaG",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "381442d0c878e711104603d8fd0b38fc6163e6412fedcc1cb15c1452603caabf"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.135511+00:00"
+}

@@ -1,0 +1,150 @@
+{
+  "restaurant": {
+    "id": "video-BV11WsfeZEgb",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/晋中%20小胖面馆",
+    "name": "山西小胖面馆(晋华店)",
+    "province": "山西",
+    "city": "晋中",
+    "address": "山西省晋中市榆次区西南街道新华街336号晋华1919园区东侧9号库房",
+    "addressCandidates": [],
+    "longitude": 112.752613,
+    "latitude": 37.69166,
+    "coverImage": "assets/images/covers/BV11WsfeZEgb.jpg",
+    "cuisine": "晋菜",
+    "averagePrice": 75,
+    "totalSpend": 75,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV11WsfeZEgb/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "削面",
+        "price": 12.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碗",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 15.0,
+        "description": "",
+        "image": "assets/images/analysis/BV11WsfeZEgb/dish-a1837bba2e92446827be.jpg",
+        "evidence": "削面是12块",
+        "priceEvidence": "削面是12块",
+        "sourceTime": 15.0,
+        "imageTime": 15.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 15.0,
+            "evidence": "削面是12块",
+            "source": "ocr"
+          },
+          {
+            "price": 12.0,
+            "currency": "CNY",
+            "time": 15.0,
+            "evidence": "削面是12块",
+            "unit": "元/碗"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "猪头肉",
+        "price": 23.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 60.0,
+        "description": "",
+        "image": "assets/images/analysis/BV11WsfeZEgb/dish-a9a6ff0c446ff15353c6.jpg",
+        "evidence": "猪头肉 23",
+        "priceEvidence": "猪头肉 23",
+        "sourceTime": 60.0,
+        "imageTime": 59.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 23.0,
+            "currency": "CNY",
+            "time": 60.0,
+            "evidence": "猪头肉 23",
+            "source": "ocr"
+          },
+          {
+            "price": 23.0,
+            "currency": "CNY",
+            "time": 60.0,
+            "evidence": "猪头肉 23",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "大酥肉",
+        "price": 28.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 71.5,
+        "description": "",
+        "image": "assets/images/analysis/BV11WsfeZEgb/dish-35c341645496f369aef0.jpg",
+        "evidence": "28块",
+        "priceEvidence": "28块",
+        "sourceTime": 71.25,
+        "imageTime": 71.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 28.0,
+            "currency": "UNKNOWN",
+            "time": 71.5,
+            "evidence": "28块",
+            "source": "ocr"
+          },
+          {
+            "price": 28.0,
+            "evidence": "28块",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 71.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV11WsfeZEgb",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "148441ce6b04efcf7964077440de4fa3b6fdf1f8547d63adb6eb90e78675ac4e"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.783748+00:00"
+}

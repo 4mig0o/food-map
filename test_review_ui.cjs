@@ -30,6 +30,27 @@ async function rowFor(page, name) {
 
 async function main() {
   const base = process.env.FOOD_MAP_TEST_URL || "http://127.0.0.1:4174";
+  // Serve one copy of the real report to both viewports; this suite checks
+  // the review UI, while the server's full report scan is tested separately.
+  const report = await fs.readFile(path.join(__dirname, "data", "dish-backfill-report.json"), "utf8")
+    .then(JSON.parse)
+    .catch(async error => {
+      if (error.code !== "ENOENT") throw error;
+      const response = await fetch(base + "/api/dishes/backfill", { signal: AbortSignal.timeout(120000) });
+      assert.ok(response.ok, "读取核对列表失败");
+      return response.json();
+    });
+  const fixtureIds = new Set([
+    "BV1ww4m1i7rw", "BV1GT411K746", "BV14XtredEze", "BV1nCULYzEcr",
+    "BV1JW4y1T7cu", "BV18N411K7iF", "BV1694y1e7sD",
+  ]);
+  for (const row of report.restaurants || []) {
+    if (fixtureIds.has(row.id)) row.analysisValid = true;
+  }
+  const restaurants = JSON.parse(await fs.readFile(path.join(__dirname, "data", "restaurants.json"), "utf8"));
+  const restaurant = restaurants.find(item => item.id === "video-BV1ww4m1i7rw");
+  assert.ok(restaurant);
+  restaurant.dishes = [];
   const browser = await chromium.launch({ headless: true, executablePath: process.env.FOOD_MAP_BROWSER || "C:/Program Files/Google/Chrome/Application/chrome.exe" });
   const output = path.join(__dirname, "work", "review-ui-regression");
   await fs.mkdir(output, { recursive: true });
@@ -37,6 +58,15 @@ async function main() {
   try {
     for (const width of [1440, 390]) {
       const page = await browser.newPage({ viewport: { width, height: 900 } });
+      await page.context().route("**/*", (route) => {
+        const request = route.request();
+        const url = new URL(request.url());
+        return request.method() === "GET" && url.origin === new URL(base).origin && !url.pathname.startsWith("/assets/images/covers/")
+          ? route.continue()
+          : route.abort();
+      });
+      await page.route("**/api/bilibili/auth-status", route => route.fulfill({ json: { loginState: "not-configured" } }));
+      await page.route("**/api/analysis/*/diagnostics", route => route.fulfill({ json: {} }));
       const errors = [];
       page.on("pageerror", (error) => errors.push(error.message));
       let submitted = null;
@@ -48,13 +78,16 @@ async function main() {
       await page.route("**/analysis-results/BV1GT411K746.json", async (route) => {
         const response = await route.fetch();
         const result = await response.json();
-        // 字幕重建后这家店的鸡类候选改名了，按当前数据取「白切爬山鸡」。
-        const noImageCandidate = result.dishCandidates.find((item) => item.name === "白切爬山鸡");
+        // 白切爬山鸡已经入图，核对表会保留它的正式菜图。用尚未发布的候选验证缺图分支。
+        const noImageCandidate = result.dishCandidates.find((item) => item.name === "失传的油泡猪肚尖");
         assert.ok(noImageCandidate);
         noImageCandidate.image = "";
         noImageCandidate.imageCandidates = [];
         noImageCandidate.contextImages = [];
         noImageCandidate.imageSelection = { status: "needs-presentation" };
+        for (const picked of result.pickedDishes || []) {
+          if ((picked.baseName || picked.name) === (noImageCandidate.baseName || noImageCandidate.name)) picked.image = "";
+        }
         await route.fulfill({ response, contentType: "application/json", body: JSON.stringify(result) });
       });
       await page.route("**/analysis-assets/BV1ww4m1i7rw", async (route) => {
@@ -98,27 +131,9 @@ async function main() {
         ocrUnconfirmedCandidate.autoSelectable = false;
         await route.fulfill({ response, contentType: "application/json", body: JSON.stringify(result) });
       });
-      await page.route("**/api/dishes/backfill", async (route) => {
-        const response = await route.fetch();
-        const report = await response.json();
-        const fixtureIds = new Set([
-          "BV1ww4m1i7rw", "BV1GT411K746", "BV14XtredEze", "BV1nCULYzEcr",
-          "BV1JW4y1T7cu", "BV18N411K7iF", "BV1GT411K746", "BV1694y1e7sD",
-        ]);
-        for (const row of report.restaurants || []) {
-          if (fixtureIds.has(row.id)) row.analysisValid = true;
-        }
-        await route.fulfill({ response, contentType: "application/json", body: JSON.stringify(report) });
-      });
-      await page.route("**/data/restaurants.json*", async (route) => {
-        const response = await route.fetch();
-        const restaurants = await response.json();
-        const restaurant = restaurants.find((item) => item.id === "video-BV1ww4m1i7rw");
-        assert.ok(restaurant);
-        restaurant.dishes = [];
-        await route.fulfill({ response, contentType: "application/json", body: JSON.stringify(restaurants) });
-      });
-      await page.goto(base, { waitUntil: "networkidle" });
+      await page.route("**/api/dishes/backfill", route => route.fulfill({ json: report }));
+      await page.route("**/data/restaurants.json*", route => route.fulfill({ json: restaurants }));
+      await page.goto(base, { waitUntil: "domcontentloaded" });
       if (width === 390) await page.getByRole("button", { name: "展开工具栏" }).click();
       await page.getByRole("button", { name: /^菜品补全与核对/ }).click();
       await page.locator(".backfill-row").first().waitFor();

@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV14S411w7TH",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E9%A1%BA%E5%BE%B7%20%E5%87%A4%E5%8E%A8",
+    "name": "凤厨顺德水乡凤味馆(大良锦龙路店)",
+    "province": "广东",
+    "city": "顺德",
+    "address": "广东省佛山市顺德区大良街道锦龙路88号",
+    "addressCandidates": [],
+    "longitude": 113.252969,
+    "latitude": 22.849051,
+    "coverImage": "assets/images/covers/BV14S411w7TH.jpg",
+    "cuisine": "粤港菜",
+    "averagePrice": 216,
+    "totalSpend": 216,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV14S411w7TH/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "招牌凤雏鸡",
+        "price": 42.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/半只",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 10.5,
+        "description": "半只 42 元。皮脆肉嫩、有弹性，鸡很新鲜、有鸡味。",
+        "image": "assets/images/analysis/BV14S411w7TH/dish-a5fe6a7ab6382276d82a.jpg",
+        "evidence": "招牌凤雏鸡半只42；这家店招牌菜；皮脆肉嫩，有弹性；鸡非常新鲜，有鸡味",
+        "priceEvidence": "招牌凤雏鸡半只42",
+        "sourceTime": 8.83,
+        "imageTime": 9.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 10.5,
+            "evidence": "招牌凤雏鸡半只42",
+            "source": "speech"
+          },
+          {
+            "price": 42.0,
+            "evidence": "招牌凤雏鸡半只42",
+            "unit": "元/半只",
+            "currency": "CNY",
+            "time": 10.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "功夫皖鱼",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 37.75,
+        "description": "叫功夫是因为看师傅的手法，这道菜没有固定做法；鱼肉嫩滑弹。",
+        "image": "assets/images/analysis/BV14S411w7TH/dish-045e619dc06fcb661043.jpg",
+        "evidence": "功夫皖鱼58；之所以叫功夫，就是师傅的功夫；这菜没定义，没有固定的做法；鱼肉嫩滑弹",
+        "priceEvidence": "功夫皖鱼58",
+        "sourceTime": 37.75,
+        "imageTime": 37.15,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 37.75,
+            "evidence": "功夫皖鱼58",
+            "source": "speech"
+          },
+          {
+            "price": 58.0,
+            "evidence": "功夫皖鱼58",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 37.75
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "干蒸排骨",
+        "price": 42.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 111.5,
+        "description": "用的是小肉排，排骨很新鲜、有弹性；蒜香微甜，带一点蒜蓉干蒸的焦香。42 元，博主觉得不贵。",
+        "image": "assets/images/analysis/BV14S411w7TH/dish-8198a3531a2b487ed387.jpg",
+        "evidence": "排骨干蒸的，食用加工方法是干蒸排骨；劲软嫩弹；这个排骨很新鲜；味道蒜香微甜，带着一股子焦香味；42，真不贵；都是那个小肉排",
+        "priceEvidence": "42",
+        "sourceTime": 80.9,
+        "imageTime": 80.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 42.0,
+            "currency": "CNY",
+            "time": 111.5,
+            "evidence": "42",
+            "source": "speech"
+          },
+          {
+            "price": 42.0,
+            "evidence": "42",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 111.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "紫苏炒茄子豆角子",
+        "price": 26.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 117.0,
+        "description": "26 元的素菜，里面放了一点咸鱼提味。",
+        "image": "assets/images/analysis/BV14S411w7TH/dish-dfd3be05b845c9432238.jpg",
+        "evidence": "还点了一个素菜，紫苏炒茄子豆角，26块钱；我刚才吃到了一点点咸鱼，加到这瞬间有点感觉",
+        "priceEvidence": "紫苏炒茄子豆角子26",
+        "sourceTime": 117.0,
+        "imageTime": 117.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 26.0,
+            "currency": "CNY",
+            "time": 117.0,
+            "evidence": "紫苏炒茄子豆角子26",
+            "source": "speech"
+          },
+          {
+            "price": 26.0,
+            "evidence": "紫苏炒茄子豆角子26",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 117.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV14S411w7TH",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "95f7e16d7f109a91cfd1d156a644a768173e73987e121098b1482d3263f14bfd"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.053307+00:00"
+}

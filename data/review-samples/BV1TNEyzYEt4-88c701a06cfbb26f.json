@@ -1,0 +1,173 @@
+{
+  "restaurant": {
+    "id": "video-BV1TNEyzYEt4",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20盐言",
+    "name": "盐言(Salt & Fire)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市静安区巨鹿路758号",
+    "addressCandidates": [],
+    "longitude": 121.4552,
+    "latitude": 31.2215,
+    "coverImage": "assets/images/covers/BV1TNEyzYEt4.jpg",
+    "cuisine": "西餐",
+    "averagePrice": 1185,
+    "totalSpend": 1185,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1TNEyzYEt4/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "澳洲纯血带骨眼肉",
+        "price": 980.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 140.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1TNEyzYEt4/dish-342c4b7907c61b725fc3.jpg",
+        "evidence": "Australian purebred bone-in ribeye, 980",
+        "priceEvidence": "Australian purebred bone-in ribeye, 980",
+        "sourceTime": 138.0,
+        "imageTime": 140.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 980.0,
+            "currency": "CNY",
+            "time": 140.5,
+            "evidence": "Australian purebred bone-in ribeye, 980",
+            "source": "ocr"
+          },
+          {
+            "price": 980.0,
+            "currency": "CNY",
+            "time": 140.5,
+            "evidence": "Australian purebred bone-in ribeye, 980",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "芝麻菜沙拉",
+        "price": 238.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 77.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1TNEyzYEt4/dish-1ad4e9403f8e5f9c22b7.jpg",
+        "evidence": "Do you know how much this plate of arugula salad costs? 238",
+        "priceEvidence": "Do you know how much this plate of arugula salad costs? 238",
+        "sourceTime": 76.0,
+        "imageTime": 76.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 238.0,
+            "currency": "CNY",
+            "time": 77.0,
+            "evidence": "Do you know how much this plate of arugula salad costs? 238",
+            "source": "ocr"
+          },
+          {
+            "price": 238.0,
+            "currency": "CNY",
+            "time": 77.0,
+            "evidence": "Do you know how much this plate of arugula salad costs? 238",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蜜瓜火腿",
+        "price": 498.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 94.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1TNEyzYEt4/dish-bf3e128930fe59f52ee9.jpg",
+        "evidence": "498",
+        "priceEvidence": "498",
+        "sourceTime": 26.5,
+        "imageTime": 103.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 498.0,
+            "currency": "CNY",
+            "time": 94.5,
+            "evidence": "498",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 498.0,
+            "currency": "CNY",
+            "time": 94.5,
+            "evidence": "498",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "芝士蛋糕",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1TNEyzYEt4/dish-f6205f447acbe31003e7.jpg",
+        "evidence": "用户人工回片确认确实没有报价（2026-11-08）；全片 OCR 重扫亦无单菜价。博主原话「细腻很绵然后香，对甜品的最高评价就是，它这个真的不甜，快成咸口的了」；「这顿*185两个人」是整餐总价，不是这道甜品的单价",
+        "priceEvidence": "",
+        "sourceTime": 191.0,
+        "imageTime": 192.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1TNEyzYEt4",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "5e6a90fe4c65cc8b704db995f9fcf06f0f9353ba1754b82473f457d77f4474b3"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.799336+00:00"
+}

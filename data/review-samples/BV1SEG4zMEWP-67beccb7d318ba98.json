@@ -1,0 +1,152 @@
+{
+  "restaurant": {
+    "id": "video-BV1SEG4zMEWP",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/赤峰%20宏春把肉馆",
+    "name": "宏春把肉馆",
+    "province": "内蒙古",
+    "city": "赤峰",
+    "address": "内蒙古自治区赤峰市红山区新华街与红山路交汇处西北角",
+    "addressCandidates": [],
+    "longitude": 119.003921,
+    "latitude": 42.943099,
+    "coverImage": "assets/images/covers/BV1SEG4zMEWP.jpg",
+    "cuisine": "东北菜",
+    "averagePrice": 391,
+    "totalSpend": 391,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1SEG4zMEWP/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "铁板奶豆腐",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 84.25,
+        "description": "博主说真的很好吃；也不确定是煎的还是烤的。",
+        "image": "assets/images/analysis/BV1SEG4zMEWP/dish-912e7d8f29d662f539e2.jpg",
+        "evidence": "铁板奶豆腐58",
+        "priceEvidence": "铁板奶豆腐58",
+        "sourceTime": 84.25,
+        "imageTime": 84.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 84.25,
+            "evidence": "铁板奶豆腐58",
+            "source": "video"
+          },
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 84.25,
+            "evidence": "铁板奶豆腐58",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "肉勾鸡",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 112.5,
+        "description": "分量很大，两个人吃不完一份；配菜炖得好吃。",
+        "image": "assets/images/analysis/BV1SEG4zMEWP/dish-1b60dcc55dd8eb39de4a.jpg",
+        "evidence": "肉勾鸡68",
+        "priceEvidence": "肉勾鸡68",
+        "sourceTime": 112.5,
+        "imageTime": 111.25,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.5,
+            "evidence": "肉勾鸡68",
+            "source": "video"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.5,
+            "evidence": "肉勾鸡68",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "包子",
+        "price": 40.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/屉",
+        "quantity": 10.0,
+        "quantityUnit": "个",
+        "priceTime": 152.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1SEG4zMEWP/dish-f1b8952c85560275ed9b.jpg",
+        "evidence": "四十1屉10个",
+        "priceEvidence": "四十1屉10个",
+        "sourceTime": 149.0,
+        "imageTime": 154.0,
+        "variant": "把肉馅",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 40.0,
+            "currency": "CNY",
+            "time": 152.5,
+            "evidence": "四十1屉10个",
+            "source": "ocr"
+          },
+          {
+            "price": 40.0,
+            "evidence": "四十1屉10个",
+            "unit": "元/屉",
+            "quantity": 10.0,
+            "quantityUnit": "个",
+            "currency": "CNY",
+            "time": 152.5
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "视频标题为赤峰·宏春把肉馆；公开地图结果同名。",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1SEG4zMEWP",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "db46b4099a0fc6d013abfd2315bfd7d350a3ef3d144a633e8c38222d59433055"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.044734+00:00"
+}

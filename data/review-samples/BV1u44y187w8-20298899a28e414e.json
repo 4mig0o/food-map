@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1u44y187w8",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20东四民芳",
+    "name": "东四民芳餐厅(朝阳门店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市东城区朝阳门内大街79号",
+    "addressCandidates": [],
+    "longitude": 116.4295,
+    "latitude": 39.9241,
+    "coverImage": "assets/images/covers/BV1u44y187w8.jpg",
+    "cuisine": "北京家常菜",
+    "averagePrice": 623,
+    "totalSpend": 623,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1u44y187w8/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鱼头泡饼",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 56.486,
+        "description": "博主先让看鱼头有多大，说真好吃，再夹块肉尝。",
+        "image": "assets/images/analysis/BV1u44y187w8/dish-dcc83a9e3eb40386914f.jpg",
+        "evidence": "鱼头泡饼198",
+        "priceEvidence": "鱼头泡饼198",
+        "sourceTime": 56.486,
+        "imageTime": 56.486,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 56.486,
+            "evidence": "鱼头泡饼198",
+            "source": "video"
+          },
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 56.486,
+            "evidence": "鱼头泡饼198",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烤鸭",
+        "price": 198.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/套",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 95.16,
+        "description": "博主说这鸭子肉真多，好多店的鸭子肉连他家一半都不到。",
+        "image": "assets/images/analysis/BV1u44y187w8/dish-6db5454027f86d144549.jpg",
+        "evidence": "烤鸭198一套",
+        "priceEvidence": "烤鸭198一套",
+        "sourceTime": 95.16,
+        "imageTime": 94.12,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 95.16,
+            "evidence": "烤鸭198一套",
+            "source": "video"
+          },
+          {
+            "price": 198.0,
+            "currency": "CNY",
+            "time": 95.16,
+            "evidence": "烤鸭198一套",
+            "unit": "元/套"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "腊八蒜烧肥肠",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 35.88,
+        "description": "",
+        "image": "assets/images/analysis/BV1u44y187w8/dish-bed5f7df20cb400655dc.jpg",
+        "evidence": "腊八蒜烧肥肠88块钱",
+        "priceEvidence": "腊八蒜烧肥肠88块钱",
+        "sourceTime": 35.446,
+        "imageTime": 35.446,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 35.88,
+            "evidence": "腊八蒜烧肥肠88块钱",
+            "source": "video"
+          },
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 35.88,
+            "evidence": "腊八蒜烧肥肠88块钱",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "糖醋里脊",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 15.08,
+        "description": "",
+        "image": "assets/images/analysis/BV1u44y187w8/dish-f9d236c0c3e42908497f.jpg",
+        "evidence": "糖醋里脊48啊",
+        "priceEvidence": "糖醋里脊48啊",
+        "sourceTime": 15.08,
+        "imageTime": 18.2,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 15.08,
+            "evidence": "糖醋里脊48啊",
+            "source": "ocr"
+          },
+          {
+            "price": 48.0,
+            "evidence": "糖醋里脊48啊",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 15.08
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1u44y187w8",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "8222545fcba06b6e992ddd115949c3f1cd79227f12461b4d265b0b6dbe4ddaf1"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.110871+00:00"
+}

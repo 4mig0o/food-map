@@ -1,0 +1,152 @@
+{
+  "restaurant": {
+    "id": "video-BV1bh411G7Bd",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/北京%20马克西姆餐厅",
+    "name": "马克西姆餐厅(崇文门总店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市东城区崇文门西大街2号崇文门饭店2层",
+    "addressCandidates": [],
+    "longitude": 116.417,
+    "latitude": 39.9002,
+    "coverImage": "assets/images/covers/BV1bh411G7Bd.jpg",
+    "cuisine": "法餐",
+    "averagePrice": 1600,
+    "totalSpend": 1600,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1bh411G7Bd/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "油沁鸭腿",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 202.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1bh411G7Bd/dish-7afc075166fd56c64cec.jpg",
+        "evidence": "油沁鸭腿才88",
+        "priceEvidence": "油沁鸭腿才88",
+        "sourceTime": 202.0,
+        "imageTime": 202.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 202.0,
+            "evidence": "油沁鸭腿才88",
+            "source": "ocr"
+          },
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 202.0,
+            "evidence": "油沁鸭腿才88",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "战斧牛排配芦笋",
+        "price": 988.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 162.796,
+        "description": "",
+        "image": "assets/images/analysis/BV1bh411G7Bd/dish-5b61e6f64275341bbae7.jpg",
+        "evidence": "988",
+        "priceEvidence": "988",
+        "sourceTime": 161.5,
+        "imageTime": 162.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 988.0,
+            "currency": "CNY",
+            "time": 162.796,
+            "evidence": "988",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 988.0,
+            "evidence": "988",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 162.796
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "焗烤小青龙配时蔬",
+        "price": 218.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 104.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1bh411G7Bd/dish-5aa56c680fd7adad4ef2.jpg",
+        "evidence": "焗烤小青龙配时蔬218",
+        "priceEvidence": "焗烤小青龙配时蔬218",
+        "sourceTime": 104.0,
+        "imageTime": 103.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 218.0,
+            "currency": "CNY",
+            "time": 104.0,
+            "evidence": "焗烤小青龙配时蔬218",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 218.0,
+            "evidence": "焗烤小青龙配时蔬218",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 104.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1bh411G7Bd",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "b9419ce4445d8d3e550448d1e5795746e094b14082aef362cbc3dfd313a7adb0"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.439985+00:00"
+}

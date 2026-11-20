@@ -1,0 +1,226 @@
+{
+  "restaurant": {
+    "id": "video-BV1qW4y1q7nm",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/天津%20正阳春烤鸭店",
+    "name": "正阳春烤鸭店(辽宁路总店)",
+    "province": "天津",
+    "city": "天津",
+    "address": "天津市和平区辽宁路146号",
+    "addressCandidates": [],
+    "longitude": 117.1995,
+    "latitude": 39.1278,
+    "coverImage": "assets/images/covers/BV1qW4y1q7nm.jpg",
+    "cuisine": "天津菜",
+    "averagePrice": 436,
+    "totalSpend": 436,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1qW4y1q7nm/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "正阳酱肉",
+        "price": 36.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 41.796,
+        "description": "有点咸，但博主说这些酱肉无敌了，很软烂。",
+        "image": "assets/images/analysis/BV1qW4y1q7nm/dish-adc0a190361f94de9545.jpg",
+        "evidence": "正阳酱肉36",
+        "priceEvidence": "正阳酱肉36",
+        "sourceTime": 41.796,
+        "imageTime": 40.779,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 36.0,
+            "currency": "CNY",
+            "time": 41.796,
+            "evidence": "正阳酱肉36",
+            "source": "video"
+          },
+          {
+            "price": 36.0,
+            "evidence": "正阳酱肉36",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 41.796
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "芥末鸭掌",
+        "price": 58.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 80.5,
+        "description": "博主说这道芥末鸭掌跟北京的真不一样。",
+        "image": "assets/images/analysis/BV1qW4y1q7nm/dish-1322df69d0af45539674.jpg",
+        "evidence": "芥末鸭掌58",
+        "priceEvidence": "芥末鸭掌58",
+        "sourceTime": 80.5,
+        "imageTime": 79.329,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 58.0,
+            "currency": "CNY",
+            "time": 80.5,
+            "evidence": "芥末鸭掌58",
+            "source": "video"
+          },
+          {
+            "price": 58.0,
+            "evidence": "芥末鸭掌58",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 80.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "传统鸭油包",
+        "price": 15.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": 6.0,
+        "quantityUnit": "个",
+        "priceTime": 117.81,
+        "description": "15 块钱六个，博主觉得够贵的；还说这包子好像没熟、馅是生的。",
+        "image": "assets/images/analysis/BV1qW4y1q7nm/dish-6bde93f614a53a613947.jpg",
+        "evidence": "传统鸭油包15块钱六个",
+        "priceEvidence": "传统鸭油包15块钱六个",
+        "sourceTime": 117.81,
+        "imageTime": 117.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 15.0,
+            "currency": "CNY",
+            "time": 117.81,
+            "evidence": "传统鸭油包15块钱六个",
+            "source": "video"
+          },
+          {
+            "price": 15.0,
+            "evidence": "传统鸭油包15块钱六个",
+            "unit": "元/份",
+            "quantity": 6.0,
+            "quantityUnit": "个",
+            "currency": "CNY",
+            "time": 117.81
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧三丝",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 137.796,
+        "description": "里面有粉丝、肉丝、海参。",
+        "image": "assets/images/analysis/BV1qW4y1q7nm/dish-fad7e0081956c938387a.jpg",
+        "evidence": "烧三丝48",
+        "priceEvidence": "烧三丝48",
+        "sourceTime": 137.796,
+        "imageTime": 136.296,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "currency": "CNY",
+            "time": 137.796,
+            "evidence": "烧三丝48",
+            "source": "video"
+          },
+          {
+            "price": 48.0,
+            "evidence": "烧三丝48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 137.796
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "极品烤鸭整套",
+        "price": 208.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 171.229,
+        "description": "三种不同原料的口感都不错；博主说先卷一卷，再吃肉、再吃皮。",
+        "image": "assets/images/analysis/BV1qW4y1q7nm/dish-2ed24c6413a4f9473571.jpg",
+        "evidence": "极品烤鸭整套208",
+        "priceEvidence": "极品烤鸭整套208",
+        "sourceTime": 171.229,
+        "imageTime": 171.229,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 208.0,
+            "currency": "CNY",
+            "time": 171.229,
+            "evidence": "极品烤鸭整套208",
+            "source": "video"
+          },
+          {
+            "price": 208.0,
+            "evidence": "极品烤鸭整套208",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 171.229
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1qW4y1q7nm",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "61b8e38ea1fa8dc0591e100e3c74a1ae70053903b2a0e120797275414367bf3e"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.661174+00:00"
+}

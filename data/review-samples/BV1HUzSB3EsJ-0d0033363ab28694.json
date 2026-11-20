@@ -1,0 +1,439 @@
+{
+  "restaurant": {
+    "id": "video-BV1HUzSB3EsJ",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "village-poi",
+    "locationSource": "https://www.baidu.com/s?wd=%E6%B8%85%E8%BF%9C%20%E6%B9%96%E7%95%94%E5%B1%B1%E5%BA%84%20%E5%9C%B0%E5%9D%80",
+    "name": "湖畔山庄",
+    "province": "广东",
+    "city": "清远",
+    "address": "广东省清远市清城区东城新桥管理区下西村45号",
+    "addressCandidates": [],
+    "longitude": 113.0506,
+    "latitude": 23.7108,
+    "coverImage": "assets/images/covers/BV1HUzSB3EsJ.jpg",
+    "cuisine": "粤港菜",
+    "averagePrice": 392,
+    "totalSpend": 392,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1HUzSB3EsJ",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "蒜蓉粉丝蒸河蚬",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 113.6,
+        "description": "",
+        "image": "assets/images/analysis/BV1HUzSB3EsJ/dish-2d8e18844e56c5388f5f.jpg",
+        "evidence": "蒜蓉粉丝蒸河蚬68",
+        "priceEvidence": "蒜蓉粉丝蒸河蚬68",
+        "sourceTime": 113.6,
+        "imageTime": 112.1,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 113.6,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 113.5,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 113.35,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 113.25,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 113.0,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.85,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.75,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.6,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.5,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.35,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.25,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.1,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 112.0,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 111.75,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 111.5,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "source": "ocr"
+          },
+          {
+            "price": 68.0,
+            "evidence": "蒜蓉粉丝蒸河蚬68",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 113.6
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "烧鹅一例",
+        "price": 79.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 134.75,
+        "description": "",
+        "image": "assets/images/analysis/BV1HUzSB3EsJ/dish-565914574f1a9ba9cce3.jpg",
+        "evidence": "烧鹅一例79",
+        "priceEvidence": "烧鹅一例79",
+        "sourceTime": 134.75,
+        "imageTime": 133.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 134.75,
+            "evidence": "烧鹅一例79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 134.5,
+            "evidence": "烧鹅一例79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 134.25,
+            "evidence": "烧鹅一例79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 134.0,
+            "evidence": "烧鹅一例79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "currency": "CNY",
+            "time": 133.75,
+            "evidence": "烧鹅一例79",
+            "source": "ocr"
+          },
+          {
+            "price": 79.0,
+            "evidence": "烧鹅一例79",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 134.75
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "乡下钵仔煮豆腐",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 152.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1HUzSB3EsJ/dish-9d394f414a7957f9192a.jpg",
+        "evidence": "乡下钵仔煮豆腐38",
+        "priceEvidence": "乡下钵仔煮豆腐38",
+        "sourceTime": 152.0,
+        "imageTime": 151.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 152.0,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 151.75,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 151.5,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 151.25,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 151.0,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 150.75,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 150.5,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 150.25,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "currency": "CNY",
+            "time": 150.0,
+            "evidence": "乡下钵仔煮豆腐38",
+            "source": "ocr"
+          },
+          {
+            "price": 38.0,
+            "evidence": "乡下钵仔煮豆腐38",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 152.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "柴火瓦罐焗黄鳝饭",
+        "price": 98.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 89.0,
+        "description": "",
+        "image": "assets/images/analysis/BV1HUzSB3EsJ/dish-3f528e4ec36d1955eea9.jpg",
+        "evidence": "柴火瓦罐焗黄鳝饭98",
+        "priceEvidence": "柴火瓦罐焗黄鳝饭98",
+        "sourceTime": 89.0,
+        "imageTime": 88.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 89.0,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 88.75,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 88.5,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 88.25,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 88.0,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 87.75,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 87.5,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 87.25,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 87.0,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 86.75,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "currency": "CNY",
+            "time": 86.5,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "source": "ocr"
+          },
+          {
+            "price": 98.0,
+            "evidence": "柴火瓦罐焗黄鳝饭98",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 89.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1HUzSB3EsJ",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "03d9c0e1b52808002fc2f561b9c7242ccefd11d4129c3bb0f98c059e71575fd9"
+  },
+  "before": {},
+  "at": "2026-11-01T13:22:17.439276+00:00"
+}

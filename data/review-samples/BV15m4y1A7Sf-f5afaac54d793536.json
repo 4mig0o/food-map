@@ -1,0 +1,158 @@
+{
+  "restaurant": {
+    "id": "video-BV15m4y1A7Sf",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/广州%20甜甜屋",
+    "name": "甜甜屋",
+    "province": "广东",
+    "city": "广州",
+    "address": "广东省广州市越秀区文德路聚福19号",
+    "addressCandidates": [],
+    "longitude": 113.2731,
+    "latitude": 23.1239,
+    "coverImage": "assets/images/covers/BV15m4y1A7Sf.jpg",
+    "cuisine": "甜品小吃",
+    "averagePrice": 86,
+    "totalSpend": 86,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV15m4y1A7Sf/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "五柳炸蛋",
+        "price": 25.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 122.0,
+        "description": "",
+        "image": "assets/images/analysis/BV15m4y1A7Sf/dish-dc0d63f8fd118861c17c.jpg",
+        "evidence": "五柳炸蛋25",
+        "priceEvidence": "五柳炸蛋25",
+        "sourceTime": 122.0,
+        "imageTime": 121.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 122.0,
+            "evidence": "五柳炸蛋25",
+            "source": "ocr"
+          },
+          {
+            "price": 25.0,
+            "currency": "CNY",
+            "time": 122.0,
+            "evidence": "五柳炸蛋25",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "咸蛋黄炒角瓜",
+        "price": 18.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 65.0,
+        "description": "",
+        "image": "assets/images/analysis/BV15m4y1A7Sf/dish-67edc20cb2dca3969d79.jpg",
+        "evidence": "咸蛋黄炒角瓜18",
+        "priceEvidence": "咸蛋黄炒角瓜18",
+        "sourceTime": 65.0,
+        "imageTime": 65.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 65.0,
+            "evidence": "咸蛋黄炒角瓜18",
+            "source": "ocr",
+            "unit": "元"
+          },
+          {
+            "price": 18.0,
+            "currency": "CNY",
+            "time": 65.0,
+            "evidence": "咸蛋黄炒角瓜18",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "支竹牛腩煲",
+        "price": 33.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 96.0,
+        "description": "",
+        "image": "assets/images/analysis/BV15m4y1A7Sf/dish-abae6dbfbd749f7d487f.jpg",
+        "evidence": "支竹牛腩煲33",
+        "priceEvidence": "支竹牛腩煲33",
+        "sourceTime": 96.0,
+        "imageTime": 95.87,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 33.0,
+            "currency": "UNKNOWN",
+            "time": 96.0,
+            "evidence": "支竹牛腩煲33",
+            "source": "ocr"
+          },
+          {
+            "price": 33.0,
+            "currency": "UNKNOWN",
+            "time": 95.5,
+            "evidence": "支竹牛腩煲33",
+            "source": "ocr"
+          },
+          {
+            "price": 33.0,
+            "evidence": "支竹牛腩煲33",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 96.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV15m4y1A7Sf",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "2adc8fa8f04c12ca878d40b4ae715748896c69ec98f54f65fd07255d7c78eda6"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.949970+00:00"
+}

@@ -1,0 +1,229 @@
+{
+  "restaurant": {
+    "id": "video-BV1umNJe3EtP",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/揭阳%20老铁蒸饺",
+    "name": "老铁蒸饺",
+    "province": "广东",
+    "city": "揭阳",
+    "address": "广东省揭阳市榕城区东升沟口路段东侧岐山幼儿园旁新楼6号新河路310号",
+    "addressCandidates": [],
+    "longitude": 116.388055,
+    "latitude": 23.562153,
+    "coverImage": "assets/images/covers/BV1umNJe3EtP.jpg",
+    "cuisine": "粤菜",
+    "averagePrice": 54,
+    "totalSpend": 54,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1umNJe3EtP/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "紫菜猪肉",
+        "price": 7.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碟",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 44.9,
+        "description": "推荐点的紫菜肉馅，进嘴一嚼很香，紫菜的味道还鲜；从来没想过紫菜还能拿来包馅",
+        "image": "assets/images/analysis/BV1umNJe3EtP/dish-7206d09aea8599d63681.jpg",
+        "evidence": "紫菜猪肉；他们推荐我点的紫菜肉的七块钱；进嘴一嚼很香，然后紫菜的味道还鲜；从来没想过紫菜还能拿来包馅",
+        "priceEvidence": "他们推荐我点的紫菜肉的七块钱",
+        "sourceTime": 44.9,
+        "imageTime": 46.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 44.9,
+            "evidence": "他们推荐我点的紫菜肉的七块钱",
+            "source": "speech",
+            "unit": "元/碟"
+          },
+          {
+            "price": 7.0,
+            "evidence": "他们推荐我点的紫菜肉的七块钱",
+            "unit": "元/碟",
+            "currency": "CNY",
+            "time": 44.9
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "竹笋肉",
+        "price": 7.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碟",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 25.0,
+        "description": "皮很筋道；笋和香菇嚼着有点脆，干香菇少，肉末很香",
+        "image": "assets/images/analysis/BV1umNJe3EtP/dish-8e6d9d5c373c212c89a6.jpg",
+        "evidence": "竹笋肉；七块钱；看它的皮很筋道；笋和香菇嚼的都是有点脆，但是干香菇少，肉末很香",
+        "priceEvidence": "七块钱",
+        "sourceTime": 28.4,
+        "imageTime": 29.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 25.0,
+            "evidence": "七块钱",
+            "source": "speech",
+            "unit": "元/碟"
+          },
+          {
+            "price": 7.0,
+            "evidence": "七块钱",
+            "unit": "元/碟",
+            "currency": "CNY",
+            "time": 25.0
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鲜虾和牛肉双拼",
+        "price": 7.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碟",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 74.5,
+        "description": "牛肉的里边有小水芹菜，牛肉味道可以，鲜虾的虾仁味道也不错",
+        "image": "assets/images/analysis/BV1umNJe3EtP/dish-94f39cebc18e9fbf0473.jpg",
+        "evidence": "鲜虾和牛肉双拼；这一碟七块钱；牛肉你看里边有小小的一些水芹菜，牛肉的味道也可以，鲜虾的和虾仁味道也不错",
+        "priceEvidence": "这一碟七块钱",
+        "sourceTime": 58.0,
+        "imageTime": 60.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 74.5,
+            "evidence": "这一碟七块钱",
+            "source": "speech",
+            "unit": "元/碟"
+          },
+          {
+            "price": 7.0,
+            "evidence": "这一碟七块钱",
+            "unit": "元/碟",
+            "currency": "CNY",
+            "time": 74.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "肉香菇",
+        "price": 7.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碟",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 98.9,
+        "description": "外皮很筋道，用的是干香菇，嚼着有口感，配着肉很香，上面还有金蒜",
+        "image": "assets/images/analysis/BV1umNJe3EtP/dish-14701245d9a9162c62cc.jpg",
+        "evidence": "肉香菇的七块钱10颗；外皮很筋道；他们取的干香菇，你嚼着就很有口感，配着肉就很香；上面那个金蒜",
+        "priceEvidence": "肉香菇的七块钱10颗",
+        "sourceTime": 98.9,
+        "imageTime": 100.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 98.9,
+            "evidence": "肉香菇的七块钱10颗",
+            "source": "speech",
+            "unit": "元/碟"
+          },
+          {
+            "price": 7.0,
+            "evidence": "肉香菇的七块钱10颗",
+            "unit": "元/碟",
+            "currency": "CNY",
+            "time": 98.9
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "玉米马蹄猪肉",
+        "price": 7.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/碟",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 133.6,
+        "description": "淋了蒜油和金蒜，很香；嚼到马蹄嘎吱嘎吱，很脆，再嚼玉米，香甜味一起来",
+        "image": "assets/images/analysis/BV1umNJe3EtP/dish-5a616cfa95e5bdd83736.jpg",
+        "evidence": "再尝尝这个玉米马蹄猪肉的；这才七块钱；上面淋的蒜油和金蒜很香；嘎吱嘎吱，嚼到马蹄，那个小脆；再嚼玉米，这香甜味一起来",
+        "priceEvidence": "这才七块钱",
+        "sourceTime": 114.5,
+        "imageTime": 116.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 7.0,
+            "currency": "CNY",
+            "time": 133.6,
+            "evidence": "这才七块钱",
+            "source": "speech",
+            "unit": "元/碟"
+          },
+          {
+            "price": 7.0,
+            "evidence": "这才七块钱",
+            "unit": "元/碟",
+            "currency": "CNY",
+            "time": 133.6
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1umNJe3EtP",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "6a995485ca3dfb4a359a986d6d111efb2420f969023c46bc1a54db9c0550c4d4"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.971160+00:00"
+}

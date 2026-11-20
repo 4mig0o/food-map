@@ -1,0 +1,2321 @@
+[
+  {
+    "id": "BV1hP4y1e7Hh",
+    "dish": "麻酱拌面",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "麻酱拌面",
+      "variant": "",
+      "price": null,
+      "kind": "unpriced-label",
+      "raw": "麻酱拌面",
+      "nameSpan": [
+        0,
+        4
+      ],
+      "start": 35.55,
+      "end": 36.47,
+      "text": "麻酱拌面",
+      "time": 35.55,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "大家大肉",
+        "baseName": "大家大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "麻酱拌面",
+        "baseName": "麻酱拌面",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "白切牛肉咖喱汤面",
+        "baseName": "白切牛肉咖喱汤面",
+        "variant": "",
+        "price": 20.0
+      },
+      {
+        "name": "熏鱼",
+        "baseName": "熏鱼",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "百叶包",
+        "baseName": "百叶包",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "牛肉面加百叶包",
+        "baseName": "牛肉面加百叶包",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "加鲟鱼加大肉",
+        "baseName": "加鲟鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "浇饭",
+        "baseName": "浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "葱油辣酱拌面",
+        "baseName": "葱油辣酱拌面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红焖牛肉面",
+        "baseName": "红焖牛肉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "青朴特面",
+        "baseName": "青朴特面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "翡菜肉丝面",
+        "baseName": "翡菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "辣肉",
+        "baseName": "辣肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红烧大排面",
+        "baseName": "红烧大排面",
+        "variant": "",
+        "price": 21.0
+      },
+      {
+        "name": "牛肉面加百叶包加熏鱼加大肉",
+        "baseName": "牛肉面加百叶包加熏鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "素什锦面",
+        "baseName": "素什锦面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "雪菜肉丝面",
+        "baseName": "雪菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "现炒盖浇饭",
+        "baseName": "现炒盖浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "棕猪肝",
+        "baseName": "棕猪肝",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1hP4y1e7Hh",
+    "dish": "白切牛肉咖喱汤面",
+    "rawMatches": 11,
+    "detected": true,
+    "label": {
+      "name": "白切牛肉咖喱汤面",
+      "variant": "",
+      "price": 20.0,
+      "kind": "quote-label",
+      "raw": "白切牛肉咖喱汤面20",
+      "nameSpan": [
+        0,
+        8
+      ],
+      "start": 79.43,
+      "end": 82.13,
+      "text": "白切牛肉咖喱汤面20",
+      "time": 79.43,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "大家大肉",
+        "baseName": "大家大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "麻酱拌面",
+        "baseName": "麻酱拌面",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "白切牛肉咖喱汤面",
+        "baseName": "白切牛肉咖喱汤面",
+        "variant": "",
+        "price": 20.0
+      },
+      {
+        "name": "熏鱼",
+        "baseName": "熏鱼",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "百叶包",
+        "baseName": "百叶包",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "牛肉面加百叶包",
+        "baseName": "牛肉面加百叶包",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "加鲟鱼加大肉",
+        "baseName": "加鲟鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "浇饭",
+        "baseName": "浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "葱油辣酱拌面",
+        "baseName": "葱油辣酱拌面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红焖牛肉面",
+        "baseName": "红焖牛肉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "青朴特面",
+        "baseName": "青朴特面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "翡菜肉丝面",
+        "baseName": "翡菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "辣肉",
+        "baseName": "辣肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红烧大排面",
+        "baseName": "红烧大排面",
+        "variant": "",
+        "price": 21.0
+      },
+      {
+        "name": "牛肉面加百叶包加熏鱼加大肉",
+        "baseName": "牛肉面加百叶包加熏鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "素什锦面",
+        "baseName": "素什锦面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "雪菜肉丝面",
+        "baseName": "雪菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "现炒盖浇饭",
+        "baseName": "现炒盖浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "棕猪肝",
+        "baseName": "棕猪肝",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1hP4y1e7Hh",
+    "dish": "熏鱼",
+    "rawMatches": 2,
+    "detected": true,
+    "label": {
+      "name": "熏鱼",
+      "variant": "",
+      "price": null,
+      "kind": "unpriced-label",
+      "raw": "熏鱼",
+      "nameSpan": [
+        0,
+        2
+      ],
+      "text": "熏鱼",
+      "score": 0.99083,
+      "box": [
+        [
+          330.0,
+          521.0
+        ],
+        [
+          366.0,
+          521.0
+        ],
+        [
+          366.0,
+          545.0
+        ],
+        [
+          330.0,
+          545.0
+        ]
+      ],
+      "time": 24.296,
+      "image": "analysis-work/BV1hP4y1e7Hh/evidence-frames/request-000024250-0f8ec1ac.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "大家大肉",
+        "baseName": "大家大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "麻酱拌面",
+        "baseName": "麻酱拌面",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "白切牛肉咖喱汤面",
+        "baseName": "白切牛肉咖喱汤面",
+        "variant": "",
+        "price": 20.0
+      },
+      {
+        "name": "熏鱼",
+        "baseName": "熏鱼",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "百叶包",
+        "baseName": "百叶包",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "牛肉面加百叶包",
+        "baseName": "牛肉面加百叶包",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "加鲟鱼加大肉",
+        "baseName": "加鲟鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "浇饭",
+        "baseName": "浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "葱油辣酱拌面",
+        "baseName": "葱油辣酱拌面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红焖牛肉面",
+        "baseName": "红焖牛肉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "青朴特面",
+        "baseName": "青朴特面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "翡菜肉丝面",
+        "baseName": "翡菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "辣肉",
+        "baseName": "辣肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红烧大排面",
+        "baseName": "红烧大排面",
+        "variant": "",
+        "price": 21.0
+      },
+      {
+        "name": "牛肉面加百叶包加熏鱼加大肉",
+        "baseName": "牛肉面加百叶包加熏鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "素什锦面",
+        "baseName": "素什锦面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "雪菜肉丝面",
+        "baseName": "雪菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "现炒盖浇饭",
+        "baseName": "现炒盖浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "棕猪肝",
+        "baseName": "棕猪肝",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1hP4y1e7Hh",
+    "dish": "百叶包",
+    "rawMatches": 14,
+    "detected": true,
+    "label": {
+      "name": "百叶包",
+      "variant": "",
+      "price": null,
+      "kind": "unpriced-label",
+      "raw": "百叶包",
+      "nameSpan": [
+        0,
+        3
+      ],
+      "text": "百叶包",
+      "score": 0.60764,
+      "box": [
+        [
+          300.0,
+          597.0
+        ],
+        [
+          348.0,
+          599.0
+        ],
+        [
+          347.0,
+          616.0
+        ],
+        [
+          299.0,
+          614.0
+        ]
+      ],
+      "time": 24.0,
+      "image": "analysis-work/BV1hP4y1e7Hh/timeline-frames/a242256d0eb94072/frame-000049.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "大家大肉",
+        "baseName": "大家大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "麻酱拌面",
+        "baseName": "麻酱拌面",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "白切牛肉咖喱汤面",
+        "baseName": "白切牛肉咖喱汤面",
+        "variant": "",
+        "price": 20.0
+      },
+      {
+        "name": "熏鱼",
+        "baseName": "熏鱼",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "百叶包",
+        "baseName": "百叶包",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "牛肉面加百叶包",
+        "baseName": "牛肉面加百叶包",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "加鲟鱼加大肉",
+        "baseName": "加鲟鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "浇饭",
+        "baseName": "浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "葱油辣酱拌面",
+        "baseName": "葱油辣酱拌面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红焖牛肉面",
+        "baseName": "红焖牛肉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "青朴特面",
+        "baseName": "青朴特面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "翡菜肉丝面",
+        "baseName": "翡菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "辣肉",
+        "baseName": "辣肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红烧大排面",
+        "baseName": "红烧大排面",
+        "variant": "",
+        "price": 21.0
+      },
+      {
+        "name": "牛肉面加百叶包加熏鱼加大肉",
+        "baseName": "牛肉面加百叶包加熏鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "素什锦面",
+        "baseName": "素什锦面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "雪菜肉丝面",
+        "baseName": "雪菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "现炒盖浇饭",
+        "baseName": "现炒盖浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "棕猪肝",
+        "baseName": "棕猪肝",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1hP4y1e7Hh",
+    "dish": "红烧大排面",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "红烧大排面",
+      "variant": "",
+      "price": 21.0,
+      "kind": "quote-label",
+      "raw": "红烧大排面21",
+      "nameSpan": [
+        0,
+        5
+      ],
+      "text": "红烧大排面21",
+      "score": 0.99847,
+      "box": [
+        [
+          231.0,
+          930.0
+        ],
+        [
+          535.0,
+          930.0
+        ],
+        [
+          535.0,
+          973.0
+        ],
+        [
+          231.0,
+          973.0
+        ]
+      ],
+      "time": 113.296,
+      "image": "analysis-work/BV1hP4y1e7Hh/evidence-frames/request-000113250-0f8ec1ac.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "大家大肉",
+        "baseName": "大家大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "麻酱拌面",
+        "baseName": "麻酱拌面",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "白切牛肉咖喱汤面",
+        "baseName": "白切牛肉咖喱汤面",
+        "variant": "",
+        "price": 20.0
+      },
+      {
+        "name": "熏鱼",
+        "baseName": "熏鱼",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "百叶包",
+        "baseName": "百叶包",
+        "variant": "",
+        "price": 9.0
+      },
+      {
+        "name": "牛肉面加百叶包",
+        "baseName": "牛肉面加百叶包",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "加鲟鱼加大肉",
+        "baseName": "加鲟鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "浇饭",
+        "baseName": "浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "葱油辣酱拌面",
+        "baseName": "葱油辣酱拌面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红焖牛肉面",
+        "baseName": "红焖牛肉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "青朴特面",
+        "baseName": "青朴特面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "翡菜肉丝面",
+        "baseName": "翡菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "辣肉",
+        "baseName": "辣肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "红烧大排面",
+        "baseName": "红烧大排面",
+        "variant": "",
+        "price": 21.0
+      },
+      {
+        "name": "牛肉面加百叶包加熏鱼加大肉",
+        "baseName": "牛肉面加百叶包加熏鱼加大肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "素什锦面",
+        "baseName": "素什锦面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "雪菜肉丝面",
+        "baseName": "雪菜肉丝面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "现炒盖浇饭",
+        "baseName": "现炒盖浇饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "棕猪肝",
+        "baseName": "棕猪肝",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV14XtredEze",
+    "dish": "豆腐煎牛肉",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "豆腐煎牛肉",
+      "variant": "",
+      "price": 48.0,
+      "kind": "quote-label",
+      "raw": "豆腐煎牛肉48",
+      "nameSpan": [
+        0,
+        5
+      ],
+      "start": 21.66,
+      "end": 23.42,
+      "text": "豆腐煎牛肉48",
+      "time": 21.66,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "豆腐煎牛肉",
+        "baseName": "豆腐煎牛肉",
+        "variant": "",
+        "price": 48.0
+      },
+      {
+        "name": "子姜肉丝",
+        "baseName": "子姜肉丝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "干煸土豆丝",
+        "baseName": "干煸土豆丝",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "白砍鸡",
+        "baseName": "白砍鸡",
+        "variant": "",
+        "price": 48.0
+      },
+      {
+        "name": "仔姜肉丝",
+        "baseName": "仔姜肉丝",
+        "variant": "",
+        "price": 30.0
+      },
+      {
+        "name": "真森唐面",
+        "baseName": "真森唐面",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV14XtredEze",
+    "dish": "干煸土豆丝",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "干煸土豆丝",
+      "variant": "",
+      "price": 15.0,
+      "kind": "quote-label",
+      "raw": "干煸土豆丝15块",
+      "nameSpan": [
+        0,
+        5
+      ],
+      "start": 78.9,
+      "end": 80.54,
+      "text": "干煸土豆丝15块",
+      "time": 78.9,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "豆腐煎牛肉",
+        "baseName": "豆腐煎牛肉",
+        "variant": "",
+        "price": 48.0
+      },
+      {
+        "name": "子姜肉丝",
+        "baseName": "子姜肉丝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "干煸土豆丝",
+        "baseName": "干煸土豆丝",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "白砍鸡",
+        "baseName": "白砍鸡",
+        "variant": "",
+        "price": 48.0
+      },
+      {
+        "name": "仔姜肉丝",
+        "baseName": "仔姜肉丝",
+        "variant": "",
+        "price": 30.0
+      },
+      {
+        "name": "真森唐面",
+        "baseName": "真森唐面",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV14XtredEze",
+    "dish": "仔姜肉丝",
+    "rawMatches": 5,
+    "detected": true,
+    "label": {
+      "name": "仔姜肉丝",
+      "variant": "",
+      "price": 30.0,
+      "kind": "quote-label",
+      "raw": "仔姜肉丝30块",
+      "nameSpan": [
+        0,
+        4
+      ],
+      "text": "仔姜肉丝30块",
+      "score": 0.99632,
+      "box": [
+        [
+          273.0,
+          977.0
+        ],
+        [
+          540.0,
+          977.0
+        ],
+        [
+          540.0,
+          1021.0
+        ],
+        [
+          273.0,
+          1021.0
+        ]
+      ],
+      "time": 61.217,
+      "image": "analysis-work/BV14XtredEze/evidence-frames/request-000061209-c290cd31.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "豆腐煎牛肉",
+        "baseName": "豆腐煎牛肉",
+        "variant": "",
+        "price": 48.0
+      },
+      {
+        "name": "子姜肉丝",
+        "baseName": "子姜肉丝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "干煸土豆丝",
+        "baseName": "干煸土豆丝",
+        "variant": "",
+        "price": 15.0
+      },
+      {
+        "name": "白砍鸡",
+        "baseName": "白砍鸡",
+        "variant": "",
+        "price": 48.0
+      },
+      {
+        "name": "仔姜肉丝",
+        "baseName": "仔姜肉丝",
+        "variant": "",
+        "price": 30.0
+      },
+      {
+        "name": "真森唐面",
+        "baseName": "真森唐面",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1nCULYzEcr",
+    "dish": "水晶烧麦",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "水晶烧麦",
+      "variant": "",
+      "price": 6.0,
+      "kind": "quote-label",
+      "raw": "水晶烧麦六块",
+      "nameSpan": [
+        0,
+        4
+      ],
+      "start": 26.08,
+      "end": 27.8,
+      "text": "水晶烧麦六块",
+      "time": 26.08,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "金包银",
+        "baseName": "金包银",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "水晶烧麦",
+        "baseName": "水晶烧麦",
+        "variant": "",
+        "price": 6.0
+      },
+      {
+        "name": "拌面（小份）",
+        "baseName": "拌面",
+        "variant": "小份",
+        "price": 4.0
+      },
+      {
+        "name": "回去蒸饺",
+        "baseName": "回去蒸饺",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "拌鸭血",
+        "baseName": "拌鸭血",
+        "variant": "",
+        "price": 4.0
+      },
+      {
+        "name": "活内饭",
+        "baseName": "活内饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "恒南副饭",
+        "baseName": "恒南副饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排粉面",
+        "baseName": "大排粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排饭",
+        "baseName": "大排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "成得膳饭",
+        "baseName": "成得膳饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "曹头饭",
+        "baseName": "曹头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酒肉饭",
+        "baseName": "酒肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "活肉饭",
+        "baseName": "活肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酸菜份面",
+        "baseName": "酸菜份面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "洁肉饭",
+        "baseName": "洁肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "通肉粉面",
+        "baseName": "通肉粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "鸭头饭",
+        "baseName": "鸭头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "板蒋超饭",
+        "baseName": "板蒋超饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "精头饭",
+        "baseName": "精头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "靓菜粉面",
+        "baseName": "靓菜粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "惠饭",
+        "baseName": "惠饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉饭",
+        "baseName": "牛肉饭",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1nCULYzEcr",
+    "dish": "金包银",
+    "rawMatches": 6,
+    "detected": true,
+    "label": {
+      "name": "金包银",
+      "variant": "",
+      "price": null,
+      "kind": "unpriced-label",
+      "raw": "金包银",
+      "nameSpan": [
+        0,
+        3
+      ],
+      "start": 13.25,
+      "end": 14.07,
+      "text": "金包银",
+      "time": 13.25,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "金包银",
+        "baseName": "金包银",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "水晶烧麦",
+        "baseName": "水晶烧麦",
+        "variant": "",
+        "price": 6.0
+      },
+      {
+        "name": "拌面（小份）",
+        "baseName": "拌面",
+        "variant": "小份",
+        "price": 4.0
+      },
+      {
+        "name": "回去蒸饺",
+        "baseName": "回去蒸饺",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "拌鸭血",
+        "baseName": "拌鸭血",
+        "variant": "",
+        "price": 4.0
+      },
+      {
+        "name": "活内饭",
+        "baseName": "活内饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "恒南副饭",
+        "baseName": "恒南副饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排粉面",
+        "baseName": "大排粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排饭",
+        "baseName": "大排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "成得膳饭",
+        "baseName": "成得膳饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "曹头饭",
+        "baseName": "曹头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酒肉饭",
+        "baseName": "酒肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "活肉饭",
+        "baseName": "活肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酸菜份面",
+        "baseName": "酸菜份面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "洁肉饭",
+        "baseName": "洁肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "通肉粉面",
+        "baseName": "通肉粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "鸭头饭",
+        "baseName": "鸭头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "板蒋超饭",
+        "baseName": "板蒋超饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "精头饭",
+        "baseName": "精头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "靓菜粉面",
+        "baseName": "靓菜粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "惠饭",
+        "baseName": "惠饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉饭",
+        "baseName": "牛肉饭",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1nCULYzEcr",
+    "dish": "拌鸭血",
+    "rawMatches": 8,
+    "detected": true,
+    "label": {
+      "name": "拌鸭血",
+      "variant": "",
+      "price": null,
+      "kind": "unpriced-label",
+      "raw": "个拌鸭血",
+      "nameSpan": [
+        1,
+        4
+      ],
+      "text": "个拌鸭血",
+      "score": 0.98754,
+      "box": [
+        [
+          315.0,
+          792.0
+        ],
+        [
+          547.0,
+          792.0
+        ],
+        [
+          547.0,
+          864.0
+        ],
+        [
+          315.0,
+          864.0
+        ]
+      ],
+      "time": 12.5,
+      "image": "analysis-work/BV1nCULYzEcr/timeline-frames/db7886170a238c00/frame-000026.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "金包银",
+        "baseName": "金包银",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "水晶烧麦",
+        "baseName": "水晶烧麦",
+        "variant": "",
+        "price": 6.0
+      },
+      {
+        "name": "拌面（小份）",
+        "baseName": "拌面",
+        "variant": "小份",
+        "price": 4.0
+      },
+      {
+        "name": "回去蒸饺",
+        "baseName": "回去蒸饺",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "拌鸭血",
+        "baseName": "拌鸭血",
+        "variant": "",
+        "price": 4.0
+      },
+      {
+        "name": "活内饭",
+        "baseName": "活内饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "恒南副饭",
+        "baseName": "恒南副饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排粉面",
+        "baseName": "大排粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排饭",
+        "baseName": "大排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "成得膳饭",
+        "baseName": "成得膳饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "曹头饭",
+        "baseName": "曹头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酒肉饭",
+        "baseName": "酒肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "活肉饭",
+        "baseName": "活肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酸菜份面",
+        "baseName": "酸菜份面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "洁肉饭",
+        "baseName": "洁肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "通肉粉面",
+        "baseName": "通肉粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "鸭头饭",
+        "baseName": "鸭头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "板蒋超饭",
+        "baseName": "板蒋超饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "精头饭",
+        "baseName": "精头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "靓菜粉面",
+        "baseName": "靓菜粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "惠饭",
+        "baseName": "惠饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉饭",
+        "baseName": "牛肉饭",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1nCULYzEcr",
+    "dish": "拌面（小份）",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "拌面",
+      "variant": "小份",
+      "price": 4.0,
+      "kind": "adjacent-size-quote",
+      "raw": "拌面",
+      "nameSpan": [
+        0,
+        2
+      ],
+      "text": "拌面",
+      "score": 0.99712,
+      "box": [
+        [
+          345.0,
+          785.0
+        ],
+        [
+          470.0,
+          789.0
+        ],
+        [
+          468.0,
+          870.0
+        ],
+        [
+          343.0,
+          866.0
+        ]
+      ],
+      "time": 49.5,
+      "image": "analysis-work/BV1nCULYzEcr/timeline-frames/db7886170a238c00/frame-000100.jpg",
+      "source": "ocr",
+      "priceEvidence": "我这小份的4块钱啊",
+      "priceTime": 49.796
+    },
+    "allCandidates": [
+      {
+        "name": "金包银",
+        "baseName": "金包银",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "水晶烧麦",
+        "baseName": "水晶烧麦",
+        "variant": "",
+        "price": 6.0
+      },
+      {
+        "name": "拌面（小份）",
+        "baseName": "拌面",
+        "variant": "小份",
+        "price": 4.0
+      },
+      {
+        "name": "回去蒸饺",
+        "baseName": "回去蒸饺",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "拌鸭血",
+        "baseName": "拌鸭血",
+        "variant": "",
+        "price": 4.0
+      },
+      {
+        "name": "活内饭",
+        "baseName": "活内饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "恒南副饭",
+        "baseName": "恒南副饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排粉面",
+        "baseName": "大排粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "大排饭",
+        "baseName": "大排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "成得膳饭",
+        "baseName": "成得膳饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "曹头饭",
+        "baseName": "曹头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酒肉饭",
+        "baseName": "酒肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "活肉饭",
+        "baseName": "活肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "酸菜份面",
+        "baseName": "酸菜份面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "洁肉饭",
+        "baseName": "洁肉饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "通肉粉面",
+        "baseName": "通肉粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "鸭头饭",
+        "baseName": "鸭头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "板蒋超饭",
+        "baseName": "板蒋超饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "精头饭",
+        "baseName": "精头饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "靓菜粉面",
+        "baseName": "靓菜粉面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "惠饭",
+        "baseName": "惠饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉饭",
+        "baseName": "牛肉饭",
+        "variant": "",
+        "price": null
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1ww4m1i7rw",
+    "dish": "牛杂面",
+    "rawMatches": 10,
+    "detected": true,
+    "label": {
+      "name": "牛杂面",
+      "variant": "",
+      "price": null,
+      "kind": "unpriced-label",
+      "raw": "一个牛杂面",
+      "nameSpan": [
+        2,
+        5
+      ],
+      "start": 10.3,
+      "end": 11.34,
+      "text": "一个牛杂面",
+      "time": 10.3,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "牛杂面",
+        "baseName": "牛杂面",
+        "variant": "",
+        "price": 25.0
+      },
+      {
+        "name": "干拌百叶",
+        "baseName": "干拌百叶",
+        "variant": "",
+        "price": 30.0
+      },
+      {
+        "name": "牛杂牛肝",
+        "baseName": "牛杂牛肝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛腰子牛肉",
+        "baseName": "牛腰子牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸",
+        "baseName": "牛肉丸",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "毛肚鸡排饭",
+        "baseName": "毛肚鸡排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛尾汤",
+        "baseName": "牛尾汤",
+        "variant": "",
+        "price": 28.0
+      },
+      {
+        "name": "啥炒饭",
+        "baseName": "啥炒饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "波牛肉",
+        "baseName": "波牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排牛肉羹",
+        "baseName": "牛排牛肉羹",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸毛肚",
+        "baseName": "牛肉丸毛肚",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "好面",
+        "baseName": "好面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排",
+        "baseName": "牛排",
+        "variant": "",
+        "price": 19.0
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1ww4m1i7rw",
+    "dish": "干拌百叶",
+    "rawMatches": 9,
+    "detected": true,
+    "label": {
+      "name": "干拌百叶",
+      "variant": "",
+      "price": null,
+      "kind": "unpriced-label",
+      "raw": "干拌百叶",
+      "nameSpan": [
+        0,
+        4
+      ],
+      "start": 11.34,
+      "end": 12.48,
+      "text": "干拌百叶",
+      "time": 11.34,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "牛杂面",
+        "baseName": "牛杂面",
+        "variant": "",
+        "price": 25.0
+      },
+      {
+        "name": "干拌百叶",
+        "baseName": "干拌百叶",
+        "variant": "",
+        "price": 30.0
+      },
+      {
+        "name": "牛杂牛肝",
+        "baseName": "牛杂牛肝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛腰子牛肉",
+        "baseName": "牛腰子牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸",
+        "baseName": "牛肉丸",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "毛肚鸡排饭",
+        "baseName": "毛肚鸡排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛尾汤",
+        "baseName": "牛尾汤",
+        "variant": "",
+        "price": 28.0
+      },
+      {
+        "name": "啥炒饭",
+        "baseName": "啥炒饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "波牛肉",
+        "baseName": "波牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排牛肉羹",
+        "baseName": "牛排牛肉羹",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸毛肚",
+        "baseName": "牛肉丸毛肚",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "好面",
+        "baseName": "好面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排",
+        "baseName": "牛排",
+        "variant": "",
+        "price": 19.0
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1ww4m1i7rw",
+    "dish": "牛排",
+    "rawMatches": 6,
+    "detected": true,
+    "label": {
+      "name": "牛排",
+      "variant": "",
+      "price": 19.0,
+      "kind": "quote-label",
+      "raw": "牛排19",
+      "nameSpan": [
+        0,
+        2
+      ],
+      "text": "牛排19",
+      "score": 0.99861,
+      "box": [
+        [
+          329.0,
+          878.0
+        ],
+        [
+          483.0,
+          878.0
+        ],
+        [
+          483.0,
+          931.0
+        ],
+        [
+          329.0,
+          931.0
+        ]
+      ],
+      "time": 75.25,
+      "image": "analysis-work/BV1ww4m1i7rw/evidence-frames/request-000075250-1aa75730.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "牛杂面",
+        "baseName": "牛杂面",
+        "variant": "",
+        "price": 25.0
+      },
+      {
+        "name": "干拌百叶",
+        "baseName": "干拌百叶",
+        "variant": "",
+        "price": 30.0
+      },
+      {
+        "name": "牛杂牛肝",
+        "baseName": "牛杂牛肝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛腰子牛肉",
+        "baseName": "牛腰子牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸",
+        "baseName": "牛肉丸",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "毛肚鸡排饭",
+        "baseName": "毛肚鸡排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛尾汤",
+        "baseName": "牛尾汤",
+        "variant": "",
+        "price": 28.0
+      },
+      {
+        "name": "啥炒饭",
+        "baseName": "啥炒饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "波牛肉",
+        "baseName": "波牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排牛肉羹",
+        "baseName": "牛排牛肉羹",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸毛肚",
+        "baseName": "牛肉丸毛肚",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "好面",
+        "baseName": "好面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排",
+        "baseName": "牛排",
+        "variant": "",
+        "price": 19.0
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1ww4m1i7rw",
+    "dish": "牛尾汤",
+    "rawMatches": 5,
+    "detected": true,
+    "label": {
+      "name": "牛尾汤",
+      "variant": "",
+      "price": 28.0,
+      "kind": "quote-label",
+      "raw": "牛尾汤28哈啊",
+      "nameSpan": [
+        0,
+        3
+      ],
+      "start": 91.04,
+      "end": 93.74,
+      "text": "牛尾汤28哈啊",
+      "time": 91.04,
+      "source": "bilibili-subtitle"
+    },
+    "allCandidates": [
+      {
+        "name": "牛杂面",
+        "baseName": "牛杂面",
+        "variant": "",
+        "price": 25.0
+      },
+      {
+        "name": "干拌百叶",
+        "baseName": "干拌百叶",
+        "variant": "",
+        "price": 30.0
+      },
+      {
+        "name": "牛杂牛肝",
+        "baseName": "牛杂牛肝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛腰子牛肉",
+        "baseName": "牛腰子牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸",
+        "baseName": "牛肉丸",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "毛肚鸡排饭",
+        "baseName": "毛肚鸡排饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛尾汤",
+        "baseName": "牛尾汤",
+        "variant": "",
+        "price": 28.0
+      },
+      {
+        "name": "啥炒饭",
+        "baseName": "啥炒饭",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "波牛肉",
+        "baseName": "波牛肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排牛肉羹",
+        "baseName": "牛排牛肉羹",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛肉丸毛肚",
+        "baseName": "牛肉丸毛肚",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "好面",
+        "baseName": "好面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "牛排",
+        "baseName": "牛排",
+        "variant": "",
+        "price": 19.0
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1vJ4m1G7C3",
+    "dish": "十香醉排骨",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "十香醉排骨",
+      "variant": "",
+      "price": 38.0,
+      "kind": "quote-label",
+      "raw": "十香醉排骨也是38块钱",
+      "nameSpan": [
+        0,
+        5
+      ],
+      "text": "十香醉排骨也是38块钱",
+      "score": 0.99409,
+      "box": [
+        [
+          164.0,
+          968.0
+        ],
+        [
+          649.0,
+          968.0
+        ],
+        [
+          649.0,
+          1018.0
+        ],
+        [
+          164.0,
+          1018.0
+        ]
+      ],
+      "time": 127.0,
+      "image": "analysis-work/BV1vJ4m1G7C3/timeline-frames/d01929eb09eaa876/frame-000255.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "撑爆蛋",
+        "baseName": "撑爆蛋",
+        "variant": "",
+        "price": 35.0
+      },
+      {
+        "name": "支付得鲜数最林能面",
+        "baseName": "支付得鲜数最林能面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "南煎肝",
+        "baseName": "南煎肝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "鱿鱼",
+        "baseName": "鱿鱼",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "荔枝肉",
+        "baseName": "荔枝肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "十香醉排骨",
+        "baseName": "十香醉排骨",
+        "variant": "",
+        "price": 38.0
+      },
+      {
+        "name": "椒盐鱿鱼",
+        "baseName": "椒盐鱿鱼",
+        "variant": "",
+        "price": 38.0
+      },
+      {
+        "name": "酒糟爆小肠",
+        "baseName": "酒糟爆小肠",
+        "variant": "",
+        "price": 38.0
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1vJ4m1G7C3",
+    "dish": "椒盐鱿鱼",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "椒盐鱿鱼",
+      "variant": "",
+      "price": 38.0,
+      "kind": "quote-label",
+      "raw": "椒盐鱿鱼也是38",
+      "nameSpan": [
+        0,
+        4
+      ],
+      "text": "椒盐鱿鱼也是38",
+      "score": 0.99433,
+      "box": [
+        [
+          235.0,
+          967.0
+        ],
+        [
+          577.0,
+          967.0
+        ],
+        [
+          577.0,
+          1017.0
+        ],
+        [
+          235.0,
+          1017.0
+        ]
+      ],
+      "time": 168.25,
+      "image": "analysis-work/BV1vJ4m1G7C3/evidence-frames/request-000168250-2a40a12b.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "撑爆蛋",
+        "baseName": "撑爆蛋",
+        "variant": "",
+        "price": 35.0
+      },
+      {
+        "name": "支付得鲜数最林能面",
+        "baseName": "支付得鲜数最林能面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "南煎肝",
+        "baseName": "南煎肝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "鱿鱼",
+        "baseName": "鱿鱼",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "荔枝肉",
+        "baseName": "荔枝肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "十香醉排骨",
+        "baseName": "十香醉排骨",
+        "variant": "",
+        "price": 38.0
+      },
+      {
+        "name": "椒盐鱿鱼",
+        "baseName": "椒盐鱿鱼",
+        "variant": "",
+        "price": 38.0
+      },
+      {
+        "name": "酒糟爆小肠",
+        "baseName": "酒糟爆小肠",
+        "variant": "",
+        "price": 38.0
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  },
+  {
+    "id": "BV1vJ4m1G7C3",
+    "dish": "酒糟爆小肠",
+    "rawMatches": 7,
+    "detected": true,
+    "label": {
+      "name": "酒糟爆小肠",
+      "variant": "",
+      "price": 38.0,
+      "kind": "quote-label",
+      "raw": "酒糟爆小肠38青红酒的酒糟",
+      "nameSpan": [
+        0,
+        5
+      ],
+      "text": "酒糟爆小肠38青红酒的酒糟",
+      "score": 0.95901,
+      "box": [
+        [
+          109.0,
+          968.0
+        ],
+        [
+          701.0,
+          968.0
+        ],
+        [
+          701.0,
+          1017.0
+        ],
+        [
+          109.0,
+          1017.0
+        ]
+      ],
+      "time": 189.5,
+      "image": "analysis-work/BV1vJ4m1G7C3/timeline-frames/d01929eb09eaa876/frame-000380.jpg",
+      "source": "ocr"
+    },
+    "allCandidates": [
+      {
+        "name": "撑爆蛋",
+        "baseName": "撑爆蛋",
+        "variant": "",
+        "price": 35.0
+      },
+      {
+        "name": "支付得鲜数最林能面",
+        "baseName": "支付得鲜数最林能面",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "南煎肝",
+        "baseName": "南煎肝",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "鱿鱼",
+        "baseName": "鱿鱼",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "荔枝肉",
+        "baseName": "荔枝肉",
+        "variant": "",
+        "price": null
+      },
+      {
+        "name": "十香醉排骨",
+        "baseName": "十香醉排骨",
+        "variant": "",
+        "price": 38.0
+      },
+      {
+        "name": "椒盐鱿鱼",
+        "baseName": "椒盐鱿鱼",
+        "variant": "",
+        "price": 38.0
+      },
+      {
+        "name": "酒糟爆小肠",
+        "baseName": "酒糟爆小肠",
+        "variant": "",
+        "price": 38.0
+      }
+    ],
+    "leaveOneOut": "unmatched"
+  }
+]

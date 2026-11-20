@@ -1,0 +1,63 @@
+{
+  "restaurant": {
+    "id": "video-BV1bvTp6AEzz",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://www.so.com/s?q=%E7%8E%89%E6%9E%97%20%E7%A6%8F%E7%BB%B5%E9%B8%AD",
+    "name": "黄弟福绵鸭粥（新桥总店）",
+    "province": "广西",
+    "city": "玉林",
+    "address": "广西玉林市福绵区X406号丽江商贸城西北侧约70米",
+    "addressCandidates": [],
+    "longitude": 110.106194,
+    "latitude": 22.526441,
+    "coverImage": "assets/images/covers/BV1bvTp6AEzz.jpg",
+    "cuisine": "地方特色菜",
+    "averagePrice": 166,
+    "totalSpend": 166,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1bvTp6AEzz",
+    "dishes": [
+      {
+        "name": "咸萝卜炒大肠",
+        "price": null,
+        "description": "小菜炒得不错。",
+        "image": "assets/images/analysis/BV1bvTp6AEzz/dish-salted-radish-intestine.jpg",
+        "evidence": "约99秒上菜特写烧录字幕：咸萝卜炒大肠；图片取该菜品近景",
+        "sourceTime": 99,
+        "priceEvidence": "",
+        "verificationStatus": "needs-review"
+      },
+      {
+        "name": "炸肉",
+        "price": null,
+        "description": "口感酥，带有鲜味。",
+        "image": "assets/images/analysis/BV1bvTp6AEzz/dish-fried-meat.jpg",
+        "evidence": "约63—71秒上菜/品尝阶段明确出现炸肉；图片取上桌菜品画面",
+        "sourceTime": 198,
+        "priceEvidence": "",
+        "verificationStatus": "needs-review"
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1bvTp6AEzz",
+    "verificationNote": ""
+  },
+  "before": {
+    "state": "completed",
+    "completedAt": "2026-11-02T07:42:26.386908+00:00",
+    "dishVersion": "f787c5e7bf6146853b029aacd43e1c78ebb570365daf60cfd4f2c84518a9a1ef",
+    "revision": "486736910101af0ecbbf734115292ddbfe6e526c5c5ef2244fc4417842ab9171",
+    "snapshot": "486736910101af0e"
+  },
+  "at": "2026-11-02T07:42:33.020253+00:00"
+}

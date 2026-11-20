@@ -1,0 +1,98 @@
+{
+  "restaurant": {
+    "id": "video-BV1bm94YPEkp",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/普洱%20麻袋扒烀",
+    "name": "麻袋扒烀",
+    "province": "云南",
+    "city": "普洱",
+    "address": "云南省普洱市思茅区曼窝村委会北",
+    "addressCandidates": [],
+    "longitude": 100.985709,
+    "latitude": 22.822547,
+    "coverImage": "assets/images/covers/BV1bm94YPEkp.jpg",
+    "cuisine": "滇菜/云南菜",
+    "averagePrice": 160,
+    "totalSpend": 160,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1bm94YPEkp/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "炸肝肠",
+        "price": 50.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "块",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 18.0,
+        "description": "闻着味道就很香，炸的非常酥脆，里边就有一点油，再有一点点小甜酸的一个汁，非常紧硬、立口",
+        "image": "assets/images/analysis/BV1bm94YPEkp/dish-8a77881a70fd74c8fa4a.jpg",
+        "evidence": "咋干长，五十块，我这味道就很像，咋的非常酥脆",
+        "priceEvidence": "咋干长，五十块",
+        "sourceTime": 18.0,
+        "imageTime": 17.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 50.0,
+            "currency": "CNY",
+            "time": 18.0,
+            "evidence": "咋干长，五十块",
+            "source": "speech"
+          },
+          {
+            "price": 50.0,
+            "currency": "CNY",
+            "time": 18.0,
+            "evidence": "咋干长，五十块",
+            "unit": "块"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "老奶洋芋",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1bm94YPEkp/dish-4a2292ed4c699efa45e9.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「觉得很好吃」",
+        "priceEvidence": "",
+        "sourceTime": 101.5,
+        "imageTime": 103.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1bm94YPEkp",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "f299fa3ee4e73a021ea38b39e4b01f1b72a88204080002e760475fd5c1b9118f"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.947932+00:00"
+}

@@ -106,6 +106,8 @@ def _chinese_number(text):
     large_units = {"万": 10000, "亿": 100000000}
     if not text or any(char not in digits and char not in small_units and char not in large_units for char in text):
         raise ValueError("not a Chinese number")
+    if all(char in digits for char in text):
+        return int("".join(str(digits[char]) for char in text))
     total = section = digit = 0
     for char in text:
         if char in digits:
@@ -444,7 +446,7 @@ def _strict_unit_price(text):
     try:
         value = float(amount)
     except ValueError:
-        value = _chinese_number(amount)
+        value = number_value(amount)
         if value is None:
             return None
     # 区分两种「块 + 数字」：
@@ -458,19 +460,9 @@ def _strict_unit_price(text):
         if nxt and nxt in "斤两串屉碟只":      # 「65块1斤」→ 规格数量
             pass
         else:                                   # 「9块9一只」→ 小数
-            value = float(f"{amount}.{tail}")
+            value += int(tail) / 10 ** len(tail)
     unit = m.group("unit")
     return {"price": value, "unit": f"元/{unit}", "variant": unit}
-
-
-def _chinese_number(text):
-    digits = {"零": 0, "〇": 0, "一": 1, "二": 2, "两": 2, "三": 3, "四": 4,
-              "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
-    if not text:
-        return None
-    if all(ch in digits for ch in text):
-        return float("".join(str(digits[ch]) for ch in text))
-    return None
 
 
 def _attach_strict_cross_line_unit_prices(records, observations, filtered):

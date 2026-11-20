@@ -1,0 +1,172 @@
+{
+  "restaurant": {
+    "id": "video-BV1BM411u7uU",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/上海%20名厨本帮馆",
+    "name": "名厨本帮馆(汝南街店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市黄浦区汝南街118号",
+    "addressCandidates": [],
+    "longitude": 121.4827,
+    "latitude": 31.2052,
+    "coverImage": "assets/images/covers/BV1BM411u7uU.jpg",
+    "cuisine": "本帮菜",
+    "averagePrice": 189,
+    "totalSpend": 189,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1BM411u7uU/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "本帮烂糊肉丝",
+        "price": 39.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 48.5,
+        "description": "以前吃的是清炒，这个明显带了一股酒香味，味道不错；是白菜丝配肉丝。",
+        "image": "assets/images/analysis/BV1BM411u7uU/dish-38d18739ed10eb4a040e.jpg",
+        "evidence": "本帮烂糊肉丝39",
+        "priceEvidence": "本帮烂糊肉丝39",
+        "sourceTime": 48.5,
+        "imageTime": 48.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 39.0,
+            "currency": "CNY",
+            "time": 48.5,
+            "evidence": "本帮烂糊肉丝39",
+            "source": "video"
+          },
+          {
+            "price": 39.0,
+            "currency": "CNY",
+            "time": 48.5,
+            "evidence": "本帮烂糊肉丝39",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "老上海圈子",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 19.0,
+        "description": "大蒜头煮到九分烂，拌开口感非常好；微甜，碱味不突出。",
+        "image": "assets/images/analysis/BV1BM411u7uU/dish-fbb0556a1cb0bb3acbe5.jpg",
+        "evidence": "老上海圈子88",
+        "priceEvidence": "老上海圈子88",
+        "sourceTime": 19.0,
+        "imageTime": 18.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 19.0,
+            "evidence": "老上海圈子88",
+            "source": "video"
+          },
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 19.0,
+            "evidence": "老上海圈子88",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "虾籽大乌参",
+        "price": 298.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 87.0,
+        "description": "偏甜口。",
+        "image": "assets/images/analysis/BV1BM411u7uU/dish-9defabe8a7395e6e6b3d.jpg",
+        "evidence": "虾籽大乌参298",
+        "priceEvidence": "虾籽大乌参298",
+        "sourceTime": 87.0,
+        "imageTime": 87.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 298.0,
+            "currency": "CNY",
+            "time": 87.0,
+            "evidence": "虾籽大乌参298",
+            "source": "video"
+          },
+          {
+            "price": 298.0,
+            "currency": "CNY",
+            "time": 87.0,
+            "evidence": "虾籽大乌参298",
+            "unit": "元"
+          }
+        ]
+      },
+      {
+        "priceCurrency": null,
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "三林堂扣肉",
+        "price": null,
+        "priceStatus": "not_mentioned",
+        "priceReviewConfirmed": true,
+        "priceUnit": "",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": null,
+        "description": "",
+        "image": "assets/images/analysis/BV1BM411u7uU/dish-d695b1fd3810f3e27fe7.jpg",
+        "evidence": "已确认全片无报价；字幕轨 ok，全片 OCR 重扫无单菜价；博主原话「三林堂扣肉肉够烂肥而不腻，带着一点点的酱香味你说是酱香还是J香还行吧」",
+        "priceEvidence": "",
+        "sourceTime": 150.5,
+        "imageTime": 151.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": []
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1BM411u7uU",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "d2aeb334179651948aeca52cdeb0d1928f453339dfd48ccfdb8b4a3d9d264e62"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:13.654776+00:00"
+}

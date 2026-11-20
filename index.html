@@ -120,24 +120,30 @@
         <div class="store-summary">
           <div>
             <h2>{{ selected.name }}</h2>
-            <p>{{ selected.province }} {{ selected.city }} · {{ selected.cuisine || "待整理菜系" }} · <span v-if="selected.totalSpend">{{ selected.people ? selected.people + "人总消费" : "视频标注消费" }} ¥{{ selected.totalSpend }}<span v-if="selected.averagePrice != null"> · 人均约 ¥{{ selected.averagePrice }}</span></span><span v-else>人均暂未整理</span></p>
+            <p>{{ selected.province }} {{ selected.city }} · {{ selected.cuisine || "待整理菜系" }}
+              <span v-if="selected.totalSpend != null"> · {{ selected.people ? selected.people + "人总消费" : "视频标注消费" }} ¥{{ selected.totalSpend }}</span>
+              <span v-if="selected.averagePrice != null"> · 人均约 ¥{{ selected.averagePrice }}</span>
+              <span v-if="selected.totalSpend == null && selected.averagePrice == null"> · 消费暂未整理</span>
+            </p>
           </div>
-            <span class="rating">{{ selected.approximateLocation ? "候选" : (selected.rating !== null && selected.rating !== undefined ? selected.rating.toFixed(1) : "待整理") }}</span>
+            <span class="rating">{{ selected.previewCandidate ? "候选" : (selected.rating !== null && selected.rating !== undefined ? selected.rating.toFixed(1) : "待整理") }}</span>
         </div>
 
         <section class="info-row">
           <div>
             <span>地址</span>
             <strong>{{ selected.address }}</strong>
-              <small v-if="selected.approximateLocation" class="candidate-badge">位置或坐标系待核验，请按店名和地址复核门店</small>
+            <small v-if="selected.coordinatePrecision === 'building'" class="candidate-badge">定位到建筑，请按店名和地址确认入口</small>
+            <small v-else-if="selected.approximateLocation" class="candidate-badge">位置或坐标系待核验，请按店名和地址复核门店</small>
+            <small v-if="selected.coordinateSourceUrl" class="address-candidates">{{ selected.coordinateSystem }} · <a :href="selected.coordinateSourceUrl" target="_blank" rel="noopener noreferrer">坐标来源</a></small>
             <small v-if="selected.storeConfidence !== 'title' && selected.storeConfidence !== 'verified'" class="candidate-badge">店名仍需按视频标题和画面核对</small>
             <small v-if="selected.addressCandidates?.length" class="address-candidates">视频提到：{{ selected.addressCandidates.join("、") }}</small>
             <small v-if="selected.verificationNote" class="address-candidates">核验说明：{{ selected.verificationNote }}</small>
           </div>
           <div class="row-actions">
             <button type="button" @click="copyAddress(selected.address)">{{ copied ? "已复制" : "复制" }}</button>
-            <button type="button" @click="zoomToSelected(selected.approximateLocation ? 9 : 16)">{{ selected.approximateLocation ? "定位城市" : "定位店铺" }}</button>
-            <a v-if="!selected.approximateLocation" :href="amapRouteUrl(selected)" target="_blank" rel="noopener">路线</a>
+            <button type="button" @click="zoomToSelected(selected.coordinatePrecision === 'building' ? 15 : selected.approximateLocation ? 9 : 16)">{{ selected.coordinatePrecision === 'building' ? "定位建筑" : selected.approximateLocation ? "查看地图点位" : "定位店铺" }}</button>
+            <a v-if="directRouteUrl(selected)" :href="directRouteUrl(selected)" target="_blank" rel="noopener">路线</a>
             <a v-else :href="amapSearchUrl(selected)" target="_blank" rel="noopener" class="candidate-link">检索门店</a>
           </div>
         </section>
@@ -165,7 +171,7 @@
           <button v-if="canUseUpdateApi" type="button" @click="openDishBackfillForSelected('overall')">整店评价（在核对页里打开）</button>
         </section>
 
-        <section v-if="selected.approximateLocation" class="candidate-notice">
+        <section v-if="selected.previewCandidate" class="candidate-notice">
           <h3>自动分析证据</h3>
           <p>店名、菜品、价格和截图来自视频语音与烧录字幕的自动候选。补充准确门牌和经纬度后，才可在“待确认视频”中正式入图。</p>
           <p v-if="selected.evidence?.length" class="evidence-lines">{{ selected.evidence.join("；") }}</p>
@@ -202,7 +208,7 @@
                 <span v-else-if="dish.priceStatus === 'unknown'">价格待核对</span>
               </div>
               <small v-if="dish.priceBasis === 'video-converted'" class="dish-source">视频标注人民币价，非实时换算</small>
-              <small v-if="selected.approximateLocation" class="dish-source">语音/字幕候选 · {{ dish.score ? `置信度 ${Math.round(dish.score * 100)}%` : "需核对" }}</small>
+              <small v-if="selected.previewCandidate" class="dish-source">语音/字幕候选 · {{ dish.score ? `置信度 ${Math.round(dish.score * 100)}%` : "需核对" }}</small>
               <small v-if="dish.verificationStatus === 'needs-review'" class="dish-source pending-dish-review">旧菜品记录待核验</small>
               <p>{{ dish.description }}</p>
               <small v-if="dish.priceEvidence" class="dish-source">价格证据：{{ dish.priceEvidence }}</small>
@@ -222,6 +228,22 @@
        <p class="muted">一键更新抓到的新视频会先出现在这里。程序只使用标题、视频语音和烧录字幕生成候选，不读取弹幕；确认单店地址和坐标后才会入图。</p>
       <form v-if="draftForm" class="draft-form" @submit.prevent="confirmDraft()">
         <h3>{{ draftForm.title }}</h3>
+        <section v-if="draftForm.mergePreview" aria-label="合并菜品预览">
+          <h4>补菜预览 · {{ draftForm.mergePreview.restaurant.name }}</h4>
+          <p>{{ draftForm.mergePreview.restaurant.address }}</p>
+          <p v-if="draftForm.mergePreview.changedFields.length" class="candidate-hint">草稿与当前门店资料有差异（{{ draftForm.mergePreview.changedFields.map(draftFieldLabel).join("、") }}）。本次提交只追加菜品。</p>
+          <p>保留 {{ draftForm.mergePreview.restaurant.dishes.length }} 道正式菜品</p>
+          <ul><li v-for="(dish, index) in draftForm.mergePreview.restaurant.dishes" :key="index">{{ dishNameWithVariant(dish) }}</li></ul>
+          <p>追加 {{ draftForm.mergePreview.additions.length }} 道菜</p>
+          <ul><li v-for="(dish, index) in draftForm.mergePreview.additions" :key="index">{{ dishNameWithVariant(dish) }}<small v-if="dish.evidence"> · {{ Array.isArray(dish.evidence) ? dish.evidence.join("；") : dish.evidence }}</small></li></ul>
+          <p v-if="draftForm.mergePreview.matching.length" class="candidate-hint">以下菜品已有同名同规格记录，可在正式核对表中修订。{{ draftForm.mergePreview.matching.map(dishNameWithVariant).join("、") }}</p>
+          <div class="toolbar-actions">
+            <button type="button" :disabled="saving" @click="draftForm.mergePreview = null; actionMessage = ''">返回草稿</button>
+            <button class="primary-button" type="button" :disabled="saving || !draftForm.mergePreview.additions.length || draftForm.mergePreview.stale" @click="saveDraftMerge">确认追加菜品</button>
+          </div>
+        </section>
+        <template v-else>
+        <p v-if="draftForm.fromExpansionId" class="muted">沿用地址队列已核验的分店和点位。地址有变动时，请先在地址队列修改。</p>
         <p class="muted" v-if="draftForm.note">{{ draftForm.note }}</p>
         <p v-if="draftForm.analysisAssetsWarning" class="candidate-hint image-warning" role="status">{{ draftForm.analysisAssetsWarning }}</p>
         <div v-if="analyzing === draftForm.video.id && analysisJob" class="job-progress" role="status" aria-live="polite">
@@ -244,7 +266,7 @@
             <img v-for="shot in draftForm.analysisScreenshots" :key="shot" :src="shot" alt="视频关键帧" @click="openImage(shot)">
           </div>
         </div>
-        <div v-if="draftForm.analysisStoreCandidates?.length" class="analysis-strip store-candidates">
+        <div v-if="!draftForm.fromExpansionId && draftForm.analysisStoreCandidates?.length" class="analysis-strip store-candidates">
           <strong>视频中可能出现的店铺/地点（{{ draftForm.analysisStoreCandidates.length }} 个）</strong>
           <p class="candidate-hint">这条视频可能是合集，下面只是从语音和烧录字幕找到的名称，可能包含视频外的提及；请按关键帧和视频逐家核对。本表单一次只保存一家店。</p>
           <div class="store-chip-list">
@@ -253,7 +275,7 @@
             </button>
           </div>
         </div>
-        <div v-if="draftForm.analysisLocationCandidates?.length" class="analysis-strip location-candidates">
+        <div v-if="!draftForm.fromExpansionId && draftForm.analysisLocationCandidates?.length" class="analysis-strip location-candidates">
           <strong>地址/地标候选（点击可填入地址框）</strong>
           <div class="store-chip-list">
             <button v-for="location in draftForm.analysisLocationCandidates" :key="location.name + location.sourceTime" type="button" class="store-chip" @click="chooseLocationCandidate(location)">{{ location.name }}</button>
@@ -272,24 +294,36 @@
           <p v-for="item in draftForm.reviewCandidates.slice(0, 6)" :key="item.text" :class="item.sentiment">{{ item.text }}</p>
         </div>
         <p class="muted" v-if="!canUseUpdateApi">在线版可以查看和填写草稿；要保存入图，请双击桌面“美食地图”入口打开本地版。</p>
-          <label><span>店名</span><input v-model.trim="draftForm.name" @input="markDraftField('name')" required></label>
+          <label><span>店名</span><input v-model.trim="draftForm.name" @input="markDraftField('name')" :readonly="!!draftForm.fromExpansionId" required></label>
         <div class="field-grid">
-          <label><span>省份</span><input v-model.trim="draftForm.province" @input="markDraftField('province')" required></label>
-          <label><span>城市</span><input v-model.trim="draftForm.city" @input="markDraftField('city')" required></label>
+          <label><span>省份</span><input v-model.trim="draftForm.province" @input="markDraftField('province')" :readonly="!!draftForm.fromExpansionId" required></label>
+          <label><span>城市</span><input v-model.trim="draftForm.city" @input="markDraftField('city')" :readonly="!!draftForm.fromExpansionId" required></label>
         </div>
-        <label><span>地址（候选需核对）</span><input v-model.trim="draftForm.address" required></label>
+        <label><span>地址</span><input v-model.trim="draftForm.address" :readonly="!!draftForm.fromExpansionId" required></label>
         <div class="field-grid">
-          <label><span>经度</span><input v-model.number="draftForm.longitude" type="number" step="0.000001" required></label>
-          <label><span>纬度</span><input v-model.number="draftForm.latitude" type="number" step="0.000001" required></label>
+          <label><span>经度</span><input v-model.number="draftForm.longitude" :readonly="!!draftForm.fromExpansionId" type="number" min="-180" max="180" step="any" required></label>
+          <label><span>纬度</span><input v-model.number="draftForm.latitude" :readonly="!!draftForm.fromExpansionId" type="number" min="-90" max="90" step="any" required></label>
+        </div>
+        <div v-if="!draftForm.fromExpansionId" class="field-grid">
+          <label><span>坐标系</span><select v-model="draftForm.coordinateSystem"><option value="">待核验</option><option>GCJ-02</option><option>WGS84</option><option>BD-09</option></select></label>
+          <label v-if="draftForm.coordinateSystem"><span>定位精度</span><select v-model="draftForm.coordinatePrecision"><option value="shop">门店</option><option value="building">建筑</option></select></label>
+        </div>
+        <label v-if="draftForm.coordinateSystem"><span>坐标来源链接</span><input v-model.trim="draftForm.coordinateSourceUrl" :readonly="!!draftForm.fromExpansionId" type="url" required></label>
+        <div class="field-grid">
+          <label><span>人均消费（人民币，可留空）</span><input v-model.number="draftForm.averagePrice" type="number" min="0" step="any"></label>
+          <label><span>总消费（人民币，可留空）</span><input v-model.number="draftForm.totalSpend" type="number" min="0" step="any"></label>
+          <label><span>用餐人数（可留空）</span><input v-model.number="draftForm.people" type="number" min="1" step="1"></label>
         </div>
         <label><span>菜系（可留空）</span><input v-model.trim="draftForm.cuisine"></label>
         <label><span>评价（可留空）</span><textarea v-model.trim="draftForm.review" rows="4"></textarea></label>
         <label><span>已核对菜品 JSON（无可靠菜品时保留 []）</span><textarea v-model="draftForm.dishesJson" rows="8" required></textarea></label>
+        <p class="muted">有明确报价时同时填写 priceCurrency（例如 CNY、HKD、MOP、THB）和 priceEvidence。</p>
         <label class="review-check"><input type="checkbox" v-model="draftForm.singleStoreVerified" required><span>已核对原视频仅有一家店，店名、地址、坐标及所填菜品证据无误</span></label>
         <div class="toolbar-actions">
-          <button type="button" @click="draftForm = null">取消</button>
+          <button type="button" :disabled="saving" @click="draftForm = null">取消</button>
           <button class="primary-button" type="submit" :disabled="saving || !draftForm.singleStoreVerified">{{ saving ? '保存中...' : '确认入图并完成视频' }}</button>
         </div>
+        </template>
         <p v-if="actionMessage" class="update-message error">{{ actionMessage }}</p>
       </form>
 
@@ -302,7 +336,7 @@
           <small v-if="analysisIndex[video.id]?.error" class="candidate-hint">{{ analysisIndex[video.id].error }}</small>
           <a :href="video.url" target="_blank" rel="noopener">打开视频</a>
         </div>
-        <button type="button" @click.stop="startDraft(video)">补充信息</button>
+        <button type="button" :disabled="saving" @click.stop="startDraft(video)">补充信息</button>
       </article>
     </aside>
     <aside v-if="expansion.selected && !expansion.open" class="detail-panel expansion-detail" aria-label="新增店铺详情">
@@ -319,6 +353,7 @@
         </details>
         <h3>来源视频</h3>
         <ul><li v-for="link in expansion.selected.videos" :key="link.id"><a :href="link.identity.url" target="_blank" rel="noopener noreferrer">{{ link.title }}</a><small>{{ link.identity.excerpt }}</small></li></ul>
+        <button v-if="canUseUpdateApi && expansion.selected.videos.length === 1" type="button" :disabled="saving" @click="startExpansionDraft(expansion.selected)">补充菜品并发布</button>
       </section>
     </aside>
 
@@ -421,6 +456,7 @@
           <div class="expansion-actions" v-if="row.videos">
             <button v-if="row.status === 'located'" type="button" @click="expansion.zoom(row)">地图定位</button>
             <button v-if="row.status === 'located'" type="button" @click="expansion.edit(row)">修改地址</button>
+            <button v-if="row.status === 'located' && row.videos.length === 1" type="button" :disabled="saving" @click="startExpansionDraft(row)">补充菜品并发布</button>
             <button v-if="row.status === 'located'" type="button" :disabled="expansion.busy" @click="expansion.save('withdraw', row)">撤回点位</button>
             <button v-if="row.status === 'withdrawn'" type="button" :disabled="expansion.busy" @click="expansion.save('restore', row)">恢复点位</button>
           </div>
@@ -771,8 +807,8 @@
 
 <script src="./vendor/vue.js"></script>
 <script src="./vendor/leaflet.js"></script>
-<script src="./js/price-review.js?v=hk-price-1"></script>
+<script src="./js/price-review.js?v=local-currencies-2"></script>
 <script src="./js/store-expansion.js?v=57"></script>
-<script src="./js/app.js?v=food-map-analysis-20261111-57-addresses"></script>
+<script src="./js/app.js?v=food-map-publish-20261121"></script>
 </body>
 </html>

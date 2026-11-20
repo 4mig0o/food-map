@@ -1,0 +1,166 @@
+{
+  "restaurant": {
+    "id": "video-BV14z42167j4",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/%E7%91%9E%E4%B8%BD%20%E5%95%8A%E5%A8%98%E5%92%97",
+    "name": "啊娘咗农家菜馆",
+    "province": "云南",
+    "city": "瑞丽",
+    "address": "云南省德宏傣族景颇族自治州瑞丽市百花巷7号1-3号",
+    "addressCandidates": [],
+    "longitude": 97.872182,
+    "latitude": 24.005431,
+    "coverImage": "assets/images/covers/BV14z42167j4.jpg",
+    "cuisine": "滇菜/云南菜",
+    "averagePrice": 490,
+    "totalSpend": 490,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV14z42167j4/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "牛头皮",
+        "price": 48.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 33.25,
+        "description": "",
+        "image": "assets/images/analysis/BV14z42167j4/dish-455d3a4ce58b19c0bb4b.jpg",
+        "evidence": "牛头皮48",
+        "priceEvidence": "牛头皮48",
+        "sourceTime": 33.25,
+        "imageTime": 31.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 48.0,
+            "evidence": "牛头皮48",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 33.25
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "滑蛋蒸豆腐",
+        "price": 38.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 163.5,
+        "description": "",
+        "image": "assets/images/analysis/BV14z42167j4/dish-57969bb0bc41ece28f6b.jpg",
+        "evidence": "滑蛋蒸豆腐38",
+        "priceEvidence": "滑蛋蒸豆腐38",
+        "sourceTime": 163.5,
+        "imageTime": 162.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 38.0,
+            "evidence": "滑蛋蒸豆腐38",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 163.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "manual",
+        "priceCurrencyEvidence": [],
+        "name": "木姜子鱼",
+        "price": 118.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 195.75,
+        "description": "",
+        "image": "assets/images/analysis/BV14z42167j4/dish-5fe5268adca4f083b107.jpg",
+        "evidence": "木姜子鱼118",
+        "priceEvidence": "木姜子鱼118",
+        "sourceTime": 195.75,
+        "imageTime": 194.75,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 118.0,
+            "evidence": "木姜子鱼118",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 195.75
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "火腿",
+        "price": 78.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元/份",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 84.09,
+        "description": "这条火腿的时间可能稍微短一点，味道不是那么浓香，而且稍微有点咸。",
+        "image": "assets/images/analysis/BV14z42167j4/dish-9e33e3881b59b84b856c.jpg",
+        "evidence": "口播：不赖不赖火腿（82.77s）／78点（84.09s）",
+        "priceEvidence": "口播：不赖不赖火腿（82.77s）／78点（84.09s）",
+        "sourceTime": 85.5,
+        "imageTime": 85.5,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 78.0,
+            "currency": "CNY",
+            "time": 84.09,
+            "evidence": "口播：不赖不赖火腿（82.77s）／78点（84.09s）",
+            "source": "ocr"
+          },
+          {
+            "price": 78.0,
+            "evidence": "口播：不赖不赖火腿（82.77s）／78点（84.09s）",
+            "unit": "元/份",
+            "currency": "CNY",
+            "time": 84.09
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV14z42167j4",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "59557b0a2d22d1aadd6a3f25a77493fb8e1133227187c681654acd5bc90e69d0"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:14.006014+00:00"
+}

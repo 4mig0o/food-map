@@ -1,0 +1,187 @@
+{
+  "restaurant": {
+    "id": "video-BV1DqNLehEA2",
+    "status": "verified",
+    "approximateLocation": false,
+    "addressConfidence": "verified",
+    "coordinateConfidence": "poi",
+    "locationSource": "https://map.baidu.com/search/衢州%20神仙饭店",
+    "name": "衢州菜博物馆·神仙饭店",
+    "province": "浙江",
+    "city": "衢州",
+    "address": "浙江省衢州市柯城区皂木巷20号",
+    "addressCandidates": [],
+    "longitude": 118.873666,
+    "latitude": 28.965943,
+    "coverImage": "assets/images/covers/BV1DqNLehEA2.jpg",
+    "cuisine": "川菜",
+    "averagePrice": 346,
+    "totalSpend": 346,
+    "people": null,
+    "rating": null,
+    "review": "",
+    "videoUrl": "https://www.bilibili.com/video/BV1DqNLehEA2/",
+    "dishes": [
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "田螺鸭掌煲",
+        "price": 68.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 22.5,
+        "description": "",
+        "image": "assets/images/analysis/BV1DqNLehEA2/dish-d84fdefbdd1bbc282159.jpg",
+        "evidence": "田螺鸭掌煲68",
+        "priceEvidence": "田螺鸭掌煲68",
+        "sourceTime": 22.5,
+        "imageTime": 21.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 68.0,
+            "currency": "CNY",
+            "time": 22.5,
+            "evidence": "田螺鸭掌煲68",
+            "source": "speech"
+          },
+          {
+            "price": 68.0,
+            "evidence": "田螺鸭掌煲68",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 22.5
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "鸡肾烧黄鳝",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 48.767,
+        "description": "辣香味不算突出，偏烧肉的口味，博主觉得还挺鲜。",
+        "image": "assets/images/analysis/BV1DqNLehEA2/dish-1c3b17b3a29d190548c3.jpg",
+        "evidence": "鸡肾烧黄鳝88；辣香味不是很突出；这个烧肉味的，都不错；我觉得还挺鲜的",
+        "priceEvidence": "鸡肾烧黄鳝88",
+        "sourceTime": 48.767,
+        "imageTime": 47.267,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 48.767,
+            "evidence": "鸡肾烧黄鳝88",
+            "source": "speech"
+          },
+          {
+            "price": 88.0,
+            "evidence": "鸡肾烧黄鳝88",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 48.767
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "开化清水鱼",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 71.267,
+        "description": "草鱼做的汤，汤里香料味明显。",
+        "image": "assets/images/analysis/BV1DqNLehEA2/dish-a2eb5f985ed0a5d4564e.jpg",
+        "evidence": "开化清水鱼88；草鱼；它这个鱼汤明显带一种香料味，我觉得像是香味",
+        "priceEvidence": "开化清水鱼88",
+        "sourceTime": 71.267,
+        "imageTime": 69.633,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 71.267,
+            "evidence": "开化清水鱼88",
+            "source": "speech"
+          },
+          {
+            "price": 88.0,
+            "evidence": "开化清水鱼88",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 71.267
+          }
+        ]
+      },
+      {
+        "priceCurrency": "CNY",
+        "priceBasis": "video-quoted",
+        "priceCurrencyEvidence": [],
+        "name": "酒酿鸭头",
+        "price": 88.0,
+        "priceStatus": "known",
+        "priceReviewConfirmed": false,
+        "priceUnit": "元",
+        "quantity": null,
+        "quantityUnit": "",
+        "priceTime": 104.0,
+        "description": "一份八个鸭头，酒酿用的是老糟，甜口。",
+        "image": "assets/images/analysis/BV1DqNLehEA2/dish-e92b6a7c3eff6dcb4326.jpg",
+        "evidence": "酒酿鸭头88；八个鸭头；那上面酒酿真是老糟的，真是甜口",
+        "priceEvidence": "88",
+        "sourceTime": 102.5,
+        "imageTime": 103.0,
+        "variant": "",
+        "verificationStatus": "verified",
+        "priceObservations": [
+          {
+            "price": 88.0,
+            "currency": "CNY",
+            "time": 104.0,
+            "evidence": "88",
+            "source": "speech"
+          },
+          {
+            "price": 88.0,
+            "evidence": "88",
+            "unit": "元",
+            "currency": "CNY",
+            "time": 104.0
+          }
+        ]
+      }
+    ],
+    "dishEvidenceOnly": false,
+    "evidence": [
+      "店名来自视频标题",
+      "地址来自公开地图/商户资料核验"
+    ],
+    "storeConfidence": "title",
+    "sourceVideoId": "BV1DqNLehEA2",
+    "verificationNote": "",
+    "dishVerificationStatus": "verified",
+    "dishUpdateRevision": "c9508f2554c2a9857ef02b0d4426a4606aad6202dead5232682d161ed3d09be9"
+  },
+  "before": {},
+  "at": "2026-11-10T15:49:15.385058+00:00"
+}
