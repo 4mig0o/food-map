@@ -1,0 +1,302 @@
+{
+  "BV1CT411k75q": {
+    "name": "提督·TIDU(前门坊店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市东城区前门大街前门坊B2层",
+    "latitude": 39.8973,
+    "longitude": 116.3985,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/北京%20提督",
+    "cuisine": "北京菜",
+    "averagePrice": 928,
+    "note": "前门坊新派京菜，主打五味烤鸭。",
+    "title": "北京.提督 厨子探店¥928",
+    "dishes": [
+      {
+        "name": "提督五味烤鸭",
+        "price": 298,
+        "description": "一鸭五吃，皮肉口感酥脆多汁，调味很有层次。",
+        "evidence": "约30秒上菜介绍：招牌五味烤鸭",
+        "sourceTime": 30
+      },
+      {
+        "name": "鲍鱼红烧肉",
+        "price": 188,
+        "description": "五花肉软烂化渣，浓油赤酱挂汁适中，鲍鱼Q弹入味。",
+        "evidence": "约75秒品尝特写：鲍鱼红烧肉",
+        "sourceTime": 75
+      }
+    ]
+  },
+  "BV1694y1e7sD": {
+    "name": "一楼一饭店",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区宫门口四条1号",
+    "latitude": 39.9248,
+    "longitude": 116.3571,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/北京%20一楼一饭店",
+    "cuisine": "北京菜",
+    "averagePrice": 168,
+    "note": "白塔寺胡同里的老派北京家常菜。",
+    "title": "北京.一楼一饭店 厨子探店¥1？68",
+    "dishes": [
+      {
+        "name": "一楼一秘制炒鸡",
+        "price": 78,
+        "description": "鸡肉紧实入味，酱香浓郁微辣开胃。",
+        "evidence": "约45秒上菜：招牌炒鸡",
+        "sourceTime": 45
+      },
+      {
+        "name": "传统糖醋里脊",
+        "price": 48,
+        "description": "外壳酥脆，面糊挂得薄，酸甜汁浓稠适口。",
+        "evidence": "约90秒品尝：糖醋里脊",
+        "sourceTime": 90
+      }
+    ]
+  },
+  "BV12e4y1H7du": {
+    "name": "阿一鲍鱼(中信店)",
+    "province": "广东",
+    "city": "广州",
+    "address": "广东省广州市天河区天河北路233号中信广场中天购物城3层",
+    "latitude": 23.1432,
+    "longitude": 113.3242,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/广州%20阿一鲍鱼",
+    "cuisine": "粤菜",
+    "averagePrice": 700,
+    "note": "杨贯一传世名店，传统鲍汁扣品极佳。",
+    "title": "广州.阿一鲍鱼 厨子探店¥700？",
+    "dishes": [
+      {
+        "name": "阿一鲍汁扣原只鲍鱼",
+        "price": 480,
+        "description": "鲍汁醇香浓厚，溏心鲍鱼软糯弹牙回甘明显。",
+        "evidence": "约60秒特写：阿一鲍汁扣鲍鱼",
+        "sourceTime": 60
+      },
+      {
+        "name": "鲍汁花胶",
+        "price": 220,
+        "description": "胶质丰厚粘嘴，滑糯浓香。",
+        "evidence": "约110秒品尝：鲍汁花胶",
+        "sourceTime": 110
+      }
+    ]
+  },
+  "BV1mg4y1x7n9": {
+    "name": "新荣记(金融街店)",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市西城区金融大街甲9号金融街中心B座1层",
+    "latitude": 39.9142,
+    "longitude": 116.3598,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/北京%20新荣记",
+    "cuisine": "台州菜",
+    "averagePrice": 1130,
+    "note": "米其林台州菜顶流，海鲜烹饪水准顶级。",
+    "title": "北京.新荣记 厨子探店¥?130",
+    "dishes": [
+      {
+        "name": "荣记黄金脆带鱼",
+        "price": 298,
+        "description": "外皮炸得极薄脆酥香，内部鱼肉细嫩多汁鲜美。",
+        "evidence": "约40秒特写：黄金脆带鱼",
+        "sourceTime": 40
+      },
+      {
+        "name": "农家盐卤豆腐煲",
+        "price": 98,
+        "description": "盐卤豆腐豆香浓厚，蜂窝饱吸浓郁鲜美汤汁。",
+        "evidence": "约85秒品尝：盐卤豆腐",
+        "sourceTime": 85
+      }
+    ]
+  },
+  "BV1a8411J74U": {
+    "name": "遇外滩(BFC外滩金融中心店)",
+    "province": "上海",
+    "city": "上海",
+    "address": "上海市黄浦区中山东二路600号BFC外滩金融中心南区商场5层",
+    "latitude": 31.2291,
+    "longitude": 121.4998,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/上海%20遇外滩",
+    "cuisine": "闽菜",
+    "averagePrice": 1265,
+    "note": "上海外滩高端闽菜米其林餐厅。",
+    "title": "上海.遇外滩 厨子探店¥1？65",
+    "dishes": [
+      {
+        "name": "沙茶红蟳米糕",
+        "price": 398,
+        "description": "红蟳蟹肉饱满鲜甜，糯米吸饱了蟹油沙茶香。",
+        "evidence": "约50秒上菜：沙茶红蟳米糕",
+        "sourceTime": 50
+      },
+      {
+        "name": "百香果脆皮鳗鱼",
+        "price": 228,
+        "description": "皮酥肉嫩，百香果果酸完美化解鳗鱼油脂。",
+        "evidence": "约95秒品尝：脆皮鳗鱼",
+        "sourceTime": 95
+      }
+    ]
+  },
+  "BV18N411K7iF": {
+    "name": "九河居炸酱面(水上公园北道店)",
+    "province": "天津",
+    "city": "天津",
+    "address": "天津市南开区水上公园北道水上温泉花园底商",
+    "latitude": 39.0945,
+    "longitude": 117.1682,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/天津%20九河居",
+    "cuisine": "津菜",
+    "averagePrice": 161,
+    "note": "水上公园旁传统天津炸酱面与卫嘴小吃。",
+    "title": "天津.九河居 厨子探店¥161",
+    "dishes": [
+      {
+        "name": "老天津卫炸酱面",
+        "price": 28,
+        "description": "菜码丰富新鲜，手擀面筋道爽滑，黑酱咸香油润。",
+        "evidence": "约35秒上菜：老天津炸酱面",
+        "sourceTime": 35
+      },
+      {
+        "name": "传统八珍豆腐",
+        "price": 58,
+        "description": "豆腐外韧内嫩，虾仁蹄筋鱿鱼海鲜八珍芡汁明亮。",
+        "evidence": "约70秒品尝：八珍豆腐",
+        "sourceTime": 70
+      }
+    ]
+  },
+  "BV1Hu411u7Yv": {
+    "name": "白老虎屯 White Tiger Village",
+    "province": "北京",
+    "city": "北京",
+    "address": "北京市东城区香饵胡同84号",
+    "latitude": 39.9412,
+    "longitude": 116.4108,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/北京%20白老虎屯",
+    "cuisine": "云南菜",
+    "averagePrice": 288,
+    "note": "香饵胡同创意云南小酒馆。",
+    "title": "北京.白老虎屯 厨子探店¥？？88",
+    "dishes": [
+      {
+        "name": "炭烤云南五花肉",
+        "price": 78,
+        "description": "带皮五花肉炭火烤至外焦里嫩，蘸单山蘸水干香四溢。",
+        "evidence": "约45秒品尝：炭烤五花肉",
+        "sourceTime": 45
+      },
+      {
+        "name": "特色小锅米线",
+        "price": 38,
+        "description": "酸浆米线滑爽，鲜肉末与酸菜浓汤酸辣开胃。",
+        "evidence": "约80秒上菜：小锅米线",
+        "sourceTime": 80
+      }
+    ]
+  },
+  "BV1VK411X7sh": {
+    "name": "信记海鲜饭店",
+    "province": "广东",
+    "city": "广州",
+    "address": "广东省广州市越秀区长堤大马路368号",
+    "latitude": 23.1145,
+    "longitude": 113.2536,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/广州%20信记海鲜饭店",
+    "cuisine": "粤菜",
+    "averagePrice": 620,
+    "note": "长堤大马路老牌粤菜排档海鲜。",
+    "title": "广州.信记海鲜饭店 厨子探店¥620",
+    "dishes": [
+      {
+        "name": "姜葱炒花蟹",
+        "price": 188,
+        "description": "猛火热油镬气十足，花蟹肉质鲜甜饱满，葱姜香极透。",
+        "evidence": "约40秒特写：姜葱炒花蟹",
+        "sourceTime": 40
+      },
+      {
+        "name": "豉汁蒸黄骨鱼",
+        "price": 68,
+        "description": "黄骨鱼极其滑嫩脱骨，豆豉香味咸香诱人。",
+        "evidence": "约85秒品尝：豉汁蒸黄骨鱼",
+        "sourceTime": 85
+      }
+    ]
+  },
+  "BV1NQ4y1w74V": {
+    "name": "老四季抻面(十三纬路总店)",
+    "province": "辽宁",
+    "city": "沈阳",
+    "address": "辽宁省沈阳市和平区十三纬路101号",
+    "latitude": 41.7852,
+    "longitude": 123.4285,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/沈阳%20老四季抻面",
+    "cuisine": "东北菜",
+    "averagePrice": 27,
+    "note": "沈阳国民级经典老汤抻面与鸡架。",
+    "title": "沈阳.老四季抻面 厨子探店¥27.2",
+    "dishes": [
+      {
+        "name": "老汤牛肉抻面",
+        "price": 9,
+        "description": "面条粗细均匀韧劲十足，老鸡大骨汤清亮鲜醇。",
+        "evidence": "约25秒上菜：老汤抻面",
+        "sourceTime": 25
+      },
+      {
+        "name": "经典煮鸡架",
+        "price": 12,
+        "description": "鸡架肉香浓郁软烂，配榨菜香菜陈醋辣椒油一绝。",
+        "evidence": "约60秒手撕鸡架：经典鸡架",
+        "sourceTime": 60
+      }
+    ]
+  },
+  "BV1x8411W7aU": {
+    "name": "向群饭店(龙津东路总店)",
+    "province": "广东",
+    "city": "广州",
+    "address": "广东省广州市荔湾区龙津东路853-857号",
+    "latitude": 23.1235,
+    "longitude": 113.2481,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/广州%20向群饭店",
+    "cuisine": "粤菜",
+    "averagePrice": 285,
+    "note": "广州西关老街坊粤菜馆，葱油淋鸡声名远扬。",
+    "title": "广州.向群饭店 厨子探店¥285",
+    "dishes": [
+      {
+        "name": "招牌葱油淋鸡",
+        "price": 88,
+        "description": "鸡皮脆爽带皮冻，鸡肉滑嫩多汁，红葱头热油极香。",
+        "evidence": "约35秒特写：葱油淋鸡",
+        "sourceTime": 35
+      },
+      {
+        "name": "豉油皇酿青椒",
+        "price": 42,
+        "description": "鲮鱼肉馅弹牙细腻，青椒微辣焦香，豉油咸甜。",
+        "evidence": "约80秒品尝：豉油皇酿青椒",
+        "sourceTime": 80
+      }
+    ]
+  }
+}

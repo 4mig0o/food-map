@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-19",
+  "appVersion": "food-map-analysis-20261019-16",
+  "analysisVersion": "2026-10-19-v32-tasting-episodes-and-frame-times",
+  "videoId": "BV1ww4m1i7rw",
+  "analysisLevel": "ocr-only",
+  "sampledTimelineFrames": 147,
+  "visualRanking": {
+    "engine": "local-yunet",
+    "ready": true,
+    "message": "",
+    "manualReviewRequired": true
+  },
+  "candidates": [
+    {
+      "name": "牛杂面",
+      "price": 25.0,
+      "sourceTime": 42.5,
+      "priceTime": 42.5,
+      "imageTime": 43.0,
+      "nameEvidence": "牛杂面25",
+      "priceEvidence": "牛杂面25",
+      "image": "analysis-work/BV1ww4m1i7rw/timeline-frames/e92c6ecef5e56095/frame-000044.jpg",
+      "orderTimes": [
+        11.0
+      ],
+      "imageSelection": {
+        "status": "detail-candidate",
+        "reason": "后续报价/展示窗口优先，人物大头镜头降权；未验证食物语义",
+        "evidenceTime": 42.5,
+        "imageTime": 43.0,
+        "manualReviewRequired": true
+      },
+      "imageDecodes": true,
+      "imageHttpStatus": 200
+    },
+    {
+      "name": "干拌百叶",
+      "price": 30.0,
+      "sourceTime": 13.0,
+      "priceTime": 13.0,
+      "imageTime": 13.0,
+      "nameEvidence": "干拌百叶30",
+      "priceEvidence": "干拌百叶30",
+      "image": "analysis-work/BV1ww4m1i7rw/candidate-frames/dish-02-bcdf59a7441f-match.jpg",
+      "orderTimes": [],
+      "imageSelection": {
+        "status": "detail-candidate",
+        "reason": "后续报价/展示窗口优先，人物大头镜头降权；未验证食物语义",
+        "evidenceTime": 13.0,
+        "imageTime": 13.0,
+        "manualReviewRequired": true
+      },
+      "imageDecodes": true,
+      "imageHttpStatus": 200
+    },
+    {
+      "name": "牛排",
+      "price": 19.0,
+      "sourceTime": 76.0,
+      "priceTime": 76.0,
+      "imageTime": 76.0,
+      "nameEvidence": "牛排19",
+      "priceEvidence": "牛排19",
+      "image": "analysis-work/BV1ww4m1i7rw/candidate-frames/dish-03-36efd62c020d-match.jpg",
+      "orderTimes": [],
+      "imageSelection": {
+        "status": "detail-candidate",
+        "reason": "后续报价/展示窗口优先，人物大头镜头降权；未验证食物语义",
+        "evidenceTime": 76.0,
+        "imageTime": 76.0,
+        "manualReviewRequired": true
+      },
+      "imageDecodes": true,
+      "imageHttpStatus": 200
+    },
+    {
+      "name": "牛尾汤",
+      "price": 28.0,
+      "sourceTime": 92.0,
+      "priceTime": 92.0,
+      "imageTime": 92.0,
+      "nameEvidence": "牛尾汤28啊",
+      "priceEvidence": "牛尾汤28啊",
+      "image": "analysis-work/BV1ww4m1i7rw/candidate-frames/dish-04-10d3c177f874-match.jpg",
+      "orderTimes": [],
+      "imageSelection": {
+        "status": "detail-candidate",
+        "reason": "后续报价/展示窗口优先，人物大头镜头降权；未验证食物语义",
+        "evidenceTime": 92.0,
+        "imageTime": 92.0,
+        "manualReviewRequired": true
+      },
+      "imageDecodes": true,
+      "imageHttpStatus": 200
+    }
+  ],
+  "tests": {
+    "pythonCases": 58,
+    "pythonPassed": true,
+    "browser": [
+      {
+        "width": 1440,
+        "names": [
+          "牛杂面",
+          "干拌百叶",
+          "牛排",
+          "牛尾汤"
+        ],
+        "price": 25,
+        "originalEvidenceTime": 42.5,
+        "selectedImageTime": 43.5,
+        "decimalTime": 102.693,
+        "imageTimeIndependent": true,
+        "brokenImages": 0,
+        "autoScroll": true,
+        "mockSave": true,
+        "pageErrors": []
+      },
+      {
+        "width": 390,
+        "names": [
+          "牛杂面",
+          "干拌百叶",
+          "牛排",
+          "牛尾汤"
+        ],
+        "price": 25,
+        "originalEvidenceTime": 42.5,
+        "selectedImageTime": 43.5,
+        "decimalTime": 102.693,
+        "imageTimeIndependent": true,
+        "brokenImages": 0,
+        "autoScroll": true,
+        "mockSave": true,
+        "pageErrors": []
+      }
+    ]
+  },
+  "formalData": [
+    {
+      "file": "data/restaurants.json",
+      "sha256": "8d66de53e63862f645ed96ce7b179b4e0c89e332ed6830d5762ee94fe6d97fc8",
+      "unchanged": true
+    },
+    {
+      "file": "data/confirmed-restaurants.json",
+      "sha256": "bac308e22b7df09fa5caf6955b8675de0a72e971c07acbc1414f4e0f88b362da",
+      "unchanged": true
+    }
+  ],
+  "preview": "work/abo-tasting-v32.png",
+  "cacheValid": true
+}

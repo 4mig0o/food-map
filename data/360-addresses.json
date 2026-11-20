@@ -1,0 +1,181 @@
+{
+  "BV11pPDz5EnK": {
+    "query": "漳州 鸭肝",
+    "source": "https://www.so.com/s?q=%E6%BC%B3%E5%B7%9E%20%E9%B8%AD%E8%82%9D",
+    "error": "no 360 map POI"
+  },
+  "BV11X6EBcEZR": {
+    "query": "香港 大班楼",
+    "source": "https://www.so.com/s?q=%E9%A6%99%E6%B8%AF%20%E5%A4%A7%E7%8F%AD%E6%A5%BC",
+    "error": "no 360 map POI"
+  },
+  "BV12NZZB7EAM": {
+    "query": "毕节 达达炒鸡",
+    "source": "https://www.so.com/s?q=%E6%AF%95%E8%8A%82%20%E8%BE%BE%E8%BE%BE%E7%82%92%E9%B8%A1",
+    "error": "no 360 map POI"
+  },
+  "BV135Vh63Eq8": {
+    "query": "香港 福临门",
+    "source": "https://www.so.com/s?q=%E9%A6%99%E6%B8%AF%20%E7%A6%8F%E4%B8%B4%E9%97%A8",
+    "error": "no 360 map POI"
+  },
+  "BV13pKd64Ewj": {
+    "query": "曼谷 SOMSOM",
+    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20SOMSOM",
+    "error": "no 360 map POI"
+  },
+  "BV16mJJ66EtR": {
+    "query": "曼谷 吞武里",
+    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20%E5%90%9E%E6%AD%A6%E9%87%8C",
+    "error": "no 360 map POI"
+  },
+  "BV16mXnBxECo": {
+    "query": "晋城 德华兴",
+    "source": "https://www.so.com/s?q=%E6%99%8B%E5%9F%8E%20%E5%BE%B7%E5%8D%8E%E5%85%B4",
+    "error": "no 360 map POI"
+  },
+  "BV17rAdzCEFb": {
+    "query": "香港 重庆大厦",
+    "source": "https://www.so.com/s?q=%E9%A6%99%E6%B8%AF%20%E9%87%8D%E5%BA%86%E5%A4%A7%E5%8E%A6",
+    "error": "no 360 map POI"
+  },
+  "BV182Vw6dEzg": {
+    "query": "玉林 山庄猪杂",
+    "source": "https://www.so.com/s?q=%E7%8E%89%E6%9E%97%20%E5%B1%B1%E5%BA%84%E7%8C%AA%E6%9D%82",
+    "error": "no 360 map POI"
+  },
+  "BV1A6JM62EeN": {
+    "query": "许昌 杂炣",
+    "source": "https://www.so.com/s?q=%E8%AE%B8%E6%98%8C%20%E6%9D%82%E7%82%A3",
+    "error": "no 360 map POI"
+  },
+  "BV1ABDKBJESf": {
+    "query": "沈阳 包子",
+    "source": "https://www.so.com/s?q=%E6%B2%88%E9%98%B3%20%E5%8C%85%E5%AD%90",
+    "error": "no 360 map POI"
+  },
+  "BV1bvTp6AEzz": {
+    "query": "玉林 福绵鸭",
+    "name": "黄弟福绵鸭粥",
+    "address": "玉林市福绵区X406号丽江商贸城西北侧约70米",
+    "province": "广西壮族自治区",
+    "city": "玉林市",
+    "area": "福绵区",
+    "latitude": 22.526441,
+    "longitude": 110.106194,
+    "pguid": "1e9492b456b9693f",
+    "source": "https://www.so.com/s?q=%E7%8E%89%E6%9E%97%20%E7%A6%8F%E7%BB%B5%E9%B8%AD"
+  },
+  "BV1CBLs67Eu8": {
+    "query": "博白 牛棒骨",
+    "source": "https://www.so.com/s?q=%E5%8D%9A%E7%99%BD%20%E7%89%9B%E6%A3%92%E9%AA%A8",
+    "error": "no 360 map POI"
+  },
+  "BV1cD7r6wEjb": {
+    "query": "湛江 沙虫",
+    "source": "https://www.so.com/s?q=%E6%B9%9B%E6%B1%9F%20%E6%B2%99%E8%99%AB",
+    "error": "no 360 map POI"
+  },
+  "BV1DEEX61EJm": {
+    "query": "湛江 安乡饭店",
+    "source": "https://www.so.com/s?q=%E6%B9%9B%E6%B1%9F%20%E5%AE%89%E4%B9%A1%E9%A5%AD%E5%BA%97",
+    "error": "no 360 map POI"
+  },
+  "BV1dejR6xERT": {
+    "query": "曼谷 LV",
+    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20LV",
+    "error": "no 360 map POI"
+  },
+  "BV1EmDSBwEzp": {
+    "query": "曼谷 网红店",
+    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20%E7%BD%91%E7%BA%A2%E5%BA%97",
+    "error": "no 360 map POI"
+  },
+  "BV1F65N6HE38": {
+    "query": "玉林 牛料",
+    "source": "https://www.so.com/s?q=%E7%8E%89%E6%9E%97%20%E7%89%9B%E6%96%99",
+    "error": "no 360 map POI"
+  },
+  "BV1fsRrBUEPp": {
+    "query": "三亚 戈登餐厅",
+    "source": "https://www.so.com/s?q=%E4%B8%89%E4%BA%9A%20%E6%88%88%E7%99%BB%E9%A4%90%E5%8E%85",
+    "error": "no 360 map POI"
+  },
+  "BV1gUje6xEao": {
+    "query": "许昌 饸饹面",
+    "source": "https://www.so.com/s?q=%E8%AE%B8%E6%98%8C%20%E9%A5%B8%E9%A5%B9%E9%9D%A2",
+    "error": "no 360 map POI"
+  },
+  "BV1H4LD6QEgb": {
+    "query": "曼谷 戈登",
+    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20%E6%88%88%E7%99%BB",
+    "error": "no 360 map POI"
+  },
+  "BV1hBokB2ESS": {
+    "query": "三亚 鸡饭",
+    "source": "https://www.so.com/s?q=%E4%B8%89%E4%BA%9A%20%E9%B8%A1%E9%A5%AD",
+    "error": "no 360 map POI"
+  },
+  "BV1HuFmzQEkY": {
+    "query": "香港 营致会馆",
+    "source": "https://www.so.com/s?q=%E9%A6%99%E6%B8%AF%20%E8%90%A5%E8%87%B4%E4%BC%9A%E9%A6%86",
+    "error": "no 360 map POI"
+  },
+  "BV1HUzSB3EsJ": {
+    "query": "清远 湖畔山庄",
+    "source": "https://www.so.com/s?q=%E6%B8%85%E8%BF%9C%20%E6%B9%96%E7%95%94%E5%B1%B1%E5%BA%84",
+    "error": "no 360 map POI"
+  },
+  "BV1i47w65EpX": {
+    "query": "曼谷 RHAA",
+    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20RHAA",
+    "error": "no 360 map POI"
+  },
+  "BV1JqZVBmEkA": {
+    "query": "泰州 丰德园",
+    "name": "德丰园",
+    "address": "泰州市高港区康居路野徐镇卫生院东北侧约140米",
+    "province": "江苏省",
+    "city": "泰州市",
+    "area": "高港区",
+    "latitude": 32.402672,
+    "longitude": 119.931656,
+    "pguid": "3c8914371f936d13",
+    "source": "https://www.so.com/s?q=%E6%B3%B0%E5%B7%9E%20%E4%B8%B0%E5%BE%B7%E5%9B%AD"
+  },
+  "BV1jSfdBYEJN": {
+    "query": "香港 龙景轩",
+    "source": "https://www.so.com/s?q=%E9%A6%99%E6%B8%AF%20%E9%BE%99%E6%99%AF%E8%BD%A9",
+    "error": "no 360 map POI"
+  },
+  "BV1MFwzzCEwv": {
+    "query": "新乡 漂亮饭",
+    "source": "https://www.so.com/s?q=%E6%96%B0%E4%B9%A1%20%E6%BC%82%E4%BA%AE%E9%A5%AD",
+    "error": "no 360 map POI"
+  },
+  "BV1nv5Z6vEgw": {
+    "query": "玉林 凉亭水蒸鸡",
+    "source": "https://www.so.com/s?q=%E7%8E%89%E6%9E%97%20%E5%87%89%E4%BA%AD%E6%B0%B4%E8%92%B8%E9%B8%A1",
+    "error": "no 360 map POI"
+  },
+  "BV1rD3i6PEgy": {
+    "query": "北京 狼大爷",
+    "source": "https://www.so.com/s?q=%E5%8C%97%E4%BA%AC%20%E7%8B%BC%E5%A4%A7%E7%88%B7",
+    "error": "no 360 map POI"
+  },
+  "BV1sKfuBjEB2": {
+    "query": "香港 澳洲牛奶公司",
+    "source": "https://www.so.com/s?q=%E9%A6%99%E6%B8%AF%20%E6%BE%B3%E6%B4%B2%E7%89%9B%E5%A5%B6%E5%85%AC%E5%8F%B8",
+    "error": "no 360 map POI"
+  },
+  "BV1U9wVz6ENw": {
+    "query": "香港 厨魔",
+    "source": "https://www.so.com/s?q=%E9%A6%99%E6%B8%AF%20%E5%8E%A8%E9%AD%94",
+    "error": "no 360 map POI"
+  },
+  "BV1VdKg6TEfe": {
+    "query": "三亚 海角轩",
+    "source": "https://www.so.com/s?q=%E4%B8%89%E4%BA%9A%20%E6%B5%B7%E8%A7%92%E8%BD%A9",
+    "error": "no 360 map POI"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "scope": "transport-only",
+  "downloadVersion": "cdn-fallback-1",
+  "currentPipelineSha256": "71aa9985198bd5fbcca429ade6c7855d9a05700b052f3b2519d2f13c6a869374",
+  "compatiblePipelineSha256": "5a2d36f3f411905b93f741272cc26e544bc1856b7c432836ba174b00292d54c0",
+  "reason": "Only CDN transport, signed-link refresh and safe download diagnostics changed. Dish extraction, OCR, subtitle alignment and image ranking are unchanged. Exact current hash required; future edits invalidate normally. Existing analysis JSON is never rewritten by this record."
+}

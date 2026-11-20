@@ -1,0 +1,5 @@
+# 本地视频语音与烧录字幕识别依赖。无需云端密钥；模型文件单独存放。
+faster-whisper>=1.2.0
+imageio-ffmpeg>=0.6.0
+rapidocr==3.10.0
+cn2an==0.5.24

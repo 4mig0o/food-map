@@ -1,0 +1,176 @@
+{
+  "date": "2026-10-19",
+  "appVersion": "food-map-analysis-20261019-15",
+  "tests": {
+    "pythonCases": 51,
+    "pythonPassed": true,
+    "browser": [
+      {
+        "width": 1440,
+        "names": [
+          "牛杂面",
+          "干拌百叶",
+          "牛尾汤",
+          "牛排"
+        ],
+        "decimalTime": 102.693,
+        "brokenImages": 0,
+        "autoScroll": true,
+        "mockSave": true,
+        "pageErrors": []
+      },
+      {
+        "width": 390,
+        "names": [
+          "牛杂面",
+          "干拌百叶",
+          "牛尾汤",
+          "牛排"
+        ],
+        "decimalTime": 102.693,
+        "brokenImages": 0,
+        "autoScroll": true,
+        "mockSave": true,
+        "pageErrors": []
+      }
+    ]
+  },
+  "restaurants": [
+    {
+      "videoId": "BV14XtredEze",
+      "analysisLevel": "ocr-only",
+      "subtitleStatus": "unavailable",
+      "cacheValid": true,
+      "candidateAudit": {
+        "status": "passed",
+        "accepted": 4,
+        "rejected": [],
+        "rule": "verbatim-visible-text"
+      },
+      "candidates": [
+        {
+          "name": "豆腐煎牛肉",
+          "price": 48.0,
+          "sourceTime": 21.0,
+          "nameEvidence": "豆腐煎牛肉48",
+          "priceEvidence": "豆腐煎牛肉48",
+          "image": "analysis-work/BV14XtredEze/ocr-frames/frame-000008.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        },
+        {
+          "name": "白砍鸡",
+          "price": 48.0,
+          "sourceTime": 102.0,
+          "nameEvidence": "这个叫白砍鸡48块",
+          "priceEvidence": "这个叫白砍鸡48块",
+          "image": "analysis-work/BV14XtredEze/ocr-frames/frame-000035.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        },
+        {
+          "name": "仔姜肉丝",
+          "price": 30.0,
+          "sourceTime": 60.0,
+          "nameEvidence": "仔姜肉丝30块",
+          "priceEvidence": "仔姜肉丝30块",
+          "image": "analysis-work/BV14XtredEze/ocr-frames/frame-000021.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        },
+        {
+          "name": "干煸土豆丝",
+          "price": 15.0,
+          "sourceTime": 78.0,
+          "nameEvidence": "干煸土豆丝15块",
+          "priceEvidence": "干煸土豆丝15块",
+          "image": "analysis-work/BV14XtredEze/ocr-frames/frame-000027.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        }
+      ]
+    },
+    {
+      "videoId": "BV1ww4m1i7rw",
+      "analysisLevel": "ocr-only",
+      "subtitleStatus": "unavailable",
+      "cacheValid": true,
+      "candidateAudit": {
+        "status": "passed",
+        "accepted": 4,
+        "rejected": [],
+        "rule": "verbatim-visible-text"
+      },
+      "candidates": [
+        {
+          "name": "牛杂面",
+          "price": null,
+          "sourceTime": 9.0,
+          "nameEvidence": "一个牛杂面",
+          "priceEvidence": "",
+          "image": "analysis-work/BV1ww4m1i7rw/ocr-frames/frame-000004.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        },
+        {
+          "name": "干拌百叶",
+          "price": 30.0,
+          "sourceTime": 12.0,
+          "nameEvidence": "干拌百叶30",
+          "priceEvidence": "干拌百叶30",
+          "image": "analysis-work/BV1ww4m1i7rw/ocr-frames/frame-000005.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        },
+        {
+          "name": "牛尾汤",
+          "price": 28.0,
+          "sourceTime": 90.0,
+          "nameEvidence": "牛尾汤28啊",
+          "priceEvidence": "牛尾汤28啊",
+          "image": "analysis-work/BV1ww4m1i7rw/ocr-frames/frame-000031.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        },
+        {
+          "name": "牛排",
+          "price": 19.0,
+          "sourceTime": 75.22,
+          "nameEvidence": "牛排19",
+          "priceEvidence": "牛排19",
+          "image": "analysis-work/BV1ww4m1i7rw/evidence-frames/time-000075220-a8e3fea3.jpg",
+          "imageDecodes": true,
+          "imageHttpStatus": 200,
+          "nameVerbatim": true,
+          "needsHumanImageReview": true
+        }
+      ]
+    }
+  ],
+  "formalData": [
+    {
+      "file": "data/restaurants.json",
+      "sha256": "8d66de53e63862f645ed96ce7b179b4e0c89e332ed6830d5762ee94fe6d97fc8",
+      "unchangedSinceStart": true
+    },
+    {
+      "file": "data/confirmed-restaurants.json",
+      "sha256": "bac308e22b7df09fa5caf6955b8675de0a72e971c07acbc1414f4e0f88b362da",
+      "unchangedSinceStart": true
+    }
+  ]
+}

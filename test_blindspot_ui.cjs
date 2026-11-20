@@ -1,0 +1,43 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const fs=require('node:fs/promises');
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ try{for(const width of [1440,390]){
+  const page=await browser.newPage({viewport:{width,height:900},acceptDownloads:true});const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  await page.route('**/api/**',r=>r.request().method()==='GET'?r.continue():r.abort());
+  const base='http://127.0.0.1:4174/work/blindspot-audit-20261027-v2/';
+  await page.goto(base+'index.html',{waitUntil:'domcontentloaded'});assert.equal(await page.locator('li').count(),121);
+  const progress=JSON.parse(await fs.readFile('work/blindspot-audit-20261027-v2/progress.json','utf8'));
+  const visibleProgress=await page.locator('section[aria-label="核查进度"]').innerText();
+  assert.ok(visibleProgress.includes(`全片密集采样复查 ${progress.fullTimelineDenseSampling.length} 家`));
+  assert.ok(visibleProgress.includes(`重点疑点待查 ${progress.pendingFurtherReview} 家`));
+  assert.ok(visibleProgress.includes(`本轮材料检查结束 ${progress.auditPassClosed}/121 家`));
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.screenshot({path:`work/blindspot-index-${width}.png`});
+  await page.goto(base+'pages/BV1szfSYiEkP.html',{waitUntil:'domcontentloaded'});
+  await page.getByRole('heading',{name:/Soffitto.*独立画面时间账本/}).waitFor();
+  assert.ok(await page.getByRole('heading',{name:/蜜汁火肪荷叶夹/}).count());
+  const ledger=JSON.parse(await fs.readFile('work/blindspot-audit-20261027-v2/stores/BV1szfSYiEkP.json','utf8'));
+  const conclusion=await page.locator('#conclusion').innerText();
+  if(ledger.reviewPassCloseout?.status==='closed-with-evidence-limits')assert.match(conclusion,/本轮材料已查完，仍有/);
+  else if(ledger.conclusion)assert.equal(conclusion,ledger.conclusion);
+  else assert.match(conclusion,/尚不能给出整店无遗漏结论/);
+  const select=page.locator('main select').first(),note=page.locator('main textarea').first();
+  await select.selectOption({label:'连续画面已看，仍有疑点'});await note.fill('人工编辑测试：保持原菜名与秒数');
+  await page.reload({waitUntil:'domcontentloaded'});assert.equal(await select.inputValue(),'连续画面已看，仍有疑点');
+  assert.equal(await note.inputValue(),'人工编辑测试：保持原菜名与秒数');
+  const downloadPromise=page.waitForEvent('download');await page.getByRole('button',{name:'导出本机核查进度'}).click();
+  const download=await downloadPromise;const exported=JSON.parse(await fs.readFile(await download.path(),'utf8'));
+  assert.equal(exported.id,'BV1szfSYiEkP');assert.equal(exported.intervals[0].note,'人工编辑测试：保持原菜名与秒数');
+  assert.equal(exported.scope,'browser-review-draft-not-published');
+  await page.locator('#findings img').evaluateAll(imgs=>imgs.forEach(im=>im.loading='eager'));
+  await page.waitForFunction(()=>[...document.querySelectorAll('#findings img')].every(im=>im.complete),{},{timeout:30000});
+  assert.equal(await page.locator('#findings img').evaluateAll(imgs=>imgs.filter(im=>!im.naturalWidth).length),0);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  assert.deepEqual(errors,[]);await page.screenshot({path:`work/blindspot-ui-${width}.png`});
+  console.log(JSON.stringify({width,indexStores:121,findingsVisible:true,refreshRetainsEdits:true,exportPassed:true,errors}));
+  await page.close();
+ }}finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

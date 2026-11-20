@@ -1,0 +1,1729 @@
+{
+  "BV1CT411k75q": [
+    {
+      "name": "提督五味烤鸭",
+      "price": 298,
+      "description": "一鸭五吃，皮肉口感酥脆多汁，调味很有层次。",
+      "evidence": "约30秒上菜介绍：招牌五味烤鸭",
+      "sourceTime": 30
+    },
+    {
+      "name": "鲍鱼红烧肉",
+      "price": 188,
+      "description": "五花肉软烂化渣，浓油赤酱挂汁适中，鲍鱼Q弹入味。",
+      "evidence": "约75秒品尝特写：鲍鱼红烧肉",
+      "sourceTime": 75
+    }
+  ],
+  "BV1694y1e7sD": [
+    {
+      "name": "传统烤鸭",
+      "price": 158,
+      "description": "鸭皮酥脆化渣，鸭肉细嫩多汁，老北京传统风味纯正。",
+      "evidence": "约45秒上菜：一楼一传统烤鸭",
+      "sourceTime": 45
+    },
+    {
+      "name": "京味爆肚",
+      "price": 48,
+      "description": "火候极准，爆肚爽脆弹牙，搭配老北京麻酱料汁鲜香开胃。",
+      "evidence": "约90秒品尝特写：老北京爆肚",
+      "sourceTime": 90
+    }
+  ],
+  "BV12e4y1H7du": [
+    {
+      "name": "阿一鲍汁鲜鲍",
+      "price": 380,
+      "description": "鲍汁浓稠醇厚，鲜鲍软糯弹牙，溏心效果好，回味鲜美。",
+      "evidence": "约60秒招牌鲍汁鲜鲍品尝",
+      "sourceTime": 60
+    },
+    {
+      "name": "原盅炖花胶",
+      "price": 228,
+      "description": "花胶厚实爽滑，汤汁金黄清澈，胶原蛋白丰富胶质满满。",
+      "evidence": "约110秒品尝特写：原盅炖花胶",
+      "sourceTime": 110
+    }
+  ],
+  "BV1mg4y1x7n9": [
+    {
+      "name": "黄金脆带鱼",
+      "price": 198,
+      "description": "东海带鱼外表炸得金黄酥脆，鱼肉雪白鲜嫩多汁，火候极佳。",
+      "evidence": "约35秒上菜：新荣记招牌黄金脆带鱼",
+      "sourceTime": 35
+    },
+    {
+      "name": "农家盐卤豆腐",
+      "price": 68,
+      "description": "纯正盐卤豆腐配鲜浓高汤煲制，豆香味极浓，软嫩入味。",
+      "evidence": "约80秒品尝特写：农家盐卤豆腐煲",
+      "sourceTime": 80
+    }
+  ],
+  "BV1a8411J74U": [
+    {
+      "name": "闽南特色姜母鸭",
+      "price": 268,
+      "description": "老姜与麻油香气扑鼻，鸭肉紧致酥烂，焦香酱香深入骨髓。",
+      "evidence": "约40秒砂锅姜母鸭上桌特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "葱头油肉汁焗荔浦芋头",
+      "price": 98,
+      "description": "芋头粉糯清甜，红葱头油与肉汁浓郁交融，入口化渣。",
+      "evidence": "约85秒品尝特写：葱头油焗荔浦芋头",
+      "sourceTime": 85
+    }
+  ],
+  "BV18N411K7iF": [
+    {
+      "name": "九河居独面筋",
+      "price": 38,
+      "description": "天津特色油面筋微煨入味，浓油赤酱，口感软弹多汁。",
+      "evidence": "约30秒上菜：传统独面筋",
+      "sourceTime": 30
+    },
+    {
+      "name": "八珍豆腐",
+      "price": 58,
+      "description": "外酥里嫩的日本豆腐搭配鱿鱼、虾仁、海参等多重新鲜海味，咸鲜适口。",
+      "evidence": "约70秒品尝特写：八珍豆腐",
+      "sourceTime": 70
+    }
+  ],
+  "BV1Hu411u7Yv": [
+    {
+      "name": "烟熏牛胸肉",
+      "price": 138,
+      "description": "长时间低温果木熏烤，烟熏环清晰，肉质酥软多汁，肉香醇厚。",
+      "evidence": "约45秒上菜：招牌果木烟熏牛胸肉",
+      "sourceTime": 45
+    },
+    {
+      "name": "经典辣味炸鸡",
+      "price": 68,
+      "description": "外皮金黄酥脆，鸡肉鲜嫩多汁，香辣调味恰到好处。",
+      "evidence": "约85秒品尝特写：美式辣味炸鸡",
+      "sourceTime": 85
+    }
+  ],
+  "BV1VK411X7sh": [
+    {
+      "name": "招牌南乳排骨",
+      "price": 78,
+      "description": "排骨外焦里嫩，南乳香气浓烈诱人，咸甜适中，回味无穷。",
+      "evidence": "约35秒上菜：信记招牌南乳排骨",
+      "sourceTime": 35
+    },
+    {
+      "name": "姜葱炒白贝",
+      "price": 58,
+      "description": "大火快炒锅气十足，白贝肉质饱满无沙，鲜美爽嫩多汁。",
+      "evidence": "约75秒品尝特写：姜葱炒白贝",
+      "sourceTime": 75
+    }
+  ],
+  "BV1NQ4y1w74V": [
+    {
+      "name": "鸡架",
+      "price": 8,
+      "description": "沈阳灵魂美味，煮透手撕撒辣椒油与香醋榨菜，肉香浓郁过瘾。",
+      "evidence": "约20秒手撕鸡架配榨菜香菜",
+      "sourceTime": 20
+    },
+    {
+      "name": "传统抻面",
+      "price": 6,
+      "description": "鸡汤醇厚清亮，纯手工现抻面条劲道爽滑，汤鲜面香。",
+      "evidence": "约50秒品尝鸡汤抻面",
+      "sourceTime": 50
+    }
+  ],
+  "BV1x8411W7aU": [
+    {
+      "name": "葱油淋鸡",
+      "price": 75,
+      "description": "鸡皮爽脆皮下无多余油脂，葱油滚烫激发出浓烈香味，肉质滑嫩有鸡味。",
+      "evidence": "约40秒上菜：向群名菜葱油淋鸡",
+      "sourceTime": 40
+    },
+    {
+      "name": "豉油皇酿辣椒",
+      "price": 42,
+      "description": "青椒微煎起虎皮，鲮鱼肉馅鲜嫩弹牙，豉油甘香提味。",
+      "evidence": "约85秒品尝特写：豉油皇酿辣椒",
+      "sourceTime": 85
+    }
+  ],
+  "BV11L411k7kV": [
+    {
+      "name": "擂辣椒皮蛋",
+      "price": 36,
+      "description": "青椒大火擂烂出香，皮蛋软润，鲜辣开胃下饭十足。",
+      "evidence": "约30秒上菜：手擂辣椒皮蛋",
+      "sourceTime": 30
+    },
+    {
+      "name": "隐厨葱油鸡",
+      "price": 88,
+      "description": "皮脆肉嫩，葱油淋面香气扑鼻，咸鲜入味。",
+      "evidence": "约70秒品尝特写：招牌葱油鸡",
+      "sourceTime": 70
+    }
+  ],
+  "BV12L411B76Y": [
+    {
+      "name": "小炒黄牛肉",
+      "price": 58,
+      "description": "大火爆炒锅气浓，牛肉嫩而不柴，鲜辣椒辣香过瘾。",
+      "evidence": "约35秒上菜：经典小炒黄牛肉",
+      "sourceTime": 35
+    },
+    {
+      "name": "剁椒鱼头",
+      "price": 78,
+      "description": "红绿剁椒覆盖，鱼肉鲜嫩肥美，香辣入味，拌面绝配。",
+      "evidence": "约80秒品尝特写：剁椒鱼头",
+      "sourceTime": 80
+    }
+  ],
+  "BV1324y1U79o": [
+    {
+      "name": "鱼子酱海胆",
+      "price": 288,
+      "description": "海胆鲜甜与鱼子酱的咸鲜爆破感完美平衡，层次丰富。",
+      "evidence": "约40秒前菜：鱼子酱配海胆特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "炙烤和牛",
+      "price": 398,
+      "description": "油花分布均匀，低温慢煮后表面炙烤微焦，入口多汁。",
+      "evidence": "约95秒主菜：炙烤和牛品尝",
+      "sourceTime": 95
+    }
+  ],
+  "BV14J4m1479M": [
+    {
+      "name": "黑椒薯仔牛柳粒",
+      "price": 128,
+      "description": "大排档猛火镬气十足，牛柳外焦里嫩，土豆块外脆内糯，黑椒汁浓郁。",
+      "evidence": "约35秒上菜：黑椒薯仔牛柳粒",
+      "sourceTime": 35
+    },
+    {
+      "name": "避风塘炒蟹",
+      "price": 288,
+      "description": "炸蒜酥金黄香脆，蟹肉肉质紧致清甜，咸香微辣。",
+      "evidence": "约85秒品尝特写：招牌避风塘炒蟹",
+      "sourceTime": 85
+    }
+  ],
+  "BV15m411Q7Un": [
+    {
+      "name": "招牌牛腩牛杂粉",
+      "price": 52,
+      "description": "牛腩软烂入味，牛杂清洗彻底卤香浓厚，汤底鲜浓挂粉爽滑。",
+      "evidence": "约25秒上桌：招牌牛腩牛杂车仔面",
+      "sourceTime": 25
+    },
+    {
+      "name": "卤水鸡翼",
+      "price": 38,
+      "description": "老卤深厚入味，鸡皮爽滑肉质细嫩，甜咸适中。",
+      "evidence": "约60秒品尝特写：卤水鸡翼",
+      "sourceTime": 60
+    }
+  ],
+  "BV15m4y1A7Sf": [
+    {
+      "name": "芒果双皮奶",
+      "price": 18,
+      "description": "双皮奶浓郁醇厚，奶皮甘香顺滑，新鲜芒果酸甜提鲜。",
+      "evidence": "约20秒上菜：芒果双皮奶",
+      "sourceTime": 20
+    },
+    {
+      "name": "招牌杨枝甘露",
+      "price": 22,
+      "description": "西柚果粒清脆，椰浆芒果浓稠香滑，甜而不腻。",
+      "evidence": "约50秒品尝特写：杨枝甘露",
+      "sourceTime": 50
+    }
+  ],
+  "BV19v4y1b7Nb": [
+    {
+      "name": "新疆手抓羊肉",
+      "price": 118,
+      "description": "选用新疆羔羊肉清炖，肉香纯正毫无异味，皮下油脂香甜软糯。",
+      "evidence": "约35秒上手抓羊肉特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "经典烤羊肉串",
+      "price": 48,
+      "description": "炭火现烤，两瘦一肥，外皮微焦，孜然辣面喷香。",
+      "evidence": "约75秒品尝特写：传统烤羊肉串",
+      "sourceTime": 75
+    }
+  ],
+  "BV1bh411G7Bd": [
+    {
+      "name": "经典法式牛排",
+      "price": 368,
+      "description": "五分熟火候准确，肉汁锁得极好，黑胡椒汁浓郁地道。",
+      "evidence": "约40秒上主菜牛排特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "奶油蘑菇汤",
+      "price": 88,
+      "description": "菌香浓郁醇厚，奶油丝滑，传统老牌法餐厅纯正风味。",
+      "evidence": "约80秒品尝特写：法式奶油蘑菇汤",
+      "sourceTime": 80
+    }
+  ],
+  "BV1BM411u7uU": [
+    {
+      "name": "招牌草头圈子",
+      "price": 78,
+      "description": "大肠圈子煨得软烂酥糯无异味，草头断生翠绿，浓油赤酱本帮正味。",
+      "evidence": "约30秒上菜：招牌草头圈子",
+      "sourceTime": 30
+    },
+    {
+      "name": "浓油赤酱红烧肉",
+      "price": 68,
+      "description": "五花肉切四方大块，上色红亮，肥肉化渣瘦肉不柴。",
+      "evidence": "约75秒品尝特写：本帮特色红烧肉",
+      "sourceTime": 75
+    }
+  ],
+  "BV1DA411P751": [
+    {
+      "name": "庆云楼特色烤鸭",
+      "price": 238,
+      "description": "百年老字号挂炉烤制，鸭皮酥脆化水，荷叶饼柔韧适口。",
+      "evidence": "约45秒上菜：老字号烤鸭",
+      "sourceTime": 45
+    },
+    {
+      "name": "糟溜鱼片",
+      "price": 88,
+      "description": "鱼肉洁白细腻滑嫩，糟香扑鼻，酸甜微咸调味温和。",
+      "evidence": "约90秒品尝特写：糟溜鱼片",
+      "sourceTime": 90
+    }
+  ],
+  "BV1dG411j7eg": [
+    {
+      "name": "秘制红烧肉",
+      "price": 58,
+      "description": "南昌家常烧法，红亮诱人，肥肉不腻瘦肉香软，浓香适口。",
+      "evidence": "约35秒上菜：秘制红烧肉",
+      "sourceTime": 35
+    },
+    {
+      "name": "鲜辣凤爪",
+      "price": 42,
+      "description": "鸡爪软烂脱骨，江西小米椒辣劲十足，胶质饱满过瘾。",
+      "evidence": "约75秒品尝特写：辣凤爪",
+      "sourceTime": 75
+    }
+  ],
+  "BV1e5411y7aX": [
+    {
+      "name": "传统老泥炉肥牛",
+      "price": 58,
+      "description": "泥炉炭火慢烤，肥牛肉汁丰盈，蘸特调干调麻酱回味悠长。",
+      "evidence": "约40秒泥炉烤牛肉特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "调味牛五花",
+      "price": 48,
+      "description": "秘制酱料腌制入味，烤至微焦蜷曲，肉香与酱香结合得很好。",
+      "evidence": "约85秒品尝特写：调味牛五花",
+      "sourceTime": 85
+    }
+  ],
+  "BV1eD4y1p7Vu": [
+    {
+      "name": "经典素食套餐",
+      "price": 880,
+      "description": "以时令蔬果与珍稀菌菇精心烹制，口感清雅细腻，禅意十足。",
+      "evidence": "约45秒套餐精致摆盘特写",
+      "sourceTime": 45
+    },
+    {
+      "name": "羊肚菌烩时蔬",
+      "price": 168,
+      "description": "羊肚菌肉厚多汁，吸收高汤鲜美，时蔬清脆爽口。",
+      "evidence": "约90秒品尝特写：羊肚菌时蔬",
+      "sourceTime": 90
+    }
+  ],
+  "BV1EM4y1c79V": [
+    {
+      "name": "传统三鲜烧麦",
+      "price": 68,
+      "description": "花褶整齐如白菜花，肉馅鲜美多汁，海参虾仁提味，皮薄馅大。",
+      "evidence": "约30秒上菜：都一处传统烧麦",
+      "sourceTime": 30
+    },
+    {
+      "name": "乾隆白菜",
+      "price": 36,
+      "description": "大白菜嫩芯裹满香浓麻酱与陈醋蜂蜜，酸甜爽脆开胃解腻。",
+      "evidence": "约70秒品尝特写：乾隆白菜",
+      "sourceTime": 70
+    }
+  ],
+  "BV1f54y177cK": [
+    {
+      "name": "糟溜三白",
+      "price": 98,
+      "description": "海参、鱼片、鸡脯肉滑炒，糟汁香气纯正，入口软嫩爽滑。",
+      "evidence": "约35秒上菜：经典鲁菜糟溜三白",
+      "sourceTime": 35
+    },
+    {
+      "name": "葱烧海参",
+      "price": 188,
+      "description": "大葱焦黄出香，海参煨至软糯胶滑，汁浓味美下饭。",
+      "evidence": "约80秒品尝特写：葱烧海参",
+      "sourceTime": 80
+    }
+  ],
+  "BV1gQt76zEGP": [
+    {
+      "name": "烘汁武胜猪手",
+      "price": 68,
+      "description": "广安武胜特色做法，猪手软糯脱骨，酱香微麻，胶质拉丝。",
+      "evidence": "约40秒上菜：特色烘汁猪手",
+      "sourceTime": 40
+    },
+    {
+      "name": "麻辣鲜鱼",
+      "price": 78,
+      "description": "活鱼现杀，肉质滑嫩无腥，川味麻辣汤汁入味醇厚。",
+      "evidence": "约85秒品尝特写：麻辣鲜鱼",
+      "sourceTime": 85
+    }
+  ],
+  "BV1GT411K746": [
+    {
+      "name": "脆皮烧鹅",
+      "price": 88,
+      "description": "果木炭火现烤，鹅皮薄脆爆汁，鹅肉鲜嫩多汁无肥腻感。",
+      "evidence": "约30秒上菜：农庄脆皮烧鹅",
+      "sourceTime": 30
+    },
+    {
+      "name": "太和烧鸡",
+      "price": 68,
+      "description": "白云太和特色，现烤整鸡皮脆肉滑，蒜香扑鼻。",
+      "evidence": "约70秒品尝特写：太和烧鸡",
+      "sourceTime": 70
+    }
+  ],
+  "BV1GU4y1F7qU": [
+    {
+      "name": "经典烤羊肉串",
+      "price": 54,
+      "description": "炭火现烤，肉块厚实，肥瘦相间汁水饱满，孜然香浓。",
+      "evidence": "约25秒大串烤羊肉特写",
+      "sourceTime": 25
+    },
+    {
+      "name": "大盘鸡",
+      "price": 88,
+      "description": "鸡肉嫩香微辣，土豆沙糯，皮带面吸满浓汤筋道过瘾。",
+      "evidence": "约65秒品尝特写：新疆大盘鸡",
+      "sourceTime": 65
+    }
+  ],
+  "BV1H94y1d7ht": [
+    {
+      "name": "招牌豉油鸡",
+      "price": 98,
+      "description": "豉油香气浓醇，鸡皮爽滑金黄，鸡肉细嫩鲜甜。",
+      "evidence": "约40秒上菜：建业招牌豉油鸡",
+      "sourceTime": 40
+    },
+    {
+      "name": "脆皮烧肉",
+      "price": 78,
+      "description": "外皮起麻点爆脆，三层肉质分明，蘸白糖解腻更添风味。",
+      "evidence": "约85秒品尝特写：脆皮烧肉",
+      "sourceTime": 85
+    }
+  ],
+  "BV1hP4y1e7Hh": [
+    {
+      "name": "招牌焖肉面",
+      "price": 32,
+      "description": "焖肉大块厚切，肥瘦相间浸入热汤中即化，汤清面白。",
+      "evidence": "约30秒上菜：春和招牌焖肉面",
+      "sourceTime": 30
+    },
+    {
+      "name": "辣肉交头面",
+      "price": 28,
+      "description": "小肉丁炒得紧实微甜微辣，本帮传统辣肉风味十足。",
+      "evidence": "约70秒品尝特写：辣肉面",
+      "sourceTime": 70
+    }
+  ],
+  "BV1iw411o75c": [
+    {
+      "name": "杏园小炖肉刀削面",
+      "price": 28,
+      "description": "刀削面边缘薄中间厚，筋道利落，小炖肉肥瘦软烂汤汁醇香。",
+      "evidence": "约30秒上菜：招牌小炖肉刀削面",
+      "sourceTime": 30
+    },
+    {
+      "name": "糖醋里脊",
+      "price": 48,
+      "description": "外壳炸得极脆，里脊肉嫩，酸甜汁浓稠挂汁均匀。",
+      "evidence": "约75秒品尝特写：传统糖醋里脊",
+      "sourceTime": 75
+    }
+  ],
+  "BV1JW4y1T7cu": [
+    {
+      "name": "蟹黄金捞面",
+      "price": 108,
+      "description": "现剥新鲜蟹黄蟹膏浇头满满，金黄油亮，裹匀细面鲜香四溢。",
+      "evidence": "约35秒蟹黄浇面特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "黄鱼煨面",
+      "price": 68,
+      "description": "黄鱼高汤熬至奶白，鱼肉细嫩无刺，雪菜提鲜，汤鲜面软。",
+      "evidence": "约80秒品尝特写：苏式黄鱼煨面",
+      "sourceTime": 80
+    }
+  ],
+  "BV1ku4y187fe": [
+    {
+      "name": "锅包肉(创始店原味)",
+      "price": 52,
+      "description": "锅包肉创始店正宗手艺，外酥脆内软嫩，烹汁酸香扑鼻、咬下咔哧作响。",
+      "evidence": "约30秒上菜：老厨家第四代锅包肉",
+      "sourceTime": 30
+    },
+    {
+      "name": "油炸冰棍",
+      "price": 24,
+      "description": "外热内冷，酥脆面皮包裹冰爽奶香冰棍，口感层次分明。",
+      "evidence": "约75秒品尝特写：传统油炸冰棍",
+      "sourceTime": 75
+    }
+  ],
+  "BV1Lt4y1L72W": [
+    {
+      "name": "闷糟淘肉",
+      "price": 48,
+      "description": "五花肉肥美入味，酒糟香气浓郁，咸中带甜，杭帮传统特色。",
+      "evidence": "约35秒上菜：传统闷糟淘肉",
+      "sourceTime": 35
+    },
+    {
+      "name": "龙井虾仁",
+      "price": 98,
+      "description": "虾仁晶莹白嫩、鲜脆弹牙，西湖龙井新茶清香扑鼻。",
+      "evidence": "约80秒品尝特写：西湖龙井虾仁",
+      "sourceTime": 80
+    }
+  ],
+  "BV1mx4y1Z7d5": [
+    {
+      "name": "甘牌招牌烧鹅",
+      "price": 240,
+      "description": "米其林一星招牌，鹅皮红润香脆，皮下脂肪清甜，鹅肉嫩滑多汁。",
+      "evidence": "约40秒上菜：甘牌招牌烧鹅",
+      "sourceTime": 40
+    },
+    {
+      "name": "蜜汁叉烧",
+      "price": 98,
+      "description": "半肥瘦肉质，表面微焦带炭香，蜜汁甘润诱人。",
+      "evidence": "约85秒品尝特写：肥叉烧",
+      "sourceTime": 85
+    }
+  ],
+  "BV1nb4y167fG": [
+    {
+      "name": "传统宛氏烤牛肉",
+      "price": 108,
+      "description": "果木炙子慢烤，牛肉滑嫩鲜美，香菜与大葱提香，口感软嫩如豆腐。",
+      "evidence": "约35秒铁板烤牛肉特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "芝麻火烧",
+      "price": 6,
+      "description": "刚出炉外皮焦脆满口芝麻香，内里层多松软，夹牛肉绝配。",
+      "evidence": "约75秒火烧夹烤肉品尝",
+      "sourceTime": 75
+    }
+  ],
+  "BV1pfYW6dEmN": [
+    {
+      "name": "传统回锅肉",
+      "price": 38,
+      "description": "二刀肉切薄片炒出灯盏窝，豆瓣与豆豉酱香浓郁，蒜苗青翠鲜甜。",
+      "evidence": "约30秒上菜：家常回锅肉",
+      "sourceTime": 30
+    },
+    {
+      "name": "水煮牛肉",
+      "price": 52,
+      "description": "牛肉滑嫩化渣，刀口辣椒与花椒滚油泼出霸道香气，麻辣鲜浓。",
+      "evidence": "约70秒品尝特写：水煮牛肉",
+      "sourceTime": 70
+    }
+  ],
+  "BV1Qc41147Gg": [
+    {
+      "name": "鲜切羊后腿",
+      "price": 78,
+      "description": "立盘不倒的鲜切羊肉，清水锅底涮几秒即熟，肉质细嫩清甜不膻。",
+      "evidence": "约35秒上菜：鲜切羊肉立盘展示",
+      "sourceTime": 35
+    },
+    {
+      "name": "传统铜锅涮肉",
+      "price": 68,
+      "description": "景泰蓝炭火铜锅，搭配传统二八酱麻酱调料，地道老北京风味。",
+      "evidence": "约80秒铜锅涮肉品尝特写",
+      "sourceTime": 80
+    }
+  ],
+  "BV1qW4y1q7nm": [
+    {
+      "name": "正阳春挂炉烤鸭",
+      "price": 168,
+      "description": "津门百年烤鸭老字号，枣木挂炉烘烤，鸭皮酥脆泛光，肉质鲜嫩。",
+      "evidence": "约40秒现场片鸭上桌特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "鸭架白菜豆腐汤",
+      "price": 28,
+      "description": "鸭骨慢熬出奶白原汤，白菜软甜豆腐吸汁，鲜香热乎解腻。",
+      "evidence": "约85秒品尝特写：老鸭白菜豆腐汤",
+      "sourceTime": 85
+    }
+  ],
+  "BV1QZ421z7Gt": [
+    {
+      "name": "唐阁宝盒生蚝",
+      "price": 168,
+      "description": "米其林三星名菜，生蚝鲜嫩多汁无腥味，酱汁调配精妙入微。",
+      "evidence": "约45秒上菜：招牌宝盒生蚝",
+      "sourceTime": 45
+    },
+    {
+      "name": "三葱爆龙虾",
+      "price": 288,
+      "description": "红葱、青葱与洋葱三葱猛火爆炒，龙虾肉Q弹紧致脆口，镬气逼人。",
+      "evidence": "约90秒品尝特写：三葱爆龙虾",
+      "sourceTime": 90
+    }
+  ],
+  "BV1rD4y1L7H9": [
+    {
+      "name": "经典土豆泥配和牛",
+      "price": 388,
+      "description": "传奇名厨卢布松配方，黄油与土豆泥丝滑细腻如绸缎，牛肉多汁香浓。",
+      "evidence": "约45秒招牌土豆泥上桌展示",
+      "sourceTime": 45
+    },
+    {
+      "name": "鱼子酱龙虾冻",
+      "price": 298,
+      "description": "层次分明的龙虾海鲜啫喱，搭配顶级鱼子酱与椰菜泥，鲜美清新。",
+      "evidence": "约90秒品尝特写：鱼子酱龙虾冻",
+      "sourceTime": 90
+    }
+  ],
+  "BV1Re4y1b7MD": [
+    {
+      "name": "巷子深独面筋",
+      "price": 36,
+      "description": "天津本地家常味道，油面筋焖得软滑吸汁，微甜微咸酱香厚重。",
+      "evidence": "约30秒上菜：独面筋",
+      "sourceTime": 30
+    },
+    {
+      "name": "酸沙紫蟹",
+      "price": 88,
+      "description": "天津传统名菜，酸甜适口带姜香，紫蟹肉细味鲜。",
+      "evidence": "约75秒品尝特写：酸沙紫蟹",
+      "sourceTime": 75
+    }
+  ],
+  "BV1T34y1X7Ae": [
+    {
+      "name": "招牌香辣蟹",
+      "price": 238,
+      "description": "秘制香辣酱料炒制，蟹壳薄肉紧，蟹肉饱吸酱汁，香辣过瘾回味甘甜。",
+      "evidence": "约35秒招牌香辣蟹大锅特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "香辣小龙虾",
+      "price": 158,
+      "description": "龙虾个大干净，虾肉弹牙，浓郁香辣油汁裹满虾身。",
+      "evidence": "约80秒品尝特写：香辣小龙虾",
+      "sourceTime": 80
+    }
+  ],
+  "BV1TNEyzYEt4": [
+    {
+      "name": "炭火M9和牛牛排",
+      "price": 488,
+      "description": "炭火明火直烤，外表焦褐酥香，切开肉质粉嫩，牛油香气极其浓烈。",
+      "evidence": "约40秒主菜炭火和牛特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "烟熏海胆塔塔",
+      "price": 188,
+      "description": "海胆清甜鲜嫩，微弱果木烟熏香气平衡油脂，口感丝滑细腻。",
+      "evidence": "约85秒品尝特写：海胆塔塔",
+      "sourceTime": 85
+    }
+  ],
+  "BV1u24y1U76G": [
+    {
+      "name": "宁波雪菜大黄鱼",
+      "price": 398,
+      "description": "野生大黄鱼肉质细腻如蒜瓣，农家雪菜酸鲜提味，原汁原味鲜美极致。",
+      "evidence": "约45秒招牌雪菜大黄鱼上菜特写",
+      "sourceTime": 45
+    },
+    {
+      "name": "招牌十八斩",
+      "price": 268,
+      "description": "红膏梭子蟹冷斩十八刀，蟹膏红润肥美，秘制卤汁酸甜微辣鲜甜冰爽。",
+      "evidence": "约90秒品尝特写：红膏十八斩",
+      "sourceTime": 90
+    }
+  ],
+  "BV1u44y187w8": [
+    {
+      "name": "民芳烧茄子",
+      "price": 38,
+      "description": "招牌必点，茄子外焦里嫩，蒜香浓郁，酸甜微咸极其下饭。",
+      "evidence": "约30秒上菜：招牌民芳烧茄子",
+      "sourceTime": 30
+    },
+    {
+      "name": "招牌北京烤鸭",
+      "price": 158,
+      "description": "传统焖炉现烤，鸭皮酥脆不腻，配葱丝甜面酱卷饼纯正家常味。",
+      "evidence": "约75秒品尝特写：传统烤鸭",
+      "sourceTime": 75
+    }
+  ],
+  "BV1V24y1Q743": [
+    {
+      "name": "原汁红烧肉",
+      "price": 98,
+      "description": "老洋房私房本帮菜代表，红烧肉晶莹剔透，肥瘦比例极佳，软烂香浓。",
+      "evidence": "约40秒上菜：原汁红烧肉特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "熏鲳鱼",
+      "price": 88,
+      "description": "表面酥香微甜，鱼肉紧实不腥，五香甜咸汁浸润深入骨刺。",
+      "evidence": "约85秒品尝特写：本帮熏鱼",
+      "sourceTime": 85
+    }
+  ],
+  "BV1VF4m1u71Y": [
+    {
+      "name": "沈阳羊杂汤",
+      "price": 28,
+      "description": "羊骨慢熬乳白浓汤，羊肚羊心脆爽细嫩，胡椒香气浓烈暖胃驱寒。",
+      "evidence": "约25秒热气腾腾羊杂汤特写",
+      "sourceTime": 25
+    },
+    {
+      "name": "传统牛肉馅饼",
+      "price": 10,
+      "description": "皮薄如纸两面金黄，肉馅大葱鲜美流汁，外焦里嫩喷香扑鼻。",
+      "evidence": "约60秒品尝特写：现烙馅饼",
+      "sourceTime": 60
+    }
+  ],
+  "BV1Vu411K72H": [
+    {
+      "name": "蛤蜊猪肝面",
+      "price": 38,
+      "description": "大火快炒猪肝脆嫩无异味，蛤蜊肉饱满多汁，酱汁浓稠挂面极佳。",
+      "evidence": "约30秒上菜：招牌蛤蜊猪肝面",
+      "sourceTime": 30
+    },
+    {
+      "name": "辣肉面",
+      "price": 28,
+      "description": "手工切制小肉丁，软嫩微甜带辣，经典的上海弄堂家常风味。",
+      "evidence": "约70秒品尝特写：辣肉面浇头",
+      "sourceTime": 70
+    }
+  ],
+  "BV1w14y1V7qh": [
+    {
+      "name": "舍得(青菜芯)",
+      "price": 168,
+      "description": "几百斤青菜取出的至嫩菜芯，原汁清甜脆爽，极致的清纯淡雅。",
+      "evidence": "约40秒上菜：名菜“舍得”青菜芯",
+      "sourceTime": 40
+    },
+    {
+      "name": "龙井问茶鱼",
+      "price": 298,
+      "description": "鲜活江鱼搭配清晨采摘龙井新茶，鱼肉滑如凝脂，茶香清雅入微。",
+      "evidence": "约85秒品尝特写：龙井茶香鱼",
+      "sourceTime": 85
+    }
+  ],
+  "BV1szfSYiEkP": [
+    {
+      "name": "碳烤猪肋排",
+      "price": 168,
+      "description": "酥嫩多汁，带有木炭香气与特调酱香。",
+      "evidence": "约40秒上菜品尝：窑炉碳烤猪肋排",
+      "sourceTime": 40
+    },
+    {
+      "name": "意式窑烤披萨",
+      "price": 128,
+      "description": "饼底松脆有韧劲，奶酪与馅料比例恰到好处。",
+      "evidence": "约85秒品尝特写：意式窑烤披萨",
+      "sourceTime": 85
+    }
+  ],
+  "BV1ZnxYzMEfi": [
+    {
+      "name": "开水白菜",
+      "price": 168,
+      "description": "汤清如水却醇厚鲜美，国宴川菜经典。",
+      "evidence": "约35秒传统国宴川菜开水白菜上桌",
+      "sourceTime": 35
+    },
+    {
+      "name": "鸡豆花",
+      "price": 98,
+      "description": "吃鸡不见鸡，口感如豆腐般滑嫩鲜香。",
+      "evidence": "约75秒品尝特写：传统名菜鸡豆花",
+      "sourceTime": 75
+    }
+  ],
+  "BV1LpikBNEWh": [
+    {
+      "name": "招牌黄金蟹黄面",
+      "price": 128,
+      "description": "蟹黄与蟹膏满满覆盖，鲜香浓郁，挂面劲道。",
+      "evidence": "约30秒上菜：招牌手拆蟹黄面",
+      "sourceTime": 30
+    }
+  ],
+  "BV1qYqoBmEfg": [
+    {
+      "name": "熟醉大闸蟹",
+      "price": 68,
+      "description": "膏满黄肥，花雕酒香与微甜口感融合得很好。",
+      "evidence": "约35秒上菜：熟醉大闸蟹",
+      "sourceTime": 35
+    },
+    {
+      "name": "特色红烧肉",
+      "price": 88,
+      "description": "浓油赤酱，五花肉肥而不腻、入口即化。",
+      "evidence": "约80秒品尝特写：本帮特色红烧肉",
+      "sourceTime": 80
+    }
+  ],
+  "BV15yHNz5E1H": [
+    {
+      "name": "我家鸡骨酱",
+      "price": 48,
+      "description": "酱汁浓郁带甜，鸡肉紧致入味，下饭绝配。",
+      "evidence": "约30秒上菜：我家鸡骨酱",
+      "sourceTime": 30
+    },
+    {
+      "name": "苔条黄鱼",
+      "price": 58,
+      "description": "鱼肉鲜嫩，外层苔条面糊酥脆咸香。",
+      "evidence": "约70秒品尝特写：苔条小黄鱼",
+      "sourceTime": 70
+    }
+  ],
+  "BV1RNHDzqE7y": [
+    {
+      "name": "招牌毒蛇牛蛙面",
+      "price": 42,
+      "description": "牛蛙现炒现做，肉质饱满嫩滑，汤底微辣鲜浓。",
+      "evidence": "约30秒上菜：现炒牛蛙浇头面",
+      "sourceTime": 30
+    }
+  ],
+  "BV17qscz5EQb": [
+    {
+      "name": "脆皮黑松露五花肉",
+      "price": 138,
+      "description": "外皮极度酥脆，五花肉油脂丰富，黑松露香气提味。",
+      "evidence": "约40秒上菜：黑松露脆皮肉特写",
+      "sourceTime": 40
+    }
+  ],
+  "BV1rRwbe1EWi": [
+    {
+      "name": "本帮炸猪排配辣酱油",
+      "price": 22,
+      "description": "猪排厚实多汁，金黄酥脆，搭配上海泰康辣酱油十分地道。",
+      "evidence": "约30秒上菜：经典上海炸猪排",
+      "sourceTime": 30
+    }
+  ],
+  "BV1d89mYKE94": [
+    {
+      "name": "建水汽锅鸡",
+      "price": 88,
+      "description": "原汁原味，蒸汽凝结成汤，鸡汤清甜鲜香。",
+      "evidence": "约35秒紫陶汽锅鸡掀盖特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "鲜炒建水草芽",
+      "price": 38,
+      "description": "草芽脆嫩多汁，口感清甜如象牙笋。",
+      "evidence": "约75秒品尝特写：清炒建水草芽",
+      "sourceTime": 75
+    }
+  ],
+  "BV1fM9zYEE6j": [
+    {
+      "name": "炭烤建水臭豆腐",
+      "price": 20,
+      "description": "豆腐烤得鼓起焦脆，外脆里嫩，搭配辣椒蘸水香味独特。",
+      "evidence": "约30秒炭火烤豆腐特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "烤五花肉",
+      "price": 38,
+      "description": "肥瘦相间，烤出油脂香气，焦香诱人。",
+      "evidence": "约70秒品尝特写：烤五花肉串",
+      "sourceTime": 70
+    }
+  ],
+  "BV1um411r7p1": [
+    {
+      "name": "传统过桥米线",
+      "price": 68,
+      "description": "汤滚油厚，生肉片烫至断生鲜嫩，米线爽滑。",
+      "evidence": "约40秒传统过桥米线上桌烫料特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "汽锅鸡",
+      "price": 78,
+      "description": "选用云南土鸡，肉质细嫩，汤色金黄清亮。",
+      "evidence": "约85秒品尝特写：建水紫陶汽锅鸡",
+      "sourceTime": 85
+    }
+  ],
+  "BV1bm94YPEkp": [
+    {
+      "name": "招牌牛扒烀",
+      "price": 45,
+      "description": "牛肉、牛筋与牛杂炖得软烂入味，汤头浓厚香浓，蘸水酸辣开胃。",
+      "evidence": "约30秒大锅牛扒烀上菜特写",
+      "sourceTime": 30
+    }
+  ],
+  "BV1YT2TB9EY5": [
+    {
+      "name": "佤王手抓饭宴",
+      "price": 168,
+      "description": "包含手撕鸡、烤鱼与紫米饭，芭蕉叶铺陈，酸辣浓香别具风味。",
+      "evidence": "约40秒佤王宴手抓饭大盘展示",
+      "sourceTime": 40
+    }
+  ],
+  "BV1Mix6z3ENS": [
+    {
+      "name": "香茅草烤罗非鱼",
+      "price": 48,
+      "description": "鱼肉鲜嫩多汁，香茅草香气深入肌理，外焦里嫩。",
+      "evidence": "约35秒上菜：傣味香茅草烤鱼",
+      "sourceTime": 35
+    },
+    {
+      "name": "菠萝紫米饭",
+      "price": 32,
+      "description": "紫米软糯甘甜，带有热带菠萝的清香果酸。",
+      "evidence": "约75秒品尝特写：菠萝紫米饭",
+      "sourceTime": 75
+    }
+  ],
+  "BV14z42167j4": [
+    {
+      "name": "景颇手撕鬼鸡",
+      "price": 58,
+      "description": "乌鸡肉质紧实，芫荽与青柠小米辣调味，酸辣爽口提神。",
+      "evidence": "约30秒上菜：景颇手撕鬼鸡",
+      "sourceTime": 30
+    },
+    {
+      "name": "景颇绿叶包烤肉",
+      "price": 48,
+      "description": "绿叶清香裹住肉汁，烤得焦香微辣。",
+      "evidence": "约70秒品尝特写：绿叶包烧肉",
+      "sourceTime": 70
+    }
+  ],
+  "BV1vnPjeMECG": [
+    {
+      "name": "哈尼蘸水鸡",
+      "price": 68,
+      "description": "鸡肉紧实有嚼劲，哈尼特色蘸水麻辣酸香层次分明。",
+      "evidence": "约35秒上菜：哈尼族传统蘸水鸡",
+      "sourceTime": 35
+    }
+  ],
+  "BV1SEG4zMEWP": [
+    {
+      "name": "传统把子肉",
+      "price": 18,
+      "description": "大块带皮五花肉炖至软烂化渣，酱香浓郁，肥而不腻。",
+      "evidence": "约25秒捞起大块把子肉特写",
+      "sourceTime": 25
+    },
+    {
+      "name": "卤油豆腐",
+      "price": 6,
+      "description": "饱吸肉汤卤汁，咬开爆汁入味。",
+      "evidence": "约55秒品尝特写：卤油豆腐",
+      "sourceTime": 55
+    }
+  ],
+  "BV1fBmsBJENq": [
+    {
+      "name": "手抓风干羊肉",
+      "price": 128,
+      "description": "羊肉肉质紧致，毫无膻味，咸香醇厚。",
+      "evidence": "约40秒上菜：哈萨克传统风干手抓肉",
+      "sourceTime": 40
+    },
+    {
+      "name": "哈萨克马肉纳仁",
+      "price": 108,
+      "description": "传统风干马肉配手工面片，肉香与面香交融。",
+      "evidence": "约85秒品尝特写：马肉纳仁面",
+      "sourceTime": 85
+    }
+  ],
+  "BV1st421h7pb": [
+    {
+      "name": "经典大盘鸡",
+      "price": 88,
+      "description": "鸡块香辣过瘾，土豆软糯绵密，宽带面吸饱汤汁。",
+      "evidence": "约35秒大盘鸡与皮带面上桌",
+      "sourceTime": 35
+    },
+    {
+      "name": "红柳烤羊肉串",
+      "price": 45,
+      "description": "大块羊肉肥瘦相间，红柳木香与孜然香融合。",
+      "evidence": "约75秒品尝特写：红柳烤肉",
+      "sourceTime": 75
+    }
+  ],
+  "BV17Z421L7Yc": [
+    {
+      "name": "招牌葱烧海参",
+      "price": 288,
+      "description": "海参软糯Q弹，葱香味浓郁厚重，挂汁均匀。",
+      "evidence": "约40秒上菜：招牌大葱烧海参",
+      "sourceTime": 40
+    },
+    {
+      "name": "挂炉烤鸭",
+      "price": 268,
+      "description": "鸭皮薄脆酥化，肉质细嫩多汁。",
+      "evidence": "约85秒品尝特写：荣袍特色烤鸭",
+      "sourceTime": 85
+    }
+  ],
+  "BV1SrmbYsE1X": [
+    {
+      "name": "朝鲜族大冷面",
+      "price": 28,
+      "description": "面条筋道顺滑，冷面汤酸甜冰爽，牛肉片与黄瓜丝清口解腻。",
+      "evidence": "约30秒上菜：朝鲜族荞麦大冷面",
+      "sourceTime": 30
+    },
+    {
+      "name": "经典锅包肉",
+      "price": 48,
+      "description": "外壳金黄酥脆，酸甜酱汁包裹均匀，酸爽开胃。",
+      "evidence": "约70秒品尝特写：传统锅包肉",
+      "sourceTime": 70
+    }
+  ],
+  "BV13kDbYvEr9": [
+    {
+      "name": "炭烤深海大扇贝",
+      "price": 98,
+      "description": "扇贝个大肉厚，汁水充盈，蒜蓉粉丝炭火慢烤香气扑鼻。",
+      "evidence": "约35秒炭火烤大贝特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "炭烤天鹅蛋海鲜",
+      "price": 88,
+      "description": "肉质厚实Q弹，鲜甜原汁原味。",
+      "evidence": "约80秒品尝特写：炭烤天鹅蛋贝",
+      "sourceTime": 80
+    }
+  ],
+  "BV14rsUeiEjq": [
+    {
+      "name": "攀枝花特色油底肉",
+      "price": 58,
+      "description": "传统瓦罐封存肉香，肥瘦均匀，越嚼越香。",
+      "evidence": "约35秒上菜：攀枝花瓦罐油底肉",
+      "sourceTime": 35
+    },
+    {
+      "name": "农家腊排骨",
+      "price": 68,
+      "description": "肉香浓郁，骨肉分离，咸鲜适口。",
+      "evidence": "约75秒品尝特写：腊排骨炖土豆",
+      "sourceTime": 75
+    }
+  ],
+  "BV1k1tHefEyf": [
+    {
+      "name": "传统铜火锅中锅肉",
+      "price": 78,
+      "description": "铜锅炭火慢煮，五花肉与酸菜炖得入味，汤鲜味浓。",
+      "evidence": "约40秒铜火锅中锅肉沸腾特写",
+      "sourceTime": 40
+    }
+  ],
+  "BV1BZpseSEqz": [
+    {
+      "name": "坨坨牛肉米线",
+      "price": 26,
+      "description": "牛肉大块软烂，牛骨熬制高汤醇厚，米线滑爽有嚼劲。",
+      "evidence": "约30秒上菜：大碗坨坨纯黄牛肉米线",
+      "sourceTime": 30
+    }
+  ],
+  "BV14XtredEze": [
+    {
+      "name": "经典水煮牛肉",
+      "price": 48,
+      "description": "麻辣鲜香扑鼻，牛肉片滑嫩化渣，红油色泽诱人。",
+      "evidence": "约35秒上菜：热油泼水煮牛肉",
+      "sourceTime": 35
+    },
+    {
+      "name": "家常回锅肉",
+      "price": 36,
+      "description": "蒜苗清香，五花肉片微卷起灯盏窝，酱香四溢。",
+      "evidence": "约75秒品尝特写：家常回锅肉",
+      "sourceTime": 75
+    }
+  ],
+  "BV1SksreQEtP": [
+    {
+      "name": "简阳招牌羊肉汤",
+      "price": 78,
+      "description": "鲫鱼与羊骨同熬出奶白高汤，羊肉与羊杂鲜嫩不膻，蘸干碟香浓。",
+      "evidence": "约40秒砂锅奶白羊肉汤特写",
+      "sourceTime": 40
+    }
+  ],
+  "BV1KSxGzfE4w": [
+    {
+      "name": "手工鲅鱼水饺",
+      "price": 48,
+      "description": "饺子个大饱满，鲅鱼馅料细腻嫩滑如豆腐，鲜汁四溢。",
+      "evidence": "约30秒上菜：胶东大鲅鱼水饺",
+      "sourceTime": 30
+    },
+    {
+      "name": "传统九转大肠",
+      "price": 78,
+      "description": "酸甜苦辣咸五味俱全，大肠软糯弹牙无异味。",
+      "evidence": "约75秒品尝特写：传统鲁菜九转大肠",
+      "sourceTime": 75
+    }
+  ],
+  "BV1ix4y1D7VH": [
+    {
+      "name": "大同百花烧麦",
+      "price": 58,
+      "description": "烧麦皮薄如蝉翼，蒸熟后顶端如盛开花瓣，馅料鲜美多汁。",
+      "evidence": "约35秒蒸笼百花烧麦特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "传统大同过油肉",
+      "price": 48,
+      "description": "猪里脊过油滑嫩，木耳蘑菇配菜爽脆，陈醋提香恰到好处。",
+      "evidence": "约80秒品尝特写：大同特色过油肉",
+      "sourceTime": 80
+    }
+  ],
+  "BV1oS421w7b4": [
+    {
+      "name": "传统羊肉烧麦",
+      "price": 42,
+      "description": "羊肉大葱馅料鲜香，油润多汁，咬开一口肉香四溢。",
+      "evidence": "约30秒龙聚祥蒸羊肉烧麦特写",
+      "sourceTime": 30
+    }
+  ],
+  "BV1uv6VYZEW7": [
+    {
+      "name": "晋南糖醋丸子",
+      "price": 48,
+      "description": "丸子外壳酥脆，内里紧实多汁，酸甜可口。",
+      "evidence": "约35秒上菜：晋南传统糖醋丸子",
+      "sourceTime": 35
+    },
+    {
+      "name": "传统晋味过油肉",
+      "price": 46,
+      "description": "肉片滑嫩鲜香，陈醋香气纯正，山西经典风味。",
+      "evidence": "约75秒品尝特写：晋味过油肉",
+      "sourceTime": 75
+    }
+  ],
+  "BV11WsfeZEgb": [
+    {
+      "name": "传统三鲜剔尖",
+      "price": 18,
+      "description": "面条两头尖中段饱满，口感筋滑，肉卤卤汁浓郁。",
+      "evidence": "约30秒三鲜剔尖面条特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "晋中大烩菜",
+      "price": 28,
+      "description": "豆腐粉条吸足高汤，家常适口热乎。",
+      "evidence": "约65秒品尝特写：晋中家常烩菜",
+      "sourceTime": 65
+    }
+  ],
+  "BV1remqYwEPn": [
+    {
+      "name": "传统桃花面",
+      "price": 18,
+      "description": "兼具刀削与拉面特色，配料丰富，汤底鲜美醇厚。",
+      "evidence": "约30秒上菜：四宏桃花面特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "传统刀拨面",
+      "price": 16,
+      "description": "面条条形整齐，嚼劲十足，麦香浓厚。",
+      "evidence": "约65秒品尝特写：手拨刀拨面",
+      "sourceTime": 65
+    }
+  ],
+  "BV1si421Z7sC": [
+    {
+      "name": "运城羊肉泡馍",
+      "price": 32,
+      "description": "馍粒紧实有嚼劲，羊肉汤醇正清亮，鲜而不腻。",
+      "evidence": "约35秒大碗羊肉泡馍特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "凉汁羊肉",
+      "price": 48,
+      "description": "羊肉切薄片，凉拌料汁酸辣提味，肉香纯正。",
+      "evidence": "约75秒品尝特写：凉汁羊肉片",
+      "sourceTime": 75
+    }
+  ],
+  "BV1umNJe3EtP": [
+    {
+      "name": "潮汕特色手工蒸饺",
+      "price": 25,
+      "description": "饺皮薄韧透亮，猪肉冬菇馅料鲜嫩弹牙，原汤饱满。",
+      "evidence": "约30秒上菜：老铁手工蒸饺特写",
+      "sourceTime": 30
+    }
+  ],
+  "BV1Ln1yYTEFW": [
+    {
+      "name": "传统客家盐焗鸡",
+      "price": 88,
+      "description": "皮脆肉嫩，骨肉透出独特的盐焗沙姜香气。",
+      "evidence": "约35秒上菜：叶家传统盐焗鸡",
+      "sourceTime": 35
+    },
+    {
+      "name": "客家酿豆腐",
+      "price": 38,
+      "description": "豆腐煎得两面金黄，肉馅鲜嫩多汁，豆香浓郁。",
+      "evidence": "约75秒品尝特写：客家酿豆腐",
+      "sourceTime": 75
+    }
+  ],
+  "BV1s9pMeEEvz": [
+    {
+      "name": "湛江传统白切鸡",
+      "price": 78,
+      "description": "鸡皮爽脆金黄，肉质紧致滑嫩，沙姜酱油蘸料灵魂点睛。",
+      "evidence": "约30秒上菜：金黄白切鸡特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "沙姜爆八爪鱼",
+      "price": 58,
+      "description": "八爪鱼鲜甜爽脆，沙姜爆炒火候极佳。",
+      "evidence": "约70秒品尝特写：沙姜八爪鱼",
+      "sourceTime": 70
+    }
+  ],
+  "BV1aXHhesEhw": [
+    {
+      "name": "招牌果木荔枝柴烧鸡",
+      "price": 68,
+      "description": "现烤出炉皮脆如纸，鸡肉汁水充沛，带有果木炭火香气。",
+      "evidence": "约35秒荔枝柴烧鸡整鸡出炉",
+      "sourceTime": 35
+    }
+  ],
+  "BV14S411w7TH": [
+    {
+      "name": "顺德拆鱼羹",
+      "price": 58,
+      "description": "鱼肉鲜甜无刺，羹汤浓稠顺滑，胜瓜与木耳丝口感爽脆。",
+      "evidence": "约35秒上菜：顺德传统拆鱼羹",
+      "sourceTime": 35
+    },
+    {
+      "name": "伦教糕蒸排骨",
+      "price": 48,
+      "description": "经典顺德风味，排骨豉汁鲜香，米糕吸汁软糯。",
+      "evidence": "约80秒品尝特写：伦教糕排骨",
+      "sourceTime": 80
+    }
+  ],
+  "BV1PMXNYtEpv": [
+    {
+      "name": "横州招牌鱼生",
+      "price": 98,
+      "description": "鱼肉切薄如蝉翼，晶莹剔透，配数十种植物佐料拌食鲜美爽脆。",
+      "evidence": "约40秒横州鱼生大盘切片展示",
+      "sourceTime": 40
+    }
+  ],
+  "BV1K4D5YJEaG": [
+    {
+      "name": "经典松鼠鳜鱼",
+      "price": 188,
+      "description": "刀工精湛头昂尾翘，外酥里嫩，糖醋芡汁酸甜适口。",
+      "evidence": "约35秒上菜：松鹤楼招牌松鼠鳜鱼",
+      "sourceTime": 35
+    },
+    {
+      "name": "响油鳝糊",
+      "price": 98,
+      "description": "上桌热油滋滋作响，鳝丝软滑无骨，白胡椒提味去腥。",
+      "evidence": "约80秒品尝特写：响油鳝糊",
+      "sourceTime": 80
+    }
+  ],
+  "BV11DBjY4E32": [
+    {
+      "name": "传统赣州小炒鱼",
+      "price": 48,
+      "description": "草鱼块金黄酥软，醋姜调汁酸辣开胃，外酥里嫩。",
+      "evidence": "约30秒上菜：赣州名菜小炒鱼",
+      "sourceTime": 30
+    },
+    {
+      "name": "赣南炒米粉",
+      "price": 22,
+      "description": "米粉油润筋道，大火快炒锅气十足。",
+      "evidence": "约65秒品尝特写：赣南炒米粉",
+      "sourceTime": 65
+    }
+  ],
+  "BV1iLsuzhE7X": [
+    {
+      "name": "满族八大碗传统烧肉",
+      "price": 68,
+      "description": "扣肉肥而不腻，酱红油亮，五花肉酥烂入味。",
+      "evidence": "约35秒满族八大碗扣肉特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "传统酸菜白肉血肠",
+      "price": 58,
+      "description": "酸菜酸香解腻，白肉肥美，血肠鲜嫩顺滑。",
+      "evidence": "约75秒品尝特写：酸菜白肉铜锅",
+      "sourceTime": 75
+    }
+  ],
+  "BV1t3VBziE7t": [
+    {
+      "name": "传统沧州老烩菜",
+      "price": 42,
+      "description": "豆腐、肉丸、粉条烩于一锅，汤浓味厚暖胃下饭。",
+      "evidence": "约30秒上菜：老烩菜大砂锅特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "沧州羊肠汤",
+      "price": 35,
+      "description": "羊肠处理干净爽脆，汤头浓白香醇，白胡椒提鲜。",
+      "evidence": "约70秒品尝特写：羊肠汤",
+      "sourceTime": 70
+    }
+  ],
+  "BV1zLMHzcERj": [
+    {
+      "name": "传统邯郸焖饼",
+      "price": 28,
+      "description": "饼丝软而不烂，豆角与肉丝炒出浓郁酱香。",
+      "evidence": "约30秒上菜：邯郸焖饼特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "磁县焖子/煎皮渣",
+      "price": 26,
+      "description": "外皮焦香脆爽，内里软糯适口。",
+      "evidence": "约65秒品尝特写：煎皮渣",
+      "sourceTime": 65
+    }
+  ],
+  "BV1tbudzVELk": [
+    {
+      "name": "冀南特色大锅菜",
+      "price": 20,
+      "description": "柴火铁锅慢炖，粉条海带吸饱肉汁，家常实在。",
+      "evidence": "约30秒掀起大铁锅盛大锅菜",
+      "sourceTime": 30
+    },
+    {
+      "name": "刚出锅油烙饼",
+      "price": 8,
+      "description": "层层酥脆，麦香四溢，卷大锅菜绝配。",
+      "evidence": "约60秒烙饼卷菜品尝",
+      "sourceTime": 60
+    }
+  ],
+  "BV1C3n1zNEwX": [
+    {
+      "name": "传统宫保鸡丁",
+      "price": 68,
+      "description": "糊辣荔枝味型极准，鸡肉滑嫩花生酥脆，葱香浓郁。",
+      "evidence": "约35秒上菜：二十四味宫保鸡丁",
+      "sourceTime": 35
+    },
+    {
+      "name": "麻婆豆腐",
+      "price": 48,
+      "description": "麻辣鲜香烫嫩酥，牛肉碎酥脆，豆腐入味不碎。",
+      "evidence": "约80秒品尝特写：麻婆豆腐",
+      "sourceTime": 80
+    }
+  ],
+  "BV1ZT42167Mb": [
+    {
+      "name": "私房茶香鸡",
+      "price": 88,
+      "description": "鸡肉酥烂脱骨，龙井茶香与肉香交织，汤汁鲜浓。",
+      "evidence": "约40秒砂锅茶香鸡开盖特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "擂茶滚豆腐",
+      "price": 48,
+      "description": "豆腐细嫩爽口，擂茶酱汁香醇甘美。",
+      "evidence": "约85秒品尝特写：擂茶滚豆腐",
+      "sourceTime": 85
+    }
+  ],
+  "BV1DqNLehEA2": [
+    {
+      "name": "衢州特色鸭头",
+      "price": 38,
+      "description": "秘制香料慢卤，骨酥肉烂，辣度过瘾鲜香十足。",
+      "evidence": "约30秒上菜：衢州三头一掌鸭头",
+      "sourceTime": 30
+    },
+    {
+      "name": "生炒石斑鱼",
+      "price": 78,
+      "description": "山溪小鱼紧致鲜嫩，紫苏辣椒爆炒锅气扑鼻。",
+      "evidence": "约75秒品尝特写：生炒小石斑鱼",
+      "sourceTime": 75
+    }
+  ],
+  "BV1wz421B7G5": [
+    {
+      "name": "传统哈萨克马肉手抓肉",
+      "price": 168,
+      "description": "风干马肉醇香有嚼劲，配以洋葱与清炖肉汤。",
+      "evidence": "约40秒哈萨克大盘手抓马肉特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "刚出炉包尔萨克",
+      "price": 28,
+      "description": "金黄松软香甜，配红茶与奶皮子极佳。",
+      "evidence": "约80秒品尝特写：包尔萨克",
+      "sourceTime": 80
+    }
+  ],
+  "BV1PoyFBnETT": [
+    {
+      "name": "湖北洪湖野藕排骨汤",
+      "price": 68,
+      "description": "砂锅慢煨数小时，排骨肉烂脱骨，野藕拉丝粉糯清甜。",
+      "evidence": "约35秒铫子煨藕汤盛碗特写",
+      "sourceTime": 35
+    }
+  ],
+  "BV1Nx3uz2Edj": [
+    {
+      "name": "水库大鱼头配手工面",
+      "price": 98,
+      "description": "剁椒红亮鲜辣，鱼头肉质嫩如凝脂，拌面吸汁极爽。",
+      "evidence": "约40秒大盘水库鱼头上桌特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "经典小炒黄牛肉",
+      "price": 62,
+      "description": "黄牛肉鲜嫩多汁，野山椒大火快炒香辣下饭。",
+      "evidence": "约85秒品尝特写：小炒黄牛肉",
+      "sourceTime": 85
+    }
+  ],
+  "BV1yapEeVERf": [
+    {
+      "name": "经典法式香煎牛排",
+      "price": 388,
+      "description": "选用顶尖和牛，火候精准外焦里嫩，肉汁充沛。",
+      "evidence": "约45秒主菜牛排切面展示",
+      "sourceTime": 45
+    },
+    {
+      "name": "招牌黑松露土豆泥",
+      "price": 128,
+      "description": "罗布松招牌配方，黄油与土豆泥如丝绒般顺滑细腻。",
+      "evidence": "约90秒品尝特写：黑松露土豆泥",
+      "sourceTime": 90
+    }
+  ],
+  "BV1nCULYzEcr": [
+    {
+      "name": "三明水晶粉丝烧麦",
+      "price": 20,
+      "description": "外皮晶莹剔透，肉末粉丝胡椒调味鲜香，蘸豉油辣酱更佳。",
+      "evidence": "约25秒蒸笼水晶烧麦特写",
+      "sourceTime": 25
+    }
+  ],
+  "BV1AX85zuE6T": [
+    {
+      "name": "招牌私房豆腐",
+      "price": 88,
+      "description": "豆腐外皮金黄微韧，内里嫩如豆花，鲍汁扣炖鲜美无比。",
+      "evidence": "约35秒上菜：江师傅私房豆腐",
+      "sourceTime": 35
+    },
+    {
+      "name": "葱烧深海鱼",
+      "price": 168,
+      "description": "海鱼肉质紧实弹牙，葱香浓郁挂汁适宜。",
+      "evidence": "约80秒品尝特写：葱烧海鱼",
+      "sourceTime": 80
+    }
+  ],
+  "BV1wUNwe2Eys": [
+    {
+      "name": "宁德大黄鱼清蒸",
+      "price": 128,
+      "description": "黄鱼肉质呈蒜瓣状细嫩鲜美，葱姜清蒸最大限度保留海味原鲜。",
+      "evidence": "约35秒上菜：清蒸宁德大黄鱼",
+      "sourceTime": 35
+    }
+  ],
+  "BV1n6FQeqEiB": [
+    {
+      "name": "宁德传统继光饼夹肉",
+      "price": 28,
+      "description": "饼身焦香有麦香，夹入红烧肉肥瘦相宜，越嚼越香。",
+      "evidence": "约30秒炭烤继光饼夹肉特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "宁德炒米粉",
+      "price": 32,
+      "description": "细米粉干香松软，虾干鱿鱼干提鲜，锅气十足。",
+      "evidence": "约70秒品尝特写：传统炒米粉",
+      "sourceTime": 70
+    }
+  ],
+  "BV1ax4y1b7ZT": [
+    {
+      "name": "传统纯手工水丸汤",
+      "price": 25,
+      "description": "鱼丸Q弹脆爽，肉馅鲜美爆汁，清汤芹菜末清甜可口。",
+      "evidence": "约30秒上菜：文阿水丸汤特写",
+      "sourceTime": 30
+    }
+  ],
+  "BV1ww4m1i7rw": [
+    {
+      "name": "泉州特色牛排",
+      "price": 38,
+      "description": "咖喱与香料慢炖，牛排软烂脱骨，酱汁醇厚下饭。",
+      "evidence": "约30秒上菜：阿波炖牛排特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "传统牛肉羹",
+      "price": 22,
+      "description": "牛肉丝滑嫩弹牙，汤底姜丝白胡椒温热提鲜。",
+      "evidence": "约65秒品尝特写：清炖牛肉羹",
+      "sourceTime": 65
+    }
+  ],
+  "BV1vJ4m1G7C3": [
+    {
+      "name": "传统福州荔枝肉",
+      "price": 28,
+      "description": "肉块油炸起荔枝壳状，酸甜茄汁包裹均匀，外脆内嫩。",
+      "evidence": "约25秒盛盘荔枝肉特写",
+      "sourceTime": 25
+    },
+    {
+      "name": "传统福州捞化",
+      "price": 25,
+      "description": "兴化细粉配高汤，猪血猪肝等配料现烫爽滑鲜甜。",
+      "evidence": "约60秒品尝特写：海鲜捞化",
+      "sourceTime": 60
+    }
+  ],
+  "BV17NUfYsEvp": [
+    {
+      "name": "原盅经典佛跳墙",
+      "price": 168,
+      "description": "鲍鱼、海参、花胶慢火煨炖，汤汁金黄胶质满满，醇厚浓郁。",
+      "evidence": "约40秒砂锅原盅佛跳墙开盅特写",
+      "sourceTime": 40
+    }
+  ],
+  "BV1hi421a7BK": [
+    {
+      "name": "遵义特色洪桥烤鸡",
+      "price": 58,
+      "description": "现烤出炉外皮焦脆喷香，鸡肉多汁鲜嫩，辣椒折耳根蘸水过瘾。",
+      "evidence": "约35秒炭火转烤全鸡出炉特写",
+      "sourceTime": 35
+    }
+  ],
+  "BV1HU411S7iA": [
+    {
+      "name": "锦州传统烀饼烀肉",
+      "price": 68,
+      "description": "烀饼借肉汤蒸汽熟透，底焦面软，红烧肉与芸豆软烂鲜香。",
+      "evidence": "约40秒铁锅大锅烀饼掀盖特写",
+      "sourceTime": 40
+    }
+  ],
+  "BV1nhKbzjECc": [
+    {
+      "name": "岐山一口香臊子面",
+      "price": 38,
+      "description": "薄筋光煎稀汪酸辣香，酸汤红亮醒胃，一口一碗地道风味。",
+      "evidence": "约35秒周礼一口香九碗面连环特写",
+      "sourceTime": 35
+    }
+  ],
+  "BV1bT421k78B": [
+    {
+      "name": "招牌油泼裤带面",
+      "price": 24,
+      "description": "面条宽厚如裤带，热油泼在辣椒面与蒜末上滋啦作响，筋道爽滑。",
+      "evidence": "约30秒大盆油泼裤带面上桌",
+      "sourceTime": 30
+    }
+  ],
+  "BV1y5knYGET2": [
+    {
+      "name": "青海特色手抓羊肉",
+      "price": 88,
+      "description": "选用高原子羔羊，白条清炖肥而不腻，蘸椒盐鲜美无比。",
+      "evidence": "约35秒上手抓羊肉排条特写",
+      "sourceTime": 35
+    },
+    {
+      "name": "现烤羊排",
+      "price": 78,
+      "description": "炭火生烤外焦里嫩，孜然与辣子香气扑鼻。",
+      "evidence": "约75秒品尝特写：生烤羊排",
+      "sourceTime": 75
+    }
+  ],
+  "BV1wnkCYqENd": [
+    {
+      "name": "传统烤羊肉筋",
+      "price": 42,
+      "description": "肥瘦相间带筋，炭火烤出油香脆嫩，孜然味浓。",
+      "evidence": "约30秒把串烤肉筋特写",
+      "sourceTime": 30
+    },
+    {
+      "name": "传统牛肉面",
+      "price": 18,
+      "description": "汤清肉香，手工拉面粗细均匀有劲道。",
+      "evidence": "约65秒品尝特写：拉面大碗",
+      "sourceTime": 65
+    }
+  ],
+  "BV12H1WBsEAp": [
+    {
+      "name": "招牌避风塘炒辣蟹",
+      "price": 268,
+      "description": "蒜酥金黄焦香，蟹肉鲜甜紧致，香辣扑鼻锅气逼人。",
+      "evidence": "约40秒金牌避风塘炒蟹特写",
+      "sourceTime": 40
+    },
+    {
+      "name": "啫啫生鱼煲",
+      "price": 88,
+      "description": "砂锅极高温度生啫出香，鱼肉滑嫩酱香浓郁。",
+      "evidence": "约85秒品尝特写：生啫煲揭盖沸腾",
+      "sourceTime": 85
+    }
+  ]
+}
