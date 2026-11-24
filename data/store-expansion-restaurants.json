@@ -406,11 +406,49 @@
      }
     }
    ],
-   "status": "located",
-   "history": [],
+   "status": "withdrawn",
+   "history": [
+    {
+     "name": "灯塔饭店（西顺河街清真市场店）",
+     "province": "河南",
+     "city": "许昌",
+     "address": "河南省许昌市魏都区文会街与西顺河街交汇处清真市场附近",
+     "note": "合集内单独记录，拍摄地址按西顺河街店。",
+     "locationStatus": "",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 113.834161,
+      "latitude": 34.025638,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=9bd9015fd65a4c74"
+     },
+     "addressEvidence": {
+      "excerpt": "灯塔饭店(西顺河街清真市场店)，许昌市魏都区东大街道文会街与西顺河街交汇处清真市场附近",
+      "url": "https://map.360.cn/?pid=9bd9015fd65a4c74",
+      "checkedAt": "2026-11-11T15:34:49.425676+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Wm3S6CEy2",
+       "identity": {
+        "excerpt": "指路评论指定清真市场店；同视频另一位本地评论者认出灯塔并说明老址在东大街文峰路路口；原片约182秒进入河边清真饭店。",
+        "url": "https://www.bilibili.com/video/BV1Wm3S6CEy2/#reply320904994544",
+        "checkedAt": "2026-11-11T15:34:49.425698+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "cb7f71fc078640eca5dfadb30e69f119",
+     "version": 1,
+     "updatedAt": "2026-11-11T15:34:49.436297+00:00"
+    }
+   ],
    "id": "cb7f71fc078640eca5dfadb30e69f119",
-   "version": 1,
-   "updatedAt": "2026-11-11T15:34:49.436297+00:00"
+   "version": 3,
+   "updatedAt": "2026-11-24T08:10:03.286932+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T08:07:08.476035+00:00"
   },
   "af1da00baa834e1fb285abce2edfa01a": {
    "name": "香得乐酒家（古城店）",
@@ -9012,6 +9050,5270 @@
    "updatedAt": "2026-11-16T07:19:34.975145+00:00",
    "statusBeforeRelease": "located",
    "releasedAt": "2026-11-17T02:31:18.325555+00:00"
+  },
+  "ad40a0d04c53460b9135abfe3b871d6a": {
+   "name": "小缸素粉（圆通街店）",
+   "province": "贵州",
+   "city": "贵阳",
+   "address": "贵州省贵阳市云岩区省府北街5号院北门旁",
+   "note": "拍摄地址，营业待核。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.715627,
+    "latitude": 26.582485,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFF355TC"
+   },
+   "addressEvidence": {
+    "excerpt": "高德商户详情将小缸素粉（圆通街店）定位于贵州省贵阳市云岩区省府北街5号院北门旁。",
+    "url": "https://www.amap.com/place/B0FFF355TC",
+    "checkedAt": "2026-11-21T17:21:16.639978+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1jf421i7TH",
+     "identity": {
+      "excerpt": "60秒煮粉窗口身后有小缸商标；44秒可见黄色素粉招牌。评论235254586432指向十九中门口的小缸，圆通街同店资料和高德圆通街门店吻合。",
+      "url": "https://www.bilibili.com/video/BV1jf421i7TH/?t=60",
+      "checkedAt": "2026-11-21T17:21:16.640023+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "小缸素粉（圆通街店）",
+     "province": "贵州",
+     "city": "贵阳",
+     "address": "贵州省贵阳市云岩区省府北街5号院北门旁",
+     "note": "拍摄地址，营业待核。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.715627,
+      "latitude": 26.582485,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFF355TC"
+     },
+     "addressEvidence": {
+      "excerpt": "高德商户详情将小缸素粉（圆通街店）定位于贵州省贵阳市云岩区省府北街5号院北门旁。",
+      "url": "https://www.amap.com/place/B0FFF355TC",
+      "checkedAt": "2026-11-21T17:21:16.639978+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1jf421i7TH",
+       "identity": {
+        "excerpt": "60秒煮粉窗口身后有小缸商标；44秒可见黄色素粉招牌。评论235254586432指向十九中门口的小缸，圆通街同店资料和高德圆通街门店吻合。",
+        "url": "https://www.bilibili.com/video/BV1jf421i7TH/?t=60",
+        "checkedAt": "2026-11-21T17:21:16.640023+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "ad40a0d04c53460b9135abfe3b871d6a",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:21:16.676461+00:00"
+    }
+   ],
+   "id": "ad40a0d04c53460b9135abfe3b871d6a",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:15.010906+00:00",
+   "publishedAt": "2026-11-22T15:15:15.010906+00:00"
+  },
+  "a9a01d2d48694b15a61d029ab76c485b": {
+   "name": "益利大酒楼（井岸店）",
+   "province": "广东",
+   "city": "珠海",
+   "address": "广东省珠海市斗门区井岸镇西堤路1669号",
+   "note": "拍摄地址，营业待核。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 113.316609,
+    "latitude": 22.188476,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B02F402AFY"
+   },
+   "addressEvidence": {
+    "excerpt": "高德商户详情将益利大酒楼（井岸店）定位于广东省珠海市斗门区井岸镇西堤路1669号。",
+    "url": "https://www.amap.com/place/B02F402AFY",
+    "checkedAt": "2026-11-21T17:21:16.930148+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1cdhuzREcH",
+     "identity": {
+      "excerpt": "16秒是店内活鲜水箱，此集探访重壳蟹酒楼。评论271155744048指认黄杨河对岸尖峰山下的益利，评论269933670513和271132754688也指认益利；珠海特区报将益利大酒楼定位于井岸尖峰桥头，与该商户点一致。",
+      "url": "https://www.bilibili.com/video/BV1cdhuzREcH/?t=16",
+      "checkedAt": "2026-11-21T17:21:16.930188+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "益利大酒楼（井岸店）",
+     "province": "广东",
+     "city": "珠海",
+     "address": "广东省珠海市斗门区井岸镇西堤路1669号",
+     "note": "拍摄地址，营业待核。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 113.316609,
+      "latitude": 22.188476,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B02F402AFY"
+     },
+     "addressEvidence": {
+      "excerpt": "高德商户详情将益利大酒楼（井岸店）定位于广东省珠海市斗门区井岸镇西堤路1669号。",
+      "url": "https://www.amap.com/place/B02F402AFY",
+      "checkedAt": "2026-11-21T17:21:16.930148+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1cdhuzREcH",
+       "identity": {
+        "excerpt": "16秒是店内活鲜水箱，此集探访重壳蟹酒楼。评论271155744048指认黄杨河对岸尖峰山下的益利，评论269933670513和271132754688也指认益利；珠海特区报将益利大酒楼定位于井岸尖峰桥头，与该商户点一致。",
+        "url": "https://www.bilibili.com/video/BV1cdhuzREcH/?t=16",
+        "checkedAt": "2026-11-21T17:21:16.930188+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a9a01d2d48694b15a61d029ab76c485b",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:21:16.966676+00:00"
+    }
+   ],
+   "id": "a9a01d2d48694b15a61d029ab76c485b",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:15.964370+00:00",
+   "publishedAt": "2026-11-22T15:15:15.964370+00:00"
+  },
+  "b506eb12e0e647919788fe871b6fed89": {
+   "name": "同发号饭庄（复兴路总店）",
+   "province": "天津",
+   "city": "天津",
+   "address": "天津市红桥区复兴路先春园世春里底商A座103号",
+   "note": "拍摄地址，营业待核。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 117.160712,
+    "latitude": 39.15103,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0M6SZ33UA"
+   },
+   "addressEvidence": {
+    "excerpt": "高德商户详情将同发号饭庄（复兴路总店）定位于天津市红桥区复兴路先春园世春里底商A座103号。",
+    "url": "https://www.amap.com/place/B0M6SZ33UA",
+    "checkedAt": "2026-11-21T17:21:17.236648+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Vbs167Eia",
+     "identity": {
+      "excerpt": "8秒路牌明确标有天津西站、红旗路，后切至街边外摆堂食；片头回顾2021-10-03同店旧拍，评论324352316176明确指认这一集为总店并区分水游城店；复兴路总店对应底商A座103号。",
+      "url": "https://www.bilibili.com/video/BV1Vbs167Eia/?t=8",
+      "checkedAt": "2026-11-21T17:21:17.236684+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "同发号饭庄（复兴路总店）",
+     "province": "天津",
+     "city": "天津",
+     "address": "天津市红桥区复兴路先春园世春里底商A座103号",
+     "note": "拍摄地址，营业待核。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 117.160712,
+      "latitude": 39.15103,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0M6SZ33UA"
+     },
+     "addressEvidence": {
+      "excerpt": "高德商户详情将同发号饭庄（复兴路总店）定位于天津市红桥区复兴路先春园世春里底商A座103号。",
+      "url": "https://www.amap.com/place/B0M6SZ33UA",
+      "checkedAt": "2026-11-21T17:21:17.236648+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Vbs167Eia",
+       "identity": {
+        "excerpt": "8秒路牌明确标有天津西站、红旗路，后切至街边外摆堂食；片头回顾2021-10-03同店旧拍，评论324352316176明确指认这一集为总店并区分水游城店；复兴路总店对应底商A座103号。",
+        "url": "https://www.bilibili.com/video/BV1Vbs167Eia/?t=8",
+        "checkedAt": "2026-11-21T17:21:17.236684+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "b506eb12e0e647919788fe871b6fed89",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:21:17.268626+00:00"
+    }
+   ],
+   "id": "b506eb12e0e647919788fe871b6fed89",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:16.839749+00:00",
+   "publishedAt": "2026-11-22T15:15:16.839749+00:00"
+  },
+  "155eefc1b3c64679afaa41d3297880ca": {
+   "name": "SN Nasir Kuya Saqi Pinoy and Pakistani Restaurant",
+   "province": "香港",
+   "city": "香港",
+   "address": "香港九龙尖沙咀弥敦道36–44号重庆大厦地下",
+   "note": "拍摄地址，营业待核。坐标为重庆大厦建筑点，铺号待核。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 114.17285,
+    "latitude": 22.29639,
+    "system": "WGS84",
+    "precision": "building",
+    "url": "https://mapcarta.com/W39315991"
+   },
+   "addressEvidence": {
+    "excerpt": "受访店员介绍其工作的同名餐厅位于重庆大厦地下。香港旅发局列重庆大厦地址为尖沙咀弥敦道36–44号。",
+    "url": "https://www.diasporaexplorer.org/explore/edna_en/",
+    "checkedAt": "2026-11-21T17:27:11.084533+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV17rAdzCEFb",
+     "identity": {
+      "excerpt": "80秒见实际点餐柜台上方 PINOY 与 RESTAURANT 字样，84秒确认进这家堂食，88–92秒进入店内。原视频评论320907785072给出完整店名，与重庆大厦商户访谈相合。",
+      "url": "https://www.bilibili.com/video/BV17rAdzCEFb/?t=80",
+      "checkedAt": "2026-11-21T17:27:11.084559+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "SN Nasir Kuya Saqi Pinoy and Pakistani Restaurant",
+     "province": "香港",
+     "city": "香港",
+     "address": "香港九龙尖沙咀弥敦道36–44号重庆大厦地下",
+     "note": "拍摄地址，营业待核。坐标为重庆大厦建筑点，铺号待核。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 114.17285,
+      "latitude": 22.29639,
+      "system": "WGS84",
+      "precision": "building",
+      "url": "https://mapcarta.com/W39315991"
+     },
+     "addressEvidence": {
+      "excerpt": "受访店员介绍其工作的同名餐厅位于重庆大厦地下。香港旅发局列重庆大厦地址为尖沙咀弥敦道36–44号。",
+      "url": "https://www.diasporaexplorer.org/explore/edna_en/",
+      "checkedAt": "2026-11-21T17:27:11.084533+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV17rAdzCEFb",
+       "identity": {
+        "excerpt": "80秒见实际点餐柜台上方 PINOY 与 RESTAURANT 字样，84秒确认进这家堂食，88–92秒进入店内。原视频评论320907785072给出完整店名，与重庆大厦商户访谈相合。",
+        "url": "https://www.bilibili.com/video/BV17rAdzCEFb/?t=80",
+        "checkedAt": "2026-11-21T17:27:11.084559+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "155eefc1b3c64679afaa41d3297880ca",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:27:11.121151+00:00"
+    }
+   ],
+   "id": "155eefc1b3c64679afaa41d3297880ca",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:22:42.368128+00:00",
+   "publishedAt": "2026-11-22T15:22:42.368128+00:00"
+  },
+  "c8b94065136142a6ac923fa3466ef370": {
+   "name": "永香沙虫汤",
+   "province": "广东",
+   "city": "湛江",
+   "address": "广东省湛江市赤坎区沙湾街道调顺路10号（调顺村牌坊入口）",
+   "note": "拍摄地址，营业待核。多处资料均定位到调顺村牌坊入口。楼盘资料另写104号，未能核实门牌是否重编，按南航与商户页所列10号记录。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 110.4166331,
+    "latitude": 21.2969482,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/202/13889856.html"
+   },
+   "addressEvidence": {
+    "excerpt": "南航湛江旅游攻略记录永香沙虫汤在调顺路10号（调顺村牌坊入口）。携程同名同址商户的百度地图导航明确标记 BD09。",
+    "url": "https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/ZhanJiang2/1cggi7rm9parc.shtml",
+    "checkedAt": "2026-11-21T17:40:12.136144+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1cD7r6wEjb",
+     "identity": {
+      "excerpt": "原片约11–25秒到店选活海鲜，多条独立本地观众评论（304722427136、304786656592、321864020960）均指向调顺岛的永香沙虫汤。另一个上景中心地址来自模板化指路账号，未提供对应本片的依据。",
+      "url": "https://www.bilibili.com/video/BV1cD7r6wEjb/#reply304722427136",
+      "checkedAt": "2026-11-21T17:40:12.136182+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "永香沙虫汤",
+     "province": "广东",
+     "city": "湛江",
+     "address": "广东省湛江市赤坎区沙湾街道调顺路10号（调顺村牌坊入口）",
+     "note": "拍摄地址，营业待核。多处资料均定位到调顺村牌坊入口。楼盘资料另写104号，未能核实门牌是否重编，按南航与商户页所列10号记录。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 110.4166331,
+      "latitude": 21.2969482,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/202/13889856.html"
+     },
+     "addressEvidence": {
+      "excerpt": "南航湛江旅游攻略记录永香沙虫汤在调顺路10号（调顺村牌坊入口）。携程同名同址商户的百度地图导航明确标记 BD09。",
+      "url": "https://www.csair.com/h5/cn/tourism_strategy/guonei_lvyougonglve/ZhanJiang2/1cggi7rm9parc.shtml",
+      "checkedAt": "2026-11-21T17:40:12.136144+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1cD7r6wEjb",
+       "identity": {
+        "excerpt": "原片约11–25秒到店选活海鲜，多条独立本地观众评论（304722427136、304786656592、321864020960）均指向调顺岛的永香沙虫汤。另一个上景中心地址来自模板化指路账号，未提供对应本片的依据。",
+        "url": "https://www.bilibili.com/video/BV1cD7r6wEjb/#reply304722427136",
+        "checkedAt": "2026-11-21T17:40:12.136182+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "c8b94065136142a6ac923fa3466ef370",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:40:12.167394+00:00"
+    }
+   ],
+   "id": "c8b94065136142a6ac923fa3466ef370",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:22:43.111597+00:00",
+   "publishedAt": "2026-11-22T15:22:43.111597+00:00"
+  },
+  "aa24b6f090f34fde95c637d6b97a2ac1": {
+   "name": "老济宁甏肉干饭（凌云路店）",
+   "province": "山东",
+   "city": "济宁",
+   "address": "山东省济宁市任城区凌云小区西区东门旁",
+   "note": "拍摄地址，营业待核。济宁合集中的第二处用餐点。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 116.641382,
+    "latitude": 35.422925,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0JRS5M6PJ"
+   },
+   "addressEvidence": {
+    "excerpt": "高德同名凌云路店在任城区凌云小区西区东门旁。新黄河走访报道把该店与凌云小区相互印证。",
+    "url": "https://www.amap.com/place/B0JRS5M6PJ",
+    "checkedAt": "2026-11-21T17:44:02.990164+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1pCuH6dEGZ",
+     "identity": {
+      "excerpt": "约152秒点单柜台的雕花木匾、成排横灯和自右向左书写的墙上题字，与新黄河2025年采访照片为同一布局。约160秒红盘及独立陶碗蒸饭也与报道同店照片相符。",
+      "url": "https://www.bilibili.com/video/BV1pCuH6dEGZ/?t=152",
+      "checkedAt": "2026-11-21T17:44:02.990203+00:00"
+     }
+    }
+   ],
+   "status": "withdrawn",
+   "history": [
+    {
+     "name": "老济宁甏肉干饭（凌云路店）",
+     "province": "山东",
+     "city": "济宁",
+     "address": "山东省济宁市任城区凌云小区西区东门旁",
+     "note": "拍摄地址，营业待核。济宁合集中的第二处用餐点。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 116.641382,
+      "latitude": 35.422925,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0JRS5M6PJ"
+     },
+     "addressEvidence": {
+      "excerpt": "高德同名凌云路店在任城区凌云小区西区东门旁。新黄河走访报道把该店与凌云小区相互印证。",
+      "url": "https://www.amap.com/place/B0JRS5M6PJ",
+      "checkedAt": "2026-11-21T17:44:02.990164+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1pCuH6dEGZ",
+       "identity": {
+        "excerpt": "约152秒点单柜台的雕花木匾、成排横灯和自右向左书写的墙上题字，与新黄河2025年采访照片为同一布局。约160秒红盘及独立陶碗蒸饭也与报道同店照片相符。",
+        "url": "https://www.bilibili.com/video/BV1pCuH6dEGZ/?t=152",
+        "checkedAt": "2026-11-21T17:44:02.990203+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "aa24b6f090f34fde95c637d6b97a2ac1",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:44:03.026059+00:00"
+    }
+   ],
+   "id": "aa24b6f090f34fde95c637d6b97a2ac1",
+   "version": 3,
+   "updatedAt": "2026-11-24T08:10:03.333095+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T08:07:08.550996+00:00"
+  },
+  "7af333f1d3d743acab56d4e99cf432a7": {
+   "name": "大海食堂（바다식당）",
+   "province": "海外",
+   "city": "首尔",
+   "address": "韩国首尔特别市龙山区梨泰院路245号2层（서울 용산구 이태원로 245 2층）",
+   "note": "拍摄店址与首尔旅游官网韩文页面所列当前地址一致。英文页面仍显示旧址梨泰院路49街18号，导航使用245号2层。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 126.9995383656,
+    "latitude": 37.537138242,
+    "system": "WGS84",
+    "precision": "shop",
+    "url": "https://korean.visitseoul.net/restaurants/%EB%B0%94%EB%8B%A4%EC%8B%9D%EB%8B%B9/KOP006096"
+   },
+   "addressEvidence": {
+    "excerpt": "首尔旅游官网韩文页面列龙山区梨泰院路245号二层，地图脚本的导航标记为37.537138242、126.9995383656。韩国旅游公社地址栏也列245号。",
+    "url": "https://korean.visitseoul.net/restaurants/%EB%B0%94%EB%8B%A4%EC%8B%9D%EB%8B%B9/KOP006096",
+    "checkedAt": "2026-11-21T17:52:56.274263+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1LtMvz8ELN",
+     "identity": {
+      "excerpt": "8秒时原片门头显示「Since 1970 바다식당 795-1317」，门右是 emart24，和245号新址店外照片一致；32秒转为实际堂食。",
+      "url": "https://www.bilibili.com/video/BV1LtMvz8ELN/?t=8",
+      "checkedAt": "2026-11-21T17:52:56.274316+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "大海食堂（바다식당）",
+     "province": "海外",
+     "city": "首尔",
+     "address": "韩国首尔特别市龙山区梨泰院路245号2层（서울 용산구 이태원로 245 2층）",
+     "note": "拍摄店址与首尔旅游官网韩文页面所列当前地址一致。英文页面仍显示旧址梨泰院路49街18号，导航使用245号2层。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 126.9995383656,
+      "latitude": 37.537138242,
+      "system": "WGS84",
+      "precision": "shop",
+      "url": "https://korean.visitseoul.net/restaurants/%EB%B0%94%EB%8B%A4%EC%8B%9D%EB%8B%B9/KOP006096"
+     },
+     "addressEvidence": {
+      "excerpt": "首尔旅游官网韩文页面列龙山区梨泰院路245号二层，地图脚本的导航标记为37.537138242、126.9995383656。韩国旅游公社地址栏也列245号。",
+      "url": "https://korean.visitseoul.net/restaurants/%EB%B0%94%EB%8B%A4%EC%8B%9D%EB%8B%B9/KOP006096",
+      "checkedAt": "2026-11-21T17:52:56.274263+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1LtMvz8ELN",
+       "identity": {
+        "excerpt": "8秒时原片门头显示「Since 1970 바다식당 795-1317」，门右是 emart24，和245号新址店外照片一致；32秒转为实际堂食。",
+        "url": "https://www.bilibili.com/video/BV1LtMvz8ELN/?t=8",
+        "checkedAt": "2026-11-21T17:52:56.274316+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "7af333f1d3d743acab56d4e99cf432a7",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:52:56.309919+00:00"
+    }
+   ],
+   "id": "7af333f1d3d743acab56d4e99cf432a7",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:17.698134+00:00",
+   "publishedAt": "2026-11-22T15:15:17.698134+00:00"
+  },
+  "1ba9b8b0df674c06a7ca44b9629f292a": {
+   "name": "팔팔양대창（海云台本店）",
+   "province": "海外",
+   "city": "釜山",
+   "address": "韩国釜山广域市海云台区海云台海边路209番街26号（부산 해운대구 해운대해변로209번길 26）",
+   "note": "坐标为26号建筑。拍摄时评论附图写二层，现有商户页有三层标注，楼层按楼内店招核对。釜山市商户名录仍列该址。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 129.15413332447,
+    "latitude": 35.160491986876,
+    "system": "WGS84",
+    "precision": "building",
+    "url": "https://jusoga.com/b/2635010500108850002026633/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C-%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC-%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EB%B3%80%EB%A1%9C209%EB%B2%88%EA%B8%B8-26-%EC%9A%B0%EB%8F%99"
+   },
+   "addressEvidence": {
+    "excerpt": "釜山市多语言餐厅页面列商户팔팔양대창及海云台海边路209番街26号；道路门牌库提供26号同栋的经纬度。",
+    "url": "https://menu.busan.go.kr/shop/info/CD_SHP_001192?langSn=2&tp=si",
+    "checkedAt": "2026-11-21T17:56:12.234570+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1og3ozwEar",
+     "identity": {
+      "excerpt": "热评附本店地图及内部照片；约32–56秒原片的窗边排烟管、木饰、铜色烤网和牛肠锅与商户照片相符。229秒离店后经过的红底미가、白字돼지국밥和门外灯可与釜山市22-1号猪肉汤饭商户照片复核。",
+      "url": "https://www.bilibili.com/video/BV1og3ozwEar/#reply266671845281",
+      "checkedAt": "2026-11-21T17:56:12.234608+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "팔팔양대창（海云台本店）",
+     "province": "海外",
+     "city": "釜山",
+     "address": "韩国釜山广域市海云台区海云台海边路209番街26号（부산 해운대구 해운대해변로209번길 26）",
+     "note": "坐标为26号建筑。拍摄时评论附图写二层，现有商户页有三层标注，楼层按楼内店招核对。釜山市商户名录仍列该址。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 129.15413332447,
+      "latitude": 35.160491986876,
+      "system": "WGS84",
+      "precision": "building",
+      "url": "https://jusoga.com/b/2635010500108850002026633/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C-%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC-%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EB%B3%80%EB%A1%9C209%EB%B2%88%EA%B8%B8-26-%EC%9A%B0%EB%8F%99"
+     },
+     "addressEvidence": {
+      "excerpt": "釜山市多语言餐厅页面列商户팔팔양대창及海云台海边路209番街26号；道路门牌库提供26号同栋的经纬度。",
+      "url": "https://menu.busan.go.kr/shop/info/CD_SHP_001192?langSn=2&tp=si",
+      "checkedAt": "2026-11-21T17:56:12.234570+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1og3ozwEar",
+       "identity": {
+        "excerpt": "热评附本店地图及内部照片；约32–56秒原片的窗边排烟管、木饰、铜色烤网和牛肠锅与商户照片相符。229秒离店后经过的红底미가、白字돼지국밥和门外灯可与釜山市22-1号猪肉汤饭商户照片复核。",
+        "url": "https://www.bilibili.com/video/BV1og3ozwEar/#reply266671845281",
+        "checkedAt": "2026-11-21T17:56:12.234608+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "1ba9b8b0df674c06a7ca44b9629f292a",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:56:12.268823+00:00"
+    }
+   ],
+   "id": "1ba9b8b0df674c06a7ca44b9629f292a",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:18.509115+00:00",
+   "publishedAt": "2026-11-22T15:15:18.509115+00:00"
+  },
+  "03883163368b43db803f8b56909b64cc": {
+   "name": "地都蟹庄",
+   "province": "广东",
+   "city": "揭阳",
+   "address": "广东省揭阳市榕城区地都镇760乡道，地都镇第三初级中学东南约260米",
+   "note": "拍摄地址，营业待核。原投稿标题写作「帝都蟹庄」，本地观众对照原片确认店名为「地都蟹庄」。使用商户的百度坐标，不用学校点。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 116.5387861,
+    "latitude": 23.4432917,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/835/16689093.html"
+   },
+   "addressEvidence": {
+    "excerpt": "同名商户页列760乡道地都镇第三初级中学东南约260米。移动端商户导航地址明确标注location=23.4432917,116.5387861,BD09。",
+    "url": "https://you.ctrip.com/food/835/16689093.html",
+    "checkedAt": "2026-11-21T17:58:36.607713+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1d5woe2E5c",
+     "identity": {
+      "excerpt": "片头约8秒为榕江下游水边，16–20秒进入活蟹池。至少两条自述住在店旁的评论确认原片所到是榕城区地都镇地都蟹庄，并更正原标题的帝都写法。",
+      "url": "https://www.bilibili.com/video/BV1d5woe2E5c/#reply255725377440",
+      "checkedAt": "2026-11-21T17:58:36.607765+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "地都蟹庄",
+     "province": "广东",
+     "city": "揭阳",
+     "address": "广东省揭阳市榕城区地都镇760乡道，地都镇第三初级中学东南约260米",
+     "note": "拍摄地址，营业待核。原投稿标题写作「帝都蟹庄」，本地观众对照原片确认店名为「地都蟹庄」。使用商户的百度坐标，不用学校点。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 116.5387861,
+      "latitude": 23.4432917,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/835/16689093.html"
+     },
+     "addressEvidence": {
+      "excerpt": "同名商户页列760乡道地都镇第三初级中学东南约260米。移动端商户导航地址明确标注location=23.4432917,116.5387861,BD09。",
+      "url": "https://you.ctrip.com/food/835/16689093.html",
+      "checkedAt": "2026-11-21T17:58:36.607713+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1d5woe2E5c",
+       "identity": {
+        "excerpt": "片头约8秒为榕江下游水边，16–20秒进入活蟹池。至少两条自述住在店旁的评论确认原片所到是榕城区地都镇地都蟹庄，并更正原标题的帝都写法。",
+        "url": "https://www.bilibili.com/video/BV1d5woe2E5c/#reply255725377440",
+        "checkedAt": "2026-11-21T17:58:36.607765+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "03883163368b43db803f8b56909b64cc",
+     "version": 1,
+     "updatedAt": "2026-11-21T17:58:36.639039+00:00"
+    }
+   ],
+   "id": "03883163368b43db803f8b56909b64cc",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:19.385095+00:00",
+   "publishedAt": "2026-11-22T15:15:19.385095+00:00"
+  },
+  "cb666596090e4feea30457a7e9890fea": {
+   "name": "双龙烧烤城（210号铺）",
+   "province": "云南",
+   "city": "普洱",
+   "address": "云南省普洱市墨江哈尼族自治县联珠镇连路村双龙烧烤城210号铺",
+   "note": "建筑级点位，进楼后按210号铺找。原片可读铺号；烧烤城仍有近期活动，210号铺当前是否继续经营待确认。本轮仅整理地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 101.620801,
+    "latitude": 23.439169,
+    "system": "BD-09",
+    "precision": "building",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2152/19706201.html"
+   },
+   "addressEvidence": {
+    "excerpt": "文旅头条引用墨江县融媒体中心资料，双龙烧烤城位于墨江县联珠镇连路村，是一座环形四层建筑；原视频可读210号铺。携程同栋410号商户页的BD09导航位置用于楼体定位。",
+    "url": "https://www.wenlvnews.com/p/751868.html",
+    "checkedAt": "2026-11-22T05:21:24.904544+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1EVZFY7EdN",
+     "identity": {
+      "excerpt": "该片在露天集市买食材后于场内加工食用，热评明确指出墨江双龙烧烤城，与当地报道的经营形式吻合。原片8秒和275秒用餐镜头背后墙上均清楚写着210。",
+      "url": "https://www.bilibili.com/video/BV1EVZFY7EdN/#reply258244093969",
+      "checkedAt": "2026-11-22T05:21:24.904569+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "双龙烧烤城（210号铺）",
+     "province": "云南",
+     "city": "普洱",
+     "address": "云南省普洱市墨江哈尼族自治县联珠镇连路村双龙烧烤城210号铺",
+     "note": "建筑级点位，进楼后按210号铺找。原片可读铺号；烧烤城仍有近期活动，210号铺当前是否继续经营待确认。本轮仅整理地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 101.620801,
+      "latitude": 23.439169,
+      "system": "BD-09",
+      "precision": "building",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2152/19706201.html"
+     },
+     "addressEvidence": {
+      "excerpt": "文旅头条引用墨江县融媒体中心资料，双龙烧烤城位于墨江县联珠镇连路村，是一座环形四层建筑；原视频可读210号铺。携程同栋410号商户页的BD09导航位置用于楼体定位。",
+      "url": "https://www.wenlvnews.com/p/751868.html",
+      "checkedAt": "2026-11-22T05:21:24.904544+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1EVZFY7EdN",
+       "identity": {
+        "excerpt": "该片在露天集市买食材后于场内加工食用，热评明确指出墨江双龙烧烤城，与当地报道的经营形式吻合。原片8秒和275秒用餐镜头背后墙上均清楚写着210。",
+        "url": "https://www.bilibili.com/video/BV1EVZFY7EdN/#reply258244093969",
+        "checkedAt": "2026-11-22T05:21:24.904569+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "cb666596090e4feea30457a7e9890fea",
+     "version": 1,
+     "updatedAt": "2026-11-22T05:21:24.928500+00:00"
+    }
+   ],
+   "id": "cb666596090e4feea30457a7e9890fea",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:20.287187+00:00",
+   "publishedAt": "2026-11-22T15:15:20.287187+00:00"
+  },
+  "93f6cf1ceef144deb366d93caf6ebd17": {
+   "name": "进安大排档",
+   "province": "广东",
+   "city": "揭阳",
+   "address": "广东省揭阳市榕城区进安街61–62号",
+   "note": "原片门头写「进安大排档」，口述字幕把同音字写成「晋」。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 116.3730428,
+    "latitude": 23.5418649,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/835/65226479.html"
+   },
+   "addressEvidence": {
+    "excerpt": "携程商户详情列进安大排档、进安街61–62号，移动版同一商户返回明确的BD09导航坐标。",
+    "url": "https://you.ctrip.com/food/jieyang835/65226479.html",
+    "checkedAt": "2026-11-22T05:25:48.851663+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1U1AzexEv7",
+     "identity": {
+      "excerpt": "8秒报店名，原片20秒点单时正面橙色门头清楚写进安大排档，24秒可见是同一排门脸，随后在该雨棚下用餐。",
+      "url": "https://www.bilibili.com/video/BV1U1AzexEv7/?t=20",
+      "checkedAt": "2026-11-22T05:25:48.851685+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "进安大排档",
+     "province": "广东",
+     "city": "揭阳",
+     "address": "广东省揭阳市榕城区进安街61–62号",
+     "note": "原片门头写「进安大排档」，口述字幕把同音字写成「晋」。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 116.3730428,
+      "latitude": 23.5418649,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/835/65226479.html"
+     },
+     "addressEvidence": {
+      "excerpt": "携程商户详情列进安大排档、进安街61–62号，移动版同一商户返回明确的BD09导航坐标。",
+      "url": "https://you.ctrip.com/food/jieyang835/65226479.html",
+      "checkedAt": "2026-11-22T05:25:48.851663+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1U1AzexEv7",
+       "identity": {
+        "excerpt": "8秒报店名，原片20秒点单时正面橙色门头清楚写进安大排档，24秒可见是同一排门脸，随后在该雨棚下用餐。",
+        "url": "https://www.bilibili.com/video/BV1U1AzexEv7/?t=20",
+        "checkedAt": "2026-11-22T05:25:48.851685+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "93f6cf1ceef144deb366d93caf6ebd17",
+     "version": 1,
+     "updatedAt": "2026-11-22T05:25:48.874331+00:00"
+    }
+   ],
+   "id": "93f6cf1ceef144deb366d93caf6ebd17",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:21.234250+00:00",
+   "publishedAt": "2026-11-22T15:15:21.234250+00:00"
+  },
+  "fdbad7bbec86455fa8fdb4ddc433b351": {
+   "name": "文武王氏烧饼·无矾油条（西溪路店）",
+   "province": "浙江",
+   "city": "杭州",
+   "address": "浙江省杭州市西湖区西溪路58–60号相邻门面",
+   "note": "米其林指南与早期报道列60号，高德同一门店和同电话列58号。早期现场报道记载店铺使用相邻门面增设堂食；此处按同一店记录，坐标来自高德门店点。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 120.143103,
+    "latitude": 30.269925,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFFA6IKC"
+   },
+   "addressEvidence": {
+    "excerpt": "米其林店铺详情列西溪路60号及商户电话，高德的西溪路门店使用同电话，列58号。杭州网采访记载拥挤时启用隔壁同店堂食。",
+    "url": "https://guide.michelin.com/ca/en/zhe-jiang/hangzhou_1027184/restaurant/wang-shi-shao-bing",
+    "checkedAt": "2026-11-22T05:30:11.182390+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1gZ421K7VH",
+     "identity": {
+      "excerpt": "同作者同一视频标题直接说去杭州吃米其林，简介称小巷子里的轮胎早餐店，杭州网采访王氏老板娘及同一说法；原片16秒确见店前树荫、相邻红框门和柜台。",
+      "url": "https://www.bilibili.com/video/BV1gZ421K7VH/?t=16",
+      "checkedAt": "2026-11-22T05:30:11.182420+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "文武王氏烧饼·无矾油条（西溪路店）",
+     "province": "浙江",
+     "city": "杭州",
+     "address": "浙江省杭州市西湖区西溪路58–60号相邻门面",
+     "note": "米其林指南与早期报道列60号，高德同一门店和同电话列58号。早期现场报道记载店铺使用相邻门面增设堂食；此处按同一店记录，坐标来自高德门店点。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 120.143103,
+      "latitude": 30.269925,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFFA6IKC"
+     },
+     "addressEvidence": {
+      "excerpt": "米其林店铺详情列西溪路60号及商户电话，高德的西溪路门店使用同电话，列58号。杭州网采访记载拥挤时启用隔壁同店堂食。",
+      "url": "https://guide.michelin.com/ca/en/zhe-jiang/hangzhou_1027184/restaurant/wang-shi-shao-bing",
+      "checkedAt": "2026-11-22T05:30:11.182390+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1gZ421K7VH",
+       "identity": {
+        "excerpt": "同作者同一视频标题直接说去杭州吃米其林，简介称小巷子里的轮胎早餐店，杭州网采访王氏老板娘及同一说法；原片16秒确见店前树荫、相邻红框门和柜台。",
+        "url": "https://www.bilibili.com/video/BV1gZ421K7VH/?t=16",
+        "checkedAt": "2026-11-22T05:30:11.182420+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "fdbad7bbec86455fa8fdb4ddc433b351",
+     "version": 1,
+     "updatedAt": "2026-11-22T05:30:11.212753+00:00"
+    }
+   ],
+   "id": "fdbad7bbec86455fa8fdb4ddc433b351",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:22.178715+00:00",
+   "publishedAt": "2026-11-22T15:15:22.178715+00:00"
+  },
+  "d981cf2b5c7a47599f9c3cae3f80d9c9": {
+   "name": "后山豆花（步行街店）",
+   "province": "四川",
+   "city": "自贡",
+   "address": "四川省自贡市荣县后山巷16号",
+   "note": "对应荣县老城步行街门店；荣州大道二段200号是新城店。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 104.422157,
+    "latitude": 29.456568,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFIA3ED6"
+   },
+   "addressEvidence": {
+    "excerpt": "高德步行街门店详情列后山巷16号及门店坐标，携程同一店地址一致；自贡网发布的招牌照片可看到后山巷16号蓝牌。",
+    "url": "https://www.amap.com/place/B0FFIA3ED6",
+    "checkedAt": "2026-11-22T05:30:11.462196+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1hHtKecE5t",
+     "identity": {
+      "excerpt": "约12秒进入横排红字后山豆花门店，门头与自贡网实拍的红字、拼板底与旧工商标识一致；原片8–16秒为旧城区窄街和沿街平房，不对应荣州大道新城门店。",
+      "url": "https://www.bilibili.com/video/BV1hHtKecE5t/?t=12",
+      "checkedAt": "2026-11-22T05:30:11.462217+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "后山豆花（步行街店）",
+     "province": "四川",
+     "city": "自贡",
+     "address": "四川省自贡市荣县后山巷16号",
+     "note": "对应荣县老城步行街门店；荣州大道二段200号是新城店。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 104.422157,
+      "latitude": 29.456568,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFIA3ED6"
+     },
+     "addressEvidence": {
+      "excerpt": "高德步行街门店详情列后山巷16号及门店坐标，携程同一店地址一致；自贡网发布的招牌照片可看到后山巷16号蓝牌。",
+      "url": "https://www.amap.com/place/B0FFIA3ED6",
+      "checkedAt": "2026-11-22T05:30:11.462196+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1hHtKecE5t",
+       "identity": {
+        "excerpt": "约12秒进入横排红字后山豆花门店，门头与自贡网实拍的红字、拼板底与旧工商标识一致；原片8–16秒为旧城区窄街和沿街平房，不对应荣州大道新城门店。",
+        "url": "https://www.bilibili.com/video/BV1hHtKecE5t/?t=12",
+        "checkedAt": "2026-11-22T05:30:11.462217+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "d981cf2b5c7a47599f9c3cae3f80d9c9",
+     "version": 1,
+     "updatedAt": "2026-11-22T05:30:11.495229+00:00"
+    }
+   ],
+   "id": "d981cf2b5c7a47599f9c3cae3f80d9c9",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:23.139781+00:00",
+   "publishedAt": "2026-11-22T15:15:23.139781+00:00"
+  },
+  "c8f611f88551415b8990c36db23a250b": {
+   "name": "惠德坊·肘子饭·东北菜",
+   "province": "辽宁",
+   "city": "沈阳",
+   "address": "辽宁省沈阳市沈河区奉天街北热闹路49号",
+   "note": "同址商户资料与原片中的肘子饭对应。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 123.446712,
+    "latitude": 41.794266,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/155/12249333.html"
+   },
+   "addressEvidence": {
+    "excerpt": "携程商户详情为惠德坊·肘子饭·东北菜，北热闹路49号，导航参数明确为BD09。",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/155/12249333.html",
+    "checkedAt": "2026-11-22T09:52:24.594006+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1o64y1A7mN",
+     "identity": {
+      "excerpt": "原片16至32秒展示98元肘子盖饭、红边搪瓷盆、米饭和六枚鹌鹑蛋，24秒可见团购品图；与2024年同店独立探访对98元原价、红边盆和油炸鹌鹑蛋的记录  https://post.smzdm.com/p/awokex7g/ 一致。",
+      "url": "https://www.bilibili.com/video/BV1o64y1A7mN/?t=24",
+      "checkedAt": "2026-11-22T09:52:24.594038+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "惠德坊·肘子饭·东北菜",
+     "province": "辽宁",
+     "city": "沈阳",
+     "address": "辽宁省沈阳市沈河区奉天街北热闹路49号",
+     "note": "同址商户资料与原片中的肘子饭对应。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 123.446712,
+      "latitude": 41.794266,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/155/12249333.html"
+     },
+     "addressEvidence": {
+      "excerpt": "携程商户详情为惠德坊·肘子饭·东北菜，北热闹路49号，导航参数明确为BD09。",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/155/12249333.html",
+      "checkedAt": "2026-11-22T09:52:24.594006+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1o64y1A7mN",
+       "identity": {
+        "excerpt": "原片16至32秒展示98元肘子盖饭、红边搪瓷盆、米饭和六枚鹌鹑蛋，24秒可见团购品图；与2024年同店独立探访对98元原价、红边盆和油炸鹌鹑蛋的记录  https://post.smzdm.com/p/awokex7g/ 一致。",
+        "url": "https://www.bilibili.com/video/BV1o64y1A7mN/?t=24",
+        "checkedAt": "2026-11-22T09:52:24.594038+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "c8f611f88551415b8990c36db23a250b",
+     "version": 1,
+     "updatedAt": "2026-11-22T09:52:24.631567+00:00"
+    }
+   ],
+   "id": "c8f611f88551415b8990c36db23a250b",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:24.060598+00:00",
+   "publishedAt": "2026-11-22T15:15:24.060598+00:00"
+  },
+  "d3a704a1fca54d3d913e0c05cd93aa16": {
+   "name": "王记酱骨头馆（西民主店总店）",
+   "province": "吉林",
+   "city": "长春",
+   "address": "吉林省长春市朝阳区西民主大街恒兴大厦（门牌1059号，高德同楼标17号）",
+   "note": "原片中国工商银行在同排楼下，靠文化广场。高德商户与早期媒体使用同一个恒兴大厦位置，门牌写法不同。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 125.304358,
+    "latitude": 43.882277,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B01AF0A4SD"
+   },
+   "addressEvidence": {
+    "excerpt": "高德列西民主店总店、恒兴大厦17号和门店经纬度；中国吉林网与2024年现场探访列同一恒兴大厦1059号。",
+    "url": "https://www.amap.com/place/B01AF0A4SD",
+    "checkedAt": "2026-11-22T09:52:24.858764+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1ofzzYVEcC",
+     "identity": {
+      "excerpt": "原片12秒说王记酱骨头，16秒拍到红底黄字招牌下方中国工商银行。工商银行公开网点资料显示文化广场支行在同路1075号，原片评论说吉大一院旁，与西民主总店同栋特征一致。",
+      "url": "https://www.bilibili.com/video/BV1ofzzYVEcC/?t=16",
+      "checkedAt": "2026-11-22T09:52:24.858815+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "王记酱骨头馆（西民主店总店）",
+     "province": "吉林",
+     "city": "长春",
+     "address": "吉林省长春市朝阳区西民主大街恒兴大厦（门牌1059号，高德同楼标17号）",
+     "note": "原片中国工商银行在同排楼下，靠文化广场。高德商户与早期媒体使用同一个恒兴大厦位置，门牌写法不同。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 125.304358,
+      "latitude": 43.882277,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B01AF0A4SD"
+     },
+     "addressEvidence": {
+      "excerpt": "高德列西民主店总店、恒兴大厦17号和门店经纬度；中国吉林网与2024年现场探访列同一恒兴大厦1059号。",
+      "url": "https://www.amap.com/place/B01AF0A4SD",
+      "checkedAt": "2026-11-22T09:52:24.858764+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1ofzzYVEcC",
+       "identity": {
+        "excerpt": "原片12秒说王记酱骨头，16秒拍到红底黄字招牌下方中国工商银行。工商银行公开网点资料显示文化广场支行在同路1075号，原片评论说吉大一院旁，与西民主总店同栋特征一致。",
+        "url": "https://www.bilibili.com/video/BV1ofzzYVEcC/?t=16",
+        "checkedAt": "2026-11-22T09:52:24.858815+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "d3a704a1fca54d3d913e0c05cd93aa16",
+     "version": 1,
+     "updatedAt": "2026-11-22T09:52:24.890468+00:00"
+    }
+   ],
+   "id": "d3a704a1fca54d3d913e0c05cd93aa16",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:24.979526+00:00",
+   "publishedAt": "2026-11-22T15:15:24.979526+00:00"
+  },
+  "a1c86283e42d443b9af9bc839b5451b3": {
+   "name": "SHOGUN BURGER 将军汉堡（西岸中環店）",
+   "province": "上海",
+   "city": "上海",
+   "address": "上海市徐汇区瑞宁路268号3幢1层L1-11号",
+   "note": "标记是瑞宁路268号3幢建筑位置，请到1层L1-11号找门店。本轮仅整理地址。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 121.475727,
+    "latitude": 31.19483,
+    "system": "BD-09",
+    "precision": "building",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2/149280288.html"
+   },
+   "addressEvidence": {
+    "excerpt": "将军汉堡品牌官网上海门店栏列上海市徐汇区瑞宁路268号3幢1层01部位L1-11号。携程同栋的本宅商户页列3幢L1-12b，页内BD09导航用于3幢楼体。",
+    "url": "https://shogun-burger.com/store",
+    "checkedAt": "2026-11-22T09:56:09.208657+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV13KUbBQEcU",
+     "identity": {
+      "excerpt": "博主同集外部投稿称将军汉堡，原片8秒经过西岸中環的铁路遗迹，12秒转入街边店。品牌上海门店与2024年上海市文旅网列出的西岸中環门店一致。",
+      "url": "https://www.bilibili.com/video/BV13KUbBQEcU/?t=8",
+      "checkedAt": "2026-11-22T09:56:09.208718+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "SHOGUN BURGER 将军汉堡（西岸中環店）",
+     "province": "上海",
+     "city": "上海",
+     "address": "上海市徐汇区瑞宁路268号3幢1层L1-11号",
+     "note": "标记是瑞宁路268号3幢建筑位置，请到1层L1-11号找门店。本轮仅整理地址。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 121.475727,
+      "latitude": 31.19483,
+      "system": "BD-09",
+      "precision": "building",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2/149280288.html"
+     },
+     "addressEvidence": {
+      "excerpt": "将军汉堡品牌官网上海门店栏列上海市徐汇区瑞宁路268号3幢1层01部位L1-11号。携程同栋的本宅商户页列3幢L1-12b，页内BD09导航用于3幢楼体。",
+      "url": "https://shogun-burger.com/store",
+      "checkedAt": "2026-11-22T09:56:09.208657+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV13KUbBQEcU",
+       "identity": {
+        "excerpt": "博主同集外部投稿称将军汉堡，原片8秒经过西岸中環的铁路遗迹，12秒转入街边店。品牌上海门店与2024年上海市文旅网列出的西岸中環门店一致。",
+        "url": "https://www.bilibili.com/video/BV13KUbBQEcU/?t=8",
+        "checkedAt": "2026-11-22T09:56:09.208718+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a1c86283e42d443b9af9bc839b5451b3",
+     "version": 1,
+     "updatedAt": "2026-11-22T09:56:09.252181+00:00"
+    }
+   ],
+   "id": "a1c86283e42d443b9af9bc839b5451b3",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:25.893744+00:00",
+   "publishedAt": "2026-11-22T15:15:25.893744+00:00"
+  },
+  "9f3426458ad142c88e44ee079aaff72c": {
+   "name": "风情岛海鲜餐厅（港口店）",
+   "province": "广西",
+   "city": "防城港",
+   "address": "广西壮族自治区防城港市港口区凯乐路1号（北部湾大道路口钟楼旁）",
+   "note": "同一商户亦称风情岛天然海鲜广场。采用防城港文旅2024年指南和携程同写的凯乐路1号，2022年文旅指南另记北部湾大道18号。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 108.3550569,
+    "latitude": 21.6349375,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/698/125372.html"
+   },
+   "addressEvidence": {
+    "excerpt": "携程同名商户列凯乐路1号钟楼附近，导航参数明确提供BD09坐标。",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/698/125372.html",
+    "checkedAt": "2026-11-22T10:35:21.688882+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1WByVYhEyv",
+     "identity": {
+      "excerpt": "24秒点海鲜时蓝色工服背面清楚印有“风情岛”；13–27秒同一排蓝色水缸点菜，29秒转入堂食，36秒上青蟹。该名称与防城港文旅指南列的港口区门店相符。",
+      "url": "https://www.bilibili.com/video/BV1WByVYhEyv/?t=24",
+      "checkedAt": "2026-11-22T10:35:21.688902+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "风情岛海鲜餐厅（港口店）",
+     "province": "广西",
+     "city": "防城港",
+     "address": "广西壮族自治区防城港市港口区凯乐路1号（北部湾大道路口钟楼旁）",
+     "note": "同一商户亦称风情岛天然海鲜广场。采用防城港文旅2024年指南和携程同写的凯乐路1号，2022年文旅指南另记北部湾大道18号。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 108.3550569,
+      "latitude": 21.6349375,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/698/125372.html"
+     },
+     "addressEvidence": {
+      "excerpt": "携程同名商户列凯乐路1号钟楼附近，导航参数明确提供BD09坐标。",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/698/125372.html",
+      "checkedAt": "2026-11-22T10:35:21.688882+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1WByVYhEyv",
+       "identity": {
+        "excerpt": "24秒点海鲜时蓝色工服背面清楚印有“风情岛”；13–27秒同一排蓝色水缸点菜，29秒转入堂食，36秒上青蟹。该名称与防城港文旅指南列的港口区门店相符。",
+        "url": "https://www.bilibili.com/video/BV1WByVYhEyv/?t=24",
+        "checkedAt": "2026-11-22T10:35:21.688902+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "9f3426458ad142c88e44ee079aaff72c",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:35:21.719127+00:00"
+    }
+   ],
+   "id": "9f3426458ad142c88e44ee079aaff72c",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:26.788543+00:00",
+   "publishedAt": "2026-11-22T15:15:26.788543+00:00"
+  },
+  "e0d1ffb6f75d4e99af6663ce00403fb1": {
+   "name": "围龙屋星园酒家（华南大道店）",
+   "province": "广东",
+   "city": "梅州",
+   "address": "广东省梅州市梅江区三角镇富奇路190号（承德楼围龙屋）",
+   "note": "华南大道店为地图门店称呼，门牌采用高德和360地图均列的富奇路190号。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 116.114748,
+    "latitude": 24.271498,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFKL6E3P"
+   },
+   "addressEvidence": {
+    "excerpt": "高德围龙屋星园酒家列梅江区富奇路190号及门店坐标；360地图华南大道店同门牌，羊城晚报实地采访确认星园在承德楼围龙屋营业。",
+    "url": "https://www.amap.com/place/B0FFKL6E3P",
+    "checkedAt": "2026-11-22T10:35:21.950559+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1gM1CY4EG1",
+     "identity": {
+      "excerpt": "8秒展示木檐与木格窗并字幕“围龙屋”，9秒在老屋二楼红布栏杆和拱门旁清楚字幕“星园酒家”；20秒从红灯笼连廊进店，26–28秒点腌脆牛肉并问鱼焖饭，均与携程富奇路同店菜单吻合。",
+      "url": "https://www.bilibili.com/video/BV1gM1CY4EG1/?t=9",
+      "checkedAt": "2026-11-22T10:35:21.950581+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "围龙屋星园酒家（华南大道店）",
+     "province": "广东",
+     "city": "梅州",
+     "address": "广东省梅州市梅江区三角镇富奇路190号（承德楼围龙屋）",
+     "note": "华南大道店为地图门店称呼，门牌采用高德和360地图均列的富奇路190号。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 116.114748,
+      "latitude": 24.271498,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFKL6E3P"
+     },
+     "addressEvidence": {
+      "excerpt": "高德围龙屋星园酒家列梅江区富奇路190号及门店坐标；360地图华南大道店同门牌，羊城晚报实地采访确认星园在承德楼围龙屋营业。",
+      "url": "https://www.amap.com/place/B0FFKL6E3P",
+      "checkedAt": "2026-11-22T10:35:21.950559+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1gM1CY4EG1",
+       "identity": {
+        "excerpt": "8秒展示木檐与木格窗并字幕“围龙屋”，9秒在老屋二楼红布栏杆和拱门旁清楚字幕“星园酒家”；20秒从红灯笼连廊进店，26–28秒点腌脆牛肉并问鱼焖饭，均与携程富奇路同店菜单吻合。",
+        "url": "https://www.bilibili.com/video/BV1gM1CY4EG1/?t=9",
+        "checkedAt": "2026-11-22T10:35:21.950581+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "e0d1ffb6f75d4e99af6663ce00403fb1",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:35:21.982028+00:00"
+    }
+   ],
+   "id": "e0d1ffb6f75d4e99af6663ce00403fb1",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:27.713474+00:00",
+   "publishedAt": "2026-11-22T15:15:27.713474+00:00"
+  },
+  "c11157f20e314310adce946c4b102b08": {
+   "name": "陳光記飯店（南灣店）",
+   "province": "澳门",
+   "city": "澳门",
+   "address": "澳门特别行政区大堂区罗保博士街19号万胜大厦地下",
+   "note": "同一视频先吃烧味，后段牛杂店另待核。高德与Trip.com采用建筑门牌范围19–39号，19号为原片可见店门牌。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 113.5415486,
+    "latitude": 22.1921096,
+    "system": "WGS84",
+    "precision": "shop",
+    "url": "https://tw.trip.com/restaurant/china/macau/detail/chan-kwong-kei-bbq-shop-11758854/"
+   },
+   "addressEvidence": {
+    "excerpt": "餐厅商户页面列南湾首店及羅保博士街19號地下，澳門本地商戶目錄补充万胜大厦。",
+    "url": "https://i.yp.mo/chankongkei/?language=TC",
+    "checkedAt": "2026-11-22T10:35:22.517360+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1MM4m1Y7Tx",
+     "identity": {
+      "excerpt": "16秒排队画面中，金色陳光記飯店门头及门楣小字N°.19同框；28秒进入该店后的烧味拼盘，对应评论所列陈光记罗保博士街19号。",
+      "url": "https://www.bilibili.com/video/BV1MM4m1Y7Tx/?t=16",
+      "checkedAt": "2026-11-22T10:35:22.517393+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "陳光記飯店（南灣店）",
+     "province": "澳门",
+     "city": "澳门",
+     "address": "澳门特别行政区大堂区罗保博士街19号万胜大厦地下",
+     "note": "同一视频先吃烧味，后段牛杂店另待核。高德与Trip.com采用建筑门牌范围19–39号，19号为原片可见店门牌。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 113.5415486,
+      "latitude": 22.1921096,
+      "system": "WGS84",
+      "precision": "shop",
+      "url": "https://tw.trip.com/restaurant/china/macau/detail/chan-kwong-kei-bbq-shop-11758854/"
+     },
+     "addressEvidence": {
+      "excerpt": "餐厅商户页面列南湾首店及羅保博士街19號地下，澳門本地商戶目錄补充万胜大厦。",
+      "url": "https://i.yp.mo/chankongkei/?language=TC",
+      "checkedAt": "2026-11-22T10:35:22.517360+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1MM4m1Y7Tx",
+       "identity": {
+        "excerpt": "16秒排队画面中，金色陳光記飯店门头及门楣小字N°.19同框；28秒进入该店后的烧味拼盘，对应评论所列陈光记罗保博士街19号。",
+        "url": "https://www.bilibili.com/video/BV1MM4m1Y7Tx/?t=16",
+        "checkedAt": "2026-11-22T10:35:22.517393+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "c11157f20e314310adce946c4b102b08",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:35:22.556067+00:00"
+    }
+   ],
+   "id": "c11157f20e314310adce946c4b102b08",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:28.641073+00:00",
+   "publishedAt": "2026-11-22T15:15:28.641073+00:00"
+  },
+  "4afa586e1091481e8fdd9f246f847d6c": {
+   "name": "AUYL（哈萨克村餐厅）",
+   "province": "海外",
+   "city": "阿拉木图",
+   "address": "哈萨克斯坦阿拉木图市梅杰乌区 Kerey-Zhanibek Khandar 街 586 号",
+   "note": "视频采用中文译名“哈萨克村餐厅”。同址商户 Yandex 点为餐厅坐标；营业方官网嵌入地图在同一建筑。设计方 NAAW 项目实景可核对大型铜色罩和开放式灶台。https://www.naaw.studio/projects/auyl-restaurant",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 77.059895,
+    "latitude": 43.162651,
+    "system": "WGS84",
+    "precision": "shop",
+    "url": "https://yandex.com/maps/org/auyl/73404182653/"
+   },
+   "addressEvidence": {
+    "excerpt": "餐厅官网列 Kerey Zhanibek Handar 586 和 +7 705 586 77 11，官网内嵌地图为 43.162692, 77.059870；Yandex 同名同址餐厅商户点列 43.162651, 77.059895。",
+    "url": "https://auylrestaurant.com/",
+    "checkedAt": "2026-11-22T10:35:23.156250+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV18m421G7f9",
+     "identity": {
+      "excerpt": "8秒点明阿拉木图，12秒写明“哈萨克村餐厅（餐厅中译名）”。24–40秒所见开放厨房、环形铜色抽烟罩和浅色圆形烤炉，与设计方发布的 AUYL 内景及官网介绍吻合。",
+      "url": "https://www.bilibili.com/video/BV18m421G7f9/?t=40",
+      "checkedAt": "2026-11-22T10:35:23.156286+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "AUYL（哈萨克村餐厅）",
+     "province": "海外",
+     "city": "阿拉木图",
+     "address": "哈萨克斯坦阿拉木图市梅杰乌区 Kerey-Zhanibek Khandar 街 586 号",
+     "note": "视频采用中文译名“哈萨克村餐厅”。同址商户 Yandex 点为餐厅坐标；营业方官网嵌入地图在同一建筑。设计方 NAAW 项目实景可核对大型铜色罩和开放式灶台。https://www.naaw.studio/projects/auyl-restaurant",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 77.059895,
+      "latitude": 43.162651,
+      "system": "WGS84",
+      "precision": "shop",
+      "url": "https://yandex.com/maps/org/auyl/73404182653/"
+     },
+     "addressEvidence": {
+      "excerpt": "餐厅官网列 Kerey Zhanibek Handar 586 和 +7 705 586 77 11，官网内嵌地图为 43.162692, 77.059870；Yandex 同名同址餐厅商户点列 43.162651, 77.059895。",
+      "url": "https://auylrestaurant.com/",
+      "checkedAt": "2026-11-22T10:35:23.156250+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV18m421G7f9",
+       "identity": {
+        "excerpt": "8秒点明阿拉木图，12秒写明“哈萨克村餐厅（餐厅中译名）”。24–40秒所见开放厨房、环形铜色抽烟罩和浅色圆形烤炉，与设计方发布的 AUYL 内景及官网介绍吻合。",
+        "url": "https://www.bilibili.com/video/BV18m421G7f9/?t=40",
+        "checkedAt": "2026-11-22T10:35:23.156286+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "4afa586e1091481e8fdd9f246f847d6c",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:35:23.194869+00:00"
+    }
+   ],
+   "id": "4afa586e1091481e8fdd9f246f847d6c",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:29.510790+00:00",
+   "publishedAt": "2026-11-22T15:15:29.510790+00:00"
+  },
+  "77f516c977f543d28030139fac2b908f": {
+   "name": "106松哥羊肉粉",
+   "province": "贵州",
+   "city": "遵义",
+   "address": "贵州省遵义市红花岗区蟠桃路106地质大队旁",
+   "note": "视频第二家。遵义文旅同期地址与2018年商铺照片可互证，旧实拍红招牌留的 15121219818 与该高德门店一致。https://k.sina.com.cn/article_6026182203_167303e3b027008k15.html",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.895333,
+    "latitude": 27.655343,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFGKS6P5"
+   },
+   "addressEvidence": {
+    "excerpt": "2024年遵义文旅推荐页列106松哥羊肉粉为红花岗区蟠桃路106地质大队旁；高德同名门店条目提供坐标和商户电话，电话与早年实拍红招牌一致。",
+    "url": "https://www.sohu.com/a/773003539_121117085",
+    "checkedAt": "2026-11-22T10:35:23.461642+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Vz421i7zU",
+     "identity": {
+      "excerpt": "157–172秒已切到第二家，在蓝色大棚内吃粉。当地老客评论 #reply234459582096 直指第二家松哥，描述多年到同一摊位吃粉和摊主烫粉，另一条评论 #reply283265681713 明确两家分别在老城及106，和同片先后两处环境一致。",
+      "url": "https://www.bilibili.com/video/BV1Vz421i7zU/?t=172",
+      "checkedAt": "2026-11-22T10:35:23.461666+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "106松哥羊肉粉",
+     "province": "贵州",
+     "city": "遵义",
+     "address": "贵州省遵义市红花岗区蟠桃路106地质大队旁",
+     "note": "视频第二家。遵义文旅同期地址与2018年商铺照片可互证，旧实拍红招牌留的 15121219818 与该高德门店一致。https://k.sina.com.cn/article_6026182203_167303e3b027008k15.html",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.895333,
+      "latitude": 27.655343,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFGKS6P5"
+     },
+     "addressEvidence": {
+      "excerpt": "2024年遵义文旅推荐页列106松哥羊肉粉为红花岗区蟠桃路106地质大队旁；高德同名门店条目提供坐标和商户电话，电话与早年实拍红招牌一致。",
+      "url": "https://www.sohu.com/a/773003539_121117085",
+      "checkedAt": "2026-11-22T10:35:23.461642+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Vz421i7zU",
+       "identity": {
+        "excerpt": "157–172秒已切到第二家，在蓝色大棚内吃粉。当地老客评论 #reply234459582096 直指第二家松哥，描述多年到同一摊位吃粉和摊主烫粉，另一条评论 #reply283265681713 明确两家分别在老城及106，和同片先后两处环境一致。",
+        "url": "https://www.bilibili.com/video/BV1Vz421i7zU/?t=172",
+        "checkedAt": "2026-11-22T10:35:23.461666+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "77f516c977f543d28030139fac2b908f",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:35:23.488943+00:00"
+    }
+   ],
+   "id": "77f516c977f543d28030139fac2b908f",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:30.427565+00:00",
+   "publishedAt": "2026-11-22T15:15:30.427565+00:00"
+  },
+  "07142a0ab1184fb9b0ea7b0e59104353": {
+   "name": "九河玉米饭店（总店）",
+   "province": "云南省",
+   "city": "丽江市",
+   "address": "云南省丽江市古城区西安路439号（丽江保险公司家属院东门旁）",
+   "note": "视频实拍店门、店内粉色菜单和腊排骨锅。携程门牌与高德同名总店使用同一联系电话。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 100.216042,
+    "latitude": 26.868435,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0378001N8"
+   },
+   "addressEvidence": {
+    "excerpt": "九河玉米饭店（总店）地址西安路439号，电话13988875932，与高德同名门店一致。",
+    "url": "https://www.trip.com/restaurant/china/lijiang/detail/restaurant-184127/",
+    "checkedAt": "2026-11-22T10:35:24.020376+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1aZ421h7dh",
+     "identity": {
+      "excerpt": "8秒门口红底黄字露出玉米饭店，24秒就餐本人展示同名粉色菜单，后缀为总店。32–40秒见腊排骨锅，与携程店铺菜品相符。",
+      "url": "https://www.bilibili.com/video/BV1aZ421h7dh/?t=24",
+      "checkedAt": "2026-11-22T10:35:24.020413+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "九河玉米饭店（总店）",
+     "province": "云南省",
+     "city": "丽江市",
+     "address": "云南省丽江市古城区西安路439号（丽江保险公司家属院东门旁）",
+     "note": "视频实拍店门、店内粉色菜单和腊排骨锅。携程门牌与高德同名总店使用同一联系电话。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 100.216042,
+      "latitude": 26.868435,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0378001N8"
+     },
+     "addressEvidence": {
+      "excerpt": "九河玉米饭店（总店）地址西安路439号，电话13988875932，与高德同名门店一致。",
+      "url": "https://www.trip.com/restaurant/china/lijiang/detail/restaurant-184127/",
+      "checkedAt": "2026-11-22T10:35:24.020376+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1aZ421h7dh",
+       "identity": {
+        "excerpt": "8秒门口红底黄字露出玉米饭店，24秒就餐本人展示同名粉色菜单，后缀为总店。32–40秒见腊排骨锅，与携程店铺菜品相符。",
+        "url": "https://www.bilibili.com/video/BV1aZ421h7dh/?t=24",
+        "checkedAt": "2026-11-22T10:35:24.020413+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "07142a0ab1184fb9b0ea7b0e59104353",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:35:24.051006+00:00"
+    }
+   ],
+   "id": "07142a0ab1184fb9b0ea7b0e59104353",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:31.317744+00:00",
+   "publishedAt": "2026-11-22T15:15:31.317744+00:00"
+  },
+  "88d0a20a130145fa9fae1eeb242e0ac3": {
+   "name": "珍记海鲜粥·海鲜粉",
+   "province": "广西",
+   "city": "防城港",
+   "address": "广西壮族自治区防城港市港口区兴港大道4-5号（插排尾港务局七区）",
+   "note": "360地图同名门店POI标兴港大道4-5号，本轮再次回读同一POI与坐标。防城港文旅资料称港务局七区往插排尾方向；旧评也指港务局七区。采用拍摄时地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 108.34091,
+    "latitude": 21.60601,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://map.360.cn/?pid=8267a436fb2a618e"
+   },
+   "addressEvidence": {
+    "excerpt": "360地图商户卡列珍记海鲜粥·海鲜粉、港口区兴港大道4-5号及同店点位；原片招牌完整吻合。",
+    "url": "https://map.360.cn/?pid=8267a436fb2a618e",
+    "checkedAt": "2026-11-22T10:36:45.614150+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV14GyAYBE6T",
+     "identity": {
+      "excerpt": "16秒跟拍博主走向黄红色门头，完整可见“珍记 海鲜粥·海鲜粉”；28秒进入同一店就餐，40秒说明加料一碗30元。原帖旧评244646108961点名珍记海鲜粥。",
+      "url": "https://www.bilibili.com/video/BV14GyAYBE6T/?t=16",
+      "checkedAt": "2026-11-22T10:36:45.614171+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "珍记海鲜粥·海鲜粉",
+     "province": "广西",
+     "city": "防城港",
+     "address": "广西壮族自治区防城港市港口区兴港大道4-5号（插排尾港务局七区）",
+     "note": "360地图同名门店POI标兴港大道4-5号，本轮再次回读同一POI与坐标。防城港文旅资料称港务局七区往插排尾方向；旧评也指港务局七区。采用拍摄时地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 108.34091,
+      "latitude": 21.60601,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=8267a436fb2a618e"
+     },
+     "addressEvidence": {
+      "excerpt": "360地图商户卡列珍记海鲜粥·海鲜粉、港口区兴港大道4-5号及同店点位；原片招牌完整吻合。",
+      "url": "https://map.360.cn/?pid=8267a436fb2a618e",
+      "checkedAt": "2026-11-22T10:36:45.614150+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV14GyAYBE6T",
+       "identity": {
+        "excerpt": "16秒跟拍博主走向黄红色门头，完整可见“珍记 海鲜粥·海鲜粉”；28秒进入同一店就餐，40秒说明加料一碗30元。原帖旧评244646108961点名珍记海鲜粥。",
+        "url": "https://www.bilibili.com/video/BV14GyAYBE6T/?t=16",
+        "checkedAt": "2026-11-22T10:36:45.614171+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "88d0a20a130145fa9fae1eeb242e0ac3",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:36:45.636122+00:00"
+    }
+   ],
+   "id": "88d0a20a130145fa9fae1eeb242e0ac3",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:32.399236+00:00",
+   "publishedAt": "2026-11-22T15:15:32.399236+00:00"
+  },
+  "880cc87246784ef181c45dbafa20cc60": {
+   "name": "越境观景餐厅",
+   "province": "广西",
+   "city": "防城港",
+   "address": "广西壮族自治区防城港市东兴市木兰街31号",
+   "note": "原片拍摄于东兴口岸木兰街的越境观景餐厅。360地图同名独立门店点标木兰街31号。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 107.968933,
+    "latitude": 21.534746,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://map.360.cn/?pid=082ef8121e5263eb"
+   },
+   "addressEvidence": {
+    "excerpt": "同店综合体越境酒店列东兴木栏街31号，餐饮设施列越境微风观景餐厅；360地图按越境观景餐厅列同号，写作木兰街。",
+    "url": "https://hotels.ctrip.com/hotels/113298969.html",
+    "checkedAt": "2026-11-22T10:36:45.881699+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1xY2ZY8Eww",
+     "identity": {
+      "excerpt": "11秒对准绿色三角门头，写“越境”“观景餐厅/咖啡/民宿”；约14秒跟拍博主由此青绿门头下入内，15秒在店里开始用餐。",
+      "url": "https://www.bilibili.com/video/BV1xY2ZY8Eww/?t=11",
+      "checkedAt": "2026-11-22T10:36:45.881729+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "越境观景餐厅",
+     "province": "广西",
+     "city": "防城港",
+     "address": "广西壮族自治区防城港市东兴市木兰街31号",
+     "note": "原片拍摄于东兴口岸木兰街的越境观景餐厅。360地图同名独立门店点标木兰街31号。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 107.968933,
+      "latitude": 21.534746,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=082ef8121e5263eb"
+     },
+     "addressEvidence": {
+      "excerpt": "同店综合体越境酒店列东兴木栏街31号，餐饮设施列越境微风观景餐厅；360地图按越境观景餐厅列同号，写作木兰街。",
+      "url": "https://hotels.ctrip.com/hotels/113298969.html",
+      "checkedAt": "2026-11-22T10:36:45.881699+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1xY2ZY8Eww",
+       "identity": {
+        "excerpt": "11秒对准绿色三角门头，写“越境”“观景餐厅/咖啡/民宿”；约14秒跟拍博主由此青绿门头下入内，15秒在店里开始用餐。",
+        "url": "https://www.bilibili.com/video/BV1xY2ZY8Eww/?t=11",
+        "checkedAt": "2026-11-22T10:36:45.881729+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "880cc87246784ef181c45dbafa20cc60",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:36:45.913716+00:00"
+    }
+   ],
+   "id": "880cc87246784ef181c45dbafa20cc60",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:33.299670+00:00",
+   "publishedAt": "2026-11-22T15:15:33.299670+00:00"
+  },
+  "7dc93708289e43399d33040ca8194e51": {
+   "name": "李记红油米皮（十六中店）",
+   "province": "贵州",
+   "city": "遵义",
+   "address": "贵州省遵义市汇川区大连路街道香港路508号",
+   "note": "原片对应十六中旁现存门店。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.936913,
+    "latitude": 27.713384,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://map.360.cn/?pid=d38c16a181bfea0a"
+   },
+   "addressEvidence": {
+    "excerpt": "公开遵义美食导览明确列李记红油米皮十六中店在香港路508号；360地图门店同名同门牌。",
+    "url": "https://www.sohu.com/a/970023972_121106902",
+    "checkedAt": "2026-11-22T10:36:46.216643+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1ui421a7bP",
+     "identity": {
+      "excerpt": "16秒在白墙玻璃柜台点三份，24秒字幕说每份8元；126秒转场近景见十六中校门及516号蓝牌，评论明确称这是十六中旁的李记红油米皮，与导览和地图标注的香港路508号相符。",
+      "url": "https://www.bilibili.com/video/BV1ui421a7bP/?t=126",
+      "checkedAt": "2026-11-22T10:36:46.216678+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "李记红油米皮（十六中店）",
+     "province": "贵州",
+     "city": "遵义",
+     "address": "贵州省遵义市汇川区大连路街道香港路508号",
+     "note": "原片对应十六中旁现存门店。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.936913,
+      "latitude": 27.713384,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=d38c16a181bfea0a"
+     },
+     "addressEvidence": {
+      "excerpt": "公开遵义美食导览明确列李记红油米皮十六中店在香港路508号；360地图门店同名同门牌。",
+      "url": "https://www.sohu.com/a/970023972_121106902",
+      "checkedAt": "2026-11-22T10:36:46.216643+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1ui421a7bP",
+       "identity": {
+        "excerpt": "16秒在白墙玻璃柜台点三份，24秒字幕说每份8元；126秒转场近景见十六中校门及516号蓝牌，评论明确称这是十六中旁的李记红油米皮，与导览和地图标注的香港路508号相符。",
+        "url": "https://www.bilibili.com/video/BV1ui421a7bP/?t=126",
+        "checkedAt": "2026-11-22T10:36:46.216678+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "7dc93708289e43399d33040ca8194e51",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:36:46.255750+00:00"
+    }
+   ],
+   "id": "7dc93708289e43399d33040ca8194e51",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:34.197693+00:00",
+   "publishedAt": "2026-11-22T15:15:34.197693+00:00"
+  },
+  "3f9fadc5a11b452ba97e900f301a6063": {
+   "name": "张孬肉夹馍（四民巷店）",
+   "province": "陕西",
+   "city": "西安",
+   "address": "陕西省西安市碑林区四民巷1号（中贸广场北，育英幼儿园斜对面）",
+   "note": "只对应片中20元肉夹馍，米皮商户另行核对。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 108.945595,
+    "latitude": 34.244942,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://map.360.cn/?pid=58174c1288d1ea13"
+   },
+   "addressEvidence": {
+    "excerpt": "Trip.com 商户详情写中贸广场北、育英幼儿园斜对面；360地图张孬腊汁肉夹馍店卡片列四民巷1号及该店坐标。",
+    "url": "https://us.trip.com/restaurant/china/xi-an/detail/restaurant-20814473/",
+    "checkedAt": "2026-11-22T10:36:46.583216+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Q4421U71G",
+     "identity": {
+      "excerpt": "16秒实拍烤馍，20秒切肉明显保留大块，28秒明说肉不剁。旧评论 #reply231584021808、#reply253769543776 对应张孬及四民巷；2024年实地食评也记该店20元与肉带皮、下刀切大块。",
+      "url": "https://www.bilibili.com/video/BV1Q4421U71G/?t=20",
+      "checkedAt": "2026-11-22T10:36:46.583237+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "张孬肉夹馍（四民巷店）",
+     "province": "陕西",
+     "city": "西安",
+     "address": "陕西省西安市碑林区四民巷1号（中贸广场北，育英幼儿园斜对面）",
+     "note": "只对应片中20元肉夹馍，米皮商户另行核对。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 108.945595,
+      "latitude": 34.244942,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=58174c1288d1ea13"
+     },
+     "addressEvidence": {
+      "excerpt": "Trip.com 商户详情写中贸广场北、育英幼儿园斜对面；360地图张孬腊汁肉夹馍店卡片列四民巷1号及该店坐标。",
+      "url": "https://us.trip.com/restaurant/china/xi-an/detail/restaurant-20814473/",
+      "checkedAt": "2026-11-22T10:36:46.583216+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Q4421U71G",
+       "identity": {
+        "excerpt": "16秒实拍烤馍，20秒切肉明显保留大块，28秒明说肉不剁。旧评论 #reply231584021808、#reply253769543776 对应张孬及四民巷；2024年实地食评也记该店20元与肉带皮、下刀切大块。",
+        "url": "https://www.bilibili.com/video/BV1Q4421U71G/?t=20",
+        "checkedAt": "2026-11-22T10:36:46.583237+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "3f9fadc5a11b452ba97e900f301a6063",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:36:46.620274+00:00"
+    }
+   ],
+   "id": "3f9fadc5a11b452ba97e900f301a6063",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:35.118950+00:00",
+   "publishedAt": "2026-11-22T15:15:35.118950+00:00"
+  },
+  "d93e6e129ab74f92895389d82c50a6e6": {
+   "name": "王吉螺仔摊",
+   "province": "福建",
+   "city": "泉州",
+   "address": "石狮市新华路88号",
+   "note": "视频拍到石狮现场，评论点名王吉。泉州晚报和高德商户页均给新华路88号。较早的携程条目写78号，但同名、同一电话，采用高德和泉州晚报一致的88号。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 118.63085,
+    "latitude": 24.736606,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFHELJV6"
+   },
+   "addressEvidence": {
+    "excerpt": "泉州晚报石狮美食指南列王吉螺仔摊，招牌长钉螺，新华路88号。",
+    "url": "https://www.qzwb.com/gb/content/2021-02/04/content_7075799.htm",
+    "checkedAt": "2026-11-22T10:36:47.602965+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1HT421i777",
+     "identity": {
+      "excerpt": "4秒字幕福建石狮，随后在热闹的海鲜排档就餐与吃螺，121–136秒现场可见沿街桌席；同片评论 #reply223095139440 及 #reply237065660960 点名王吉。",
+      "url": "https://www.bilibili.com/video/BV1HT421i777/?t=4",
+      "checkedAt": "2026-11-22T10:36:47.603007+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "王吉螺仔摊",
+     "province": "福建",
+     "city": "泉州",
+     "address": "石狮市新华路88号",
+     "note": "视频拍到石狮现场，评论点名王吉。泉州晚报和高德商户页均给新华路88号。较早的携程条目写78号，但同名、同一电话，采用高德和泉州晚报一致的88号。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 118.63085,
+      "latitude": 24.736606,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFHELJV6"
+     },
+     "addressEvidence": {
+      "excerpt": "泉州晚报石狮美食指南列王吉螺仔摊，招牌长钉螺，新华路88号。",
+      "url": "https://www.qzwb.com/gb/content/2021-02/04/content_7075799.htm",
+      "checkedAt": "2026-11-22T10:36:47.602965+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1HT421i777",
+       "identity": {
+        "excerpt": "4秒字幕福建石狮，随后在热闹的海鲜排档就餐与吃螺，121–136秒现场可见沿街桌席；同片评论 #reply223095139440 及 #reply237065660960 点名王吉。",
+        "url": "https://www.bilibili.com/video/BV1HT421i777/?t=4",
+        "checkedAt": "2026-11-22T10:36:47.603007+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "d93e6e129ab74f92895389d82c50a6e6",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:36:47.654481+00:00"
+    }
+   ],
+   "id": "d93e6e129ab74f92895389d82c50a6e6",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:36.029841+00:00",
+   "publishedAt": "2026-11-22T15:15:36.029841+00:00"
+  },
+  "ec33c66cfe754f7987848ec2c0d35447": {
+   "name": "盛记大排档（中环）",
+   "province": "香港",
+   "city": "香港",
+   "address": "香港特别行政区中西区中环士丹利街82号地铺及对出档位",
+   "note": "街边持牌档位，地图指示同名食肆点。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 114.1544578,
+    "latitude": 22.2836203,
+    "system": "WGS84",
+    "precision": "shop",
+    "url": "https://restaurantguru.com/Sing-Kee-Hong-Kong-2"
+   },
+   "addressEvidence": {
+    "excerpt": "OpenRice列盛记中环士丹利街82号地铺；同地址的Restaurant Guru商户页地理资料和Google导航目标一致。",
+    "url": "https://www.openrice.com/zh/hongkong/r-%E7%9B%9B%E8%A8%98-%E4%B8%AD%E7%92%B0-%E6%B8%AF%E5%BC%8F-r10580",
+    "checkedAt": "2026-11-22T10:39:08.345074+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV147421K7jd",
+     "identity": {
+      "excerpt": "12秒字幕直报盛记大排档，20秒绿色棚下露天炒档字幕再现盛记，32秒盘缘有店字；评论也称盛记。",
+      "url": "https://www.bilibili.com/video/BV147421K7jd/?t=12",
+      "checkedAt": "2026-11-22T10:39:08.345108+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "盛记大排档（中环）",
+     "province": "香港",
+     "city": "香港",
+     "address": "香港特别行政区中西区中环士丹利街82号地铺及对出档位",
+     "note": "街边持牌档位，地图指示同名食肆点。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 114.1544578,
+      "latitude": 22.2836203,
+      "system": "WGS84",
+      "precision": "shop",
+      "url": "https://restaurantguru.com/Sing-Kee-Hong-Kong-2"
+     },
+     "addressEvidence": {
+      "excerpt": "OpenRice列盛记中环士丹利街82号地铺；同地址的Restaurant Guru商户页地理资料和Google导航目标一致。",
+      "url": "https://www.openrice.com/zh/hongkong/r-%E7%9B%9B%E8%A8%98-%E4%B8%AD%E7%92%B0-%E6%B8%AF%E5%BC%8F-r10580",
+      "checkedAt": "2026-11-22T10:39:08.345074+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV147421K7jd",
+       "identity": {
+        "excerpt": "12秒字幕直报盛记大排档，20秒绿色棚下露天炒档字幕再现盛记，32秒盘缘有店字；评论也称盛记。",
+        "url": "https://www.bilibili.com/video/BV147421K7jd/?t=12",
+        "checkedAt": "2026-11-22T10:39:08.345108+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "ec33c66cfe754f7987848ec2c0d35447",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:39:08.380801+00:00"
+    }
+   ],
+   "id": "ec33c66cfe754f7987848ec2c0d35447",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:36.928439+00:00",
+   "publishedAt": "2026-11-22T15:15:36.928439+00:00"
+  },
+  "42a56aa0b25e46088e716d1d071efa5b": {
+   "name": "伟伟羊杂馆",
+   "province": "山西",
+   "city": "大同",
+   "address": "山西省大同市云冈区新胜街道迎新街，校南怡园东南侧约100米",
+   "note": "店铺地图点，公开资料未列门牌号。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 113.173899,
+    "latitude": 40.027102,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://map.360.cn/?pid=c8f31b40ae61f5af"
+   },
+   "addressEvidence": {
+    "excerpt": "同名餐饮名录列迎新街校南怡园东南侧约100米；360地图同名同街道商户卡给出门店经纬度。",
+    "url": "https://11xxw.cn/newsinfo-4029.html",
+    "checkedAt": "2026-11-22T10:39:08.649772+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1qZ421b7iL",
+     "identity": {
+      "excerpt": "4秒街边红底羊杂招牌和贴福字的玻璃挡棚，12秒红汤羊杂；视频评论 #reply212751473456、#reply212732029104、#reply251969564081 提到伟伟羊杂馆、校南街和新胜二小。",
+      "url": "https://www.bilibili.com/video/BV1qZ421b7iL/?t=4",
+      "checkedAt": "2026-11-22T10:39:08.649802+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "伟伟羊杂馆",
+     "province": "山西",
+     "city": "大同",
+     "address": "山西省大同市云冈区新胜街道迎新街，校南怡园东南侧约100米",
+     "note": "店铺地图点，公开资料未列门牌号。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 113.173899,
+      "latitude": 40.027102,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=c8f31b40ae61f5af"
+     },
+     "addressEvidence": {
+      "excerpt": "同名餐饮名录列迎新街校南怡园东南侧约100米；360地图同名同街道商户卡给出门店经纬度。",
+      "url": "https://11xxw.cn/newsinfo-4029.html",
+      "checkedAt": "2026-11-22T10:39:08.649772+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1qZ421b7iL",
+       "identity": {
+        "excerpt": "4秒街边红底羊杂招牌和贴福字的玻璃挡棚，12秒红汤羊杂；视频评论 #reply212751473456、#reply212732029104、#reply251969564081 提到伟伟羊杂馆、校南街和新胜二小。",
+        "url": "https://www.bilibili.com/video/BV1qZ421b7iL/?t=4",
+        "checkedAt": "2026-11-22T10:39:08.649802+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "42a56aa0b25e46088e716d1d071efa5b",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:39:08.680548+00:00"
+    }
+   ],
+   "id": "42a56aa0b25e46088e716d1d071efa5b",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:37.818204+00:00",
+   "publishedAt": "2026-11-22T15:15:37.818204+00:00"
+  },
+  "8aec4541c1ab411cbfcdf3981a936fd1": {
+   "name": "黎锅盔（吉庆巷店）",
+   "province": "四川",
+   "city": "南充",
+   "address": "四川省南充市顺庆区吉庆巷47号（部分旧资料记49号）",
+   "note": "本片后段米粉店另行核查。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.090877,
+    "latitude": 30.78986,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://map.360.cn/?pid=1a2f4c1e4b524927"
+   },
+   "addressEvidence": {
+    "excerpt": "实地报道点名吉庆巷黎锅盔。360地图同名黎锅盔（油茶）记吉庆巷47号及门店点；旧资料门牌相邻。",
+    "url": "https://k.sina.cn/article_6444311393_1801c6361001007c91.html",
+    "checkedAt": "2026-11-22T10:39:08.924441+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1H1421q7im",
+     "identity": {
+      "excerpt": "10至11秒的黄底原片店招写黎鍋盔，12至14秒在该店窗口买锅盔。",
+      "url": "https://www.bilibili.com/video/BV1H1421q7im/?t=11",
+      "checkedAt": "2026-11-22T10:39:08.924471+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "黎锅盔（吉庆巷店）",
+     "province": "四川",
+     "city": "南充",
+     "address": "四川省南充市顺庆区吉庆巷47号（部分旧资料记49号）",
+     "note": "本片后段米粉店另行核查。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.090877,
+      "latitude": 30.78986,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=1a2f4c1e4b524927"
+     },
+     "addressEvidence": {
+      "excerpt": "实地报道点名吉庆巷黎锅盔。360地图同名黎锅盔（油茶）记吉庆巷47号及门店点；旧资料门牌相邻。",
+      "url": "https://k.sina.cn/article_6444311393_1801c6361001007c91.html",
+      "checkedAt": "2026-11-22T10:39:08.924441+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1H1421q7im",
+       "identity": {
+        "excerpt": "10至11秒的黄底原片店招写黎鍋盔，12至14秒在该店窗口买锅盔。",
+        "url": "https://www.bilibili.com/video/BV1H1421q7im/?t=11",
+        "checkedAt": "2026-11-22T10:39:08.924471+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "8aec4541c1ab411cbfcdf3981a936fd1",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:39:08.951423+00:00"
+    }
+   ],
+   "id": "8aec4541c1ab411cbfcdf3981a936fd1",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:38.692336+00:00",
+   "publishedAt": "2026-11-22T15:15:38.692336+00:00"
+  },
+  "77b5c49c15ab493fa00b2d5f721cd8a6": {
+   "name": "羲之朝阳糁馆总店",
+   "province": "山东省",
+   "city": "临沂市",
+   "address": "山东省临沂市兰山区沂州路与兰山路交叉口南50米路西",
+   "note": "2023年大众网的沂州路总店侧面照片与原片夜间排队场景的门面结构相同。",
+   "locationStatus": "current",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 118.349506,
+    "latitude": 35.070398,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFHRT02O"
+   },
+   "addressEvidence": {
+    "excerpt": "高德列羲之朝阳糁馆总店位于沂州路与兰山路交汇处向南50米路西，并给出门店经纬度。",
+    "url": "https://www.amap.com/place/B0FFHRT02O",
+    "checkedAt": "2026-11-22T10:39:09.171731+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Pj421R7Mf",
+     "identity": {
+      "excerpt": "20–24秒深棕圆柱、浅灰柱础、台阶、黑灰砖墙和深色门窗的相对位置与大众网总店外景照片吻合。https://linyi.dzwww.com/tyyl/202312/t20231209_13289432.htm",
+      "url": "https://www.bilibili.com/video/BV1Pj421R7Mf/?t=20",
+      "checkedAt": "2026-11-22T10:39:09.171753+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "羲之朝阳糁馆总店",
+     "province": "山东省",
+     "city": "临沂市",
+     "address": "山东省临沂市兰山区沂州路与兰山路交叉口南50米路西",
+     "note": "2023年大众网的沂州路总店侧面照片与原片夜间排队场景的门面结构相同。",
+     "locationStatus": "current",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 118.349506,
+      "latitude": 35.070398,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFHRT02O"
+     },
+     "addressEvidence": {
+      "excerpt": "高德列羲之朝阳糁馆总店位于沂州路与兰山路交汇处向南50米路西，并给出门店经纬度。",
+      "url": "https://www.amap.com/place/B0FFHRT02O",
+      "checkedAt": "2026-11-22T10:39:09.171731+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Pj421R7Mf",
+       "identity": {
+        "excerpt": "20–24秒深棕圆柱、浅灰柱础、台阶、黑灰砖墙和深色门窗的相对位置与大众网总店外景照片吻合。https://linyi.dzwww.com/tyyl/202312/t20231209_13289432.htm",
+        "url": "https://www.bilibili.com/video/BV1Pj421R7Mf/?t=20",
+        "checkedAt": "2026-11-22T10:39:09.171753+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "77b5c49c15ab493fa00b2d5f721cd8a6",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:39:09.204156+00:00"
+    }
+   ],
+   "id": "77b5c49c15ab493fa00b2d5f721cd8a6",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:39.545978+00:00",
+   "publishedAt": "2026-11-22T15:15:39.545978+00:00"
+  },
+  "31c665ab2751461e9fff3fa72b1ce9ad": {
+   "name": "兰兰夜宵（龙井店）",
+   "province": "四川",
+   "city": "自贡",
+   "address": "四川省自贡市龙井路65号",
+   "note": "按同店携程门牌及导航点记录拍摄时地址。360公开卡的门牌不同。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 104.789555,
+    "latitude": 29.3644091,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/575/16275091.html"
+   },
+   "addressEvidence": {
+    "excerpt": "同名同分店页面记东兴寺街道龙井路65号，详情中的百度导航参数明确为BD09，29.3644091,104.789555。同期现场探访也记65号，见 https://i.ifeng.com/c/8XPzmQMjtQj 。",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/575/16275091.html",
+    "checkedAt": "2026-11-22T10:53:06.429716+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1VdHdebEV8",
+     "identity": {
+      "excerpt": "271–276秒玻璃门字样为兰兰夜宵，门头电话15808229858，入口标出营业时段。携程餐厅和同期现场探访皆列同一家龙井店。",
+      "url": "https://www.bilibili.com/video/BV1VdHdebEV8/?t=276",
+      "checkedAt": "2026-11-22T10:53:06.429738+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "兰兰夜宵（龙井店）",
+     "province": "四川",
+     "city": "自贡",
+     "address": "四川省自贡市龙井路65号",
+     "note": "按同店携程门牌及导航点记录拍摄时地址。360公开卡的门牌不同。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 104.789555,
+      "latitude": 29.3644091,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/575/16275091.html"
+     },
+     "addressEvidence": {
+      "excerpt": "同名同分店页面记东兴寺街道龙井路65号，详情中的百度导航参数明确为BD09，29.3644091,104.789555。同期现场探访也记65号，见 https://i.ifeng.com/c/8XPzmQMjtQj 。",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/575/16275091.html",
+      "checkedAt": "2026-11-22T10:53:06.429716+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1VdHdebEV8",
+       "identity": {
+        "excerpt": "271–276秒玻璃门字样为兰兰夜宵，门头电话15808229858，入口标出营业时段。携程餐厅和同期现场探访皆列同一家龙井店。",
+        "url": "https://www.bilibili.com/video/BV1VdHdebEV8/?t=276",
+        "checkedAt": "2026-11-22T10:53:06.429738+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "31c665ab2751461e9fff3fa72b1ce9ad",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:53:06.452821+00:00"
+    }
+   ],
+   "id": "31c665ab2751461e9fff3fa72b1ce9ad",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:40.359431+00:00",
+   "publishedAt": "2026-11-22T15:15:40.359431+00:00"
+  },
+  "54908d4f7d2448c792e9269c0cb003de": {
+   "name": "巫山乡村铁板烧（章家湾店）",
+   "province": "重庆",
+   "city": "重庆",
+   "address": "重庆市巫山县高唐街道净坛二路250号",
+   "note": "此点标示门店所在连排底商建筑。250号以原片门牌及文旅公示为准。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 109.879916,
+    "latitude": 31.082529,
+    "system": "GCJ-02",
+    "precision": "building",
+    "url": "https://map.360.cn/?pid=d0e4c00d7660c553"
+   },
+   "addressEvidence": {
+    "excerpt": "2025年重庆市文旅委名单列巫山乡村铁板烧、高唐街道章家湾250号。地图同名商户标净坛二路246号；同一排相邻鱼香阁的商户页列252号并给出相距约12米的地图点，因此以建筑级记录。",
+    "url": "https://whlyw.cq.gov.cn/zwxx_221/bmdt/tzgg/202505/P020250530603313691848.pdf",
+    "checkedAt": "2026-11-22T10:53:06.655430+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1em421u7PQ",
+     "identity": {
+      "excerpt": "12秒见相邻两铺同楼同排招牌，左铺电话15320626881对应公开餐饮资料所列章家湾鱼香阁。20秒目标铺招牌和蓝色净坛二路250号门牌同框。对照 https://www.sohu.com/a/356788647_120214174 和 https://pk.trip.com/restaurant/china/wushan-county/detail/restaurant-154341206/ 。",
+      "url": "https://www.bilibili.com/video/BV1em421u7PQ/?t=20",
+      "checkedAt": "2026-11-22T10:53:06.655453+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "巫山乡村铁板烧（章家湾店）",
+     "province": "重庆",
+     "city": "重庆",
+     "address": "重庆市巫山县高唐街道净坛二路250号",
+     "note": "此点标示门店所在连排底商建筑。250号以原片门牌及文旅公示为准。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 109.879916,
+      "latitude": 31.082529,
+      "system": "GCJ-02",
+      "precision": "building",
+      "url": "https://map.360.cn/?pid=d0e4c00d7660c553"
+     },
+     "addressEvidence": {
+      "excerpt": "2025年重庆市文旅委名单列巫山乡村铁板烧、高唐街道章家湾250号。地图同名商户标净坛二路246号；同一排相邻鱼香阁的商户页列252号并给出相距约12米的地图点，因此以建筑级记录。",
+      "url": "https://whlyw.cq.gov.cn/zwxx_221/bmdt/tzgg/202505/P020250530603313691848.pdf",
+      "checkedAt": "2026-11-22T10:53:06.655430+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1em421u7PQ",
+       "identity": {
+        "excerpt": "12秒见相邻两铺同楼同排招牌，左铺电话15320626881对应公开餐饮资料所列章家湾鱼香阁。20秒目标铺招牌和蓝色净坛二路250号门牌同框。对照 https://www.sohu.com/a/356788647_120214174 和 https://pk.trip.com/restaurant/china/wushan-county/detail/restaurant-154341206/ 。",
+        "url": "https://www.bilibili.com/video/BV1em421u7PQ/?t=20",
+        "checkedAt": "2026-11-22T10:53:06.655453+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "54908d4f7d2448c792e9269c0cb003de",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:53:06.678390+00:00"
+    }
+   ],
+   "id": "54908d4f7d2448c792e9269c0cb003de",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:41.210585+00:00",
+   "publishedAt": "2026-11-22T15:15:41.210585+00:00"
+  },
+  "97e7725644164a04806d9a6dd73b9a18": {
+   "name": "王兵桥头辣子鸡",
+   "province": "山东",
+   "city": "枣庄",
+   "address": "山东省枣庄市薛城区永兴路与德仁南路交叉口东420米",
+   "note": "公开商户页以交叉口距离标址，未查到数字门牌。坐标取同名商户页所嵌百度地图的商户标记。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 117.302819,
+    "latitude": 34.798613,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://api.map.baidu.com/staticimage?center=117.302819%2C34.798613&height=255&markers=117.302819%2C34.798613&width=384&zoom=19"
+   },
+   "addressEvidence": {
+    "excerpt": "王兵桥头辣子鸡商户页列永兴路与德仁南路交叉口东420米，并嵌入以该商户为标记的百度静态地图。",
+    "url": "https://haoweizhi.com/xuechengqu/canyinmeishi/gbg6vaoh262x5chf.html",
+    "checkedAt": "2026-11-22T10:55:14.564115+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1er421w7m9",
+     "identity": {
+      "excerpt": "8秒红底招牌可辨「王兵桥」及「真空包装」，入口悬红灯笼；原片缓存评论与另一条独立探店标题均给出王兵桥头辣子鸡全名。",
+      "url": "https://www.bilibili.com/video/BV1er421w7m9/?t=8",
+      "checkedAt": "2026-11-22T10:55:14.564135+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "王兵桥头辣子鸡",
+     "province": "山东",
+     "city": "枣庄",
+     "address": "山东省枣庄市薛城区永兴路与德仁南路交叉口东420米",
+     "note": "公开商户页以交叉口距离标址，未查到数字门牌。坐标取同名商户页所嵌百度地图的商户标记。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 117.302819,
+      "latitude": 34.798613,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://api.map.baidu.com/staticimage?center=117.302819%2C34.798613&height=255&markers=117.302819%2C34.798613&width=384&zoom=19"
+     },
+     "addressEvidence": {
+      "excerpt": "王兵桥头辣子鸡商户页列永兴路与德仁南路交叉口东420米，并嵌入以该商户为标记的百度静态地图。",
+      "url": "https://haoweizhi.com/xuechengqu/canyinmeishi/gbg6vaoh262x5chf.html",
+      "checkedAt": "2026-11-22T10:55:14.564115+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1er421w7m9",
+       "identity": {
+        "excerpt": "8秒红底招牌可辨「王兵桥」及「真空包装」，入口悬红灯笼；原片缓存评论与另一条独立探店标题均给出王兵桥头辣子鸡全名。",
+        "url": "https://www.bilibili.com/video/BV1er421w7m9/?t=8",
+        "checkedAt": "2026-11-22T10:55:14.564135+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "97e7725644164a04806d9a6dd73b9a18",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:55:14.587744+00:00"
+    }
+   ],
+   "id": "97e7725644164a04806d9a6dd73b9a18",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:42.056628+00:00",
+   "publishedAt": "2026-11-22T15:15:42.056628+00:00"
+  },
+  "a682a817cdb94daca1097e2797d71077": {
+   "name": "宝妈蛋包洋芋（福建商务港店）",
+   "province": "贵州",
+   "city": "贵阳",
+   "address": "贵州省贵阳市云岩区勇烈路南侧4号（卓诗尼对面）",
+   "note": "去哪儿称勇烈路店。高德以福建商务港店标记同路摊位，门牌按高德商户页。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.712843,
+    "latitude": 26.581137,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0K14U3NN6"
+   },
+   "addressEvidence": {
+    "excerpt": "高德商户详情列宝妈蛋包洋芋(福建商务港店)、勇烈路南侧4号卓诗尼对面，并公布门店坐标。",
+    "url": "https://www.amap.com/place/B0K14U3NN6",
+    "checkedAt": "2026-11-22T10:55:14.807342+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV14H4y1c72y",
+     "identity": {
+      "excerpt": "91秒拍到黄色红字的蛋包洋芋窗口和特色卷粉、炒洋芋餐牌；原片缓存评论指向喷水池勇烈路，去哪儿同路列宝妈蛋包洋芋（勇烈路店）。",
+      "url": "https://www.bilibili.com/video/BV14H4y1c72y/?t=91",
+      "checkedAt": "2026-11-22T10:55:14.807363+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "宝妈蛋包洋芋（福建商务港店）",
+     "province": "贵州",
+     "city": "贵阳",
+     "address": "贵州省贵阳市云岩区勇烈路南侧4号（卓诗尼对面）",
+     "note": "去哪儿称勇烈路店。高德以福建商务港店标记同路摊位，门牌按高德商户页。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.712843,
+      "latitude": 26.581137,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0K14U3NN6"
+     },
+     "addressEvidence": {
+      "excerpt": "高德商户详情列宝妈蛋包洋芋(福建商务港店)、勇烈路南侧4号卓诗尼对面，并公布门店坐标。",
+      "url": "https://www.amap.com/place/B0K14U3NN6",
+      "checkedAt": "2026-11-22T10:55:14.807342+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV14H4y1c72y",
+       "identity": {
+        "excerpt": "91秒拍到黄色红字的蛋包洋芋窗口和特色卷粉、炒洋芋餐牌；原片缓存评论指向喷水池勇烈路，去哪儿同路列宝妈蛋包洋芋（勇烈路店）。",
+        "url": "https://www.bilibili.com/video/BV14H4y1c72y/?t=91",
+        "checkedAt": "2026-11-22T10:55:14.807363+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a682a817cdb94daca1097e2797d71077",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:55:14.834122+00:00"
+    }
+   ],
+   "id": "a682a817cdb94daca1097e2797d71077",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:42.939738+00:00",
+   "publishedAt": "2026-11-22T15:15:42.939738+00:00"
+  },
+  "56e2ef228bfe4ff287f1af81ca2f80db": {
+   "name": "鱼市 Fish Market（阿那亚剧场店旧址）",
+   "province": "河北",
+   "city": "秦皇岛",
+   "address": "河北省秦皇岛市昌黎县阿那亚社区六期文创小镇21号楼底商",
+   "note": "历史探访点。2026年11月17日园区客服向红星新闻确认暂停营业。",
+   "locationStatus": "closed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 119.323751,
+    "latitude": 39.651551,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2154880/130242348.html"
+   },
+   "addressEvidence": {
+    "excerpt": "携程同门店列六期文创小镇21号楼底商并提供BD09导航点。园区公开配套攻略明确区分21号楼剧场店和安澜酒店东侧门店。",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2154880/130242348.html",
+    "checkedAt": "2026-11-22T10:56:39.232478+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1o9sE6LEU1",
+     "identity": {
+      "excerpt": "同集消费859.65元。原片12–16秒可见玻璃活鲜柜、白色细条墙砖、墙体退台处的暖色灯带；36–40秒可见外摆区与深灰门脸凸出的平直雨檐。与鱼市建筑实拍结构吻合 https://traceimage.cn/project/qinhuangdao-aranya-fish-market/ 。同一笔消费的后续报道直接指剧场店 https://post.smzdm.com/p/ae652e5m/ ，红星新闻核实涉事门店暂停营业 https://weibo.com/2/detail/5366303414290440 。",
+      "url": "https://www.bilibili.com/video/BV1o9sE6LEU1/?t=36",
+      "checkedAt": "2026-11-22T10:56:39.232500+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "鱼市 Fish Market（阿那亚剧场店旧址）",
+     "province": "河北",
+     "city": "秦皇岛",
+     "address": "河北省秦皇岛市昌黎县阿那亚社区六期文创小镇21号楼底商",
+     "note": "历史探访点。2026年11月17日园区客服向红星新闻确认暂停营业。",
+     "locationStatus": "closed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 119.323751,
+      "latitude": 39.651551,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2154880/130242348.html"
+     },
+     "addressEvidence": {
+      "excerpt": "携程同门店列六期文创小镇21号楼底商并提供BD09导航点。园区公开配套攻略明确区分21号楼剧场店和安澜酒店东侧门店。",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/2154880/130242348.html",
+      "checkedAt": "2026-11-22T10:56:39.232478+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1o9sE6LEU1",
+       "identity": {
+        "excerpt": "同集消费859.65元。原片12–16秒可见玻璃活鲜柜、白色细条墙砖、墙体退台处的暖色灯带；36–40秒可见外摆区与深灰门脸凸出的平直雨檐。与鱼市建筑实拍结构吻合 https://traceimage.cn/project/qinhuangdao-aranya-fish-market/ 。同一笔消费的后续报道直接指剧场店 https://post.smzdm.com/p/ae652e5m/ ，红星新闻核实涉事门店暂停营业 https://weibo.com/2/detail/5366303414290440 。",
+        "url": "https://www.bilibili.com/video/BV1o9sE6LEU1/?t=36",
+        "checkedAt": "2026-11-22T10:56:39.232500+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "56e2ef228bfe4ff287f1af81ca2f80db",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:56:39.254671+00:00"
+    }
+   ],
+   "id": "56e2ef228bfe4ff287f1af81ca2f80db",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:43.804091+00:00",
+   "publishedAt": "2026-11-22T15:15:43.804091+00:00"
+  },
+  "e602dd87b82f4729b3c739ac37da5989": {
+   "name": "权记麻桥鹅乸肉饭店（漠江路店）",
+   "province": "广东",
+   "city": "阳江",
+   "address": "广东省阳江市江城区漠江路92号",
+   "note": "百度结果是同址门牌建筑点；门店身份来自原片评论和独立探店，漠江路92号另有阳江市流行音乐协会五楼会址记录。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 111.983636,
+    "latitude": 21.865968,
+    "system": "BD-09",
+    "precision": "building",
+    "url": "https://map.baidu.com/mobile/webapp/place/list/qt=s&wd=%E6%BC%A0%E6%B1%9F%E8%B7%AF92%E5%8F%B7/vt=map"
+   },
+   "addressEvidence": {
+    "excerpt": "独立探店列权记麻桥鹅乸肉饭店（漠江路店）和阳江市江城区漠江路92号；百度地址记录标记精确门牌，原始 BD-09MC 点 12466097,2479384。",
+    "url": "https://www.youtube.com/watch?v=1sTqT8Ci6oA",
+    "checkedAt": "2026-11-22T10:58:37.046190+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV15mdoYYEyX",
+     "identity": {
+      "excerpt": "原片8–20秒拍到格栅吊顶、木桌和玻璃明档。原片评论回复 260511438352 点明权记麻桥鹅乸肉饭店（漠江路店）；独立探店在说明列同名分店和漠江路92号。",
+      "url": "https://www.bilibili.com/video/BV15mdoYYEyX/?t=8",
+      "checkedAt": "2026-11-22T10:58:37.046210+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "权记麻桥鹅乸肉饭店（漠江路店）",
+     "province": "广东",
+     "city": "阳江",
+     "address": "广东省阳江市江城区漠江路92号",
+     "note": "百度结果是同址门牌建筑点；门店身份来自原片评论和独立探店，漠江路92号另有阳江市流行音乐协会五楼会址记录。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 111.983636,
+      "latitude": 21.865968,
+      "system": "BD-09",
+      "precision": "building",
+      "url": "https://map.baidu.com/mobile/webapp/place/list/qt=s&wd=%E6%BC%A0%E6%B1%9F%E8%B7%AF92%E5%8F%B7/vt=map"
+     },
+     "addressEvidence": {
+      "excerpt": "独立探店列权记麻桥鹅乸肉饭店（漠江路店）和阳江市江城区漠江路92号；百度地址记录标记精确门牌，原始 BD-09MC 点 12466097,2479384。",
+      "url": "https://www.youtube.com/watch?v=1sTqT8Ci6oA",
+      "checkedAt": "2026-11-22T10:58:37.046190+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV15mdoYYEyX",
+       "identity": {
+        "excerpt": "原片8–20秒拍到格栅吊顶、木桌和玻璃明档。原片评论回复 260511438352 点明权记麻桥鹅乸肉饭店（漠江路店）；独立探店在说明列同名分店和漠江路92号。",
+        "url": "https://www.bilibili.com/video/BV15mdoYYEyX/?t=8",
+        "checkedAt": "2026-11-22T10:58:37.046210+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "e602dd87b82f4729b3c739ac37da5989",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:58:37.068105+00:00"
+    }
+   ],
+   "id": "e602dd87b82f4729b3c739ac37da5989",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:44.661976+00:00",
+   "publishedAt": "2026-11-22T15:15:44.661976+00:00"
+  },
+  "cdfd9e8b0ffb4918919709dc05b4f3cd": {
+   "name": "老王家驴肉甩饼（凤台店）",
+   "province": "山西",
+   "city": "晋城",
+   "address": "山西省晋城市城区太行北路泽州县教师进修学校街面房6",
+   "note": "沿用百度商户地址中的街面房编号6。 百度商户 UID 3e6f5e77b306872a00ec01d2。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 112.867446,
+    "latitude": 35.504575,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/list/qt=s&wd=%E6%99%8B%E5%9F%8E%E8%80%81%E7%8E%8B%E5%AE%B6/vt=map"
+   },
+   "addressEvidence": {
+    "excerpt": "百度商户名为老王家驴肉甩饼（凤台店），地址为城区太行北路泽州县教师进修学校街面房6，UID 3e6f5e77b306872a00ec01d2，原始 BD-09MC 商户点 12564483.34,4207618.09。",
+    "url": "https://map.baidu.com/mobile/webapp/place/list/qt=s&wd=%E6%99%8B%E5%9F%8E%E8%80%81%E7%8E%8B%E5%AE%B6/vt=map",
+    "checkedAt": "2026-11-22T10:58:37.284762+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1zmrqBgEv4",
+     "identity": {
+      "excerpt": "32秒菜单原图可见老王家、老字号，板肠汤及驴肉汤各25元一碗。原片评论 321130271872 标老王家驴肉甩饼（凤台店），与百度商户记录同名同分店。",
+      "url": "https://www.bilibili.com/video/BV1zmrqBgEv4/?t=32",
+      "checkedAt": "2026-11-22T10:58:37.284783+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "老王家驴肉甩饼（凤台店）",
+     "province": "山西",
+     "city": "晋城",
+     "address": "山西省晋城市城区太行北路泽州县教师进修学校街面房6",
+     "note": "沿用百度商户地址中的街面房编号6。 百度商户 UID 3e6f5e77b306872a00ec01d2。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 112.867446,
+      "latitude": 35.504575,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/list/qt=s&wd=%E6%99%8B%E5%9F%8E%E8%80%81%E7%8E%8B%E5%AE%B6/vt=map"
+     },
+     "addressEvidence": {
+      "excerpt": "百度商户名为老王家驴肉甩饼（凤台店），地址为城区太行北路泽州县教师进修学校街面房6，UID 3e6f5e77b306872a00ec01d2，原始 BD-09MC 商户点 12564483.34,4207618.09。",
+      "url": "https://map.baidu.com/mobile/webapp/place/list/qt=s&wd=%E6%99%8B%E5%9F%8E%E8%80%81%E7%8E%8B%E5%AE%B6/vt=map",
+      "checkedAt": "2026-11-22T10:58:37.284762+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1zmrqBgEv4",
+       "identity": {
+        "excerpt": "32秒菜单原图可见老王家、老字号，板肠汤及驴肉汤各25元一碗。原片评论 321130271872 标老王家驴肉甩饼（凤台店），与百度商户记录同名同分店。",
+        "url": "https://www.bilibili.com/video/BV1zmrqBgEv4/?t=32",
+        "checkedAt": "2026-11-22T10:58:37.284783+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "cdfd9e8b0ffb4918919709dc05b4f3cd",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:58:37.308146+00:00"
+    }
+   ],
+   "id": "cdfd9e8b0ffb4918919709dc05b4f3cd",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:45.525900+00:00",
+   "publishedAt": "2026-11-22T15:15:45.525900+00:00"
+  },
+  "d65cef08e3134360b1298320e3cd397c": {
+   "name": "晓义烧烤（新安街店）",
+   "province": "辽宁",
+   "city": "丹东",
+   "address": "辽宁省丹东市元宝区新安街天增大厦东文化胡同内",
+   "note": "百度给出具体胡同和店级点。公开记录未核得店面的独立数字门牌。 百度商户 UID e5b5a0f168bb1209c72ba133。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 124.403726,
+    "latitude": 40.138613,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E4%B8%B9%E4%B8%9C%E5%B0%8F%E4%B9%89%E7%83%A7%E7%83%A4/vt%3Dmap"
+   },
+   "addressEvidence": {
+    "excerpt": "百度商户名为晓义烧烤（新安街店），地址为天增大厦东文化胡同内，UID e5b5a0f168bb1209c72ba133，原始 BD-09MC 商户点 13848710.12,4858302.32。",
+    "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E4%B8%B9%E4%B8%9C%E5%B0%8F%E4%B9%89%E7%83%A7%E7%83%A4/vt%3Dmap",
+    "checkedAt": "2026-11-22T10:58:37.527268+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1xNxHzSE3R",
+     "identity": {
+      "excerpt": "20秒原图是巷内烧烤摊，巷口远处可见超市入口；24秒见绿篷。原片评论 276550453329 说晓义（小义）烧烤在新玛特对面；百度确认写作晓义烧烤并标注天增大厦东文化胡同。",
+      "url": "https://www.bilibili.com/video/BV1xNxHzSE3R/?t=20",
+      "checkedAt": "2026-11-22T10:58:37.527289+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "晓义烧烤（新安街店）",
+     "province": "辽宁",
+     "city": "丹东",
+     "address": "辽宁省丹东市元宝区新安街天增大厦东文化胡同内",
+     "note": "百度给出具体胡同和店级点。公开记录未核得店面的独立数字门牌。 百度商户 UID e5b5a0f168bb1209c72ba133。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 124.403726,
+      "latitude": 40.138613,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E4%B8%B9%E4%B8%9C%E5%B0%8F%E4%B9%89%E7%83%A7%E7%83%A4/vt%3Dmap"
+     },
+     "addressEvidence": {
+      "excerpt": "百度商户名为晓义烧烤（新安街店），地址为天增大厦东文化胡同内，UID e5b5a0f168bb1209c72ba133，原始 BD-09MC 商户点 13848710.12,4858302.32。",
+      "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E4%B8%B9%E4%B8%9C%E5%B0%8F%E4%B9%89%E7%83%A7%E7%83%A4/vt%3Dmap",
+      "checkedAt": "2026-11-22T10:58:37.527268+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1xNxHzSE3R",
+       "identity": {
+        "excerpt": "20秒原图是巷内烧烤摊，巷口远处可见超市入口；24秒见绿篷。原片评论 276550453329 说晓义（小义）烧烤在新玛特对面；百度确认写作晓义烧烤并标注天增大厦东文化胡同。",
+        "url": "https://www.bilibili.com/video/BV1xNxHzSE3R/?t=20",
+        "checkedAt": "2026-11-22T10:58:37.527289+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "d65cef08e3134360b1298320e3cd397c",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:58:37.552598+00:00"
+    }
+   ],
+   "id": "d65cef08e3134360b1298320e3cd397c",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:46.414162+00:00",
+   "publishedAt": "2026-11-22T15:15:46.414162+00:00"
+  },
+  "cba5575db78149ee90fd602347425eb6": {
+   "name": "杜十八叔老牌牛料店",
+   "province": "广西",
+   "city": "玉林",
+   "address": "广西壮族自治区玉林市玉州区玉博大道榕木根钢材北侧约90米",
+   "note": "百度有店级点及相对门址。公开商户记录未列独立数字门牌。 视频身份由当地评论指认，携程附近商户名单可交叉确认同名店。 百度商户 UID 82fcb6b6e833763d00ff2d9f。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 110.131089,
+    "latitude": 22.620705,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E6%9D%9C%E5%8D%81%E5%85%AB%E5%8F%94%E7%89%9B%E6%96%99%E5%BA%97/vt%3Dmap"
+   },
+   "addressEvidence": {
+    "excerpt": "百度商户列表为杜十八叔老牌牛料店，玉博大道榕木根钢材北侧约90米，UID 82fcb6b6e833763d00ff2d9f，原始 BD-09MC 商户点 12259870.12,2569630.70。",
+    "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E6%9D%9C%E5%8D%81%E5%85%AB%E5%8F%94%E7%89%9B%E6%96%99%E5%BA%97/vt%3Dmap",
+    "checkedAt": "2026-11-22T10:58:37.777345+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1F65N6HE38",
+     "identity": {
+      "excerpt": "4–8秒拍到隔中央绿化带的橙红楼，12秒进室内。原片评论 321129176816 给出杜十八叔老牌牛料店、玉州区，百度同名商户与携程酒店的附近商户列表交叉印证店名；原画未露出可辨店招。",
+      "url": "https://www.bilibili.com/video/BV1F65N6HE38/?t=8",
+      "checkedAt": "2026-11-22T10:58:37.777368+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "杜十八叔老牌牛料店",
+     "province": "广西",
+     "city": "玉林",
+     "address": "广西壮族自治区玉林市玉州区玉博大道榕木根钢材北侧约90米",
+     "note": "百度有店级点及相对门址。公开商户记录未列独立数字门牌。 视频身份由当地评论指认，携程附近商户名单可交叉确认同名店。 百度商户 UID 82fcb6b6e833763d00ff2d9f。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 110.131089,
+      "latitude": 22.620705,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E6%9D%9C%E5%8D%81%E5%85%AB%E5%8F%94%E7%89%9B%E6%96%99%E5%BA%97/vt%3Dmap"
+     },
+     "addressEvidence": {
+      "excerpt": "百度商户列表为杜十八叔老牌牛料店，玉博大道榕木根钢材北侧约90米，UID 82fcb6b6e833763d00ff2d9f，原始 BD-09MC 商户点 12259870.12,2569630.70。",
+      "url": "https://map.baidu.com/mobile/webapp/place/list/qt%3Ds%26wd%3D%E6%9D%9C%E5%8D%81%E5%85%AB%E5%8F%94%E7%89%9B%E6%96%99%E5%BA%97/vt%3Dmap",
+      "checkedAt": "2026-11-22T10:58:37.777345+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1F65N6HE38",
+       "identity": {
+        "excerpt": "4–8秒拍到隔中央绿化带的橙红楼，12秒进室内。原片评论 321129176816 给出杜十八叔老牌牛料店、玉州区，百度同名商户与携程酒店的附近商户列表交叉印证店名；原画未露出可辨店招。",
+        "url": "https://www.bilibili.com/video/BV1F65N6HE38/?t=8",
+        "checkedAt": "2026-11-22T10:58:37.777368+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "cba5575db78149ee90fd602347425eb6",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:58:37.803646+00:00"
+    }
+   ],
+   "id": "cba5575db78149ee90fd602347425eb6",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:22:44.155034+00:00",
+   "publishedAt": "2026-11-22T15:22:44.155034+00:00"
+  },
+  "f1a2402bc3b84bb2aec7a7c80bde3d0e": {
+   "name": "石鼓河堤牛庄",
+   "province": "广东",
+   "city": "茂名",
+   "address": "广东省茂名市高州市207国道13号",
+   "note": "百度地图商户点，门牌按地图原样记录。 百度商户 UID e6a74014874db1be4afd3fdf。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 110.784589,
+    "latitude": 21.814573,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=s&wd=%E9%AB%98%E5%B7%9E%E5%B8%82+%E6%B2%B3%E5%A0%A4%E7%89%9B%E8%82%89&ie=utf-8&newmap=1"
+   },
+   "addressEvidence": {
+    "excerpt": "实查页面为百度地图桌面站公开搜索响应（qt=s，关键词“高州市 河堤牛肉”）。原始字段 addr=广东省茂名市高州市207国道13号，uid=e6a74014874db1be4afd3fdf，geo 点 x=12332618.17、y=2473256.19（BD09MC 米制）。 提案经纬度换算为BD-09。",
+    "url": "https://map.baidu.com/?qt=s&wd=%E9%AB%98%E5%B7%9E%E5%B8%82+%E6%B2%B3%E5%A0%A4%E7%89%9B%E8%82%89&ie=utf-8&newmap=1",
+    "checkedAt": "2026-11-22T10:58:38.047712+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1YRQRYLEFT",
+     "identity": {
+      "excerpt": "补查21–23秒原片，22秒手持黄色菜单的抬头写有“石鼓河堤牛庄”，与地图商户全名一致。14秒字幕也提到经207国道。",
+      "url": "https://www.bilibili.com/video/BV1YRQRYLEFT/?t=22",
+      "checkedAt": "2026-11-22T10:58:38.047738+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "石鼓河堤牛庄",
+     "province": "广东",
+     "city": "茂名",
+     "address": "广东省茂名市高州市207国道13号",
+     "note": "百度地图商户点，门牌按地图原样记录。 百度商户 UID e6a74014874db1be4afd3fdf。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 110.784589,
+      "latitude": 21.814573,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=s&wd=%E9%AB%98%E5%B7%9E%E5%B8%82+%E6%B2%B3%E5%A0%A4%E7%89%9B%E8%82%89&ie=utf-8&newmap=1"
+     },
+     "addressEvidence": {
+      "excerpt": "实查页面为百度地图桌面站公开搜索响应（qt=s，关键词“高州市 河堤牛肉”）。原始字段 addr=广东省茂名市高州市207国道13号，uid=e6a74014874db1be4afd3fdf，geo 点 x=12332618.17、y=2473256.19（BD09MC 米制）。 提案经纬度换算为BD-09。",
+      "url": "https://map.baidu.com/?qt=s&wd=%E9%AB%98%E5%B7%9E%E5%B8%82+%E6%B2%B3%E5%A0%A4%E7%89%9B%E8%82%89&ie=utf-8&newmap=1",
+      "checkedAt": "2026-11-22T10:58:38.047712+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1YRQRYLEFT",
+       "identity": {
+        "excerpt": "补查21–23秒原片，22秒手持黄色菜单的抬头写有“石鼓河堤牛庄”，与地图商户全名一致。14秒字幕也提到经207国道。",
+        "url": "https://www.bilibili.com/video/BV1YRQRYLEFT/?t=22",
+        "checkedAt": "2026-11-22T10:58:38.047738+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "f1a2402bc3b84bb2aec7a7c80bde3d0e",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:58:38.073466+00:00"
+    }
+   ],
+   "id": "f1a2402bc3b84bb2aec7a7c80bde3d0e",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:47.318745+00:00",
+   "publishedAt": "2026-11-22T15:15:47.318745+00:00"
+  },
+  "9583fd0a8cd1465998ebae6fb4148d76": {
+   "name": "豪老郑猪腰（宁德总店）",
+   "province": "福建",
+   "city": "宁德",
+   "address": "福建省宁德市蕉城区后岗开发区G3号103室",
+   "note": "后岗开发区的宁德总店。 百度商户 UID 1627ce91d3dbd4e69222e09e。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 119.549605,
+    "latitude": 26.641076,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=s&wd=%E5%AE%81%E5%BE%B7+%E8%B1%AA%E8%80%81%E9%83%91+%E7%8C%AA%E8%85%B0&ie=utf-8&newmap=1"
+   },
+   "addressEvidence": {
+    "excerpt": "实查页面为百度地图桌面站公开搜索响应（qt=s，关键词“宁德 豪老郑 猪腰”）。原始字段 addr=后岗开发区G3号103室，uid=1627ce91d3dbd4e69222e09e，geo 点 x=13308345.97、y=3059366.47（BD09MC 米制）。 提案经纬度换算为BD-09。",
+    "url": "https://map.baidu.com/?qt=s&wd=%E5%AE%81%E5%BE%B7+%E8%B1%AA%E8%80%81%E9%83%91+%E7%8C%AA%E8%85%B0&ie=utf-8&newmap=1",
+    "checkedAt": "2026-11-22T10:58:38.291823+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1SAK5efERZ",
+     "identity": {
+      "excerpt": "原片14–21秒可见店内黄色菜单、水台和店员称招牌为现煮鹿茸玛咖猪腰，评论两条独立指认豪老郑；其中一条明确指出后岗开发区 https://www.bilibili.com/video/BV1SAK5efERZ/#reply323583618960，另一条描述旁边的三个院子 https://www.bilibili.com/video/BV1SAK5efERZ/#reply254595141969。",
+      "url": "https://www.bilibili.com/video/BV1SAK5efERZ/?t=14",
+      "checkedAt": "2026-11-22T10:58:38.291866+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "豪老郑猪腰（宁德总店）",
+     "province": "福建",
+     "city": "宁德",
+     "address": "福建省宁德市蕉城区后岗开发区G3号103室",
+     "note": "后岗开发区的宁德总店。 百度商户 UID 1627ce91d3dbd4e69222e09e。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 119.549605,
+      "latitude": 26.641076,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=s&wd=%E5%AE%81%E5%BE%B7+%E8%B1%AA%E8%80%81%E9%83%91+%E7%8C%AA%E8%85%B0&ie=utf-8&newmap=1"
+     },
+     "addressEvidence": {
+      "excerpt": "实查页面为百度地图桌面站公开搜索响应（qt=s，关键词“宁德 豪老郑 猪腰”）。原始字段 addr=后岗开发区G3号103室，uid=1627ce91d3dbd4e69222e09e，geo 点 x=13308345.97、y=3059366.47（BD09MC 米制）。 提案经纬度换算为BD-09。",
+      "url": "https://map.baidu.com/?qt=s&wd=%E5%AE%81%E5%BE%B7+%E8%B1%AA%E8%80%81%E9%83%91+%E7%8C%AA%E8%85%B0&ie=utf-8&newmap=1",
+      "checkedAt": "2026-11-22T10:58:38.291823+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1SAK5efERZ",
+       "identity": {
+        "excerpt": "原片14–21秒可见店内黄色菜单、水台和店员称招牌为现煮鹿茸玛咖猪腰，评论两条独立指认豪老郑；其中一条明确指出后岗开发区 https://www.bilibili.com/video/BV1SAK5efERZ/#reply323583618960，另一条描述旁边的三个院子 https://www.bilibili.com/video/BV1SAK5efERZ/#reply254595141969。",
+        "url": "https://www.bilibili.com/video/BV1SAK5efERZ/?t=14",
+        "checkedAt": "2026-11-22T10:58:38.291866+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "9583fd0a8cd1465998ebae6fb4148d76",
+     "version": 1,
+     "updatedAt": "2026-11-22T10:58:38.318340+00:00"
+    }
+   ],
+   "id": "9583fd0a8cd1465998ebae6fb4148d76",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:48.209579+00:00",
+   "publishedAt": "2026-11-22T15:15:48.209579+00:00"
+  },
+  "4ba5a9fa334f413db62b49ac5e9169d0": {
+   "name": "老友记馄饨（惠龙新村店）",
+   "province": "江苏",
+   "city": "无锡",
+   "address": "江苏省无锡市梁溪区民干路惠龙新村D区门卫室对面",
+   "note": "商户坐标指向惠龙新村店。地图按门卫室对面的商铺标址，单独的数字门牌尚未核实。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 120.261669,
+    "latitude": 31.605978,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=37343044169c8ed523026289/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图移动版UID商户详情列老友记馄饨(惠龙新村店)，地址原文“梁溪区民干路惠龙新村D区门卫室对面”，UID 37343044169c8ed523026289，周边链接 nb_x=13387613.47、nb_y=3689100.57（BD09MC），与桌面搜索响应的 geo 一致。",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=37343044169c8ed523026289/",
+    "checkedAt": "2026-11-22T11:00:07.125346+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV15KSbYKEZS",
+     "identity": {
+      "excerpt": "原片5–8秒粉红招牌可见“友记美…”，14–19秒出现“菜饭8元、圆盅15元”的菜单，与2024年无锡独立探店所记老友记店名、8元现炒菜饭和15元脚圈圆盅对应 https://m.acfun.cn/v/?ac=44399089。百度地图以老友记美食(惠龙新村店)为关键词返回老友记馄饨(惠龙新村店)。",
+      "url": "https://www.bilibili.com/video/BV15KSbYKEZS/?t=15",
+      "checkedAt": "2026-11-22T11:00:07.125373+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "老友记馄饨（惠龙新村店）",
+     "province": "江苏",
+     "city": "无锡",
+     "address": "江苏省无锡市梁溪区民干路惠龙新村D区门卫室对面",
+     "note": "商户坐标指向惠龙新村店。地图按门卫室对面的商铺标址，单独的数字门牌尚未核实。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 120.261669,
+      "latitude": 31.605978,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=37343044169c8ed523026289/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图移动版UID商户详情列老友记馄饨(惠龙新村店)，地址原文“梁溪区民干路惠龙新村D区门卫室对面”，UID 37343044169c8ed523026289，周边链接 nb_x=13387613.47、nb_y=3689100.57（BD09MC），与桌面搜索响应的 geo 一致。",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=37343044169c8ed523026289/",
+      "checkedAt": "2026-11-22T11:00:07.125346+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV15KSbYKEZS",
+       "identity": {
+        "excerpt": "原片5–8秒粉红招牌可见“友记美…”，14–19秒出现“菜饭8元、圆盅15元”的菜单，与2024年无锡独立探店所记老友记店名、8元现炒菜饭和15元脚圈圆盅对应 https://m.acfun.cn/v/?ac=44399089。百度地图以老友记美食(惠龙新村店)为关键词返回老友记馄饨(惠龙新村店)。",
+        "url": "https://www.bilibili.com/video/BV15KSbYKEZS/?t=15",
+        "checkedAt": "2026-11-22T11:00:07.125373+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "4ba5a9fa334f413db62b49ac5e9169d0",
+     "version": 1,
+     "updatedAt": "2026-11-22T11:00:07.147942+00:00"
+    }
+   ],
+   "id": "4ba5a9fa334f413db62b49ac5e9169d0",
+   "version": 2,
+   "updatedAt": "2026-11-22T15:15:49.037722+00:00",
+   "publishedAt": "2026-11-22T15:15:49.037722+00:00"
+  },
+  "5392f3503ca74b7b906bc88b89a449e9": {
+   "name": "古槐街马武胡辣汤",
+   "province": "河南",
+   "city": "许昌",
+   "address": "河南省许昌市魏都区古槐街254号（当地早餐资料另记253号）",
+   "note": "两种门牌出处列同一商户电话，位置用高德同名门店点。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 113.825162,
+    "latitude": 34.025476,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFKPE1ZY"
+   },
+   "addressEvidence": {
+    "excerpt": "高德列古槐街254号，和许昌早餐名录的253号条目为同一商户电话15090268727。高德明确坐标34.025476,113.825162。",
+    "url": "https://www.amap.com/place/B0FFKPE1ZY",
+    "checkedAt": "2026-11-23T04:43:57.342886+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Wm3S6CEy2",
+     "identity": {
+      "excerpt": "39–46秒转入红招牌胡辣汤窗口，42秒门口红板写胡辣汤及7元，随后买水煎包。原片评论 #reply320904994544 按顺序点名古槐街店、灯塔饭店和十三碗。",
+      "url": "https://www.bilibili.com/video/BV1Wm3S6CEy2/?t=42",
+      "checkedAt": "2026-11-23T04:43:57.342922+00:00"
+     }
+    }
+   ],
+   "status": "withdrawn",
+   "history": [
+    {
+     "name": "古槐街马武胡辣汤",
+     "province": "河南",
+     "city": "许昌",
+     "address": "河南省许昌市魏都区古槐街254号（当地早餐资料另记253号）",
+     "note": "两种门牌出处列同一商户电话，位置用高德同名门店点。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 113.825162,
+      "latitude": 34.025476,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFKPE1ZY"
+     },
+     "addressEvidence": {
+      "excerpt": "高德列古槐街254号，和许昌早餐名录的253号条目为同一商户电话15090268727。高德明确坐标34.025476,113.825162。",
+      "url": "https://www.amap.com/place/B0FFKPE1ZY",
+      "checkedAt": "2026-11-23T04:43:57.342886+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Wm3S6CEy2",
+       "identity": {
+        "excerpt": "39–46秒转入红招牌胡辣汤窗口，42秒门口红板写胡辣汤及7元，随后买水煎包。原片评论 #reply320904994544 按顺序点名古槐街店、灯塔饭店和十三碗。",
+        "url": "https://www.bilibili.com/video/BV1Wm3S6CEy2/?t=42",
+        "checkedAt": "2026-11-23T04:43:57.342922+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "5392f3503ca74b7b906bc88b89a449e9",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:57.383099+00:00"
+    }
+   ],
+   "id": "5392f3503ca74b7b906bc88b89a449e9",
+   "version": 3,
+   "updatedAt": "2026-11-24T08:10:03.433999+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T08:07:08.639690+00:00"
+  },
+  "d9e66dee1462402da208dada0c1805e0": {
+   "name": "王海家常菜馆",
+   "province": "贵州",
+   "city": "遵义",
+   "address": "贵州省遵义市红花岗区沙盐路150号",
+   "note": "百度商户写沙盐路育新小学对面，原片进店画面与商户门脸照均可见150号。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.936501,
+    "latitude": 27.693132,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=e09c2dab28c73c33e81e971d/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图UID商户详情为王海家常菜馆，地址“沙盐路育新小学对面”，属红花岗区。周边链接 nb_x=11904246.36、nb_y=3190301.15（BD09MC），与桌面公开搜索 geo 一致。原片13.6–14.1秒的门框绿牌补足150号。",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=e09c2dab28c73c33e81e971d/",
+    "checkedAt": "2026-11-23T04:43:57.669675+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1PE421w7Qr",
+     "identity": {
+      "excerpt": "片头写“王海老家常菜”，13.6–14.1秒推门处绿牌可读沙盐路150。百度门脸照同框可见“王海家常…”招牌、橙木色门框及同样的绿色150号牌 https://taojin-pic-bj.cdn.bcebos.com/bos_bj_fbfaec148ab14e4566eef6d587c7a7c9.jpg",
+      "url": "https://www.bilibili.com/video/BV1PE421w7Qr/?t=13",
+      "checkedAt": "2026-11-23T04:43:57.669709+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "王海家常菜馆",
+     "province": "贵州",
+     "city": "遵义",
+     "address": "贵州省遵义市红花岗区沙盐路150号",
+     "note": "百度商户写沙盐路育新小学对面，原片进店画面与商户门脸照均可见150号。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.936501,
+      "latitude": 27.693132,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=e09c2dab28c73c33e81e971d/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图UID商户详情为王海家常菜馆，地址“沙盐路育新小学对面”，属红花岗区。周边链接 nb_x=11904246.36、nb_y=3190301.15（BD09MC），与桌面公开搜索 geo 一致。原片13.6–14.1秒的门框绿牌补足150号。",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=e09c2dab28c73c33e81e971d/",
+      "checkedAt": "2026-11-23T04:43:57.669675+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1PE421w7Qr",
+       "identity": {
+        "excerpt": "片头写“王海老家常菜”，13.6–14.1秒推门处绿牌可读沙盐路150。百度门脸照同框可见“王海家常…”招牌、橙木色门框及同样的绿色150号牌 https://taojin-pic-bj.cdn.bcebos.com/bos_bj_fbfaec148ab14e4566eef6d587c7a7c9.jpg",
+        "url": "https://www.bilibili.com/video/BV1PE421w7Qr/?t=13",
+        "checkedAt": "2026-11-23T04:43:57.669709+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "d9e66dee1462402da208dada0c1805e0",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:57.708335+00:00"
+    }
+   ],
+   "id": "d9e66dee1462402da208dada0c1805e0",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:51.080552+00:00",
+   "publishedAt": "2026-11-24T08:03:51.080552+00:00"
+  },
+  "a9d5ea4cb3d34a53aa1f570bc395cfd3": {
+   "name": "清真沙家水饺",
+   "province": "山东",
+   "city": "聊城",
+   "address": "山东省聊城市临清市新华路与温泉路交叉口北约100米路东、九龙牌坊对过",
+   "note": "采用地图商户的相对地址和店级点位。独立数字门牌尚未核到。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 115.712133,
+    "latitude": 36.835737,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=c429d483a49fb3f1725e80a3/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图UID详情列清真沙家水饺，地址“新华路与温泉路交叉口北一百米路东九龙牌坊对过”，订餐电话与临清餐馆名录一致。周边链接 nb_x=12881155.85、nb_y=4390379.76（BD09MC），与桌面公开搜索 geo 一致。",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=c429d483a49fb3f1725e80a3/",
+    "checkedAt": "2026-11-23T04:43:57.959603+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1bM4m167zt",
+     "identity": {
+      "excerpt": "8秒门头和244秒店内菜单均见“沙家水饺”。黑底黄字招牌、左侧清真圆标、楼上绿窗和灰色方格外墙与百度门脸照对应 https://lbsugc.cdn.bcebos.com/images/B67ff40b5723c4c7e4.jpeg",
+      "url": "https://www.bilibili.com/video/BV1bM4m167zt/?t=8",
+      "checkedAt": "2026-11-23T04:43:57.959636+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "清真沙家水饺",
+     "province": "山东",
+     "city": "聊城",
+     "address": "山东省聊城市临清市新华路与温泉路交叉口北约100米路东、九龙牌坊对过",
+     "note": "采用地图商户的相对地址和店级点位。独立数字门牌尚未核到。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 115.712133,
+      "latitude": 36.835737,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=c429d483a49fb3f1725e80a3/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图UID详情列清真沙家水饺，地址“新华路与温泉路交叉口北一百米路东九龙牌坊对过”，订餐电话与临清餐馆名录一致。周边链接 nb_x=12881155.85、nb_y=4390379.76（BD09MC），与桌面公开搜索 geo 一致。",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=c429d483a49fb3f1725e80a3/",
+      "checkedAt": "2026-11-23T04:43:57.959603+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1bM4m167zt",
+       "identity": {
+        "excerpt": "8秒门头和244秒店内菜单均见“沙家水饺”。黑底黄字招牌、左侧清真圆标、楼上绿窗和灰色方格外墙与百度门脸照对应 https://lbsugc.cdn.bcebos.com/images/B67ff40b5723c4c7e4.jpeg",
+        "url": "https://www.bilibili.com/video/BV1bM4m167zt/?t=8",
+        "checkedAt": "2026-11-23T04:43:57.959636+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a9d5ea4cb3d34a53aa1f570bc395cfd3",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:57.995812+00:00"
+    }
+   ],
+   "id": "a9d5ea4cb3d34a53aa1f570bc395cfd3",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:51.788306+00:00",
+   "publishedAt": "2026-11-24T08:03:51.788306+00:00"
+  },
+  "b30ee29e0fbb41a18f3a0daf1a75fc5f": {
+   "name": "合欢宗烧烤（长春总店）",
+   "province": "吉林",
+   "city": "长春",
+   "address": "吉林省长春市南关区亚泰大街1469号",
+   "note": "记录2024年拍摄地址。原片评论有停业说法，营业状态待核。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 125.351239,
+    "latitude": 43.901618,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=10dfecec0cd3893cb34c499f/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图UID详情列合欢宗烧烤(长春总店)，地址“亚泰大街1469号”。周边链接 nb_x=13954187.91、nb_y=5420320.32（BD09MC），与桌面公开搜索 geo 一致。",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=10dfecec0cd3893cb34c499f/",
+    "checkedAt": "2026-11-23T04:43:58.269784+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1xYD8Y8E1s",
+     "identity": {
+      "excerpt": "约11–18秒出现木色门头、连续圆形人物灯、右侧“合欢宗”及“总店”字样，对应亚泰大街1469号地图条目的门脸照 https://poi-pic-gz.cdn.bcebos.com/001/1108_5fde237d530f448b0482da00f0810057.jpeg 。另一个中海金域中央西区条目的门脸不同。",
+      "url": "https://www.bilibili.com/video/BV1xYD8Y8E1s/?t=17",
+      "checkedAt": "2026-11-23T04:43:58.269819+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "合欢宗烧烤（长春总店）",
+     "province": "吉林",
+     "city": "长春",
+     "address": "吉林省长春市南关区亚泰大街1469号",
+     "note": "记录2024年拍摄地址。原片评论有停业说法，营业状态待核。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 125.351239,
+      "latitude": 43.901618,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=10dfecec0cd3893cb34c499f/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图UID详情列合欢宗烧烤(长春总店)，地址“亚泰大街1469号”。周边链接 nb_x=13954187.91、nb_y=5420320.32（BD09MC），与桌面公开搜索 geo 一致。",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=10dfecec0cd3893cb34c499f/",
+      "checkedAt": "2026-11-23T04:43:58.269784+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1xYD8Y8E1s",
+       "identity": {
+        "excerpt": "约11–18秒出现木色门头、连续圆形人物灯、右侧“合欢宗”及“总店”字样，对应亚泰大街1469号地图条目的门脸照 https://poi-pic-gz.cdn.bcebos.com/001/1108_5fde237d530f448b0482da00f0810057.jpeg 。另一个中海金域中央西区条目的门脸不同。",
+        "url": "https://www.bilibili.com/video/BV1xYD8Y8E1s/?t=17",
+        "checkedAt": "2026-11-23T04:43:58.269819+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "b30ee29e0fbb41a18f3a0daf1a75fc5f",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:58.310352+00:00"
+    }
+   ],
+   "id": "b30ee29e0fbb41a18f3a0daf1a75fc5f",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:52.556881+00:00",
+   "publishedAt": "2026-11-24T08:03:52.556881+00:00"
+  },
+  "73c3d4e416564fa2b33ff6e957bd573e": {
+   "name": "静园饭店（静园社区食堂）",
+   "province": "山东",
+   "city": "威海",
+   "address": "山东省威海市乳山市城区街道兴乳路54-11号",
+   "note": "采用静园社区食堂条目的门址和门店点。百度饭店条目另有相邻点，门头照显示两个名称并列于同一临街店面。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 121.548102,
+    "latitude": 36.930108,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=800fa41c31bfbb67b9df8fe1/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图UID静园社区食堂详情列“山东省威海市乳山市城区街道兴乳路54-11”，周边链接 nb_x=13530820.07、nb_y=4403456.80（BD09MC），与桌面公开搜索 geo 一致。百度海天集团·静园饭店的门头照同框可见两个名称 https://lbsugc.cdn.bcebos.com/images/B6a79594bb62f117ec3.jpeg",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=800fa41c31bfbb67b9df8fe1/",
+    "checkedAt": "2026-11-23T04:43:58.566825+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1oVoZYBExW",
+     "identity": {
+      "excerpt": "片头字幕写“静园食堂”，原片评论称此处为静园饭店并描述片中的炸五花肉 https://www.bilibili.com/video/BV1oVoZYBExW/#reply277240041377 。商户门头把“静园饭店”和“静园社区食堂”并排标在同一立面 https://lbsugc.cdn.bcebos.com/images/B6a79594bb62f117ec3.jpeg",
+      "url": "https://www.bilibili.com/video/BV1oVoZYBExW/?t=10",
+      "checkedAt": "2026-11-23T04:43:58.566848+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "静园饭店（静园社区食堂）",
+     "province": "山东",
+     "city": "威海",
+     "address": "山东省威海市乳山市城区街道兴乳路54-11号",
+     "note": "采用静园社区食堂条目的门址和门店点。百度饭店条目另有相邻点，门头照显示两个名称并列于同一临街店面。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 121.548102,
+      "latitude": 36.930108,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=800fa41c31bfbb67b9df8fe1/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图UID静园社区食堂详情列“山东省威海市乳山市城区街道兴乳路54-11”，周边链接 nb_x=13530820.07、nb_y=4403456.80（BD09MC），与桌面公开搜索 geo 一致。百度海天集团·静园饭店的门头照同框可见两个名称 https://lbsugc.cdn.bcebos.com/images/B6a79594bb62f117ec3.jpeg",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=800fa41c31bfbb67b9df8fe1/",
+      "checkedAt": "2026-11-23T04:43:58.566825+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1oVoZYBExW",
+       "identity": {
+        "excerpt": "片头字幕写“静园食堂”，原片评论称此处为静园饭店并描述片中的炸五花肉 https://www.bilibili.com/video/BV1oVoZYBExW/#reply277240041377 。商户门头把“静园饭店”和“静园社区食堂”并排标在同一立面 https://lbsugc.cdn.bcebos.com/images/B6a79594bb62f117ec3.jpeg",
+        "url": "https://www.bilibili.com/video/BV1oVoZYBExW/?t=10",
+        "checkedAt": "2026-11-23T04:43:58.566848+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "73c3d4e416564fa2b33ff6e957bd573e",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:58.611288+00:00"
+    }
+   ],
+   "id": "73c3d4e416564fa2b33ff6e957bd573e",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:53.304283+00:00",
+   "publishedAt": "2026-11-24T08:03:53.304283+00:00"
+  },
+  "e0582c45e7ff427589b0957b37259242": {
+   "name": "西环肥仔螺蛳粉（总店）",
+   "province": "广西",
+   "city": "柳州",
+   "address": "广西壮族自治区柳州市柳南区鹅山9区16栋2号",
+   "note": "拍摄门店在鹅山路与西环路口。加盟资料把西环路32号列作品牌总部地址，原片柜台与堂食背景对应鹅山9区门店。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 109.385022,
+    "latitude": 24.31707,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B030401EUJ"
+   },
+   "addressEvidence": {
+    "excerpt": "高德商户 B030401EUJ 列西环肥仔螺蛳粉，地址为柳州市柳南区鹅山9区16栋2号，经纬度为109.385022、24.317070。Trip.com 总店页同址，电话与高德一致。",
+    "url": "https://www.amap.com/place/B030401EUJ",
+    "checkedAt": "2026-11-23T04:43:58.887284+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1bFJq6vEP8",
+     "identity": {
+      "excerpt": "原片20–24秒的菜单左侧食物图分区、下方调味品架和棕色砖纹墙，与Trip.com同址总店菜单照片一致。4秒及216秒背后的木纹窗台、成排白底横牌和方形灯箱也与该门店的环境照对应。https://www.trip.com/restaurant/china/liuzhou/detail/restaurant-175613/",
+      "url": "https://www.bilibili.com/video/BV1bFJq6vEP8/?t=20",
+      "checkedAt": "2026-11-23T04:43:58.887305+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "西环肥仔螺蛳粉（总店）",
+     "province": "广西",
+     "city": "柳州",
+     "address": "广西壮族自治区柳州市柳南区鹅山9区16栋2号",
+     "note": "拍摄门店在鹅山路与西环路口。加盟资料把西环路32号列作品牌总部地址，原片柜台与堂食背景对应鹅山9区门店。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 109.385022,
+      "latitude": 24.31707,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B030401EUJ"
+     },
+     "addressEvidence": {
+      "excerpt": "高德商户 B030401EUJ 列西环肥仔螺蛳粉，地址为柳州市柳南区鹅山9区16栋2号，经纬度为109.385022、24.317070。Trip.com 总店页同址，电话与高德一致。",
+      "url": "https://www.amap.com/place/B030401EUJ",
+      "checkedAt": "2026-11-23T04:43:58.887284+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1bFJq6vEP8",
+       "identity": {
+        "excerpt": "原片20–24秒的菜单左侧食物图分区、下方调味品架和棕色砖纹墙，与Trip.com同址总店菜单照片一致。4秒及216秒背后的木纹窗台、成排白底横牌和方形灯箱也与该门店的环境照对应。https://www.trip.com/restaurant/china/liuzhou/detail/restaurant-175613/",
+        "url": "https://www.bilibili.com/video/BV1bFJq6vEP8/?t=20",
+        "checkedAt": "2026-11-23T04:43:58.887305+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "e0582c45e7ff427589b0957b37259242",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:58.920989+00:00"
+    }
+   ],
+   "id": "e0582c45e7ff427589b0957b37259242",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:54.064072+00:00",
+   "publishedAt": "2026-11-24T08:03:54.064072+00:00"
+  },
+  "0b0db5b68fd1439393865edd2bb81188": {
+   "name": "阿泉全牛馆（泉州总店）",
+   "province": "福建",
+   "city": "泉州",
+   "address": "福建省泉州市鲤城区兴贤路远东大厦一楼2-3",
+   "note": "原片黄色门头小字写“泉州总店”；同址独立实拍可对应门头和入口。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 118.575972,
+    "latitude": 24.897482,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=af6ce60a4547897c6fc02c9d/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图移动详情列“阿泉全牛馆·世遗名店(泉州总店)”，地址原文“福建省泉州市鲤城区兴贤路远东大厦一楼2-3”，UID af6ce60a4547897c6fc02c9d。周边链接的 BD09MC 为 13199960.48, 2845006.49，换算结果与携程桌面商户详情的 baiduCoord（118.5759723, 24.8974817）一致。https://you.ctrip.com/food/243/7771499.html",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=af6ce60a4547897c6fc02c9d/",
+    "checkedAt": "2026-11-23T04:43:59.240308+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Q1421r77z",
+     "identity": {
+      "excerpt": "原片6.75–12秒正面招牌可辨“阿泉全牛馆／泉州总店”。2025年4月署名探店在兴贤路总店实拍的红底黄字门头、右侧黄色外墙及入口台阶、红凳，与原片对应。https://www.sohu.com/a/883499254_121936110 https://q2.itc.cn/images01/20250413/e5fbb41a41464ba187b52f0e394a4a51.jpeg",
+      "url": "https://www.bilibili.com/video/BV1Q1421r77z/?t=8",
+      "checkedAt": "2026-11-23T04:43:59.240343+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "阿泉全牛馆（泉州总店）",
+     "province": "福建",
+     "city": "泉州",
+     "address": "福建省泉州市鲤城区兴贤路远东大厦一楼2-3",
+     "note": "原片黄色门头小字写“泉州总店”；同址独立实拍可对应门头和入口。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 118.575972,
+      "latitude": 24.897482,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=af6ce60a4547897c6fc02c9d/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图移动详情列“阿泉全牛馆·世遗名店(泉州总店)”，地址原文“福建省泉州市鲤城区兴贤路远东大厦一楼2-3”，UID af6ce60a4547897c6fc02c9d。周边链接的 BD09MC 为 13199960.48, 2845006.49，换算结果与携程桌面商户详情的 baiduCoord（118.5759723, 24.8974817）一致。https://you.ctrip.com/food/243/7771499.html",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=af6ce60a4547897c6fc02c9d/",
+      "checkedAt": "2026-11-23T04:43:59.240308+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Q1421r77z",
+       "identity": {
+        "excerpt": "原片6.75–12秒正面招牌可辨“阿泉全牛馆／泉州总店”。2025年4月署名探店在兴贤路总店实拍的红底黄字门头、右侧黄色外墙及入口台阶、红凳，与原片对应。https://www.sohu.com/a/883499254_121936110 https://q2.itc.cn/images01/20250413/e5fbb41a41464ba187b52f0e394a4a51.jpeg",
+        "url": "https://www.bilibili.com/video/BV1Q1421r77z/?t=8",
+        "checkedAt": "2026-11-23T04:43:59.240343+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "0b0db5b68fd1439393865edd2bb81188",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:59.278650+00:00"
+    }
+   ],
+   "id": "0b0db5b68fd1439393865edd2bb81188",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:54.916979+00:00",
+   "publishedAt": "2026-11-24T08:03:54.916979+00:00"
+  },
+  "e4ef53e6e29843908da4d72cb458c034": {
+   "name": "马永华东乡手抓美食",
+   "province": "青海",
+   "city": "西宁",
+   "address": "青海省西宁市城东区周家泉街道大众街68号-2清真寺旁（杨家二巷向东50米）",
+   "note": "拍摄点为城东区大众街68号-2清真寺旁的店。原片墙板和现场座椅与该商户相册吻合。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 101.816426,
+    "latitude": 36.613755,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=00a2580a88e290cb21f017e2/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度商户UID 00a2580a88e290cb21f017e2 的详情列“城东区周家泉街道大众街68号-2清真寺旁(杨家二巷向东50米)”。周边链接的 BD09MC 为 11334276.03, 4359683.65。携程同址商户提供一致的 BD-09 坐标。 https://you.ctrip.com/food/shanghai237/17580192.html",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=00a2580a88e290cb21f017e2/",
+    "checkedAt": "2026-11-23T04:43:59.508604+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV18mwGejEi7",
+     "identity": {
+      "excerpt": "原片13–14秒和35–36秒可见同一排木框白墙板、成对方角线、暖白顶灯槽和橙棕与米白两款椅子，与该店大众点评内景实拍（照片7647989945）逐项吻合。相册另有同款黄色盖碗实拍。https://www.dianping.com/shop/G22tH79tSgIv7YqG/photos?pg=15 https://qcloud.dpfile.com/pc/YaJFLNiEEkHvTjmnxtVVxcZ7r4xDXabzoqQIXGUFXFnTF4iJVaTskAeBbIeh9_Yml0cm-Lf9tDMlLZpO7rb3bg.jpg",
+      "url": "https://www.bilibili.com/video/BV18mwGejEi7/?t=13",
+      "checkedAt": "2026-11-23T04:43:59.508637+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "马永华东乡手抓美食",
+     "province": "青海",
+     "city": "西宁",
+     "address": "青海省西宁市城东区周家泉街道大众街68号-2清真寺旁（杨家二巷向东50米）",
+     "note": "拍摄点为城东区大众街68号-2清真寺旁的店。原片墙板和现场座椅与该商户相册吻合。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 101.816426,
+      "latitude": 36.613755,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=00a2580a88e290cb21f017e2/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度商户UID 00a2580a88e290cb21f017e2 的详情列“城东区周家泉街道大众街68号-2清真寺旁(杨家二巷向东50米)”。周边链接的 BD09MC 为 11334276.03, 4359683.65。携程同址商户提供一致的 BD-09 坐标。 https://you.ctrip.com/food/shanghai237/17580192.html",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=00a2580a88e290cb21f017e2/",
+      "checkedAt": "2026-11-23T04:43:59.508604+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV18mwGejEi7",
+       "identity": {
+        "excerpt": "原片13–14秒和35–36秒可见同一排木框白墙板、成对方角线、暖白顶灯槽和橙棕与米白两款椅子，与该店大众点评内景实拍（照片7647989945）逐项吻合。相册另有同款黄色盖碗实拍。https://www.dianping.com/shop/G22tH79tSgIv7YqG/photos?pg=15 https://qcloud.dpfile.com/pc/YaJFLNiEEkHvTjmnxtVVxcZ7r4xDXabzoqQIXGUFXFnTF4iJVaTskAeBbIeh9_Yml0cm-Lf9tDMlLZpO7rb3bg.jpg",
+        "url": "https://www.bilibili.com/video/BV18mwGejEi7/?t=13",
+        "checkedAt": "2026-11-23T04:43:59.508637+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "e4ef53e6e29843908da4d72cb458c034",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:59.539035+00:00"
+    }
+   ],
+   "id": "e4ef53e6e29843908da4d72cb458c034",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:55.764876+00:00",
+   "publishedAt": "2026-11-24T08:03:55.764876+00:00"
+  },
+  "a245439addb44e508779e2629034cd8a": {
+   "name": "临沧佤菜（北京路店）",
+   "province": "云南",
+   "city": "昆明",
+   "address": "云南省昆明市盘龙区北京路898号颐高数码城B座一层（金洲湾A区正门对面）",
+   "note": "高德列B座1号，携程列B座23–24商铺，携程网页同时收录高德所列18725002460。地址保留到楼栋和楼层，坐标采用高德具名商户点。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 102.720864,
+    "latitude": 25.062199,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B03670W8K8"
+   },
+   "addressEvidence": {
+    "excerpt": "高德临沧佤菜 POI B03670W8K8，地址北京路颐高数码城B座1号，电话18725002460，坐标25.062199,102.720864。携程北京路店页面的 phones 也列18725002460，地址同为B座且注明金洲湾A区正门对面。https://tw.trip.com/restaurant/china/kunming/detail/restaurant-16966824/",
+    "url": "https://www.amap.com/place/B03670W8K8",
+    "checkedAt": "2026-11-23T04:43:59.806675+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1zx421Q7S1",
+     "identity": {
+      "excerpt": "原片18–19秒和47秒所见橙棕色圆弧藤椅与浅绿桌面，对应2019年颐高数码B座探店实拍 https://k.sina.cn/article_6425762295_17f0159f700100e7bd.html?from=food 。原片47秒桌上的蓝绿色圈边盖碗与2025年北京路B座1号用餐照一致 https://www.xiaoyuzhoufm.com/episode/68db149c522b40626ce49cb0 。",
+      "url": "https://www.bilibili.com/video/BV1zx421Q7S1/?t=47",
+      "checkedAt": "2026-11-23T04:43:59.806700+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "临沧佤菜（北京路店）",
+     "province": "云南",
+     "city": "昆明",
+     "address": "云南省昆明市盘龙区北京路898号颐高数码城B座一层（金洲湾A区正门对面）",
+     "note": "高德列B座1号，携程列B座23–24商铺，携程网页同时收录高德所列18725002460。地址保留到楼栋和楼层，坐标采用高德具名商户点。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 102.720864,
+      "latitude": 25.062199,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B03670W8K8"
+     },
+     "addressEvidence": {
+      "excerpt": "高德临沧佤菜 POI B03670W8K8，地址北京路颐高数码城B座1号，电话18725002460，坐标25.062199,102.720864。携程北京路店页面的 phones 也列18725002460，地址同为B座且注明金洲湾A区正门对面。https://tw.trip.com/restaurant/china/kunming/detail/restaurant-16966824/",
+      "url": "https://www.amap.com/place/B03670W8K8",
+      "checkedAt": "2026-11-23T04:43:59.806675+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1zx421Q7S1",
+       "identity": {
+        "excerpt": "原片18–19秒和47秒所见橙棕色圆弧藤椅与浅绿桌面，对应2019年颐高数码B座探店实拍 https://k.sina.cn/article_6425762295_17f0159f700100e7bd.html?from=food 。原片47秒桌上的蓝绿色圈边盖碗与2025年北京路B座1号用餐照一致 https://www.xiaoyuzhoufm.com/episode/68db149c522b40626ce49cb0 。",
+        "url": "https://www.bilibili.com/video/BV1zx421Q7S1/?t=47",
+        "checkedAt": "2026-11-23T04:43:59.806700+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a245439addb44e508779e2629034cd8a",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:43:59.840352+00:00"
+    }
+   ],
+   "id": "a245439addb44e508779e2629034cd8a",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:56.578158+00:00",
+   "publishedAt": "2026-11-24T08:03:56.578158+00:00"
+  },
+  "23a2d0ca30bf4868b6c21f03d7e1a8ae": {
+   "name": "文兴粉馆（延安路总店）",
+   "province": "四川",
+   "city": "南充",
+   "address": "四川省南充市顺庆区延安路北城派出所西南50米",
+   "note": "按高德及2024年地方美食资料一致的门店相对地址标注。旧图文有91号和108号两种写法。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.09773,
+    "latitude": 30.801409,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFK50IKN"
+   },
+   "addressEvidence": {
+    "excerpt": "高德列文兴粉馆延安路店，延安路北城派出所西南50米，30.801409,106.097730；地方美食报道采用同一相对地址 https://www.sohu.com/a/913024777_121106884 。",
+    "url": "https://www.amap.com/place/B0FFK50IKN",
+    "checkedAt": "2026-11-23T04:46:12.860397+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1H1421q7im",
+     "identity": {
+      "excerpt": "22秒招牌红底黄字写文兴粉馆，白字总店，23秒紧接进入粉店，24秒点鳝鱼粉。缓存本地评论 #reply222123452736 认出总店及对面旧网咖，2017年现场报道也称延安路店为总店 https://www.sohu.com/a/196765261_99947058 。",
+      "url": "https://www.bilibili.com/video/BV1H1421q7im/?t=22",
+      "checkedAt": "2026-11-23T04:46:12.860446+00:00"
+     }
+    }
+   ],
+   "status": "withdrawn",
+   "history": [
+    {
+     "name": "文兴粉馆（延安路总店）",
+     "province": "四川",
+     "city": "南充",
+     "address": "四川省南充市顺庆区延安路北城派出所西南50米",
+     "note": "按高德及2024年地方美食资料一致的门店相对地址标注。旧图文有91号和108号两种写法。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.09773,
+      "latitude": 30.801409,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFK50IKN"
+     },
+     "addressEvidence": {
+      "excerpt": "高德列文兴粉馆延安路店，延安路北城派出所西南50米，30.801409,106.097730；地方美食报道采用同一相对地址 https://www.sohu.com/a/913024777_121106884 。",
+      "url": "https://www.amap.com/place/B0FFK50IKN",
+      "checkedAt": "2026-11-23T04:46:12.860397+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1H1421q7im",
+       "identity": {
+        "excerpt": "22秒招牌红底黄字写文兴粉馆，白字总店，23秒紧接进入粉店，24秒点鳝鱼粉。缓存本地评论 #reply222123452736 认出总店及对面旧网咖，2017年现场报道也称延安路店为总店 https://www.sohu.com/a/196765261_99947058 。",
+        "url": "https://www.bilibili.com/video/BV1H1421q7im/?t=22",
+        "checkedAt": "2026-11-23T04:46:12.860446+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "23a2d0ca30bf4868b6c21f03d7e1a8ae",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:46:12.931604+00:00"
+    }
+   ],
+   "id": "23a2d0ca30bf4868b6c21f03d7e1a8ae",
+   "version": 3,
+   "updatedAt": "2026-11-24T08:10:03.486894+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T08:07:08.713244+00:00"
+  },
+  "f543aadf1fba4f9ab17d011ed74ac341": {
+   "name": "董公寺戴家羊肉粉（公园路店）",
+   "province": "贵州",
+   "city": "遵义",
+   "address": "贵州省遵义市红花岗区公园路8号里面小街5号",
+   "note": "同店也以民主路步行街店为导航名。Trip.com门店坐标按公园路8号的邻近双坐标点比对，采用GCJ-02。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.9231902,
+    "latitude": 27.6876604,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://hk.trip.com/restaurant/china/zunyi/detail/restaurant-37036234/"
+   },
+   "addressEvidence": {
+    "excerpt": "Trip.com同名商户列公园路8号里面小街5号，遵义文旅列同一地址 https://www.sohu.com/a/848485397_121117085 。商户坐标与同门牌附近高德GCJ-02记录相距约50米 https://www.poi86.com/poi/amap/1035475.html ，按WGS84使用将偏至约550米之外。",
+    "url": "https://hk.trip.com/restaurant/china/zunyi/detail/restaurant-37036234/",
+    "checkedAt": "2026-11-23T04:46:13.528588+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Vz421i7zU",
+     "identity": {
+      "excerpt": "13–14秒门店金字黑底招牌写董公寺戴家羊肉粉及遵义百年老店，白墙和浅木门楣同框。澎湃公园路探访照片为相同字体和排列 https://imagepphcloud.thepaper.cn/pph/image/333/330/465.jpg 。16秒棕黄色带窄边的碗和同一锅旁的取餐方式也与商户图对应。",
+      "url": "https://www.bilibili.com/video/BV1Vz421i7zU/?t=13",
+      "checkedAt": "2026-11-23T04:46:13.528754+00:00"
+     }
+    }
+   ],
+   "status": "withdrawn",
+   "history": [
+    {
+     "name": "董公寺戴家羊肉粉（公园路店）",
+     "province": "贵州",
+     "city": "遵义",
+     "address": "贵州省遵义市红花岗区公园路8号里面小街5号",
+     "note": "同店也以民主路步行街店为导航名。Trip.com门店坐标按公园路8号的邻近双坐标点比对，采用GCJ-02。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.9231902,
+      "latitude": 27.6876604,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://hk.trip.com/restaurant/china/zunyi/detail/restaurant-37036234/"
+     },
+     "addressEvidence": {
+      "excerpt": "Trip.com同名商户列公园路8号里面小街5号，遵义文旅列同一地址 https://www.sohu.com/a/848485397_121117085 。商户坐标与同门牌附近高德GCJ-02记录相距约50米 https://www.poi86.com/poi/amap/1035475.html ，按WGS84使用将偏至约550米之外。",
+      "url": "https://hk.trip.com/restaurant/china/zunyi/detail/restaurant-37036234/",
+      "checkedAt": "2026-11-23T04:46:13.528588+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Vz421i7zU",
+       "identity": {
+        "excerpt": "13–14秒门店金字黑底招牌写董公寺戴家羊肉粉及遵义百年老店，白墙和浅木门楣同框。澎湃公园路探访照片为相同字体和排列 https://imagepphcloud.thepaper.cn/pph/image/333/330/465.jpg 。16秒棕黄色带窄边的碗和同一锅旁的取餐方式也与商户图对应。",
+        "url": "https://www.bilibili.com/video/BV1Vz421i7zU/?t=13",
+        "checkedAt": "2026-11-23T04:46:13.528754+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "f543aadf1fba4f9ab17d011ed74ac341",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:46:13.604355+00:00"
+    }
+   ],
+   "id": "f543aadf1fba4f9ab17d011ed74ac341",
+   "version": 3,
+   "updatedAt": "2026-11-24T08:10:03.577708+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T08:07:08.791221+00:00"
+  },
+  "6e51c4a8f4bd4bfdb87c0a23b427eac4": {
+   "name": "朱记秧塘牛八宝（金山路店）",
+   "province": "广西",
+   "city": "桂林",
+   "address": "广西壮族自治区桂林市临桂区金山路69号（金山菜市场正大门旁）",
+   "note": "采用携程和公开商户坐标目录一致的门店地址。旧旅行资料标39号，但两组点位经坐标系对照落在同一处附近。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 110.2097177,
+    "latitude": 25.2452389,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://hk.trip.com/restaurant/china/guilin/detail/yang-tang-niu-ba-bao-26048179/"
+   },
+   "addressEvidence": {
+    "excerpt": "同名商户列金山路69号（金山菜市场正大门旁）。商户页大陆坐标字段为110.2097177、25.2452389；公开POI目录同址同名点位约相差8米。https://www.poilist.cn/poi-list-%E7%BE%8E%E9%A3%9F-%E6%A1%82%E6%9E%97/870/ 桂林晚报确认金山路朱记秧塘牛八宝。https://epaper.guilinlife.com/glwbh5/glwb/20240213/Articel0405001NR.htm",
+    "url": "https://hk.trip.com/restaurant/china/guilin/detail/yang-tang-niu-ba-bao-26048179/",
+    "checkedAt": "2026-11-23T04:59:56.632693+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1ABqgBZE91",
+     "identity": {
+      "excerpt": "约20秒，台后工作人员围裙清晰写朱记秧塘牛八宝，另印24小时。16秒背景报价牌可见牛八宝。桂林晚报明确将朱记秧塘牛八宝与金山路对应，携程同名金山路店营业时间为全天。",
+      "url": "https://www.bilibili.com/video/BV1ABqgBZE91/?t=20",
+      "checkedAt": "2026-11-23T04:59:56.632730+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "朱记秧塘牛八宝（金山路店）",
+     "province": "广西",
+     "city": "桂林",
+     "address": "广西壮族自治区桂林市临桂区金山路69号（金山菜市场正大门旁）",
+     "note": "采用携程和公开商户坐标目录一致的门店地址。旧旅行资料标39号，但两组点位经坐标系对照落在同一处附近。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 110.2097177,
+      "latitude": 25.2452389,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://hk.trip.com/restaurant/china/guilin/detail/yang-tang-niu-ba-bao-26048179/"
+     },
+     "addressEvidence": {
+      "excerpt": "同名商户列金山路69号（金山菜市场正大门旁）。商户页大陆坐标字段为110.2097177、25.2452389；公开POI目录同址同名点位约相差8米。https://www.poilist.cn/poi-list-%E7%BE%8E%E9%A3%9F-%E6%A1%82%E6%9E%97/870/ 桂林晚报确认金山路朱记秧塘牛八宝。https://epaper.guilinlife.com/glwbh5/glwb/20240213/Articel0405001NR.htm",
+      "url": "https://hk.trip.com/restaurant/china/guilin/detail/yang-tang-niu-ba-bao-26048179/",
+      "checkedAt": "2026-11-23T04:59:56.632693+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1ABqgBZE91",
+       "identity": {
+        "excerpt": "约20秒，台后工作人员围裙清晰写朱记秧塘牛八宝，另印24小时。16秒背景报价牌可见牛八宝。桂林晚报明确将朱记秧塘牛八宝与金山路对应，携程同名金山路店营业时间为全天。",
+        "url": "https://www.bilibili.com/video/BV1ABqgBZE91/?t=20",
+        "checkedAt": "2026-11-23T04:59:56.632730+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "6e51c4a8f4bd4bfdb87c0a23b427eac4",
+     "version": 1,
+     "updatedAt": "2026-11-23T04:59:56.668434+00:00"
+    }
+   ],
+   "id": "6e51c4a8f4bd4bfdb87c0a23b427eac4",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:57.309262+00:00",
+   "publishedAt": "2026-11-24T08:03:57.309262+00:00"
+  },
+  "68fd531c57b94bd29186f41da7ff335a": {
+   "name": "BAUYRDAQ（阿拉木图热特苏三区店）",
+   "province": "哈萨克斯坦",
+   "city": "阿拉木图",
+   "address": "哈萨克斯坦阿拉木图 Жетысу-3 шағын ауданы, 24（热特苏三区24号）",
+   "note": "以同栋建筑坐标标注。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 76.845258,
+    "latitude": 43.218784,
+    "system": "WGS84",
+    "precision": "building",
+    "url": "https://yandex.com/maps/162/almaty/house/Y08YfgNlS0APQFppfX5weXtrZw%3D%3D/"
+   },
+   "addressEvidence": {
+    "excerpt": "Yandex同名商户列阿拉木图热特苏三区24号；建筑记录同列旅行社及快餐店，坐标43.218784,76.845258。https://yandex.com/maps/162/almaty/house/Y08YfgNlS0APQFppfX5weXtrZw%3D%3D/",
+    "url": "https://yandex.kz/maps/ru/org/bauyrdaq_qazaq_fast_food/191038355724/",
+    "checkedAt": "2026-11-23T05:09:50.567107+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1Wm42137So",
+     "identity": {
+      "excerpt": "原片4秒右上为BAUYRDAQ的橙色圆标，左侧招牌仅入镜made ♥ Travel。地址总览同时列出BAUYRDAQ和Altymade Travel，商户现场照的橙红竖柱、黑格窗、同排黑招及左邻旅行社与原片对应。https://yandex.kz/maps/ru/org/altymade_travel/1138746111/ https://avatars.mds.yandex.net/get-altay/15291179/2a0000019a93d1dcf9fc00c1f12e4c231347/S_height",
+      "url": "https://www.bilibili.com/video/BV1Wm42137So/?t=4",
+      "checkedAt": "2026-11-23T05:09:50.567131+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "BAUYRDAQ（阿拉木图热特苏三区店）",
+     "province": "哈萨克斯坦",
+     "city": "阿拉木图",
+     "address": "哈萨克斯坦阿拉木图 Жетысу-3 шағын ауданы, 24（热特苏三区24号）",
+     "note": "以同栋建筑坐标标注。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 76.845258,
+      "latitude": 43.218784,
+      "system": "WGS84",
+      "precision": "building",
+      "url": "https://yandex.com/maps/162/almaty/house/Y08YfgNlS0APQFppfX5weXtrZw%3D%3D/"
+     },
+     "addressEvidence": {
+      "excerpt": "Yandex同名商户列阿拉木图热特苏三区24号；建筑记录同列旅行社及快餐店，坐标43.218784,76.845258。https://yandex.com/maps/162/almaty/house/Y08YfgNlS0APQFppfX5weXtrZw%3D%3D/",
+      "url": "https://yandex.kz/maps/ru/org/bauyrdaq_qazaq_fast_food/191038355724/",
+      "checkedAt": "2026-11-23T05:09:50.567107+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1Wm42137So",
+       "identity": {
+        "excerpt": "原片4秒右上为BAUYRDAQ的橙色圆标，左侧招牌仅入镜made ♥ Travel。地址总览同时列出BAUYRDAQ和Altymade Travel，商户现场照的橙红竖柱、黑格窗、同排黑招及左邻旅行社与原片对应。https://yandex.kz/maps/ru/org/altymade_travel/1138746111/ https://avatars.mds.yandex.net/get-altay/15291179/2a0000019a93d1dcf9fc00c1f12e4c231347/S_height",
+        "url": "https://www.bilibili.com/video/BV1Wm42137So/?t=4",
+        "checkedAt": "2026-11-23T05:09:50.567131+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "68fd531c57b94bd29186f41da7ff335a",
+     "version": 1,
+     "updatedAt": "2026-11-23T05:09:50.603697+00:00"
+    }
+   ],
+   "id": "68fd531c57b94bd29186f41da7ff335a",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:58.062634+00:00",
+   "publishedAt": "2026-11-24T08:03:58.062634+00:00"
+  },
+  "a966194dd3f1472e94edef781474447f": {
+   "name": "安仔江鱼鱼生（宝华中路店）",
+   "province": "广西",
+   "city": "南宁",
+   "address": "广西壮族自治区南宁市横州市宝华中路与江北路南二巷交叉口东南40米",
+   "note": "原片拍摄门店，宝华中路近江北路南二巷。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 109.2725386,
+    "latitude": 22.6818498,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://you.ctrip.com/food/hengxian966/152151928.html"
+   },
+   "addressEvidence": {
+    "excerpt": "携程商户详情与广西手艺网 https://gx.wodsy.com/list_24/1294.html 均列宝华中路与江北路南二巷交叉口东南40米。页面 gaodeCoord 为109.2725386,22.6818498。",
+    "url": "https://you.ctrip.com/food/hengxian966/152151928.html",
+    "checkedAt": "2026-11-23T09:36:14.703547+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV18NQqYdEUR",
+     "identity": {
+      "excerpt": "原片12–16秒同一位黄衣店员围裙可读“安仔”及下行“江鱼鱼生店”，44秒仍由其在桌边拌鱼生。原片为2025年3月，大竹店在同年5月才公开开业。 https://www.bilibili.com/video/BV1NyjjzLEL1/",
+      "url": "https://www.bilibili.com/video/BV18NQqYdEUR/?t=16",
+      "checkedAt": "2026-11-23T09:36:14.703596+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "安仔江鱼鱼生（宝华中路店）",
+     "province": "广西",
+     "city": "南宁",
+     "address": "广西壮族自治区南宁市横州市宝华中路与江北路南二巷交叉口东南40米",
+     "note": "原片拍摄门店，宝华中路近江北路南二巷。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 109.2725386,
+      "latitude": 22.6818498,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://you.ctrip.com/food/hengxian966/152151928.html"
+     },
+     "addressEvidence": {
+      "excerpt": "携程商户详情与广西手艺网 https://gx.wodsy.com/list_24/1294.html 均列宝华中路与江北路南二巷交叉口东南40米。页面 gaodeCoord 为109.2725386,22.6818498。",
+      "url": "https://you.ctrip.com/food/hengxian966/152151928.html",
+      "checkedAt": "2026-11-23T09:36:14.703547+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV18NQqYdEUR",
+       "identity": {
+        "excerpt": "原片12–16秒同一位黄衣店员围裙可读“安仔”及下行“江鱼鱼生店”，44秒仍由其在桌边拌鱼生。原片为2025年3月，大竹店在同年5月才公开开业。 https://www.bilibili.com/video/BV1NyjjzLEL1/",
+        "url": "https://www.bilibili.com/video/BV18NQqYdEUR/?t=16",
+        "checkedAt": "2026-11-23T09:36:14.703596+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a966194dd3f1472e94edef781474447f",
+     "version": 1,
+     "updatedAt": "2026-11-23T09:36:14.731520+00:00"
+    }
+   ],
+   "id": "a966194dd3f1472e94edef781474447f",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:58.815998+00:00",
+   "publishedAt": "2026-11-24T08:03:58.815998+00:00"
+  },
+  "a2d28fc71f684532ae57eb8287833213": {
+   "name": "西南飯店",
+   "province": "澳门",
+   "city": "澳门",
+   "address": "澳门福隆新街36号地下",
+   "note": "原片拍摄门店。门牌与2024年实景档案吻合；营业状态未经现场核实。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 113.537693,
+    "latitude": 22.194222,
+    "system": "WGS84",
+    "precision": "shop",
+    "url": "https://www.mlocal.biz/biz/4f86f2ce6a896d7c34005f54"
+   },
+   "addressEvidence": {
+    "excerpt": "澳门贸易投资促进局街区指南列出西南饭店位于福隆新街36号地下，澳门本地商户目录同地址、同电话，并发布同商户经纬度。",
+    "url": "https://macaomice.ipim.gov.mo/micepass/uploads/leisure/4/Mid-South_CN.pdf",
+    "checkedAt": "2026-11-23T10:10:24.221950+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1uz421q7UT",
+     "identity": {
+      "excerpt": "原片约20秒可见玻璃门上中置红底金字长方老店牌及左侧菱形福字、深色门框。2024-06-18澳门记忆照片同结构，门楣同时可见36号和西南飯店店招。 https://www.macaumemory.mo/interaction/memory_2aa655cde5be45b5b2a5681a6bcbf991",
+      "url": "https://www.bilibili.com/video/BV1uz421q7UT/?t=20",
+      "checkedAt": "2026-11-23T10:10:24.222001+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "西南飯店",
+     "province": "澳门",
+     "city": "澳门",
+     "address": "澳门福隆新街36号地下",
+     "note": "原片拍摄门店。门牌与2024年实景档案吻合；营业状态未经现场核实。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 113.537693,
+      "latitude": 22.194222,
+      "system": "WGS84",
+      "precision": "shop",
+      "url": "https://www.mlocal.biz/biz/4f86f2ce6a896d7c34005f54"
+     },
+     "addressEvidence": {
+      "excerpt": "澳门贸易投资促进局街区指南列出西南饭店位于福隆新街36号地下，澳门本地商户目录同地址、同电话，并发布同商户经纬度。",
+      "url": "https://macaomice.ipim.gov.mo/micepass/uploads/leisure/4/Mid-South_CN.pdf",
+      "checkedAt": "2026-11-23T10:10:24.221950+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1uz421q7UT",
+       "identity": {
+        "excerpt": "原片约20秒可见玻璃门上中置红底金字长方老店牌及左侧菱形福字、深色门框。2024-06-18澳门记忆照片同结构，门楣同时可见36号和西南飯店店招。 https://www.macaumemory.mo/interaction/memory_2aa655cde5be45b5b2a5681a6bcbf991",
+        "url": "https://www.bilibili.com/video/BV1uz421q7UT/?t=20",
+        "checkedAt": "2026-11-23T10:10:24.222001+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a2d28fc71f684532ae57eb8287833213",
+     "version": 1,
+     "updatedAt": "2026-11-23T10:10:24.261666+00:00"
+    }
+   ],
+   "id": "a2d28fc71f684532ae57eb8287833213",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:03:59.602223+00:00",
+   "publishedAt": "2026-11-24T08:03:59.602223+00:00"
+  },
+  "900a7c0b6a454e8a987175d89a27e408": {
+   "name": "思茅魏氏豆汤米干",
+   "province": "云南",
+   "city": "普洱",
+   "address": "云南省普洱市思茅区南正街108号",
+   "note": "《普洱日报》记为108号，百度地图同名商户标为108-109号。坐标取自商户 UID 310cd47c5e82e6f4c9fa5fff，原始百度墨卡托点（11241464.97, 2590004.24）反投影为 BD-09 经纬度。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 100.982699,
+    "latitude": 22.790517,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=inf&uid=310cd47c5e82e6f4c9fa5fff"
+   },
+   "addressEvidence": {
+    "excerpt": "《普洱日报》2024年9月30日列出思茅魏氏豆汤米干及思茅区南正街108号。百度地图检索“普洱思茅魏氏豆汤米干”返回同名商户，地址含108号。",
+    "url": "https://www.puerw.cn/perb/html/2024-09/30/content_56314.htm",
+    "checkedAt": "2026-11-24T05:54:06.485184+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1mUQcYSEur",
+     "identity": {
+      "excerpt": "原片12秒可见左侧白框玻璃明档、白瓷砖后墙上的金框照片及其右下方禁烟贴。云新闻门面实拍同时拍到“思茅魏氏豆汤米干”木招牌及上述三处相同布置。https://img-cdn.yndaily.com/catchimages/20250615/1749997839550053813c1o2v3e4rQ6yc.jpg",
+      "url": "https://www.bilibili.com/video/BV1mUQcYSEur/?t=12",
+      "checkedAt": "2026-11-24T05:54:06.485209+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "思茅魏氏豆汤米干",
+     "province": "云南",
+     "city": "普洱",
+     "address": "云南省普洱市思茅区南正街108号",
+     "note": "《普洱日报》记为108号，百度地图同名商户标为108-109号。坐标取自商户 UID 310cd47c5e82e6f4c9fa5fff，原始百度墨卡托点（11241464.97, 2590004.24）反投影为 BD-09 经纬度。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 100.982699,
+      "latitude": 22.790517,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=inf&uid=310cd47c5e82e6f4c9fa5fff"
+     },
+     "addressEvidence": {
+      "excerpt": "《普洱日报》2024年9月30日列出思茅魏氏豆汤米干及思茅区南正街108号。百度地图检索“普洱思茅魏氏豆汤米干”返回同名商户，地址含108号。",
+      "url": "https://www.puerw.cn/perb/html/2024-09/30/content_56314.htm",
+      "checkedAt": "2026-11-24T05:54:06.485184+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1mUQcYSEur",
+       "identity": {
+        "excerpt": "原片12秒可见左侧白框玻璃明档、白瓷砖后墙上的金框照片及其右下方禁烟贴。云新闻门面实拍同时拍到“思茅魏氏豆汤米干”木招牌及上述三处相同布置。https://img-cdn.yndaily.com/catchimages/20250615/1749997839550053813c1o2v3e4rQ6yc.jpg",
+        "url": "https://www.bilibili.com/video/BV1mUQcYSEur/?t=12",
+        "checkedAt": "2026-11-24T05:54:06.485209+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "900a7c0b6a454e8a987175d89a27e408",
+     "version": 1,
+     "updatedAt": "2026-11-24T05:54:06.509629+00:00"
+    }
+   ],
+   "id": "900a7c0b6a454e8a987175d89a27e408",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:00.405536+00:00",
+   "publishedAt": "2026-11-24T08:04:00.405536+00:00"
+  },
+  "a63415b68ed543cea20ed0b47d70d108": {
+   "name": "飞龙猪肝面（飞龙北路店）",
+   "province": "四川",
+   "city": "广安",
+   "address": "四川省广安市武胜县飞龙镇飞龙北路84号",
+   "note": "原片所探访点位。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 106.4010408,
+    "latitude": 30.4215259,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=inf&uid=3910e76b43b6ef4af50e770d"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图门店详情列飞龙北路84号。商户原始坐标 BD09MC 11844638.56,3536014.59 换算为 BD-09 经纬度。",
+    "url": "https://map.baidu.com/?qt=inf&uid=3910e76b43b6ef4af50e770d",
+    "checkedAt": "2026-11-24T05:54:06.739840+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1dRtx6BE7z",
+     "identity": {
+      "excerpt": "原片28–36秒明确前往飞龙镇找猪肝面。视频下两条现场与导航线索均明确称飞龙北路店，百度地图有镇内同名点，检出的其他同名门店均在镇外。https://www.bilibili.com/video/BV1dRtx6BE7z/#reply316350634992 https://www.bilibili.com/video/BV1dRtx6BE7z/#reply320903834208",
+      "url": "https://www.bilibili.com/video/BV1dRtx6BE7z/?t=30",
+      "checkedAt": "2026-11-24T05:54:06.739862+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "飞龙猪肝面（飞龙北路店）",
+     "province": "四川",
+     "city": "广安",
+     "address": "四川省广安市武胜县飞龙镇飞龙北路84号",
+     "note": "原片所探访点位。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 106.4010408,
+      "latitude": 30.4215259,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=inf&uid=3910e76b43b6ef4af50e770d"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图门店详情列飞龙北路84号。商户原始坐标 BD09MC 11844638.56,3536014.59 换算为 BD-09 经纬度。",
+      "url": "https://map.baidu.com/?qt=inf&uid=3910e76b43b6ef4af50e770d",
+      "checkedAt": "2026-11-24T05:54:06.739840+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1dRtx6BE7z",
+       "identity": {
+        "excerpt": "原片28–36秒明确前往飞龙镇找猪肝面。视频下两条现场与导航线索均明确称飞龙北路店，百度地图有镇内同名点，检出的其他同名门店均在镇外。https://www.bilibili.com/video/BV1dRtx6BE7z/#reply316350634992 https://www.bilibili.com/video/BV1dRtx6BE7z/#reply320903834208",
+        "url": "https://www.bilibili.com/video/BV1dRtx6BE7z/?t=30",
+        "checkedAt": "2026-11-24T05:54:06.739862+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a63415b68ed543cea20ed0b47d70d108",
+     "version": 1,
+     "updatedAt": "2026-11-24T05:54:06.764505+00:00"
+    }
+   ],
+   "id": "a63415b68ed543cea20ed0b47d70d108",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:01.157862+00:00",
+   "publishedAt": "2026-11-24T08:04:01.157862+00:00"
+  },
+  "f65e1ff0f6b449e08a0f1017b19bbd01": {
+   "name": "翡冷翠咖啡·Firenze Cafe",
+   "province": "河北",
+   "city": "保定",
+   "address": "河北省保定市莲池区西大街528号",
+   "note": "原片拍摄地址。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 115.500638,
+    "latitude": 38.867505,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=inf&uid=e5b6a88fdef55254d12dd6d9"
+   },
+   "addressEvidence": {
+    "excerpt": "保定本地报道列翡冷翠为西大街528号，百度地图西大街528号同名商户原始墨卡托坐标为12857612.11,4675646.29。",
+    "url": "https://www.sohu.com/a/920740900_121106842",
+    "checkedAt": "2026-11-24T05:55:58.312703+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1iUc2eSEj3",
+     "identity": {
+      "excerpt": "原片在西大街拍摄浅黄色盖碗装的驴火拿铁。河北广播电视台采访翡冷翠主理人并实拍该产品，画面与店名可对应。 https://web.cmc.hebtv.com/cms/rmt0336/19/19js/zx/lbhj/11774401.shtml",
+      "url": "https://www.bilibili.com/video/BV1iUc2eSEj3/?t=12",
+      "checkedAt": "2026-11-24T05:55:58.312758+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "翡冷翠咖啡·Firenze Cafe",
+     "province": "河北",
+     "city": "保定",
+     "address": "河北省保定市莲池区西大街528号",
+     "note": "原片拍摄地址。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 115.500638,
+      "latitude": 38.867505,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=inf&uid=e5b6a88fdef55254d12dd6d9"
+     },
+     "addressEvidence": {
+      "excerpt": "保定本地报道列翡冷翠为西大街528号，百度地图西大街528号同名商户原始墨卡托坐标为12857612.11,4675646.29。",
+      "url": "https://www.sohu.com/a/920740900_121106842",
+      "checkedAt": "2026-11-24T05:55:58.312703+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1iUc2eSEj3",
+       "identity": {
+        "excerpt": "原片在西大街拍摄浅黄色盖碗装的驴火拿铁。河北广播电视台采访翡冷翠主理人并实拍该产品，画面与店名可对应。 https://web.cmc.hebtv.com/cms/rmt0336/19/19js/zx/lbhj/11774401.shtml",
+        "url": "https://www.bilibili.com/video/BV1iUc2eSEj3/?t=12",
+        "checkedAt": "2026-11-24T05:55:58.312758+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "f65e1ff0f6b449e08a0f1017b19bbd01",
+     "version": 1,
+     "updatedAt": "2026-11-24T05:55:58.346640+00:00"
+    }
+   ],
+   "id": "f65e1ff0f6b449e08a0f1017b19bbd01",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:01.948614+00:00",
+   "publishedAt": "2026-11-24T08:04:01.948614+00:00"
+  },
+  "cea142465ebf4d2389e4ea4017bf4f4b": {
+   "name": "老厨记（五四路店）",
+   "province": "河北",
+   "city": "保定",
+   "address": "河北省保定市莲池区五四东路330号（长城北大街交叉口西南角）",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 115.5182558,
+    "latitude": 38.8776309,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=inf&uid=9ee392b8d2e69658babd6387"
+   },
+   "addressEvidence": {
+    "excerpt": "百度地图商户检索列老厨记(五四路店)为五四东路与长城北大街交叉口西南角330号，商户原始墨卡托点为12859573.33,4677088.20。",
+    "url": "https://map.baidu.com/?qt=inf&uid=9ee392b8d2e69658babd6387",
+    "checkedAt": "2026-11-24T05:57:20.578346+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1NCFAe3Eak",
+     "identity": {
+      "excerpt": "原片8秒明确口述老厨记。评论253506640768从原片认出长城大街与五四路交叉口，另一条266752056353独立指出一中心、河大一区和路南的店面，吻合该分店；老厨记5味馆在盛兴中路。 https://www.bilibili.com/video/BV1NCFAe3Eak/#reply253506640768 https://www.bilibili.com/video/BV1NCFAe3Eak/#reply266752056353",
+      "url": "https://www.bilibili.com/video/BV1NCFAe3Eak/?t=8",
+      "checkedAt": "2026-11-24T05:57:20.578369+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "老厨记（五四路店）",
+     "province": "河北",
+     "city": "保定",
+     "address": "河北省保定市莲池区五四东路330号（长城北大街交叉口西南角）",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 115.5182558,
+      "latitude": 38.8776309,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=inf&uid=9ee392b8d2e69658babd6387"
+     },
+     "addressEvidence": {
+      "excerpt": "百度地图商户检索列老厨记(五四路店)为五四东路与长城北大街交叉口西南角330号，商户原始墨卡托点为12859573.33,4677088.20。",
+      "url": "https://map.baidu.com/?qt=inf&uid=9ee392b8d2e69658babd6387",
+      "checkedAt": "2026-11-24T05:57:20.578346+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1NCFAe3Eak",
+       "identity": {
+        "excerpt": "原片8秒明确口述老厨记。评论253506640768从原片认出长城大街与五四路交叉口，另一条266752056353独立指出一中心、河大一区和路南的店面，吻合该分店；老厨记5味馆在盛兴中路。 https://www.bilibili.com/video/BV1NCFAe3Eak/#reply253506640768 https://www.bilibili.com/video/BV1NCFAe3Eak/#reply266752056353",
+        "url": "https://www.bilibili.com/video/BV1NCFAe3Eak/?t=8",
+        "checkedAt": "2026-11-24T05:57:20.578369+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "cea142465ebf4d2389e4ea4017bf4f4b",
+     "version": 1,
+     "updatedAt": "2026-11-24T05:57:20.603057+00:00"
+    }
+   ],
+   "id": "cea142465ebf4d2389e4ea4017bf4f4b",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:02.773723+00:00",
+   "publishedAt": "2026-11-24T08:04:02.773723+00:00"
+  },
+  "a29c7ee9788441b8ab5673507372d896": {
+   "name": "德叔鲍鱼传统粤菜餐厅（阳江店）",
+   "province": "广东",
+   "city": "阳江",
+   "address": "广东省阳江市江城区环山西路1号之一（近二环路德利海产行）",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 111.9763937,
+    "latitude": 21.8472041,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://you.ctrip.com/food/363/16216494.html"
+   },
+   "addressEvidence": {
+    "excerpt": "携程德叔鲍鱼阳江商户列环山西路1路之一（近二环路德利海产行），页面 gaodeCoord 为111.9763937,21.8472041，商户地址目录交叉一致。",
+    "url": "https://you.ctrip.com/food/363/16216494.html",
+    "checkedAt": "2026-11-24T05:57:20.822469+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1oejizXEuw",
+     "identity": {
+      "excerpt": "原片和作者同步发布均明确阳江鲍鱼店；多条原片评论明确点名德叔鲍鱼，并区分阳江总店与广州番禺分店。南方日报对品牌采访确认德利御膳阁是其阳江鲍鱼餐厅，另有番禺分店。 https://www.bilibili.com/video/BV1oejizXEuw/#reply282466163872 https://static.nfnews.com/content/202401/27/c8548828.html?enterColumnId=81 https://www.youtube.com/watch?v=ZTlPtTFBAKQ",
+      "url": "https://www.bilibili.com/video/BV1oejizXEuw/#reply262974656225",
+      "checkedAt": "2026-11-24T05:57:20.822489+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "德叔鲍鱼传统粤菜餐厅（阳江店）",
+     "province": "广东",
+     "city": "阳江",
+     "address": "广东省阳江市江城区环山西路1号之一（近二环路德利海产行）",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 111.9763937,
+      "latitude": 21.8472041,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://you.ctrip.com/food/363/16216494.html"
+     },
+     "addressEvidence": {
+      "excerpt": "携程德叔鲍鱼阳江商户列环山西路1路之一（近二环路德利海产行），页面 gaodeCoord 为111.9763937,21.8472041，商户地址目录交叉一致。",
+      "url": "https://you.ctrip.com/food/363/16216494.html",
+      "checkedAt": "2026-11-24T05:57:20.822469+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1oejizXEuw",
+       "identity": {
+        "excerpt": "原片和作者同步发布均明确阳江鲍鱼店；多条原片评论明确点名德叔鲍鱼，并区分阳江总店与广州番禺分店。南方日报对品牌采访确认德利御膳阁是其阳江鲍鱼餐厅，另有番禺分店。 https://www.bilibili.com/video/BV1oejizXEuw/#reply282466163872 https://static.nfnews.com/content/202401/27/c8548828.html?enterColumnId=81 https://www.youtube.com/watch?v=ZTlPtTFBAKQ",
+        "url": "https://www.bilibili.com/video/BV1oejizXEuw/#reply262974656225",
+        "checkedAt": "2026-11-24T05:57:20.822489+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a29c7ee9788441b8ab5673507372d896",
+     "version": 1,
+     "updatedAt": "2026-11-24T05:57:20.846165+00:00"
+    }
+   ],
+   "id": "a29c7ee9788441b8ab5673507372d896",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:03.525552+00:00",
+   "publishedAt": "2026-11-24T08:04:03.525552+00:00"
+  },
+  "642cb30c31df4c7a9133475f3d3ea770": {
+   "name": "嘚嘚觅道·江南小吃坊",
+   "province": "浙江",
+   "city": "杭州",
+   "address": "浙江省杭州市上城区三里亭路13号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 120.1972532,
+    "latitude": 30.2993517,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=inf&uid=3ef6e6f379e19ca871455be0"
+   },
+   "addressEvidence": {
+    "excerpt": "本地实访汇总与百度地图同名商户均列三里亭路13号，商户原始百度墨卡托坐标13380442.61,3520332.07。",
+    "url": "https://www.sohu.com/a/882252661_121687423",
+    "checkedAt": "2026-11-24T06:05:08.900025+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1dWaw6jEYY",
+     "identity": {
+      "excerpt": "结合原片进店及拌川报价、媒体对店主和嘚嘚觅道门店的实访报道认定。https://www.ctdsb.net/c1716_202509/2525204.html https://www.shobserver.com/wx/detail.do?id=878151",
+      "url": "https://www.bilibili.com/video/BV1dWaw6jEYY/?t=28",
+      "checkedAt": "2026-11-24T06:05:08.900046+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "嘚嘚觅道·江南小吃坊",
+     "province": "浙江",
+     "city": "杭州",
+     "address": "浙江省杭州市上城区三里亭路13号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 120.1972532,
+      "latitude": 30.2993517,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=inf&uid=3ef6e6f379e19ca871455be0"
+     },
+     "addressEvidence": {
+      "excerpt": "本地实访汇总与百度地图同名商户均列三里亭路13号，商户原始百度墨卡托坐标13380442.61,3520332.07。",
+      "url": "https://www.sohu.com/a/882252661_121687423",
+      "checkedAt": "2026-11-24T06:05:08.900025+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1dWaw6jEYY",
+       "identity": {
+        "excerpt": "结合原片进店及拌川报价、媒体对店主和嘚嘚觅道门店的实访报道认定。https://www.ctdsb.net/c1716_202509/2525204.html https://www.shobserver.com/wx/detail.do?id=878151",
+        "url": "https://www.bilibili.com/video/BV1dWaw6jEYY/?t=28",
+        "checkedAt": "2026-11-24T06:05:08.900046+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "642cb30c31df4c7a9133475f3d3ea770",
+     "version": 1,
+     "updatedAt": "2026-11-24T06:05:08.924902+00:00"
+    }
+   ],
+   "id": "642cb30c31df4c7a9133475f3d3ea770",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:04.632798+00:00",
+   "publishedAt": "2026-11-24T08:04:04.632798+00:00"
+  },
+  "83649b4abc354b44bac0ac0252d96124": {
+   "name": "家宴1号海鲜私房菜",
+   "province": "辽宁",
+   "city": "丹东",
+   "address": "辽宁省丹东市振兴区兴一路南立交桥上",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 124.3863421,
+    "latitude": 40.1203681,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://ae.trip.com/restaurant/china/dandong/detail/restaurant-32528033/"
+   },
+   "addressEvidence": {
+    "excerpt": "携程和百度均列兴一路南立交桥上；携程地图商户参数取高德坐标，百度商户点在转换坐标系后与之对应。",
+    "url": "https://map.baidu.com/?qt=inf&uid=73d94b0014191371d3ff2327",
+    "checkedAt": "2026-11-24T06:05:09.161667+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1YT4y1p7ne",
+     "identity": {
+      "excerpt": "两条独立原片评论认出同一商户，其中一条指出需要提前预订，与原片32秒询问提前点菜和24秒经沿坡护栏进入相符。https://www.bilibili.com/video/BV1YT4y1p7ne/#reply275204403857 https://www.bilibili.com/video/BV1YT4y1p7ne/?t=32",
+      "url": "https://www.bilibili.com/video/BV1YT4y1p7ne/#reply202818360992",
+      "checkedAt": "2026-11-24T06:05:09.161691+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "家宴1号海鲜私房菜",
+     "province": "辽宁",
+     "city": "丹东",
+     "address": "辽宁省丹东市振兴区兴一路南立交桥上",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 124.3863421,
+      "latitude": 40.1203681,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://ae.trip.com/restaurant/china/dandong/detail/restaurant-32528033/"
+     },
+     "addressEvidence": {
+      "excerpt": "携程和百度均列兴一路南立交桥上；携程地图商户参数取高德坐标，百度商户点在转换坐标系后与之对应。",
+      "url": "https://map.baidu.com/?qt=inf&uid=73d94b0014191371d3ff2327",
+      "checkedAt": "2026-11-24T06:05:09.161667+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1YT4y1p7ne",
+       "identity": {
+        "excerpt": "两条独立原片评论认出同一商户，其中一条指出需要提前预订，与原片32秒询问提前点菜和24秒经沿坡护栏进入相符。https://www.bilibili.com/video/BV1YT4y1p7ne/#reply275204403857 https://www.bilibili.com/video/BV1YT4y1p7ne/?t=32",
+        "url": "https://www.bilibili.com/video/BV1YT4y1p7ne/#reply202818360992",
+        "checkedAt": "2026-11-24T06:05:09.161691+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "83649b4abc354b44bac0ac0252d96124",
+     "version": 1,
+     "updatedAt": "2026-11-24T06:05:09.190804+00:00"
+    }
+   ],
+   "id": "83649b4abc354b44bac0ac0252d96124",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:05.525906+00:00",
+   "publishedAt": "2026-11-24T08:04:05.525906+00:00"
+  },
+  "17bcd2643cfc480d82120c3902775865": {
+   "name": "磨黑饭店",
+   "province": "云南",
+   "city": "普洱",
+   "address": "云南省普洱市思茅区思亭路89号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 100.974922,
+    "latitude": 22.791361,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://map.360.cn/?pid=680802306273d81d"
+   },
+   "addressEvidence": {
+    "excerpt": "思茅区经营名册列磨黑饭店为思亭路89号，吉屋与360地图同名商户地址相符。https://m.jiwu.com/puer/loupan/1655798.html",
+    "url": "https://simaowang.com/m/m_nr.asp?id=20603",
+    "checkedAt": "2026-11-24T06:06:35.341436+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1S8Jk6HE83",
+     "identity": {
+      "excerpt": "原片12秒口述店名，24–32秒厨房入口上方的红底双排菜品灯箱、前方白色长方形灯板，与独立食客发布的门头和同组店内照片对应；门头写磨黑饭店。https://www.sina.cn/news/detail/5262762418899400.html",
+      "url": "https://www.bilibili.com/video/BV1S8Jk6HE83/?t=24",
+      "checkedAt": "2026-11-24T06:06:35.341461+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "磨黑饭店",
+     "province": "云南",
+     "city": "普洱",
+     "address": "云南省普洱市思茅区思亭路89号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 100.974922,
+      "latitude": 22.791361,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://map.360.cn/?pid=680802306273d81d"
+     },
+     "addressEvidence": {
+      "excerpt": "思茅区经营名册列磨黑饭店为思亭路89号，吉屋与360地图同名商户地址相符。https://m.jiwu.com/puer/loupan/1655798.html",
+      "url": "https://simaowang.com/m/m_nr.asp?id=20603",
+      "checkedAt": "2026-11-24T06:06:35.341436+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1S8Jk6HE83",
+       "identity": {
+        "excerpt": "原片12秒口述店名，24–32秒厨房入口上方的红底双排菜品灯箱、前方白色长方形灯板，与独立食客发布的门头和同组店内照片对应；门头写磨黑饭店。https://www.sina.cn/news/detail/5262762418899400.html",
+        "url": "https://www.bilibili.com/video/BV1S8Jk6HE83/?t=24",
+        "checkedAt": "2026-11-24T06:06:35.341461+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "17bcd2643cfc480d82120c3902775865",
+     "version": 1,
+     "updatedAt": "2026-11-24T06:06:35.367105+00:00"
+    }
+   ],
+   "id": "17bcd2643cfc480d82120c3902775865",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:06.226324+00:00",
+   "publishedAt": "2026-11-24T08:04:06.226324+00:00"
+  },
+  "43b35f7deece4fc0893d2c1fa68e169e": {
+   "name": "大鸿运酒店（观前街店）",
+   "province": "江苏",
+   "city": "苏州",
+   "address": "江苏省苏州市姑苏区旧学路牛角浜46号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 120.6266608,
+    "latitude": 31.3135253,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://hk.trip.com/restaurant/china/suzhou/detail/restaurant-119373913/"
+   },
+   "addressEvidence": {
+    "excerpt": "品牌档案载玄妙观分店位于旧店对面朱角浜46号，携程观前店列旧学路牛角浜46号并附高德点位。https://hk.trip.com/restaurant/china/suzhou/detail/restaurant-119373913/",
+    "url": "https://www.chinabrandw.com/list_14/25344.html",
+    "checkedAt": "2026-11-24T06:07:45.844126+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1jfyfYyEwU",
+     "identity": {
+      "excerpt": "原片8秒右侧进深可见外置带斜栏杆的楼梯。16秒所进玻璃门，右侧图文立牌及深色砖墙，与观前店携程门面照片中的入口布置、右邻楼梯相符。原片菜单及评论也指向大鸿运。https://hk.trip.com/restaurant/china/suzhou/detail/restaurant-119373913/",
+      "url": "https://www.bilibili.com/video/BV1jfyfYyEwU/?t=16",
+      "checkedAt": "2026-11-24T06:07:45.844146+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "大鸿运酒店（观前街店）",
+     "province": "江苏",
+     "city": "苏州",
+     "address": "江苏省苏州市姑苏区旧学路牛角浜46号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 120.6266608,
+      "latitude": 31.3135253,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://hk.trip.com/restaurant/china/suzhou/detail/restaurant-119373913/"
+     },
+     "addressEvidence": {
+      "excerpt": "品牌档案载玄妙观分店位于旧店对面朱角浜46号，携程观前店列旧学路牛角浜46号并附高德点位。https://hk.trip.com/restaurant/china/suzhou/detail/restaurant-119373913/",
+      "url": "https://www.chinabrandw.com/list_14/25344.html",
+      "checkedAt": "2026-11-24T06:07:45.844126+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1jfyfYyEwU",
+       "identity": {
+        "excerpt": "原片8秒右侧进深可见外置带斜栏杆的楼梯。16秒所进玻璃门，右侧图文立牌及深色砖墙，与观前店携程门面照片中的入口布置、右邻楼梯相符。原片菜单及评论也指向大鸿运。https://hk.trip.com/restaurant/china/suzhou/detail/restaurant-119373913/",
+        "url": "https://www.bilibili.com/video/BV1jfyfYyEwU/?t=16",
+        "checkedAt": "2026-11-24T06:07:45.844146+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "43b35f7deece4fc0893d2c1fa68e169e",
+     "version": 1,
+     "updatedAt": "2026-11-24T06:07:45.867738+00:00"
+    }
+   ],
+   "id": "43b35f7deece4fc0893d2c1fa68e169e",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:06.976137+00:00",
+   "publishedAt": "2026-11-24T08:04:06.976137+00:00"
+  },
+  "9af180311dfe4eb5a3e96622e5b19fc6": {
+   "name": "咘哩呀的布里亚特包子（创始店）",
+   "province": "内蒙古",
+   "city": "呼伦贝尔",
+   "address": "内蒙古自治区呼伦贝尔市海拉尔区正阳街道开发区IT综合楼2-1-4号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 119.750589,
+    "latitude": 49.215868,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0JKPU0FLQ"
+   },
+   "addressEvidence": {
+    "excerpt": "高德商户页列出IT综合楼2-1-4号及坐标，联系电话与携程创始店餐厅资料一致。https://tw.trip.com/restaurant/china/hulunbuir/detail/restaurant-144894794/",
+    "url": "https://www.amap.com/place/B0JKPU0FLQ",
+    "checkedAt": "2026-11-24T06:13:53.203535+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1aWpMzJEew",
+     "identity": {
+      "excerpt": "按实际用餐段核对：16–32秒的橙色卡座、灰黑上沿、暖色花边吊灯、玻璃隔断及绿色出餐牌，与创始店携程室内照逐项吻合。片头口播区划与实访门店地址不同，点位按用餐画面对应的公开商户。https://ak-d.tripcdn.com/images/0106112000dtu2uss64ED_D_750_520_Q90.jpg",
+      "url": "https://www.bilibili.com/video/BV1aWpMzJEew/?t=16",
+      "checkedAt": "2026-11-24T06:13:53.203570+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "咘哩呀的布里亚特包子（创始店）",
+     "province": "内蒙古",
+     "city": "呼伦贝尔",
+     "address": "内蒙古自治区呼伦贝尔市海拉尔区正阳街道开发区IT综合楼2-1-4号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 119.750589,
+      "latitude": 49.215868,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0JKPU0FLQ"
+     },
+     "addressEvidence": {
+      "excerpt": "高德商户页列出IT综合楼2-1-4号及坐标，联系电话与携程创始店餐厅资料一致。https://tw.trip.com/restaurant/china/hulunbuir/detail/restaurant-144894794/",
+      "url": "https://www.amap.com/place/B0JKPU0FLQ",
+      "checkedAt": "2026-11-24T06:13:53.203535+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1aWpMzJEew",
+       "identity": {
+        "excerpt": "按实际用餐段核对：16–32秒的橙色卡座、灰黑上沿、暖色花边吊灯、玻璃隔断及绿色出餐牌，与创始店携程室内照逐项吻合。片头口播区划与实访门店地址不同，点位按用餐画面对应的公开商户。https://ak-d.tripcdn.com/images/0106112000dtu2uss64ED_D_750_520_Q90.jpg",
+        "url": "https://www.bilibili.com/video/BV1aWpMzJEew/?t=16",
+        "checkedAt": "2026-11-24T06:13:53.203570+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "9af180311dfe4eb5a3e96622e5b19fc6",
+     "version": 1,
+     "updatedAt": "2026-11-24T06:13:53.240672+00:00"
+    }
+   ],
+   "id": "9af180311dfe4eb5a3e96622e5b19fc6",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:04:07.690921+00:00",
+   "publishedAt": "2026-11-24T08:04:07.690921+00:00"
+  },
+  "a54c4bb8b0b34d2999f424e941c3f4c3": {
+   "name": "巷里香下饭菜馆",
+   "province": "广西",
+   "city": "玉林",
+   "address": "广西壮族自治区玉林市玉州区玉城街道州佩十一联93号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 110.158596,
+    "latitude": 22.6411963,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/?qt=inf&uid=ea01ab857431a0957369d3f1"
+   },
+   "addressEvidence": {
+    "excerpt": "百度商户详情标州佩十一联93号，原始百度墨卡托点12262932.24,2572087.88。",
+    "url": "https://map.baidu.com/?qt=inf&uid=ea01ab857431a0957369d3f1",
+    "checkedAt": "2026-11-24T07:50:56.515240+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1wpNj6cEMD",
+     "identity": {
+      "excerpt": "原片32–48秒的红白格桌布、印着红黄菜名的墙贴、红色灯笼与菱形吊饰，与百度提供的巷里香门面透视室内照对上。原片评论也指向州佩社区同名门店。https://lbsugc.cdn.bcebos.com/images/B69103efbe317c995d.jpeg https://www.bilibili.com/video/BV1wpNj6cEMD/#reply320905642400",
+      "url": "https://www.bilibili.com/video/BV1wpNj6cEMD/?t=32",
+      "checkedAt": "2026-11-24T07:50:56.515261+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "巷里香下饭菜馆",
+     "province": "广西",
+     "city": "玉林",
+     "address": "广西壮族自治区玉林市玉州区玉城街道州佩十一联93号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 110.158596,
+      "latitude": 22.6411963,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/?qt=inf&uid=ea01ab857431a0957369d3f1"
+     },
+     "addressEvidence": {
+      "excerpt": "百度商户详情标州佩十一联93号，原始百度墨卡托点12262932.24,2572087.88。",
+      "url": "https://map.baidu.com/?qt=inf&uid=ea01ab857431a0957369d3f1",
+      "checkedAt": "2026-11-24T07:50:56.515240+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1wpNj6cEMD",
+       "identity": {
+        "excerpt": "原片32–48秒的红白格桌布、印着红黄菜名的墙贴、红色灯笼与菱形吊饰，与百度提供的巷里香门面透视室内照对上。原片评论也指向州佩社区同名门店。https://lbsugc.cdn.bcebos.com/images/B69103efbe317c995d.jpeg https://www.bilibili.com/video/BV1wpNj6cEMD/#reply320905642400",
+        "url": "https://www.bilibili.com/video/BV1wpNj6cEMD/?t=32",
+        "checkedAt": "2026-11-24T07:50:56.515261+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "a54c4bb8b0b34d2999f424e941c3f4c3",
+     "version": 1,
+     "updatedAt": "2026-11-24T07:50:56.559212+00:00"
+    }
+   ],
+   "id": "a54c4bb8b0b34d2999f424e941c3f4c3",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:07:08.869939+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T08:07:08.869922+00:00"
+  },
+  "63ddee3990eb42929b7356d2e6b59794": {
+   "name": "杨记普洱酸醋米线（总店）",
+   "province": "云南",
+   "city": "普洱",
+   "address": "云南省普洱市思茅区太平街59号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 100.973426,
+    "latitude": 22.784354,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0FFIQV2B8"
+   },
+   "addressEvidence": {
+    "excerpt": "携程和Trip.com商户页均列思茅总店位于太平街59号，高德同店坐标100.973426,22.784354。",
+    "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/928/24620187.html",
+    "checkedAt": "2026-11-24T08:08:21.601373+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV13CRyY9E76",
+     "identity": {
+      "excerpt": "原片约8秒的波纹顶棚、三角钢架、瓷砖墙与商户大厅照相符。69秒的褐色醋罐、右侧罐上圆形金属托盘、压花碗及近墙取醋位置与携程总店食客照片一致。https://dimg04.c-ctrip.com/images/1me0b12000giuceiwE089_D_750_450_Q90.jpg",
+      "url": "https://www.bilibili.com/video/BV13CRyY9E76/?t=69",
+      "checkedAt": "2026-11-24T08:08:21.601415+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "杨记普洱酸醋米线（总店）",
+     "province": "云南",
+     "city": "普洱",
+     "address": "云南省普洱市思茅区太平街59号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 100.973426,
+      "latitude": 22.784354,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0FFIQV2B8"
+     },
+     "addressEvidence": {
+      "excerpt": "携程和Trip.com商户页均列思茅总店位于太平街59号，高德同店坐标100.973426,22.784354。",
+      "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/928/24620187.html",
+      "checkedAt": "2026-11-24T08:08:21.601373+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV13CRyY9E76",
+       "identity": {
+        "excerpt": "原片约8秒的波纹顶棚、三角钢架、瓷砖墙与商户大厅照相符。69秒的褐色醋罐、右侧罐上圆形金属托盘、压花碗及近墙取醋位置与携程总店食客照片一致。https://dimg04.c-ctrip.com/images/1me0b12000giuceiwE089_D_750_450_Q90.jpg",
+        "url": "https://www.bilibili.com/video/BV13CRyY9E76/?t=69",
+        "checkedAt": "2026-11-24T08:08:21.601415+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "63ddee3990eb42929b7356d2e6b59794",
+     "version": 1,
+     "updatedAt": "2026-11-24T08:08:21.640668+00:00"
+    }
+   ],
+   "id": "63ddee3990eb42929b7356d2e6b59794",
+   "version": 2,
+   "updatedAt": "2026-11-24T08:08:21.757158+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T08:08:21.757119+00:00"
+  },
+  "96d69bb148e54e959eca78d75b1ae4d0": {
+   "name": "享悦中餐厅（徐州苏宁银河国际酒店）",
+   "province": "江苏",
+   "city": "徐州",
+   "address": "江苏省徐州市鼓楼区淮海东路29号徐州苏宁银河国际酒店60层",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 117.188562,
+    "latitude": 34.264761,
+    "system": "GCJ-02",
+    "precision": "building",
+    "url": "https://ditu.amap.com/place/B0LURS1C6I"
+   },
+   "addressEvidence": {
+    "excerpt": "商户页标明鼓楼区淮海东路29号徐州苏宁银河国际酒店60层。凯悦历史酒店资料也标明同一门牌及享悦中餐厅位于60层。高德点位对应酒店建筑。https://www.hyatt.com/content/dam/hotel/propertysites/assets/regency/xuzrx/documents/zh_cn/home/XUZRXFactSheetSC.pdf",
+    "url": "https://tw.trip.com/restaurant/china/xuzhou/detail/restaurant-151736836/",
+    "checkedAt": "2026-11-24T12:28:48.950151+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1b25hzpETp",
+     "identity": {
+      "excerpt": "原片28秒的高层落地窗与207秒的俯拍视角吻合；207秒字幕明确说五星级饭店中餐厅。窗下文庙东方的纵向金色屋顶、两边平行照明与远端横向多层建筑，和中国徐州网同一组建筑的夜间航拍结构吻合；江苏省徐州技师学院及凯悦资料证实该塔楼60层为酒店中餐厅。https://www.cnxz.com.cn/newsDetail?DetailId=1985862976887500800 https://bigimg.xzyunchuang.com/738c4ec2cdb6435face1d66c077fcb8e.jpg https://smx.xzjsxy.com/info/1027/1587.htm",
+      "url": "https://www.bilibili.com/video/BV1b25hzpETp/?t=207",
+      "checkedAt": "2026-11-24T12:28:48.950176+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "享悦中餐厅（徐州苏宁银河国际酒店）",
+     "province": "江苏",
+     "city": "徐州",
+     "address": "江苏省徐州市鼓楼区淮海东路29号徐州苏宁银河国际酒店60层",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 117.188562,
+      "latitude": 34.264761,
+      "system": "GCJ-02",
+      "precision": "building",
+      "url": "https://ditu.amap.com/place/B0LURS1C6I"
+     },
+     "addressEvidence": {
+      "excerpt": "商户页标明鼓楼区淮海东路29号徐州苏宁银河国际酒店60层。凯悦历史酒店资料也标明同一门牌及享悦中餐厅位于60层。高德点位对应酒店建筑。https://www.hyatt.com/content/dam/hotel/propertysites/assets/regency/xuzrx/documents/zh_cn/home/XUZRXFactSheetSC.pdf",
+      "url": "https://tw.trip.com/restaurant/china/xuzhou/detail/restaurant-151736836/",
+      "checkedAt": "2026-11-24T12:28:48.950151+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1b25hzpETp",
+       "identity": {
+        "excerpt": "原片28秒的高层落地窗与207秒的俯拍视角吻合；207秒字幕明确说五星级饭店中餐厅。窗下文庙东方的纵向金色屋顶、两边平行照明与远端横向多层建筑，和中国徐州网同一组建筑的夜间航拍结构吻合；江苏省徐州技师学院及凯悦资料证实该塔楼60层为酒店中餐厅。https://www.cnxz.com.cn/newsDetail?DetailId=1985862976887500800 https://bigimg.xzyunchuang.com/738c4ec2cdb6435face1d66c077fcb8e.jpg https://smx.xzjsxy.com/info/1027/1587.htm",
+        "url": "https://www.bilibili.com/video/BV1b25hzpETp/?t=207",
+        "checkedAt": "2026-11-24T12:28:48.950176+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "96d69bb148e54e959eca78d75b1ae4d0",
+     "version": 1,
+     "updatedAt": "2026-11-24T12:28:49.000426+00:00"
+    }
+   ],
+   "id": "96d69bb148e54e959eca78d75b1ae4d0",
+   "version": 2,
+   "updatedAt": "2026-11-24T12:28:49.132437+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T12:28:49.132410+00:00"
+  },
+  "b3be94de972d451e8938a525ad83e43a": {
+   "name": "懒人业余餐厅（西店记忆店）",
+   "province": "北京",
+   "city": "北京",
+   "address": "北京市朝阳区高碑店乡记忆路西店记忆文创小镇A2号楼二层201号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 116.5188573,
+    "latitude": 39.898157,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://you.ctrip.com/food/1/22518365.html"
+   },
+   "addressEvidence": {
+    "excerpt": "北京文旅资料明确写西店记忆文创小镇A2号楼二层，携程同分店页列201号及商户导航GCJ-02坐标；百度地图同名商户UID 135d8c6a37e196e19c9d6898。",
+    "url": "https://www.visitbeijing.com.cn/article/4P8dXUhCJYA?device=amp",
+    "checkedAt": "2026-11-24T12:45:21.328356+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1tEpu6hEWV",
+     "identity": {
+      "excerpt": "原片10.5–11秒报出懒人业余餐厅；约22.5秒深色菜本上可见白、红色游鱼图案，与西店记忆店独立相册同版菜本吻合。原片两条不同评论分别指出西店、百子湾。品牌原称与郎园现名不相离有区别，郎园相册的菜单为不同设计，故关联至西店记忆。原评论 https://www.bilibili.com/video/BV1tEpu6hEWV/#reply317850303505 https://www.bilibili.com/video/BV1tEpu6hEWV/#reply317716321425 照片 https://www.dianping.com/shop/H1tBjCOcVB7bBc7X/photos?pg=6",
+      "url": "https://www.bilibili.com/video/BV1tEpu6hEWV/?t=10",
+      "checkedAt": "2026-11-24T12:45:21.328401+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "懒人业余餐厅（西店记忆店）",
+     "province": "北京",
+     "city": "北京",
+     "address": "北京市朝阳区高碑店乡记忆路西店记忆文创小镇A2号楼二层201号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 116.5188573,
+      "latitude": 39.898157,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://you.ctrip.com/food/1/22518365.html"
+     },
+     "addressEvidence": {
+      "excerpt": "北京文旅资料明确写西店记忆文创小镇A2号楼二层，携程同分店页列201号及商户导航GCJ-02坐标；百度地图同名商户UID 135d8c6a37e196e19c9d6898。",
+      "url": "https://www.visitbeijing.com.cn/article/4P8dXUhCJYA?device=amp",
+      "checkedAt": "2026-11-24T12:45:21.328356+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1tEpu6hEWV",
+       "identity": {
+        "excerpt": "原片10.5–11秒报出懒人业余餐厅；约22.5秒深色菜本上可见白、红色游鱼图案，与西店记忆店独立相册同版菜本吻合。原片两条不同评论分别指出西店、百子湾。品牌原称与郎园现名不相离有区别，郎园相册的菜单为不同设计，故关联至西店记忆。原评论 https://www.bilibili.com/video/BV1tEpu6hEWV/#reply317850303505 https://www.bilibili.com/video/BV1tEpu6hEWV/#reply317716321425 照片 https://www.dianping.com/shop/H1tBjCOcVB7bBc7X/photos?pg=6",
+        "url": "https://www.bilibili.com/video/BV1tEpu6hEWV/?t=10",
+        "checkedAt": "2026-11-24T12:45:21.328401+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "b3be94de972d451e8938a525ad83e43a",
+     "version": 1,
+     "updatedAt": "2026-11-24T12:45:21.382825+00:00"
+    }
+   ],
+   "id": "b3be94de972d451e8938a525ad83e43a",
+   "version": 2,
+   "updatedAt": "2026-11-24T12:45:21.518380+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T12:45:21.518357+00:00"
   }
  }
 }

@@ -108,7 +108,7 @@
     "province": "香港",
     "city": "香港",
     "address": "香港中环干诺道中41号盈置大厦地下G05、107及108号铺",
-    "latitude": 22.2840,
+    "latitude": 22.284,
     "longitude": 114.1576,
     "coordinateConfidence": "building-poi",
     "source": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%20%E8%90%A5%E8%87%B4%E4%BC%9A%E9%A6%86%20%E5%9C%B0%E5%9D%80"
@@ -122,16 +122,6 @@
     "longitude": 113.0506,
     "coordinateConfidence": "village-poi",
     "source": "https://www.baidu.com/s?wd=%E6%B8%85%E8%BF%9C%20%E6%B9%96%E7%95%94%E5%B1%B1%E5%BA%84%20%E5%9C%B0%E5%9D%80"
-  },
-  "BV1i47w65EpX": {
-    "name": "R-HAAN",
-    "province": "海外",
-    "city": "曼谷",
-    "address": "131 Soi Sukhumvit 53 (Paidee-Madee), Khlong Tan Nuea, Watthana, Bangkok 10110, Thailand",
-    "latitude": 13.7338,
-    "longitude": 100.5756,
-    "coordinateConfidence": "poi",
-    "source": "https://www.baidu.com/s?wd=%E6%9B%BC%E8%B0%B7%20R-Haan%20%E5%9C%B0%E5%9D%80"
   },
   "BV1JqZVBmEkA": {
     "name": "丰德园",
@@ -201,7 +191,7 @@
     "city": "香港",
     "address": "香港中环砵典乍街45号 H Code 1楼",
     "latitude": 22.2847,
-    "longitude": 114.1560,
+    "longitude": 114.156,
     "coordinateConfidence": "building-poi",
     "source": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%20%E5%8E%A8%E9%AD%94%20Bo%20Innovation%20%E5%9C%B0%E5%9D%80",
     "note": "采用公开地图当前显示的H Code地址；旧资料中的船街18号为历史地址。"
@@ -215,17 +205,6 @@
     "longitude": 109.5462,
     "coordinateConfidence": "hotel-poi",
     "source": "https://www.baidu.com/s?wd=%E4%B8%89%E4%BA%9A%20%E6%B5%B7%E8%A7%92%E8%BD%A9%20%E5%9C%B0%E5%9D%80"
-  },
-  "BV1dejR6xERT": {
-    "name": "Gaggan at Louis Vuitton",
-    "province": "海外",
-    "city": "曼谷",
-    "address": "LV The Place Bangkok, Unit 2F-S01-B, Second Floor, Gaysorn Amarin, 496-502 Ploenchit Road, Lumpini, Pathumwan, Bangkok 10330, Thailand",
-    "latitude": 13.7449,
-    "longitude": 100.5408,
-    "coordinateConfidence": "building-poi",
-    "source": "https://www.baidu.com/s?wd=Gaggan%20at%20Louis%20Vuitton%20Bangkok%20%E5%9C%B0%E5%9D%80",
-    "note": "视频标题写作“曼谷·LV”；公开餐厅资料对应 Gaggan at Louis Vuitton，位于 Gaysorn Amarin 的 LV The Place Bangkok。"
   },
   "BV1H4LD6QEgb": {
     "name": "Bread Street Kitchen & Bar（The Emsphere）",
@@ -242,12 +221,12 @@
     "name": "家全七福",
     "province": "香港",
     "city": "香港",
-    "address": "香港湾仔骆克道57–73号粤海华美湾际酒店3楼",
-    "latitude": 22.275601,
-    "longitude": 114.176055,
-    "coordinateConfidence": "building-poi",
-    "source": "https://www.baidu.com/s?wd=%E9%A6%99%E6%B8%AF%20%E5%AE%B6%E5%85%A8%E4%B8%83%E7%A6%8F%20%E9%AA%86%E5%85%8B%E9%81%93%2057%2073%20%E5%8F%B7",
-    "note": "视频标题明确为香港家全七福；地址对应粤海华美湾际酒店（The Harbourview）3楼。"
+    "address": "家全七福酒家 Seventh Son Restaurant, 57-73 Lockhart Rd, Wan Chai",
+    "latitude": 22.281251,
+    "longitude": 114.182715,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/香港%20家全七福",
+    "storeEvidence": "视频标题为香港·家全七福；公开地图结果为家全七福酒家。"
   },
   "BV17ZexzuEPJ": {
     "name": "新乾隆酒楼",
@@ -260,15 +239,15 @@
     "source": "https://www.baidu.com/s?wd=%E6%89%BF%E5%BE%B7%20%E6%96%B0%E4%B9%BE%E9%9A%86%E9%85%92%E6%A5%BC%20%E5%9C%B0%E5%9D%80"
   },
   "BV1j8YxzeEh6": {
-    "name": "熠品佳宴·新派闽菜（禾祥店）",
+    "name": "熠品佳宴·闽南家宴(禾祥店)",
     "province": "福建",
     "city": "厦门",
-    "address": "福建省厦门市思明区禾祥西二路17号",
-    "latitude": 24.4719,
-    "longitude": 118.0974,
-    "coordinateConfidence": "district-poi",
-    "source": "https://www.baidu.com/s?wd=%E5%8E%A6%E9%97%A8%20%E7%86%A0%E5%93%81%E4%BD%B3%E5%AE%B4%20%E7%A6%BE%E7%A5%A5%E8%A5%BF%E4%BA%8C%E8%B7%AF17%E5%8F%B7",
-    "note": "高德/公开商户资料显示为熠品佳宴·新派闽菜（禾祥店）；坐标为禾祥西二路门店附近。"
+    "address": "福建省厦门市思明区禾祥西二路17号（华侨海景城旁）",
+    "latitude": 24.469948,
+    "longitude": 118.082259,
+    "coordinateConfidence": "poi",
+    "source": "https://map.baidu.com/search/厦门%20熠品佳宴",
+    "storeEvidence": "视频标题为厦门·熠品佳宴；公开地图结果对应禾祥店。"
   },
   "BV1KW4y1B7KD": {
     "name": "起士林大饭店",
@@ -378,17 +357,6 @@
     "source": "https://map.baidu.com/search/香港%20金东大",
     "storeEvidence": "视频标题为香港·金东大；公开地图结果对应金东大小厨。"
   },
-  "BV1fEsizVEKS": {
-    "name": "家全七福",
-    "province": "香港",
-    "city": "香港",
-    "address": "家全七福酒家 Seventh Son Restaurant, 57-73 Lockhart Rd, Wan Chai",
-    "latitude": 22.281251,
-    "longitude": 114.182715,
-    "coordinateConfidence": "poi",
-    "source": "https://map.baidu.com/search/香港%20家全七福",
-    "storeEvidence": "视频标题为香港·家全七福；公开地图结果为家全七福酒家。"
-  },
   "BV1iLsuzhE7X": {
     "name": "乔家满族八大碗(流水沟店)",
     "province": "河北",
@@ -405,7 +373,7 @@
     "province": "上海",
     "city": "上海",
     "address": "上海市静安区常德路688号PAC购物中心2号楼2层01单元（近康定路地库口）",
-    "latitude": 31.238970,
+    "latitude": 31.23897,
     "longitude": 121.451803,
     "coordinateConfidence": "poi",
     "source": "https://map.baidu.com/search/上海%20闲庭院",
@@ -454,17 +422,6 @@
     "coordinateConfidence": "poi",
     "source": "https://map.baidu.com/search/上海%20毒蛇面馆",
     "storeEvidence": "视频标题为上海·毒蛇面馆；公开地图结果对应虹口店。"
-  },
-  "BV1j8YxzeEh6": {
-    "name": "熠品佳宴·闽南家宴(禾祥店)",
-    "province": "福建",
-    "city": "厦门",
-    "address": "福建省厦门市思明区禾祥西二路17号（华侨海景城旁）",
-    "latitude": 24.469948,
-    "longitude": 118.082259,
-    "coordinateConfidence": "poi",
-    "source": "https://map.baidu.com/search/厦门%20熠品佳宴",
-    "storeEvidence": "视频标题为厦门·熠品佳宴；公开地图结果对应禾祥店。"
   },
   "BV1AX85zuE6T": {
     "name": "江师傅·Chef kang's私房菜",
@@ -537,7 +494,7 @@
     "province": "河北",
     "city": "沧州",
     "address": "河北省沧州市新华区住房和城乡建设局东北侧约110米",
-    "latitude": 38.308120,
+    "latitude": 38.30812,
     "longitude": 116.875835,
     "coordinateConfidence": "poi",
     "source": "https://map.baidu.com/search/沧州%20根旺老菜馆",

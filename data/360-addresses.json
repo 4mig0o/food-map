@@ -81,11 +81,6 @@
     "source": "https://www.so.com/s?q=%E6%B9%9B%E6%B1%9F%20%E5%AE%89%E4%B9%A1%E9%A5%AD%E5%BA%97",
     "error": "no 360 map POI"
   },
-  "BV1dejR6xERT": {
-    "query": "曼谷 LV",
-    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20LV",
-    "error": "no 360 map POI"
-  },
   "BV1EmDSBwEzp": {
     "query": "曼谷 网红店",
     "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20%E7%BD%91%E7%BA%A2%E5%BA%97",
@@ -124,11 +119,6 @@
   "BV1HUzSB3EsJ": {
     "query": "清远 湖畔山庄",
     "source": "https://www.so.com/s?q=%E6%B8%85%E8%BF%9C%20%E6%B9%96%E7%95%94%E5%B1%B1%E5%BA%84",
-    "error": "no 360 map POI"
-  },
-  "BV1i47w65EpX": {
-    "query": "曼谷 RHAA",
-    "source": "https://www.so.com/s?q=%E6%9B%BC%E8%B0%B7%20RHAA",
     "error": "no 360 map POI"
   },
   "BV1JqZVBmEkA": {

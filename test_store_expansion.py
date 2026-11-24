@@ -70,6 +70,32 @@ class StoreExpansionTests(unittest.TestCase):
         self.assertEqual(restored["addressEvidence"], record["addressEvidence"])
         self.assertEqual(catalog.snapshot(self.root)["counts"]["newStores"], 1)
 
+    def test_publish_only_single_store_address_preserves_formal_rows(self):
+        source = self.root / "data/restaurants.json"
+        original = source.read_bytes()
+        multi = self.save(self.sample())
+        with self.assertRaisesRegex(catalog.ExpansionError, "合集或多店"):
+            catalog.save_store(self.root, multi["id"], {"version": multi["version"], "action": "publish-address"},
+                               self.write, self.backups.append)
+        doc = catalog.load_videos(self.root)
+        doc["videos"][B].update(status="pending", multiUnresolved=False)
+        self.write(self.root / catalog.VIDEO_FILE, doc)
+        single = self.sample("单店", "测试路31号")
+        single["videos"] = [{"id": B, "identity": {"url": catalog.video_url(B), "excerpt": "单店门牌"}}]
+        store = self.save(single)
+        body = {"version": store["version"], "action": "publish-address"}
+        result = catalog.save_store(self.root, store["id"], body, self.write, self.backups.append)
+        self.assertTrue(catalog.published_address(result))
+        with self.assertRaises(catalog.ExpansionError) as caught:
+            catalog.save_store(self.root, store["id"], body, self.write, self.backups.append)
+        self.assertEqual(caught.exception.status, 409)
+        payload = catalog.snapshot(self.root)
+        self.assertEqual(payload["counts"]["publishedAddressStores"], 1)
+        self.assertEqual(payload["counts"]["newStores"], 1)
+        self.assertTrue(all(r.get("routeUrl") for r in payload["restaurants"]))
+        self.assertIn(B, catalog.address_only_video_ids(self.root))
+        self.assertEqual(source.read_bytes(), original)
+
     def test_prevent_generic_search_and_cross_video(self):
         for field, bad in (
             ("addressEvidence", {"url": "https://www.so.com/s?q=店铺", "excerpt": "测试路30号"}),
@@ -88,6 +114,25 @@ class StoreExpansionTests(unittest.TestCase):
         self.assertEqual(doc["videos"][A]["status"], "multi")
         self.assertEqual(doc["videos"][A]["legacyExclusion"], "多店")
         self.assertEqual(doc["videos"][A]["sources"]["work/_all-videos.json"], "2026-11-09")
+
+    def test_deliberate_expansion_exclusion_survives_refresh(self):
+        self.write(self.root / catalog.EXCLUSIONS_FILE, {A: "先前已移除"})
+        doc = {"videos": {}, "inventory": {}}
+        count = 1
+
+        class Net:
+            def call(self, path, args, signed=False):
+                return {"list": {"vlist": [{"bvid": A, "title": "店铺合集"}]},
+                        "page": {"pn": 1, "ps": 30, "count": count}}
+
+        runner.inventory(self.root, doc, Net(), lambda: None, lambda *args: None, threading.Event(), refresh=True)
+        self.assertEqual(doc["inventory"]["liveUnique"], count)
+        self.assertEqual(doc["videos"][A]["status"], "excluded")
+        self.assertEqual(doc["videos"][A]["reason"], "先前已移除")
+        self.write(self.root / catalog.VIDEO_FILE, doc)
+        with self.assertRaises(catalog.ExpansionError) as caught:
+            self.save(self.sample())
+        self.assertEqual(caught.exception.status, 409)
 
     def test_pagination_resumes_with_front_page_overlap(self):
         ids = [f"BV{i:010d}" for i in range(97)]

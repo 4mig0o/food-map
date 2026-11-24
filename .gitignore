@@ -1,9 +1,23 @@
 __pycache__/
 *.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.netrc
+.git-credentials
+cookies.txt
+*.cookie
+*.pem
+*.key
+.pytest_cache/
+test-results/
+playwright-report/
 node_modules/
 models/
 analysis-work/
 analysis-results/
+# Only images referenced by the published map are explicitly staged.
 assets/images/analysis/
 assets/images/covers/
 work/

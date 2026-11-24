@@ -15,6 +15,7 @@ from bilibili_client import VIDEO_ID
 
 VIDEO_FILE = "data/store-expansion-videos.json"
 STORE_FILE = "data/store-expansion-restaurants.json"
+EXCLUSIONS_FILE = "data/store-expansion-exclusions.json"
 EVIDENCE_DIR = "data/store-expansion-evidence"
 PILOT_FILE = "work/store-expansion/pilot-review.json"
 EVIDENCE_FIELDS = {"metadata", "comments", "lookups", "clues", "addressSubtitle"}
@@ -50,7 +51,16 @@ def read(path, default):
 
 
 def load_videos(root):
-    return read(root / VIDEO_FILE, {"version": 1, "videos": {}, "inventory": {"status": "local"}})
+    document = read(root / VIDEO_FILE, {"version": 1, "videos": {}, "inventory": {"status": "local"}})
+    apply_expansion_exclusions(root, document)
+    return document
+
+
+def apply_expansion_exclusions(root, document):
+    exclusions = read(root / EXCLUSIONS_FILE, {})
+    for bv, reason in exclusions.items():
+        if bv in document["videos"]:
+            document["videos"][bv].update(status="excluded", reason=reason, expansionExcluded=True)
 
 
 def get_video(root, bv, row=None):
@@ -73,14 +83,17 @@ def load_stores(root):
     return read(root / STORE_FILE, {"version": 1, "restaurants": {}})
 
 
+def published_address(row):
+    return row.get("status") == "published" and row.get("publicationKind") == "address-only"
+
+
 def address_only_video_ids(root):
     """返回「只做地址收录、还不许发布菜品」的视频 ID 集合。
 
-    **`published` 状态的记录要排除**——那些视频的菜品已经发进正式地图了，
-    再拦截会导致「已发布的视频仍被判定为地址队列独占」（2026-11-13 加）。
+    仅发布门店地址的记录仍受保护。转入单店正式数据的记录沿用原流程。
     """
     linked = {link["id"] for row in load_stores(root)["restaurants"].values()
-              if row["status"] == "located" for link in row["videos"]}
+              if row["status"] == "located" or published_address(row) for link in row["videos"]}
     if linked:
         linked.difference_update(row.get("sourceVideoId") for row in original_stores(root))
     return linked
@@ -197,6 +210,7 @@ def merge_local(root, document):
         if bv in document["videos"]:
             document["videos"][bv]["legacyExclusion"] = clean(row.get("reason"))
     merge_rows(document, original_stores(root), "data/restaurants.json", None, aliases)
+    apply_expansion_exclusions(root, document)
     return document
 
 
@@ -256,6 +270,8 @@ def validate_store(body, videos):
     for link in links:
         if not isinstance(link, dict) or not isinstance(link.get("id"), str) or link["id"] not in videos:
             raise ExpansionError("关联视频不在本轮投稿清单")
+        if videos[link["id"]].get("expansionExcluded"):
+            raise ExpansionError("该视频已从地址扩充中移除", 409)
         proof = evidence(link.get("identity"), "视频对应门店")
         if urlsplit(proof["url"]).hostname not in {"www.bilibili.com", "bilibili.com", "m.bilibili.com"} or link["id"] not in urlsplit(proof["url"]).path:
             raise ExpansionError("视频对应依据必须可跳回同一 BV")
@@ -272,6 +288,11 @@ def same_store(first, second):
     return base_name(first["name"]) == base_name(second["name"]) and norm(first["address"]) == norm(second["address"])
 
 
+def is_multi_video(row):
+    return (row.get("status") == "multi" or row.get("multiUnresolved") is True
+            or "合集" in str(row.get("title") or ""))
+
+
 def save_store(root, store_id, body, write, backup):
     doc = load_stores(root)
     rows = doc["restaurants"]
@@ -282,9 +303,26 @@ def save_store(root, store_id, body, write, backup):
     if store_id != "new" and not existing:
         raise ExpansionError("找不到该门店", 404)
     action = body.get("action", "save")
-    if action == "withdraw" and existing:
+    if action == "publish-address":
+        if existing and published_address(existing):
+            return existing
+        if not existing or existing["status"] != "located":
+            raise ExpansionError("仅可发布已核实地址的门店。", 409)
+        videos = load_videos(root)["videos"]
+        validate_store(existing, videos)
+        if any(is_multi_video(videos[link["id"]]) for link in existing["videos"]):
+            raise ExpansionError("合集或多店视频不发布地址。", 409)
+        if any(same_store(row, existing) for row in original_stores(root)):
+            raise ExpansionError("该地址已有正式地图门店，请关联原点位", 409)
+        history = list(existing.get("history", []))
+        history.append({k: v for k, v in existing.items() if k != "history"})
+        record = dict(existing, status="published", publicationKind="address-only",
+                      publishedAt=timestamp(), history=history[-20:])
+    elif action == "withdraw" and existing and (existing["status"] != "published" or published_address(existing)):
         record = dict(existing, status="withdrawn")
     elif action in {"save", "restore"}:
+        if existing and existing["status"] == "published":
+            raise ExpansionError("请先撤回已发布地址，或在正式店铺流程中编辑。", 409)
         new_fields = body.get("restaurant") if action == "save" else existing
         if not isinstance(new_fields, dict):
             raise ExpansionError("请填写门店信息")
@@ -348,10 +386,12 @@ def snapshot(root, job=None, details=False):
     stores = list(load_stores(root)["restaurants"].values())
     placed = {row["sourceVideoId"]: [row["id"]] for row in original if row.get("sourceVideoId")}
     linked = {}
+    published_links = {}
     for row in stores:
-        if row["status"] == "located":
+        if row["status"] == "located" or published_address(row):
+            target = published_links if published_address(row) else linked
             for link in row["videos"]:
-                linked.setdefault(link["id"], []).append(row["id"])
+                target.setdefault(link["id"], []).append(row["id"])
             row.update(point_on_map(row))
         for link in row["videos"]:
             link["title"] = doc["videos"].get(link["id"], {}).get("title", link["id"])
@@ -362,10 +402,12 @@ def snapshot(root, job=None, details=False):
         row = get_video(root, bv, item) if details else dict(item)
         if bv in placed or row.get("existingStoreId"):
             row.update(status="existing", storeIds=placed.get(bv) or [row["existingStoreId"]])
-        if bv in linked:
-            row["storeIds"] = linked[bv]
+        if bv in linked or bv in published_links:
+            row["storeIds"] = list(dict.fromkeys([*row.get("storeIds", []),
+                                                  *linked.get(bv, []), *published_links.get(bv, [])]))
             if not row.get("multiUnresolved"):
-                row["status"] = "located"
+                row["status"] = ("located" if bv in linked else
+                                 "existing" if bv in placed or row.get("existingStoreId") else "published")
         row["label"] = LABELS[row["status"]]
         if not details:
             row = {k: v for k, v in row.items() if k not in (EVIDENCE_FIELDS | {"sources"})}
@@ -378,6 +420,7 @@ def snapshot(root, job=None, details=False):
             }, "job": job, "addressProvider": doc.get("addressProvider"),
             "counts": {**{key: counts[key] for key in LABELS}, "videos": len(videos),
                        "original": len(original), "newStores": sum(r["status"] == "located" for r in stores),
+                       "publishedAddressStores": sum(published_address(r) for r in stores),
                        "linkedVideos": len(linked), "repeatVisits": sum(bool(r.get("existingStoreId")) for r in videos) +
                        sum(len(r["videos"]) - 1 for r in stores if r["status"] == "located"),
                        "multiLinked": sum(len(r.get("storeIds", [])) > 1 for r in videos),

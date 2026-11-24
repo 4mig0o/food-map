@@ -35,16 +35,14 @@ class HongKongPrices(unittest.TestCase):
     h={**dish,'price':138,'priceCurrency':'HKD','priceBasis':'video-quoted','priceEvidence':'测试菜138港币'};hrows,errors,_=server.validate_reviewed_dishes(vid,[h]);self.assertFalse(errors);self.assertEqual(hrows[0]['priceCurrency'],'HKD')
 
  def test_all_twelve_normalized_payloads(self):
-  root_original=Path(__file__).resolve().parent
-  report=json.loads((root_original/'work/hk-price-save-fix-20261031/price-report.json').read_text(encoding='utf-8'))
+  fixture=Path(__file__).resolve().parent/'tests/fixtures/hk-price-payloads.json'
+  report=json.loads(fixture.read_text(encoding='utf-8'))
   self.assertEqual(len(report),12)
   with tempfile.TemporaryDirectory() as folder:
    root=Path(folder)
    with patch.object(server,'ROOT',root):
     for store in report:
-     vid=store['id'];data=json.loads((root_original/'analysis-results'/f'{vid}.json').read_text(encoding='utf-8'));payload=[]
-     for normalized in store['rows']:
-      original=next(c for c in data['dishCandidates'] if c['name']==normalized['name'])
-      image=root/'analysis-work'/vid/'test.jpg';image.parent.mkdir(parents=True,exist_ok=True);Image.new('RGB',(12,12)).save(image)
-      payload.append({**normalized,'evidence':'；'.join(original['evidence']),'sourceTime':original['sourceTime'],'imageTime':original['imageTime'],'image':image.relative_to(root).as_posix()})
+     vid=store['id']
+     image=root/'analysis-work'/vid/'test.jpg';image.parent.mkdir(parents=True,exist_ok=True);Image.new('RGB',(12,12)).save(image)
+     payload=[{**row,'image':image.relative_to(root).as_posix()} for row in store['rows']]
      rows,errors,_=server.validate_reviewed_dishes(vid,payload);self.assertFalse(errors,(store['name'],errors));self.assertEqual(len(rows),len(payload))

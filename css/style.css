@@ -303,6 +303,7 @@ textarea { resize: vertical; }
 
 .expansion-dot { display: inline-block; width: 10px; height: 10px; margin-right: 5px; border-radius: 50%; background: #0f766e; }
 .expansion-map-marker { border: 3px solid white; border-radius: 50%; background: #0f766e; box-shadow: 0 1px 7px #0f172a88; }
+.published-address-marker { background: #1d4ed8; }
 .expansion-actions, .expansion-tabs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .expansion-toolbar { margin-top: 8px; }
 .expansion-actions button, .expansion-tabs button, .expansion-panel section > button {

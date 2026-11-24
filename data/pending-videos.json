@@ -1,39 +1,11 @@
 {
   "videos": [
     {
-      "id": "BV1Vbs167Eia",
-      "title": "天津.同发号 厨子探店¥314",
-      "cover": "https://i0.hdslb.com/bfs/archive/81bc5540066365d6306a6a071553d7872c2279e7.jpg",
-      "url": "https://www.bilibili.com/video/BV1Vbs167Eia/",
-      "publishedAt": 1794974975
-    },
-    {
-      "id": "BV1o9sE6LEU1",
-      "title": "秦皇岛.阿那亚 厨子探店¥859.65",
-      "cover": "https://i0.hdslb.com/bfs/archive/590eb256e883db34c4faef881a1ca5c04e96658b.jpg",
-      "url": "https://www.bilibili.com/video/BV1o9sE6LEU1/",
-      "publishedAt": 1794713400
-    },
-    {
       "id": "BV1Ht4F6MEgg",
       "title": "唐山.鸿宴饭庄 厨子探店¥429",
       "cover": "https://i1.hdslb.com/bfs/archive/c16c1775f61ff6b5402d7b3be4d80fda90eec673.jpg",
       "url": "https://www.bilibili.com/video/BV1Ht4F6MEgg/",
       "publishedAt": 1793676600
-    },
-    {
-      "id": "BV1bFJq6vEP8",
-      "title": "柳州.螺蛳粉第一期 厨子探店¥147",
-      "cover": "https://i0.hdslb.com/bfs/archive/2b73aa03d9bde9535f43f991b86789ed8ca494cb.jpg",
-      "url": "https://www.bilibili.com/video/BV1bFJq6vEP8/",
-      "publishedAt": 1792294200
-    },
-    {
-      "id": "BV1S8Jk6HE83",
-      "title": "普洱.磨黑饭店 厨子探店¥141",
-      "cover": "https://i0.hdslb.com/bfs/archive/4359e2cf5c4fa5d8522e37a0c786a8851ce39c2e.jpg",
-      "url": "https://www.bilibili.com/video/BV1S8Jk6HE83/",
-      "publishedAt": 1792121400
     },
     {
       "id": "BV1tEpu6hEWV",
@@ -43,28 +15,14 @@
       "publishedAt": 1791345386
     },
     {
-      "id": "BV1dWaw6jEYY",
-      "title": "杭州.嘚嘚面馆 厨子探店¥2536",
-      "cover": "https://i1.hdslb.com/bfs/archive/6ef8d8359e06bbb0c7ec9ce9ed030c9bee237407.jpg",
-      "url": "https://www.bilibili.com/video/BV1dWaw6jEYY/",
-      "publishedAt": 1790221315
-    },
-    {
       "id": "BV1L9bn6ZEta",
       "title": "北京.麻辣烫 厨子探店¥99",
       "cover": "https://i0.hdslb.com/bfs/archive/f2d03461d81eac94b32e01c80f1782a0cbca1efe.jpg",
       "url": "https://www.bilibili.com/video/BV1L9bn6ZEta/",
       "publishedAt": 1788665619
-    },
-    {
-      "id": "BV1dRtx6BE7z",
-      "title": "广安.第二顿 厨子探店¥33",
-      "cover": "https://i0.hdslb.com/bfs/archive/e4e0e834817b7020757afec4a707224c78c3b5d0.jpg",
-      "url": "https://www.bilibili.com/video/BV1dRtx6BE7z/",
-      "publishedAt": 1788147000
     }
   ],
-  "updatedAt": "2026-11-18T07:51:36.977944+00:00",
+  "updatedAt": "2026-11-24T08:04:07.705255+00:00",
   "source": "live",
   "lastLiveUpdateAt": "2026-11-18T07:38:05.549002+00:00"
 }

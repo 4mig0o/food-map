@@ -125,6 +125,7 @@ def inventory(root, doc, network, save, progress, cancel, refresh=False):
             state["reportedTotal"] = count
             now = timestamp()
             catalog.merge_rows(doc, rows, "bilibili/uploads", now, catalog.regions(root))
+            catalog.apply_expansion_exclusions(root, doc)
             state["pages"][str(page)] = {"ids": ids, "checkedAt": now}
             total_pages = (count + PAGE_SIZE - 1) // PAGE_SIZE
             state["liveUnique"] = len({bv for p, record in state["pages"].items() if int(p) <= total_pages for bv in record["ids"]})

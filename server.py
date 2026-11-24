@@ -43,7 +43,7 @@ DATA_LOCK = threading.RLock()
 JOB_MANAGERS = {}
 EXPANSION_MANAGERS = {}
 EXPANSION_ACTIVE = {"queued", "running", "cancelling"}
-APP_VERSION = "food-map-analysis-20261121-58"
+APP_VERSION = "food-map-analysis-20261124-59"
 # 菜品价格允许的币种（2026-11-20 用户要求新增泰铢、澳门币、其他）。
 #   CNY 人民币 / HKD 港币 / THB 泰铢 / MOP 澳门币 / OTHER 其他
 PRICE_CURRENCIES = (None, "CNY", "HKD", "THB", "MOP", "KRW", "OTHER")
@@ -433,6 +433,8 @@ def expansion_publication(body, row, video_id, existing):
     prior = records.get(store_id)
     if not prior or [v.get("id") for v in prior.get("videos", [])] != [video_id]:
         raise store_expansion.ExpansionError("地址记录需要对应此视频的单店发布。", 409)
+    if store_expansion.is_multi_video(store_expansion.load_videos(ROOT)["videos"].get(video_id, {})):
+        raise store_expansion.ExpansionError("合集或多店视频不发布地址。", 409)
     expected = body.get("expansionVersion")
     version = prior.get("version")
     retry = (existing and prior.get("status") == "published" and type(expected) is int

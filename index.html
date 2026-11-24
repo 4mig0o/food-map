@@ -6,7 +6,7 @@
   <title>美食地图</title>
   <link rel="icon" href="./assets/images/sample-shaokao.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./vendor/leaflet.css">
-  <link rel="stylesheet" href="./css/style.css?v=expansion57">
+  <link rel="stylesheet" href="./css/style.css?v=expansion59">
 </head>
 <body>
 <div id="app" v-cloak>
@@ -340,7 +340,7 @@
       </article>
     </aside>
     <aside v-if="expansion.selected && !expansion.open" class="detail-panel expansion-detail" aria-label="新增店铺详情">
-      <header><div><small>新增店铺 · 仅地址</small><h2>{{ expansion.selected.name }}</h2></div>
+      <header><div><small>{{ expansion.selected.status === 'published' ? '已发布 · 仅地址' : '新增店铺 · 仅地址' }}</small><h2>{{ expansion.selected.name }}</h2></div>
         <button class="icon-button" type="button" @click="expansion.selected = null" aria-label="关闭新增店铺详情">×</button></header>
       <section class="expansion-scroll">
         <p>{{ expansion.selected.address }}</p>
@@ -353,13 +353,14 @@
         </details>
         <h3>来源视频</h3>
         <ul><li v-for="link in expansion.selected.videos" :key="link.id"><a :href="link.identity.url" target="_blank" rel="noopener noreferrer">{{ link.title }}</a><small>{{ link.identity.excerpt }}</small></li></ul>
-        <button v-if="canUseUpdateApi && expansion.selected.videos.length === 1" type="button" :disabled="saving" @click="startExpansionDraft(expansion.selected)">补充菜品并发布</button>
+        <button v-if="canUseUpdateApi && expansion.selected.status === 'located'" type="button" :disabled="expansion.busy" @click="expansion.save('publish-address', expansion.selected)">发布地址</button>
+        <button v-if="canUseUpdateApi && expansion.selected.status === 'located' && expansion.selected.videos.length === 1" type="button" :disabled="saving" @click="startExpansionDraft(expansion.selected)">补充菜品并发布</button>
       </section>
     </aside>
 
     <aside v-if="expansion.open" class="backfill-panel expansion-panel" aria-label="新增店铺队列">
       <header><div><h2>新增店铺 · 仅地址</h2>
-        <p v-if="expansion.data">原有 {{ expansion.data.counts.original }} 家 · 新增 {{ expansion.data.counts.newStores }} 家 · 关联 {{ expansion.data.counts.linkedVideos }} 条视频</p>
+        <p v-if="expansion.data">正式门店 {{ expansion.data.counts.original }} 家 · 已发布地址 {{ expansion.data.counts.publishedAddressStores || 0 }} 家 · 待发布 {{ expansion.data.counts.newStores }} 家</p>
         <p v-if="expansion.data">已收录 {{ expansion.data.counts.videos }} 条投稿 · {{ expansion.data.counts.unresolved }} 条待查</p>
       </div><button class="icon-button" type="button" @click="expansion.toggleQueue" aria-label="关闭新增店铺队列">×</button></header>
       <section class="expansion-progress" aria-live="polite" v-if="expansion.data">
@@ -454,10 +455,11 @@
           <strong>{{ row.name || row.title || row.id }}</strong>
           <p>{{ row.address || row.label }}<span v-if="row.reason"> · {{ row.reason }}</span></p>
           <div class="expansion-actions" v-if="row.videos">
-            <button v-if="row.status === 'located'" type="button" @click="expansion.zoom(row)">地图定位</button>
+            <button v-if="row.status === 'located' || row.status === 'published'" type="button" @click="expansion.zoom(row)">地图定位</button>
+            <button v-if="row.status === 'located'" type="button" :disabled="expansion.busy" @click="expansion.save('publish-address', row)">发布地址</button>
             <button v-if="row.status === 'located'" type="button" @click="expansion.edit(row)">修改地址</button>
             <button v-if="row.status === 'located' && row.videos.length === 1" type="button" :disabled="saving" @click="startExpansionDraft(row)">补充菜品并发布</button>
-            <button v-if="row.status === 'located'" type="button" :disabled="expansion.busy" @click="expansion.save('withdraw', row)">撤回点位</button>
+            <button v-if="row.status === 'located' || row.status === 'published'" type="button" :disabled="expansion.busy" @click="expansion.save('withdraw', row)">撤回点位</button>
             <button v-if="row.status === 'withdrawn'" type="button" :disabled="expansion.busy" @click="expansion.save('restore', row)">恢复点位</button>
           </div>
           <div class="expansion-actions" v-else>
@@ -808,7 +810,7 @@
 <script src="./vendor/vue.js"></script>
 <script src="./vendor/leaflet.js"></script>
 <script src="./js/price-review.js?v=local-currencies-2"></script>
-<script src="./js/store-expansion.js?v=57"></script>
-<script src="./js/app.js?v=food-map-publish-20261121"></script>
+<script src="./js/store-expansion.js?v=59"></script>
+<script src="./js/app.js?v=food-map-publish-20261124"></script>
 </body>
 </html>

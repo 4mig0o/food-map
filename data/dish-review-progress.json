@@ -188,13 +188,6 @@
     "revision": "c17bfca621df75d04d2baa5339ce121ef2d605c0e13613d6a43f020488709a47",
     "snapshot": "c17bfca621df75d0"
   },
-  "BV1dejR6xERT": {
-    "state": "completed",
-    "completedAt": "2026-11-02T11:56:51.644954+00:00",
-    "dishVersion": "74ad347c89eae0b0ca170f9be3407d729e54558b47a4fbd6e190f7822a82d4d2",
-    "revision": "9844b8c8ef3d49faa00aa4de9c785cc43e3f3cdf58afb212220b51aa5234a930",
-    "snapshot": "9844b8c8ef3d49fa"
-  },
   "BV1VdKg6TEfe": {
     "state": "completed",
     "completedAt": "2026-11-02T12:12:21.744899+00:00",
@@ -873,13 +866,6 @@
     "dishVersion": "4af8a02118b1e15f48a239139b3b41a0a11975ca798ee1ad8be736ac1785e911",
     "revision": "42ebce044d8810a74ea3a38797353bad0ce1fa007230a901afaf7f66445f89a9",
     "snapshot": "42ebce044d8810a7"
-  },
-  "BV1i47w65EpX": {
-    "state": "completed",
-    "completedAt": "2026-11-10T15:49:15.450464+00:00",
-    "dishVersion": "a37748f1fac2e3fc7f202e8e33c19cabe6abda4449a7f8166116c6c276a2596e",
-    "revision": "fb8a676ecece6fce41c55e3f945d4671125af3e45f1e5ce0578390e5ee86fe44",
-    "snapshot": "fb8a676ecece6fce"
   },
   "BV1wz421B7G5": {
     "state": "completed",

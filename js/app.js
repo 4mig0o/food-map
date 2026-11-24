@@ -435,11 +435,11 @@ createApp({
     let pointerCache = new Map();
     let pinchDistance = 0;
     let hasFittedInitialView = false;
-    const APP_VERSION = "food-map-analysis-20261121-58";
+    const APP_VERSION = "food-map-analysis-20261124-59";
     const DATA_VERSION = APP_VERSION;
 
     const mapRestaurants = computed(() => showCandidates.value ? [...restaurants.value, ...candidateRestaurants.value] : restaurants.value);
-    const provinces = computed(() => [...new Set([...mapRestaurants.value, ...expansion.located].map((item) => item.province).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-Hans-CN")));
+    const provinces = computed(() => [...new Set([...mapRestaurants.value, ...expansion.mapStores].map((item) => item.province).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-Hans-CN")));
     const cuisines = computed(() => [...new Set(mapRestaurants.value.map((item) => item.cuisine).filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh-Hans-CN")));
     const canUseUpdateApi = computed(() => window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
     const localServiceReady = computed(() => canUseUpdateApi.value && serviceStatus.value.state === "ready");

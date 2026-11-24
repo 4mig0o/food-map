@@ -14,7 +14,7 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
   const busy = ref(false);
   const form = ref(null);
   const tabs = [
-    ["located", "已入图"], ["pending", "待查地址"], ["conflict", "存在冲突"],
+    ["located", "待发布地址"], ["published-address", "已发布地址"], ["pending", "待查地址"], ["conflict", "存在冲突"],
     ["excluded", "已排除"], ["existing", "已关联原店"], ["withdrawn", "已撤回"]
   ];
   const active = computed(() => ["queued", "running", "cancelling"].includes(data.value?.job?.status));
@@ -23,7 +23,11 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
     ...(data.value?.videos || []).map(row => row.city)
   ].filter(Boolean))].sort((a, b) => a.localeCompare(b, "zh")));
   const located = computed(() => (data.value?.restaurants || []).filter(row => row.status === "located"));
+  const published = computed(() => (data.value?.restaurants || []).filter(row =>
+    row.status === "published" && row.publicationKind === "address-only"));
+  const mapStores = computed(() => [...located.value, ...published.value]);
   const group = computed(() => {
+    if (tab.value === "published-address") return published.value;
     if (["located", "withdrawn"].includes(tab.value)) return (data.value?.restaurants || []).filter(row => row.status === tab.value);
     if (tab.value === "pending") return (data.value?.videos || []).filter(row => ["pending", "multi", "unavailable", "failed"].includes(row.status));
     return (data.value?.videos || []).filter(row => row.status === tab.value);
@@ -39,7 +43,7 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
   let timer;
   let sequence = 0;
   const passFilter = row => {
-    if (!visible.value || filters.cuisine || filters.rating || filters.price) return false;
+    if ((!visible.value && row.status === "located") || filters.cuisine || filters.rating || filters.price) return false;
     const keyword = filters.keyword.toLowerCase();
     return (!filters.province || row.province === filters.province) &&
       [row.name, row.city, row.address].some(value => value.toLowerCase().includes(keyword));
@@ -49,7 +53,7 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
     const map = getMap();
     if (!map) return;
     if (!layer) layer = L.layerGroup().addTo(map);
-    const next = new Map(located.value.filter(passFilter).map(row => [row.id, row]));
+    const next = new Map(mapStores.value.filter(passFilter).map(row => [row.id, row]));
     for (const [id, marker] of markers) {
       if (!next.has(id)) {
         layer.removeLayer(marker);
@@ -60,13 +64,15 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
       const label = document.createElement("span");
       label.textContent = row.name;
       const existing = markers.get(id);
-      if (existing) {
+      if (existing && existing.options.publicationStatus === row.status) {
         existing.setLatLng([row.latitude, row.longitude]).setTooltipContent(label);
         continue;
       }
+      if (existing) layer.removeLayer(existing);
       const marker = L.marker([row.latitude, row.longitude], {
         title: row.name,
-        icon: L.divIcon({className: "expansion-map-marker", iconSize: [23, 23], iconAnchor: [12, 12]})
+        publicationStatus: row.status,
+        icon: L.divIcon({className: row.status === "published" ? "expansion-map-marker published-address-marker" : "expansion-map-marker", iconSize: [23, 23], iconAnchor: [12, 12]})
       }).bindTooltip(label, {direction: "top"});
       marker.on("click", () => show(id));
       marker.addTo(layer);
@@ -86,7 +92,7 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
     clearTimeout(timer);
     try {
       data.value = await request();
-      if (selected.value) selected.value = located.value.find(row => row.id === selected.value.id) || null;
+      if (selected.value) selected.value = mapStores.value.find(row => row.id === selected.value.id) || null;
     } catch (err) {
       error.value = err.message;
     }
@@ -94,12 +100,12 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
   }
 
   function show(id) {
-    selected.value = located.value.find(row => row.id === id) || null;
+    selected.value = mapStores.value.find(row => row.id === id) || null;
     if (selected.value) closeOtherDetail();
   }
 
   function zoom(row) {
-    visible.value = true;
+    if (row.status === "located") visible.value = true;
     open.value = false;
     selectedVideo.value = null;
     show(row.id);
@@ -157,7 +163,7 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
       await request("/restaurants/" + item.id, {action, version: item.version, restaurant: action === "save" ? item.restaurant : undefined});
       form.value = null;
       selectedVideo.value = null;
-      tab.value = action === "withdraw" ? "withdrawn" : "located";
+      tab.value = action === "withdraw" ? "withdrawn" : action === "publish-address" ? "published-address" : "located";
       await refresh();
     } catch (err) {
       error.value = err.message;
@@ -166,13 +172,13 @@ function useStoreExpansion(getMap, filters, closeOtherDetail) {
     }
   }
 
-  watch([located, visible, () => filters.keyword, () => filters.province, () => filters.cuisine, () => filters.rating, () => filters.price], syncMarkers);
+  watch([mapStores, visible, () => filters.keyword, () => filters.province, () => filters.cuisine, () => filters.rating, () => filters.price], syncMarkers);
   watch([tab, query, city], () => {
     limit.value = 40;
     selectedVideo.value = null;
     sequence++;
   });
   return {data, open, visible, selected, selectedVideo, query, city, tab, limit, error, busy, form,
-    tabs, active, knownCities, located, rows, refresh, zoom, toggleQueue, operate, inspect, edit, save};
+    tabs, active, knownCities, located, mapStores, rows, refresh, zoom, toggleQueue, operate, inspect, edit, save};
 }
 
