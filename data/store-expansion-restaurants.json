@@ -14314,6 +14314,450 @@
    "updatedAt": "2026-11-24T12:45:21.518380+00:00",
    "publicationKind": "address-only",
    "publishedAt": "2026-11-24T12:45:21.518357+00:00"
+  },
+  "1119d247a5c04807afeefd79447c0dc7": {
+   "name": "ŌRTENSIA 绣球（上海张园店）",
+   "province": "上海",
+   "city": "上海",
+   "address": "上海市静安区威海路588弄张园W14栋二层",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 121.460135,
+    "latitude": 31.227839,
+    "system": "GCJ-02",
+    "precision": "building",
+    "url": "https://surl.amap.com/2pCTDwNZ2g8"
+   },
+   "addressEvidence": {
+    "excerpt": "餐厅官网 LOCATION 列上海市静安区威海路588弄，张园W14；上海文旅资料确认正餐在二楼、一楼为咖啡甜品区。高德商户短链展开为 POI B0K25DRNUP、经纬度 121.460135,31.227839、张园W14-ABC。不同方向入口的门牌编号有差别，以官网威海路地址和一致的W14幢号为准。",
+    "url": "https://www.restaurantortensia.com/shanghai",
+    "checkedAt": "2026-11-24T17:01:05.912077+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1gZYFzJEwV",
+     "identity": {
+      "excerpt": "原片片头称综艺中的法餐；约77秒为脱骨炭烤鸡翅包提灯、120秒为牛肉塔塔配日式高汤、后段同桌出现龙虾与牛肉配牛舌。餐厅官网同列炭烤鸡翅与招牌牛肉塔塔；到店食记和同店菜单分别确认鸡翅曾包提灯、塔塔搭日式高汤、龙虾及牛肉配牛舌。张园建筑、同期综艺主厨与上述组合互证。https://tw.trip.com/restaurant/china/shanghai/detail/ortensia-restaurant-149568493/ https://rachelgouk.com/ortensia-shanghai-french-asian-fine-dining-via-paris/ https://www.chrisshaostudio.com/ortensia",
+      "url": "https://www.bilibili.com/video/BV1gZYFzJEwV/?t=77",
+      "checkedAt": "2026-11-24T17:01:05.912222+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "ŌRTENSIA 绣球（上海张园店）",
+     "province": "上海",
+     "city": "上海",
+     "address": "上海市静安区威海路588弄张园W14栋二层",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 121.460135,
+      "latitude": 31.227839,
+      "system": "GCJ-02",
+      "precision": "building",
+      "url": "https://surl.amap.com/2pCTDwNZ2g8"
+     },
+     "addressEvidence": {
+      "excerpt": "餐厅官网 LOCATION 列上海市静安区威海路588弄，张园W14；上海文旅资料确认正餐在二楼、一楼为咖啡甜品区。高德商户短链展开为 POI B0K25DRNUP、经纬度 121.460135,31.227839、张园W14-ABC。不同方向入口的门牌编号有差别，以官网威海路地址和一致的W14幢号为准。",
+      "url": "https://www.restaurantortensia.com/shanghai",
+      "checkedAt": "2026-11-24T17:01:05.912077+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1gZYFzJEwV",
+       "identity": {
+        "excerpt": "原片片头称综艺中的法餐；约77秒为脱骨炭烤鸡翅包提灯、120秒为牛肉塔塔配日式高汤、后段同桌出现龙虾与牛肉配牛舌。餐厅官网同列炭烤鸡翅与招牌牛肉塔塔；到店食记和同店菜单分别确认鸡翅曾包提灯、塔塔搭日式高汤、龙虾及牛肉配牛舌。张园建筑、同期综艺主厨与上述组合互证。https://tw.trip.com/restaurant/china/shanghai/detail/ortensia-restaurant-149568493/ https://rachelgouk.com/ortensia-shanghai-french-asian-fine-dining-via-paris/ https://www.chrisshaostudio.com/ortensia",
+        "url": "https://www.bilibili.com/video/BV1gZYFzJEwV/?t=77",
+        "checkedAt": "2026-11-24T17:01:05.912222+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "1119d247a5c04807afeefd79447c0dc7",
+     "version": 1,
+     "updatedAt": "2026-11-24T17:01:05.987505+00:00"
+    }
+   ],
+   "id": "1119d247a5c04807afeefd79447c0dc7",
+   "version": 2,
+   "updatedAt": "2026-11-24T17:01:06.182695+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T17:01:06.182651+00:00"
+  },
+  "2af1795e0b884900994b8da4cc08c2a9": {
+   "name": "THE C. STEAK HOUSE（北外滩店）",
+   "province": "上海",
+   "city": "上海",
+   "address": "上海市虹口区北苏州路88号中美信托金融大厦南裙楼5层",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 121.488584,
+    "latitude": 31.245078,
+    "system": "GCJ-02",
+    "precision": "building",
+    "url": "https://www.amap.com/place/B00157HRZU"
+   },
+   "addressEvidence": {
+    "excerpt": "携程商户明确为北苏州路中美信托大厦南裙楼5楼；虹口区政府2024年公示确认这座大厦的河侧门牌为北苏州路88号。高德建筑点 B00157HRZU 使用另一侧天潼路229号地址，标作建筑级。https://www.shhk.gov.cn/shhk/56a6d366-1ef7-47d7-a9ae-61e620f52591/18a9046b-4f18-49ba-b94e-2a50578b7239/%E4%B8%AD%E5%A4%AE%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E4%BF%9D%E6%8A%A4%E7%9D%A3%E5%AF%9F%E7%BE%A4%E4%BC%97%E4%BF%A1%E8%AE%BF%E4%B8%BE%E6%8A%A5%E8%BD%AC%E5%8A%9E%E5%92%8C%E8%BE%B9%E7%9D%A3%E8%BE%B9%E6%94%B9%E5%85%AC%E5%BC%80%E6%83%85%E5%86%B5%E4%B8%80%E8%A7%88%E8%A1%A8%EF%BC%88%E8%99%B9%E5%8F%A3%E5%8C%BA%E7%AC%AC24%E6%89%B92024%E5%B9%B46%E6%9C%8811%E6%97%A5%EF%BC%89.pdf",
+    "url": "https://you.ctrip.com/food/2/78478515.html",
+    "checkedAt": "2026-11-24T17:06:22.367685+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1guwqeJEJL",
+     "identity": {
+      "excerpt": "原片32–45秒是一盒多颗整罗马生菜，客人选一颗后服务员用桌边推车拌凯撒沙拉、刨芝士；之后是塔塔、小管鱿鱼和战斧牛排。店铺携程多条实拍食记对上选一整棵罗马生菜、推车拌制和干式熟成牛排；另有苏州河畔实地食记同时记录128元现拌整颗凯撒、炭烤小管、牛排和独有甜品豆本豆，北外滩迁址报道在同址明确豆本豆。https://hk.trip.com/moments/poi-the-c-steak-house-78478515/ https://wiki.smzdm.com/p/4q1x978/ https://www.sohu.com/a/695741033_121124455",
+      "url": "https://www.bilibili.com/video/BV1guwqeJEJL/?t=32",
+      "checkedAt": "2026-11-24T17:06:22.367713+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "THE C. STEAK HOUSE（北外滩店）",
+     "province": "上海",
+     "city": "上海",
+     "address": "上海市虹口区北苏州路88号中美信托金融大厦南裙楼5层",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 121.488584,
+      "latitude": 31.245078,
+      "system": "GCJ-02",
+      "precision": "building",
+      "url": "https://www.amap.com/place/B00157HRZU"
+     },
+     "addressEvidence": {
+      "excerpt": "携程商户明确为北苏州路中美信托大厦南裙楼5楼；虹口区政府2024年公示确认这座大厦的河侧门牌为北苏州路88号。高德建筑点 B00157HRZU 使用另一侧天潼路229号地址，标作建筑级。https://www.shhk.gov.cn/shhk/56a6d366-1ef7-47d7-a9ae-61e620f52591/18a9046b-4f18-49ba-b94e-2a50578b7239/%E4%B8%AD%E5%A4%AE%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E4%BF%9D%E6%8A%A4%E7%9D%A3%E5%AF%9F%E7%BE%A4%E4%BC%97%E4%BF%A1%E8%AE%BF%E4%B8%BE%E6%8A%A5%E8%BD%AC%E5%8A%9E%E5%92%8C%E8%BE%B9%E7%9D%A3%E8%BE%B9%E6%94%B9%E5%85%AC%E5%BC%80%E6%83%85%E5%86%B5%E4%B8%80%E8%A7%88%E8%A1%A8%EF%BC%88%E8%99%B9%E5%8F%A3%E5%8C%BA%E7%AC%AC24%E6%89%B92024%E5%B9%B46%E6%9C%8811%E6%97%A5%EF%BC%89.pdf",
+      "url": "https://you.ctrip.com/food/2/78478515.html",
+      "checkedAt": "2026-11-24T17:06:22.367685+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1guwqeJEJL",
+       "identity": {
+        "excerpt": "原片32–45秒是一盒多颗整罗马生菜，客人选一颗后服务员用桌边推车拌凯撒沙拉、刨芝士；之后是塔塔、小管鱿鱼和战斧牛排。店铺携程多条实拍食记对上选一整棵罗马生菜、推车拌制和干式熟成牛排；另有苏州河畔实地食记同时记录128元现拌整颗凯撒、炭烤小管、牛排和独有甜品豆本豆，北外滩迁址报道在同址明确豆本豆。https://hk.trip.com/moments/poi-the-c-steak-house-78478515/ https://wiki.smzdm.com/p/4q1x978/ https://www.sohu.com/a/695741033_121124455",
+        "url": "https://www.bilibili.com/video/BV1guwqeJEJL/?t=32",
+        "checkedAt": "2026-11-24T17:06:22.367713+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "2af1795e0b884900994b8da4cc08c2a9",
+     "version": 1,
+     "updatedAt": "2026-11-24T17:06:22.407445+00:00"
+    }
+   ],
+   "id": "2af1795e0b884900994b8da4cc08c2a9",
+   "version": 2,
+   "updatedAt": "2026-11-24T17:06:22.581625+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-24T17:06:22.581575+00:00"
+  },
+  "4ec9ba3c1f6b4785be41d0c7b96991fa": {
+   "name": "王家驴肉火烧（长城北大街店）",
+   "province": "河北",
+   "city": "保定",
+   "address": "河北省保定市莲池区长城北大街395号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 115.523101,
+    "latitude": 38.882663,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=032954cd97943979d02dd665/"
+   },
+   "addressEvidence": {
+    "excerpt": "百度门店 UID 032954cd97943979d02dd665 列保定市莲池区长城北大街395号；原始 BD-09MC 店铺点 12860112.69,4677804.90。地图联系电话与原片门头一致。门面实拍 https://poi-pic-gz.cdn.bcebos.com/pic_eed49ccc2d92653bd15c5e83ec863f0a.jpeg",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=032954cd97943979d02dd665/",
+    "checkedAt": "2026-11-26T17:08:56.657126+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1J7rdYPEyp",
+     "identity": {
+      "excerpt": "原片31.2秒、32.5秒连续可读门头经营号码，46秒可辨“驴肉火烧／保定名吃”。地图同门店红色底牌、白色立体字、白框玻璃窗、挑檐和招牌号码均对应。https://poi-pic-gz.cdn.bcebos.com/pic_eed49ccc2d92653bd15c5e83ec863f0a.jpeg",
+      "url": "https://www.bilibili.com/video/BV1J7rdYPEyp/?t=31",
+      "checkedAt": "2026-11-26T17:08:56.657234+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "王家驴肉火烧（长城北大街店）",
+     "province": "河北",
+     "city": "保定",
+     "address": "河北省保定市莲池区长城北大街395号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 115.523101,
+      "latitude": 38.882663,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=032954cd97943979d02dd665/"
+     },
+     "addressEvidence": {
+      "excerpt": "百度门店 UID 032954cd97943979d02dd665 列保定市莲池区长城北大街395号；原始 BD-09MC 店铺点 12860112.69,4677804.90。地图联系电话与原片门头一致。门面实拍 https://poi-pic-gz.cdn.bcebos.com/pic_eed49ccc2d92653bd15c5e83ec863f0a.jpeg",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=032954cd97943979d02dd665/",
+      "checkedAt": "2026-11-26T17:08:56.657126+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1J7rdYPEyp",
+       "identity": {
+        "excerpt": "原片31.2秒、32.5秒连续可读门头经营号码，46秒可辨“驴肉火烧／保定名吃”。地图同门店红色底牌、白色立体字、白框玻璃窗、挑檐和招牌号码均对应。https://poi-pic-gz.cdn.bcebos.com/pic_eed49ccc2d92653bd15c5e83ec863f0a.jpeg",
+        "url": "https://www.bilibili.com/video/BV1J7rdYPEyp/?t=31",
+        "checkedAt": "2026-11-26T17:08:56.657234+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "4ec9ba3c1f6b4785be41d0c7b96991fa",
+     "version": 1,
+     "updatedAt": "2026-11-26T17:08:56.739528+00:00"
+    }
+   ],
+   "id": "4ec9ba3c1f6b4785be41d0c7b96991fa",
+   "version": 2,
+   "updatedAt": "2026-11-26T17:08:56.937765+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-26T17:08:56.937202+00:00"
+  },
+  "2ad60ac21c76438798e6fca9fb11567c": {
+   "name": "Oshqand（撒马尔罕抓饭店）",
+   "province": "乌兹别克斯坦",
+   "city": "撒马尔罕",
+   "address": "乌兹别克斯坦撒马尔罕，Galaosiyo 3-tor koʻchasi 625B（旧报道门牌 Zarafshon shohkoʻchasi 16）",
+   "note": "现用门牌来自Yandex与OpenStreetMap。2025年到店采访的旧门牌链接指向同栋建筑。",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 67.012374,
+    "latitude": 39.665943,
+    "system": "WGS84",
+    "precision": "shop",
+    "url": "https://yandex.uz/maps/org/oshqand/155807147230/"
+   },
+   "addressEvidence": {
+    "excerpt": "Yandex商户点67.012374,39.665943，门牌为3-й пр. Галаосиё, 625B。OpenStreetMap结点13188266401登记同一商户、门牌。Afisha.uz于2025年登记Zarafshon大街16号，其Google门店点39.6659004,67.0123134距Yandex点约7米，电话亦相同。https://www.afisha.uz/uz/tourism/2025/05/12/samarqand-osh https://www.openstreetmap.org/node/13188266401",
+    "url": "https://yandex.uz/maps/org/oshqand/155807147230/",
+    "checkedAt": "2026-11-26T17:29:02.704912+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV18T421e7gi",
+     "identity": {
+      "excerpt": "24秒的蓝绿塔楼浮雕、191秒的金色竖砖包柱及相邻彩色织纹吊顶、22秒的深木格栅与球形吊灯，对上Oshqand独立到店照。厨房16秒的蓝色ASU冰柜和嵌石台面的大锅也与2024年照片一致。https://avatars.mds.yandex.net/get-altay/13609869/2a000001940390f5a3df18d3fd796c449c72/L_height https://avatars.mds.yandex.net/get-altay/11410105/2a0000019042271115ece0c6b9704466713b/L_height",
+      "url": "https://www.bilibili.com/video/BV18T421e7gi/?t=24",
+      "checkedAt": "2026-11-26T17:29:02.705237+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "Oshqand（撒马尔罕抓饭店）",
+     "province": "乌兹别克斯坦",
+     "city": "撒马尔罕",
+     "address": "乌兹别克斯坦撒马尔罕，Galaosiyo 3-tor koʻchasi 625B（旧报道门牌 Zarafshon shohkoʻchasi 16）",
+     "note": "现用门牌来自Yandex与OpenStreetMap。2025年到店采访的旧门牌链接指向同栋建筑。",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 67.012374,
+      "latitude": 39.665943,
+      "system": "WGS84",
+      "precision": "shop",
+      "url": "https://yandex.uz/maps/org/oshqand/155807147230/"
+     },
+     "addressEvidence": {
+      "excerpt": "Yandex商户点67.012374,39.665943，门牌为3-й пр. Галаосиё, 625B。OpenStreetMap结点13188266401登记同一商户、门牌。Afisha.uz于2025年登记Zarafshon大街16号，其Google门店点39.6659004,67.0123134距Yandex点约7米，电话亦相同。https://www.afisha.uz/uz/tourism/2025/05/12/samarqand-osh https://www.openstreetmap.org/node/13188266401",
+      "url": "https://yandex.uz/maps/org/oshqand/155807147230/",
+      "checkedAt": "2026-11-26T17:29:02.704912+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV18T421e7gi",
+       "identity": {
+        "excerpt": "24秒的蓝绿塔楼浮雕、191秒的金色竖砖包柱及相邻彩色织纹吊顶、22秒的深木格栅与球形吊灯，对上Oshqand独立到店照。厨房16秒的蓝色ASU冰柜和嵌石台面的大锅也与2024年照片一致。https://avatars.mds.yandex.net/get-altay/13609869/2a000001940390f5a3df18d3fd796c449c72/L_height https://avatars.mds.yandex.net/get-altay/11410105/2a0000019042271115ece0c6b9704466713b/L_height",
+        "url": "https://www.bilibili.com/video/BV18T421e7gi/?t=24",
+        "checkedAt": "2026-11-26T17:29:02.705237+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "2ad60ac21c76438798e6fca9fb11567c",
+     "version": 1,
+     "updatedAt": "2026-11-26T17:29:02.739147+00:00"
+    }
+   ],
+   "id": "2ad60ac21c76438798e6fca9fb11567c",
+   "version": 2,
+   "updatedAt": "2026-11-26T17:29:02.838268+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-26T17:29:02.838252+00:00"
+  },
+  "d93b6fe0690846ae8bf6a74c0cebab00": {
+   "name": "赵大姑津味坊",
+   "province": "天津",
+   "city": "天津",
+   "address": "天津市和平区岳阳道74号",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 117.20390036,
+    "latitude": 39.11766009,
+    "system": "BD-09",
+    "precision": "shop",
+    "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=3254e88fd5bac02c95ca07d7/"
+   },
+   "addressEvidence": {
+    "excerpt": "米其林指南登记天津市和平区岳阳道74号。百度门店POI名称、门牌一致；百度墨卡托点拆算为BD09经纬度，保留原坐标系。https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=3254e88fd5bac02c95ca07d7/",
+    "url": "https://guide.michelin.com/en/tianjin-municipality/tianjin_1031352/restaurant/zhao-da-gu-jin-wei-fang",
+    "checkedAt": "2026-11-26T17:39:19.273716+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1C2y2zYEV8",
+     "identity": {
+      "excerpt": "20秒可见赵大姑金字门头。24秒后店内白色方砖和深绿框饰，32秒画面背景有相框。到店采访确认店内厨师照片墙。https://www.sohu.com/a/868361423_113612",
+      "url": "https://www.bilibili.com/video/BV1C2y2zYEV8/?t=20",
+      "checkedAt": "2026-11-26T17:39:19.273748+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "赵大姑津味坊",
+     "province": "天津",
+     "city": "天津",
+     "address": "天津市和平区岳阳道74号",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 117.20390036,
+      "latitude": 39.11766009,
+      "system": "BD-09",
+      "precision": "shop",
+      "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=3254e88fd5bac02c95ca07d7/"
+     },
+     "addressEvidence": {
+      "excerpt": "米其林指南登记天津市和平区岳阳道74号。百度门店POI名称、门牌一致；百度墨卡托点拆算为BD09经纬度，保留原坐标系。https://map.baidu.com/mobile/webapp/place/detail/qt=ninf&uid=3254e88fd5bac02c95ca07d7/",
+      "url": "https://guide.michelin.com/en/tianjin-municipality/tianjin_1031352/restaurant/zhao-da-gu-jin-wei-fang",
+      "checkedAt": "2026-11-26T17:39:19.273716+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1C2y2zYEV8",
+       "identity": {
+        "excerpt": "20秒可见赵大姑金字门头。24秒后店内白色方砖和深绿框饰，32秒画面背景有相框。到店采访确认店内厨师照片墙。https://www.sohu.com/a/868361423_113612",
+        "url": "https://www.bilibili.com/video/BV1C2y2zYEV8/?t=20",
+        "checkedAt": "2026-11-26T17:39:19.273748+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "d93b6fe0690846ae8bf6a74c0cebab00",
+     "version": 1,
+     "updatedAt": "2026-11-26T17:39:19.307307+00:00"
+    }
+   ],
+   "id": "d93b6fe0690846ae8bf6a74c0cebab00",
+   "version": 2,
+   "updatedAt": "2026-11-26T17:39:19.408204+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-26T17:39:19.408186+00:00"
+  },
+  "ba26d7bf6aa144009686edcbc64991a6": {
+   "name": "清真青琅轩水饺（红桥店）",
+   "province": "天津",
+   "city": "天津",
+   "address": "天津市红桥区南运河南路与闸桥南路交口米兰弘丽园1号楼底商",
+   "note": "",
+   "locationStatus": "filmed",
+   "specificAddress": true,
+   "coordinates": {
+    "longitude": 117.155468,
+    "latitude": 39.149664,
+    "system": "GCJ-02",
+    "precision": "shop",
+    "url": "https://www.amap.com/place/B0016161JE"
+   },
+   "addressEvidence": {
+    "excerpt": "高德商户点 B0016161JE 登记南运河南路与闸桥南路交口米兰弘丽园1号楼底商。米其林指南同一分店的地址与手机一致，携程称弘丽园店。https://guide.michelin.com/sg/en/tianjin-municipality/tianjin_1031352/restaurant/qing-lang-xuan-shui-jiao-hongqiao https://you.ctrip.com/food/tianjin154/15491991-dianping119803899.html",
+    "url": "https://www.amap.com/place/B0016161JE",
+    "checkedAt": "2026-11-26T17:43:12.676840+00:00"
+   },
+   "videos": [
+    {
+     "id": "BV1i3yJzkEae",
+     "identity": {
+      "excerpt": "9至10秒口述及烧录字幕报青琅轩水饺，24秒筷套亦显示品牌。同片线索是羊肉雪梨、羊尾尖、扇贝锅和津味素。报道引用转发视频，并引用与B站原简介一致的完整文字，把该次视频定位到红桥。携程弘丽园门店页面的实拍菜单可交叉核对该组合。万德庄店地址另在南开区；原片没有可读分店门头，分店依据采用报道与对应门店资料交叉核对。https://post.smzdm.com/p/az870d3p/ https://you.ctrip.com/food/tianjin154/15491991-dianping119803899.html https://www.qingzhen.com/81767.html",
+      "url": "https://www.bilibili.com/video/BV1i3yJzkEae/?t=9",
+      "checkedAt": "2026-11-26T17:43:12.676872+00:00"
+     }
+    }
+   ],
+   "status": "published",
+   "history": [
+    {
+     "name": "清真青琅轩水饺（红桥店）",
+     "province": "天津",
+     "city": "天津",
+     "address": "天津市红桥区南运河南路与闸桥南路交口米兰弘丽园1号楼底商",
+     "note": "",
+     "locationStatus": "filmed",
+     "specificAddress": true,
+     "coordinates": {
+      "longitude": 117.155468,
+      "latitude": 39.149664,
+      "system": "GCJ-02",
+      "precision": "shop",
+      "url": "https://www.amap.com/place/B0016161JE"
+     },
+     "addressEvidence": {
+      "excerpt": "高德商户点 B0016161JE 登记南运河南路与闸桥南路交口米兰弘丽园1号楼底商。米其林指南同一分店的地址与手机一致，携程称弘丽园店。https://guide.michelin.com/sg/en/tianjin-municipality/tianjin_1031352/restaurant/qing-lang-xuan-shui-jiao-hongqiao https://you.ctrip.com/food/tianjin154/15491991-dianping119803899.html",
+      "url": "https://www.amap.com/place/B0016161JE",
+      "checkedAt": "2026-11-26T17:43:12.676840+00:00"
+     },
+     "videos": [
+      {
+       "id": "BV1i3yJzkEae",
+       "identity": {
+        "excerpt": "9至10秒口述及烧录字幕报青琅轩水饺，24秒筷套亦显示品牌。同片线索是羊肉雪梨、羊尾尖、扇贝锅和津味素。报道引用转发视频，并引用与B站原简介一致的完整文字，把该次视频定位到红桥。携程弘丽园门店页面的实拍菜单可交叉核对该组合。万德庄店地址另在南开区；原片没有可读分店门头，分店依据采用报道与对应门店资料交叉核对。https://post.smzdm.com/p/az870d3p/ https://you.ctrip.com/food/tianjin154/15491991-dianping119803899.html https://www.qingzhen.com/81767.html",
+        "url": "https://www.bilibili.com/video/BV1i3yJzkEae/?t=9",
+        "checkedAt": "2026-11-26T17:43:12.676872+00:00"
+       }
+      }
+     ],
+     "status": "located",
+     "id": "ba26d7bf6aa144009686edcbc64991a6",
+     "version": 1,
+     "updatedAt": "2026-11-26T17:43:12.710781+00:00"
+    }
+   ],
+   "id": "ba26d7bf6aa144009686edcbc64991a6",
+   "version": 2,
+   "updatedAt": "2026-11-26T17:43:12.818815+00:00",
+   "publicationKind": "address-only",
+   "publishedAt": "2026-11-26T17:43:12.818784+00:00"
   }
  }
 }

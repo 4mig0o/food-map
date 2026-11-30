@@ -3925,7 +3925,7 @@
     "BV1auYazGEZR": {
       "id": "BV1auYazGEZR",
       "url": "https://www.bilibili.com/video/BV1auYazGEZR/",
-      "status": "pending",
+      "status": "excluded",
       "sources": {
         "work/_all-videos.json": "2026-11-09T11:53:13+0800",
         "work/_space_videos_full.json": "2026-11-11T06:25:48.050028+00:00",
@@ -3936,15 +3936,28 @@
       "publishedAt": 1755574476,
       "city": "林芝",
       "titleName": "日照金山",
-      "reason": "已查简介、分P和可用评论，需复看店招、字幕或查证具体地址",
+      "reason": "按全片概览及23–98秒加密复看。53–87秒一行人在演出酒吧短暂停留，口述只点冰红茶，随即看舞台、离场并继续看山行程。其余片段为住宿、车程与雪山等旅行场景。按单店餐饮探店范围归为非探店；保留酒吧镜头作为历史资料。",
       "aid": "115053298718666",
       "multiUnresolved": false,
-      "checkedAt": "2026-11-11T15:33:22.021471+00:00",
+      "checkedAt": "2026-11-29T17:47:18+08:00",
       "finishedPhases": [
         "title",
         "clues"
       ],
-      "clueProgress": "complete"
+      "clueProgress": "complete",
+      "addressAudit": {
+        "date": "2026-11-29",
+        "scope": "single-store-2024-2026",
+        "sources": [
+          "https://www.youtube.com/watch?v=M8Az-5fBafM",
+          "https://www.bilibili.com/video/BV1auYazGEZR/?t=53"
+        ],
+        "prior": {
+          "status": "pending",
+          "reason": "已查简介、分P和可用评论，需复看店招、字幕或查证具体地址",
+          "checkedAt": "2026-11-11T15:33:22.021471+00:00"
+        }
+      }
     },
     "BV1bEtczTE1E": {
       "id": "BV1bEtczTE1E",
@@ -4165,7 +4178,7 @@
     "BV1rLMvzBEtq": {
       "id": "BV1rLMvzBEtq",
       "url": "https://www.bilibili.com/video/BV1rLMvzBEtq/",
-      "status": "pending",
+      "status": "excluded",
       "sources": {
         "work/_all-videos.json": "2026-11-09T11:53:13+0800",
         "work/_space_videos_full.json": "2026-11-11T06:25:48.050028+00:00",
@@ -4176,15 +4189,28 @@
       "publishedAt": 1750131000,
       "city": "首尔",
       "titleName": "韩国物价¥?",
-      "reason": "已查简介、分P和可用评论，需复看店招、字幕或查证具体地址",
+      "reason": "全片分段复看。25–102秒为超市看价签，205–217秒体验射击，227–252秒在车站喝零售袋装饮料、吃独立包装点心，之后乘车。已核对先前误当成可能餐厅的241秒片段，属于车站行程，不进入单店地址待办。",
       "aid": "114691447790849",
       "multiUnresolved": false,
-      "checkedAt": "2026-11-11T15:34:40.314730+00:00",
+      "checkedAt": "2026-11-29T17:47:18+08:00",
       "finishedPhases": [
         "title",
         "clues"
       ],
-      "clueProgress": "complete"
+      "clueProgress": "complete",
+      "addressAudit": {
+        "date": "2026-11-29",
+        "scope": "single-store-2024-2026",
+        "sources": [
+          "https://www.bilibili.com/video/BV1rLMvzBEtq/?t=227",
+          "https://www.bilibili.com/video/BV1rLMvzBEtq/?t=235"
+        ],
+        "prior": {
+          "status": "pending",
+          "reason": "已查简介、分P和可用评论，需复看店招、字幕或查证具体地址",
+          "checkedAt": "2026-11-11T15:34:40.314730+00:00"
+        }
+      }
     },
     "BV1LtMvz8ELN": {
       "id": "BV1LtMvz8ELN",
@@ -24880,6 +24906,34 @@
       "aid": "117618166013757",
       "city": "秦皇岛",
       "titleName": "阿那亚",
+      "reason": "已纳入投稿清单，待查具体门店"
+    },
+    "BV1C2y2zYEV8": {
+      "id": "BV1C2y2zYEV8",
+      "url": "https://www.bilibili.com/video/BV1C2y2zYEV8/",
+      "status": "pending",
+      "sources": {
+        "bilibili/uploads": "2026-11-26T17:34:35.520963+00:00"
+      },
+      "title": "天津.赵大姑 厨子探店¥350",
+      "publishedAt": 1795663800,
+      "aid": "117680543701628",
+      "city": "天津",
+      "titleName": "赵大姑",
+      "reason": "已纳入投稿清单，待查具体门店"
+    },
+    "BV1i3yJzkEae": {
+      "id": "BV1i3yJzkEae",
+      "url": "https://www.bilibili.com/video/BV1i3yJzkEae/",
+      "status": "pending",
+      "sources": {
+        "bilibili/uploads": "2026-11-26T17:34:35.520963+00:00"
+      },
+      "title": "天津.水饺 厨子探店¥184",
+      "publishedAt": 1795404840,
+      "aid": "117663632267024",
+      "city": "天津",
+      "titleName": "水饺",
       "reason": "已纳入投稿清单，待查具体门店"
     }
   },
