@@ -95,7 +95,17 @@ class AnalysisJobManager:
             "results": [],
         }
         event = threading.Event()
+        requested = {v["id"] for v in videos}
         with self.lock:
+            for active in self.jobs.values():
+                if active.get("status") not in {"queued", "running"} or active.get("operation"):
+                    continue
+                active_ids = {v["id"] for v in active.get("videos", [])}
+                if active.get("kind") == kind and requested == active_ids:
+                    return dict(active)
+                finished = {r["id"] for r in active.get("results", [])}
+                if kind == "single-video" and requested and requested <= active_ids - finished:
+                    return dict(active)
             self.jobs[job_id] = job
             self.cancel_events[job_id] = event
             self._save(job)
@@ -173,7 +183,18 @@ class AnalysisJobManager:
             try:
                 result = self.analyzer(video, self.root, progress, event)
                 output = self.root / "analysis-results" / f"{video_id}.json"
-                self._write(output, result)
+                previous = None
+                if output.is_file():
+                    try:
+                        previous = json.loads(output.read_text(encoding="utf-8-sig"))
+                    except (ValueError, UnicodeError):
+                        previous = None
+                complete_draft = isinstance(previous, dict) and previous.get("analysisComplete")
+                if previous != result and (result.get("analysisComplete") or not complete_draft):
+                    if output.is_file() and (complete_draft or not isinstance(previous, dict)):
+                        from restaurant_storage import backup_file
+                        backup_file(self.root, output)
+                    self._write(output, result)
                 status = "completed" if result.get("analysisComplete") else "partial"
                 summary = {
                     "id": video_id,

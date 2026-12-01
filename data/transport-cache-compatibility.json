@@ -1,7 +1,7 @@
 {
   "scope": "media-core-compatible",
   "downloadVersion": "cdn-fallback-1",
-  "currentPipelineSha256": "30977db4b8c06c02581c4916422cd58702bb920735e8e20df413d3f1a134f263",
+  "currentPipelineSha256": "5f3e24ea01a102afc61a2d1341ab63b1975dde5de1bc2d60bf0f283b53fa759c",
   "compatiblePipelineSha256": "5f3fd7195810ef5bb60521fe1c6d81c5389f8ebb775a42efee0662959d763474",
-  "reason": "Subtitle source selection and evidence filtering changed. Video decoding, OCR and speech model execution are unchanged. The exact pipeline hash is required; extraction changes continue to invalidate the separate extraction fingerprint."
+  "reason": "Previously decoded media remain compatible after content, frame, OCR and rule checks. Sampling and extraction semantics are unchanged."
 }

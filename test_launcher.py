@@ -12,14 +12,14 @@ import unittest
 from server import APP_VERSION
 
 
-STUB = '''import json, os
+STUB = '''import hashlib, json, os
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, HTTPServer
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200)
         self.end_headers()
-        self.wfile.write(json.dumps(dict(ok=True, appVersion="__APP_VERSION__", analysisApi=True)).encode())
+        self.wfile.write(json.dumps(dict(ok=True, appVersion="__APP_VERSION__", analysisApi=True, workspaceId=hashlib.sha256(str(Path.cwd()).lower().encode()).hexdigest())).encode())
 server = HTTPServer(("127.0.0.1", int(os.environ["FOOD_MAP_PORT"])), Handler)
 Path("test-pid.json").write_text(json.dumps(os.getpid()))
 server.serve_forever()
@@ -95,6 +95,16 @@ class LauncherTests(unittest.TestCase):
             outputs = [out1.read(), out2.read()]
             self.assertEqual((first.returncode, second.returncode), (0, 0), outputs)
             self.assertEqual(sum(b'Starting food map' in out for out in outputs), 1)
+
+    def test_other_checkout_uses_its_own_port(self):
+        self.assertEqual(self.launch().returncode, 0)
+        other = LauncherTests()
+        other.setUp()
+        self.addCleanup(other.tearDown)
+        other.ports = self.ports
+        self.assertEqual(other.launch().returncode, 0)
+        first_pid = (self.root / "test-pid.json").read_text()
+        self.assertNotEqual(first_pid, (other.root / "test-pid.json").read_text())
 
     def test_failure_returns_error_and_log_path(self):
         (self.root / 'server.py').write_text("raise RuntimeError('fixture startup failure')", encoding='utf-8')

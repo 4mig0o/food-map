@@ -20,7 +20,11 @@ analysis-results/
 # Only images referenced by the published map are explicitly staged.
 assets/images/analysis/
 assets/images/covers/
-work/
+/work/*
+!/work/audit_publish_queue.py
+!/work/overall-review-screening-20261101/
+/work/overall-review-screening-20261101/*
+!/work/overall-review-screening-20261101/apply_screening.py
 data/backups/
 data/overall-review-backups/
 data/.food-map-write.lock

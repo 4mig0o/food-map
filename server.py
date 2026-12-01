@@ -43,7 +43,7 @@ DATA_LOCK = threading.RLock()
 JOB_MANAGERS = {}
 EXPANSION_MANAGERS = {}
 EXPANSION_ACTIVE = {"queued", "running", "cancelling"}
-APP_VERSION = "food-map-analysis-20261124-59"
+APP_VERSION = "food-map-analysis-20261201-60"
 # 菜品价格允许的币种（2026-11-20 用户要求新增泰铢、澳门币、其他）。
 #   CNY 人民币 / HKD 港币 / THB 泰铢 / MOP 澳门币 / OTHER 其他
 PRICE_CURRENCIES = (None, "CNY", "HKD", "THB", "MOP", "KRW", "OTHER")
@@ -282,7 +282,8 @@ def known_video_ids():
     restaurants_path = ROOT / "data" / "restaurants.json"
     if restaurants_path.exists():
         try:
-            known.update(item.get("sourceVideoId") for item in json.loads(restaurants_path.read_text(encoding="utf-8")) if item.get("sourceVideoId"))
+            known.update(bv for item in json.loads(restaurants_path.read_text(encoding="utf-8"))
+                         for bv in restaurant_storage.video_ids(item))
         except (OSError, json.JSONDecodeError):
             pass
     excluded_path = ROOT / "data" / "excluded-videos.json"
@@ -291,6 +292,7 @@ def known_video_ids():
             known.update(item.get("id") for item in json.loads(excluded_path.read_text(encoding="utf-8")) if item.get("id"))
         except (OSError, json.JSONDecodeError):
             pass
+    known.update(restaurant_storage.withdrawn_ids(ROOT))
     known.update(store_expansion.address_only_video_ids(ROOT))
     return known
 
@@ -438,7 +440,9 @@ def expansion_publication(body, row, video_id, existing):
     expected = body.get("expansionVersion")
     version = prior.get("version")
     retry = (existing and prior.get("status") == "published" and type(expected) is int
-             and expected in {version, version - 1} and existing.get("fromExpansionId") == store_id)
+             and expected in {version, version - 1} and (existing.get("fromExpansionId") == store_id or any(
+                 visit.get("id") == video_id and visit.get("fromExpansionId") == store_id
+                 for visit in existing.get("repeatVisits", []))))
     if not retry and (prior.get("status") != "located" or type(expected) is not int or version != expected
                       or any(r.get("id") != store_id for r in linked) or existing):
         raise store_expansion.ExpansionError("地址记录已变更，请刷新后再发布。", 409)
@@ -465,7 +469,7 @@ def confirm_restaurant(body):
     video = body.get("video")
     video_id = validate_video(video, errors)
     raw = body.get("restaurant")
-    row = {key: value for key, value in raw.items() if key not in {"fromExpansionId", "addressEvidence",
+    row = {key: value for key, value in raw.items() if key not in {"fromExpansionId", "repeatVisits", "addressEvidence",
                                                               "mapLongitude", "mapLatitude", "mapRouteUrl"}} if isinstance(raw, dict) else raw
     errors.update(validate_restaurant(row, video_id))
     if body.get("singleStoreVerified") is not True:
@@ -478,7 +482,7 @@ def confirm_restaurant(body):
                 r.get("id") for r in restaurant_storage.read_json(ROOT / "data/excluded-videos.json") or []}):
             return 400, {"error": "该视频属于排除项，不能入图"}
         restaurants = restaurant_storage.read_json(ROOT / "data/restaurants.json")
-        existing = next((r for r in restaurants if r.get("sourceVideoId") == video_id), None)
+        existing = next((r for r in restaurants if video_id in restaurant_storage.video_ids(r)), None)
         try:
             expansion = expansion_publication(body, row, video_id, existing)
         except store_expansion.ExpansionError as error:
@@ -488,6 +492,10 @@ def confirm_restaurant(body):
             video_id, row.get("dishes", []), strict_prices=True, persist_images=existing is None)
         errors.update({f"restaurant.{field}": message for field, message in dish_errors.items()})
         row["dishes"] = dishes
+        if existing and existing.get("sourceVideoId") != video_id:
+            if not store_expansion.same_formal_branch(existing, row):
+                return 409, {"error": "该视频已关联其他分店，请核对复访记录"}
+            return 200, {"confirmed": existing["name"], "duplicate": True, "repeatVisit": True}
         if existing:
             fields = [key for key, value in row.items() if key not in {
                 "id", "status", "coverImage", "sourceVideoId", "videoUrl", "sourceVideoTitle",
@@ -502,6 +510,25 @@ def confirm_restaurant(body):
             return 200, {"confirmed": existing["name"], "duplicate": True, "mergedDuplicates": 0}
         if errors:
             return 400, {"error": "提交内容未通过校验", "fields": errors}
+        matches = [r for r in restaurants if store_expansion.same_formal_branch(r, row)]
+        if len(matches) > 1:
+            return 409, {"error": "正式地图有多条同名同址记录，请先核对门店身份"}
+        if matches:
+            store = matches[0]
+            if body.get("linkVisitTo") != store["id"]:
+                return 409, {"code": "repeat-visit", "storeId": store["id"], "name": store["name"],
+                             "address": store["address"], "error": "该分店已有点位，可关联为复访视频"}
+            visit = {"id": video_id, "url": store_expansion.video_url(video_id), "title": video.get("title", "")}
+            if expansion:
+                visit["fromExpansionId"] = body["fromExpansionId"]
+            store.setdefault("repeatVisits", []).append(visit)
+            extras = {"pending-videos.json": pending_after_publish(video_id)}
+            if expansion:
+                extras["store-expansion-restaurants.json"] = expansion
+            restaurant_storage.save_restaurants(ROOT, restaurants, extras)
+            return 200, {"confirmed": store["name"], "duplicate": False, "repeatVisit": True}
+        if body.get("linkVisitTo"):
+            return 409, {"error": "关联目标已变化，请重新核对门店"}
         row = materialize_restaurant_images(row, video_id)
         row.update(id=f"video-{video_id}", videoUrl=video["url"], sourceVideoTitle=video.get("title", ""),
                    status="manual-confirmed", storeConfidence="verified",
@@ -1018,6 +1045,10 @@ def update_restaurant_dishes(video_id, body):
                 return 409, {"error": "新增菜品与已有菜品重名，请打开菜品核对处理。"}
             dishes = previous + dishes
         verification = dish_verification_status(dishes)
+        if body.get("completeReview") is True:
+            from review_progress import conflicting_revision
+            if conflicting_revision(ROOT, video_id, "completed", body.get("expectedReviewRevision")):
+                return 409, {"error": "核对状态已变更，请刷新清单后重试。"}
         if body.get("completeReview") is True and verification == "pending":
             return 400, {"error": "仍有待核菜品，请先保存草稿并核实后完成审核。"}
         history = restaurant_storage.read_json(ROOT / "data/dish-review-history.json") or {}
@@ -1126,7 +1157,7 @@ def analysis_cache_info(video_id, fingerprint=None, parts=None):
     old_candidates = [item for item in raw_candidates if isinstance(item, dict) and item.get("name") and item.get("evidenceSource") != "comment" and item.get("confidence") != "comment"]
     if analyze_video_media is None:
         return {"valid": False, "data": data, "candidates": [], "staleCandidates": len(old_candidates), "reason": "本地分析模块不可用"}
-    from video_analyzer import ANALYSIS_VERSION, analysis_fingerprint, fingerprint_parts
+    from video_analyzer import ANALYSIS_VERSION, analysis_fingerprint, fingerprint_parts, media_cache_present
     # 指纹不等不等于整份缓存作废：分层归因后只有 core/models 变了才必须重跑，
     # 层级或提取规则变了只要原地重算（见 fingerprint_drift.py）。这里不提前返回，
     # 否则会绕过下面「帧是否还在、图片是否还能读」的安全检查。
@@ -1155,6 +1186,8 @@ def analysis_cache_info(video_id, fingerprint=None, parts=None):
         screenshots = data.get("screenshots", [])
         if not analysis_frames_available(screenshots):
             reason = "部分关键帧已缺失，请重新分析"
+        elif not media_cache_present(data.get("media"), ROOT / "analysis-work" / video_id / "video.m4s"):
+            reason = "本地视频缺失或与分析缓存不一致，请重新分析"
         else:
             missing_image = next((item for item in old_candidates if item.get("image") and safe_dish_image(video_id, item["image"]) is None), None)
             if missing_image is not None:
@@ -1612,7 +1645,7 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                 return
             review_match = re.fullmatch(r"/api/restaurants/(BV[A-Za-z0-9]+)/review-state", route)
             if review_match:
-                from review_progress import prepare_record
+                from review_progress import conflicting_revision, prepare_record
                 body = self.read_json()
                 if body.get("state") not in {"pending", "completed"}:
                     self.send_json(400, {"error": "无效核对状态"})
@@ -1626,6 +1659,9 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                         return
                     if restaurant_version(row) != body.get("expectedVersion"):
                         self.send_json(409, {"error": "店铺已修改，请刷新后重试"})
+                        return
+                    if conflicting_revision(ROOT, review_match[1], body["state"], body.get("expectedReviewRevision")):
+                        self.send_json(409, {"error": "核对状态已变更，请刷新清单后重试。"})
                         return
                     if job_manager_for().active_for_video(review_match[1]):
                         self.send_json(409, {"error": "请先停止此店正在进行的分析"})
@@ -1815,7 +1851,7 @@ class FoodMapHandler(BaseHTTPRequestHandler):
             return
         expansion_video = re.fullmatch(r"/api/store-expansion/videos/(BV[0-9A-Za-z]{10})", path)
         if expansion_video:
-            row = store_expansion.get_video(ROOT, expansion_video[1])
+            row = store_expansion.video_detail(ROOT, expansion_video[1])
             self.send_json(200, row) if row else self.send_json(404, {"error": "找不到该视频"})
             return
         overall_match = re.fullmatch(r"/api/restaurants/(BV[A-Za-z0-9]{10})/overall-review(?:/media/(audio|video))?", path)
@@ -1868,7 +1904,8 @@ class FoodMapHandler(BaseHTTPRequestHandler):
                 self.send_json(200, {"restaurant": row, "restaurantVersion": restaurant_version(row)})
             return
         if path == "/api/health":
-            self.send_json(200, {"ok": True, "appVersion": APP_VERSION, "port": self.server.server_address[1], "analysisApi": True})
+            self.send_json(200, {"ok": True, "appVersion": APP_VERSION, "port": self.server.server_address[1], "analysisApi": True,
+                                 "workspaceId": hashlib.sha256(str(ROOT.resolve()).lower().encode("utf-8")).hexdigest()})
             return
         if path == "/api/analysis-capabilities":
             self.send_json(200, analysis_capabilities_payload(ROOT))

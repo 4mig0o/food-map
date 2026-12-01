@@ -94,6 +94,18 @@ class SubtitleRefreshTests(unittest.TestCase):
         refreshed = {**curated, "subtitle": {"status": "ok", "languageCode": "ai-zh"}}
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
+            from PIL import Image
+            workdir = root / "analysis-work" / VIDEO_ID
+            workdir.mkdir(parents=True)
+            media = workdir / "video.m4s"
+            media.write_bytes(b"fixture")
+            picture = workdir / "frame.jpg"
+            Image.new("RGB", (8, 8)).save(picture)
+            for record in (source, curated, refreshed):
+                record.update(media={"sha256": analyzer.source_digest(media)}, frameCoverage={"complete": True},
+                              analysisFingerprint=analyzer.analysis_fingerprint(root), analysisVersion=analyzer.ANALYSIS_VERSION,
+                              screenshots=[picture.relative_to(root).as_posix()])
+                record["ocr"].update(status="ok", inputFrames=1, processedFrames=1)
             files = refresh.candidate_destinations(root, VIDEO_ID)
             AnalysisJobManager._write(files["work"], source)
             AnalysisJobManager._write(files["review"], curated)

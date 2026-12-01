@@ -2,7 +2,7 @@
 
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
-$expectedVersion = 'food-map-analysis-20261124-59'
+$expectedVersion = 'food-map-analysis-20261201-60'
 $logDirectory = Join-Path $env:LOCALAPPDATA 'FoodMap\logs'
 New-Item -ItemType Directory -Path $logDirectory -Force | Out-Null
 
@@ -20,7 +20,7 @@ function Get-MapHealth([int]$Port) {
 }
 
 function Test-CurrentMap($Health) {
-    return $Health -and $Health.ok -eq $true -and $Health.appVersion -eq $expectedVersion -and $Health.analysisApi -eq $true
+    return $Health -and $Health.ok -eq $true -and $Health.appVersion -eq $expectedVersion -and $Health.analysisApi -eq $true -and $Health.workspaceId -eq $key
 }
 
 function Open-Map([int]$Port) {

@@ -1,5 +1,7 @@
 ﻿$ErrorActionPreference = "Stop"
-$expectedVersion = "food-map-analysis-20261124-59"
+$hash = [System.Security.Cryptography.SHA256]::Create()
+try { $key = [BitConverter]::ToString($hash.ComputeHash([Text.Encoding]::UTF8.GetBytes($PSScriptRoot.ToLowerInvariant()))).Replace('-', '') }
+finally { $hash.Dispose() }
 $stopped = $false
 
 foreach ($port in 4174..4190) {
@@ -8,7 +10,7 @@ foreach ($port in 4174..4190) {
     } catch {
         continue
     }
-    if ($health.appVersion -ne $expectedVersion -or $health.analysisApi -ne $true) { continue }
+    if ($health.workspaceId -ne $key -or $health.analysisApi -ne $true) { continue }
 
     $connection = Get-NetTCPConnection -State Listen -LocalPort $port -ErrorAction SilentlyContinue | Select-Object -First 1
     if (-not $connection) { continue }

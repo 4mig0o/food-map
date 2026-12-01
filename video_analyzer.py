@@ -2245,17 +2245,74 @@ def frame_coverage(frame_times, duration):
             "lastTime": values[-1] if values else None, "maxGap": max(gaps or [0]), "complete": complete}
 
 
-def timeline_evidence_frames(workdir, ffmpeg, cancel_event=None, progress_callback=None):
+def source_digest(path, cancel_event=None):
+    checksum = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            check_cancelled(cancel_event)
+            checksum.update(chunk)
+    return checksum.hexdigest()
+
+
+def readable_frame(root, workdir, reference):
+    from PIL import Image
+    if not isinstance(reference, str) or not reference:
+        return False
+    try:
+        path = (root / reference).resolve()
+        if not path.is_relative_to(workdir.resolve()):
+            return False
+        with Image.open(path) as image:
+            image.load()
+        return True
+    except (OSError, ValueError, RuntimeError, Image.DecompressionBombError):
+        return False
+
+
+def media_cache_present(manifest, path):
+    if not isinstance(manifest, dict) or not manifest.get("sha256") or not path.is_file():
+        return False
+    try:
+        info = path.stat()
+        return info.st_size == manifest.get("bytes") and (
+            info.st_mtime_ns == manifest.get("mtimeNs") or source_digest(path) == manifest["sha256"])
+    except OSError:
+        return False
+
+
+def reusable_result(result, workdir, fingerprint, digest, cancel_event=None):
+    ocr = result.get("ocr") or {}
+    frames = result.get("screenshots")
+    manifest = result.get("media") or {}
+    if (not digest or not isinstance(manifest, dict) or manifest.get("sha256") != digest
+            or result.get("analysisVersion") != ANALYSIS_VERSION or result.get("analysisFingerprint") != fingerprint
+            or result.get("analysisComplete") is not True or not (result.get("frameCoverage") or {}).get("complete")
+            or not isinstance(ocr, dict) or ocr.get("status") != "ok" or not ocr.get("inputFrames")
+            or ocr.get("inputFrames") != ocr.get("processedFrames") or not isinstance(frames, list) or not frames):
+        return False
+    candidates = result.get("dishCandidates", [])
+    if not isinstance(candidates, list) or any(not isinstance(d, dict) for d in candidates):
+        return False
+    references = [*frames, *(d["image"] for d in candidates if d.get("image"))]
+    for reference in references:
+        check_cancelled(cancel_event)
+        if not readable_frame(workdir.parent.parent, workdir, reference):
+            return False
+    return True
+
+
+def timeline_evidence_frames(workdir, ffmpeg, cancel_event=None, progress_callback=None, digest=None):
     """Sample the entire video; showinfo retains selected input PTS, not fps output PTS."""
     source = workdir / "video.m4s"
     if not ffmpeg or not source.is_file():
         return [], {}
-    source_key = hashlib.sha256(f"{source.stat().st_size}:{source.stat().st_mtime_ns}:select-pts-2fps-v2".encode()).hexdigest()[:16]
+    digest = digest or source_digest(source, cancel_event)
+    source_key = hashlib.sha256(f"{digest}:select-pts-2fps-v2".encode()).hexdigest()[:16]
     manifest_path = workdir / "timeline-frames.json"
     try:
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         frames = manifest.get("frames", [])
-        if manifest.get("sourceKey") == source_key and frames and all((workdir.parent.parent / frame["image"]).is_file() for frame in frames):
+        if manifest.get("sourceKey") == source_key and frames and all(readable_frame(workdir.parent.parent, workdir, frame["image"]) for frame in frames):
             return [frame["image"] for frame in frames], {frame["image"]: frame["time"] for frame in frames}
     except (OSError, ValueError, KeyError, TypeError):
         pass
@@ -2283,7 +2340,7 @@ def spread_sample_times(times, limit=48):
     return [times[round(index * (len(times) - 1) / (limit - 1))] for index in range(limit)]
 
 
-def focused_evidence_frames(workdir, ffmpeg, segments, ocr_items, cancel_event=None, progress_callback=None, subtitle_cues=None):
+def focused_evidence_frames(workdir, ffmpeg, segments, ocr_items, cancel_event=None, progress_callback=None, subtitle_cues=None, digest=None):
     """Speech only chooses resampling times; names still come from screen OCR."""
     source = workdir / "video.m4s"
     if not ffmpeg or not source.is_file():
@@ -2320,7 +2377,7 @@ def focused_evidence_frames(workdir, ffmpeg, segments, ocr_items, cancel_event=N
         time_manifest = json.loads(time_manifest_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         time_manifest = {}
-    version = str(source.stat().st_size) + str(source.stat().st_mtime_ns)
+    version = digest or source_digest(source, cancel_event)
     digest = hashlib.sha256(version.encode()).hexdigest()[:8]
     images = []
     for index, stamp in enumerate(times):
@@ -2329,7 +2386,7 @@ def focused_evidence_frames(workdir, ffmpeg, segments, ocr_items, cancel_event=N
             progress_callback("evidence-frames", f"正在围绕报菜/报价时间补取字幕：{index}/{len(times)}")
         target = directory / f"request-{round(stamp * 1000):09d}-{digest}.jpg"
         relative = target.relative_to(workdir.parent.parent).as_posix()
-        if not target.is_file() or relative not in time_manifest:
+        if relative not in time_manifest or not readable_frame(workdir.parent.parent, workdir, relative):
             temporary = target.with_name(target.stem + ".tmp.jpg")
             log_path = target.with_suffix(".pts.log")
             try:
@@ -2369,7 +2426,7 @@ def generate_manual_frames(root, video_id, start, end, progress_callback=None, c
         raise ValueError("截图区间超过视频时长")
     directory = workdir / "manual-frames"
     directory.mkdir(parents=True, exist_ok=True)
-    signature = f"{source.stat().st_size}:{source.stat().st_mtime_ns}"
+    signature = source_digest(source, cancel_event)
     index_path = workdir / "manual-frame-index.json"
     try:
         index = json.loads(index_path.read_text(encoding="utf-8"))
@@ -2492,24 +2549,21 @@ def run_media(url: str, page: str, workdir: Path, progress_callback=None, cancel
         quality_note = "" if local_short_edge >= 720 else f"当前源视频短边仅 {local_short_edge}px，低于 720px 目标；截图保留原始清晰度，不会放大冒充高清。"
         if quality_note:
             result["warnings"].append(quality_note)
-        media_hash = hashlib.sha256()
-        with video.open("rb") as stream:
-            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
-                media_hash.update(chunk)
+        digest = source_digest(video, cancel_event)
         manifest = {
             "videoId": _video_bvid(page, url), "cid": streams.get("cid", ""),
             "streamId": streams.get("videoId"), "streamWidth": streams.get("width"),
             "streamHeight": streams.get("height"), "streamCodec": streams.get("codec", ""),
             "width": local_video_info["width"], "height": local_video_info["height"],
             "duration": local_video_info["duration"], "bytes": video.stat().st_size,
-            "mtimeNs": video.stat().st_mtime_ns, "sha256": media_hash.hexdigest(),
+            "mtimeNs": video.stat().st_mtime_ns, "sha256": digest,
             "resolutionStatus": "preferred" if local_short_edge >= 720 else "fallback",
             "qualityNote": quality_note,
         }
         AnalysisJobManager._write(workdir / "media-info.json", manifest)
         result["media"] = manifest
     if ffmpeg and local_video_info:
-        result["screenshots"], result["frameTimes"] = timeline_evidence_frames(workdir, ffmpeg, cancel_event, progress_callback)
+        result["screenshots"], result["frameTimes"] = timeline_evidence_frames(workdir, ffmpeg, cancel_event, progress_callback, digest)
     elif not ffmpeg:
         result["warnings"].append("缺少 FFmpeg，无法下载校验视频或读取关键帧。")
     else:
@@ -2517,7 +2571,7 @@ def run_media(url: str, page: str, workdir: Path, progress_callback=None, cancel
     result["frameCoverage"] = frame_coverage(result["frameTimes"], local_video_info.get("duration") if local_video_info else None)
     progress("ocr", "正在读取烧录字幕和画面文字")
     ocr = run_ocr(result["screenshots"], workdir, cancel_event, progress_callback, "ocr-timeline-result.json", result["frameTimes"])
-    focused_frames = focused_evidence_frames(workdir, ffmpeg, result.get("transcriptSegments", []), ocr.get("items", []), cancel_event, progress_callback, subtitle.get("cues", []))
+    focused_frames = focused_evidence_frames(workdir, ffmpeg, result.get("transcriptSegments", []), ocr.get("items", []), cancel_event, progress_callback, subtitle.get("cues", []), result.get("media", {}).get("sha256"))
     if focused_frames:
         try:
             focused_times = json.loads((workdir / "evidence-frame-times.json").read_text(encoding="utf-8"))
@@ -2686,16 +2740,26 @@ def analyze_video(video: dict, root: Path | None = None, progress_callback=None,
         saved = review_copy
     parts = fingerprint_parts(root)
     fingerprint = analysis_fingerprint(root, parts)
-    if not video.get("forceAnalysis") and saved.get("analysisComplete"):
-        subtitle = saved.get("subtitle") or {}
+    local_video = workdir / "video.m4s"
+    if not video.get("forceAnalysis") and (saved.get("analysisComplete") or review_copy.get("analysisComplete")) and local_video.is_file():
+        digest = source_digest(local_video, cancel_event)
+        # The review copy may contain curated candidates newer than the working cache.
+        for candidate in (review_copy, saved):
+            if reusable_result(candidate, workdir, fingerprint, digest, cancel_event):
+                break
+        else:
+            candidate = None
+    else:
+        candidate = None
+    if candidate is not None:
+        subtitle = candidate.get("subtitle") or {}
         reason = subtitle_refresh_reason(subtitle, subtitle_cache_policy())
-        if reason and isinstance(saved.get("ocr"), dict) and saved["ocr"].get("items"):
+        if reason and candidate["ocr"].get("items"):
             from refresh_cached_subtitles import refresh_result
             progress("subtitle", "正在复用烧录字幕 OCR，仅重读 B 站字幕轨道")
             # Review tools can curate analysis-results independently of the
             # working copy. Replay against what the reviewer actually sees.
-            reviewed_ocr = review_copy.get("ocr")
-            review_base = review_copy if isinstance(reviewed_ocr, dict) and reviewed_ocr.get("items") else saved
+            review_base = candidate
             review_subtitle = review_base.get("subtitle") or {}
             if review_subtitle.get("usableForDishes") and subtitle_language_is_chinese(review_subtitle):
                 return review_base
@@ -2707,9 +2771,7 @@ def analyze_video(video: dict, root: Path | None = None, progress_callback=None,
                 return refreshed
             return {**review_base, "warnings": [*review_base.get("warnings", []),
                                                 f"字幕刷新未通过（{outcome['status']}），已保留原分析候选。"]}
-        if saved.get("analysisVersion") == ANALYSIS_VERSION and saved.get("analysisFingerprint") == fingerprint:
-            return saved
-    local_video = workdir / "video.m4s"
+        return candidate
     local_audio = workdir / "audio.m4s"
     page = ""
     page_error = ""
@@ -2724,7 +2786,7 @@ def analyze_video(video: dict, root: Path | None = None, progress_callback=None,
     if not page and not (local_video.is_file() or local_audio.is_file()):
         fields = title_fields(video.get("title", ""), root)
         reason = page_error or "无法读取 B 站页面，且本地没有可复用媒体文件。"
-        return {"analysisVersion": ANALYSIS_VERSION, "video": video, "fields": fields, "description": "", "subtitle": saved.get("subtitle", {"status": "unavailable", "source": "", "cues": [], "warnings": []}), "transcript": {"status": "page-failed", "text": "", "reason": reason}, "screenshots": saved.get("screenshots", []), "dishCandidates": saved.get("dishCandidates", []), "filteredMentions": saved.get("filteredMentions", []), "storeCandidates": ([title_store_candidate(video.get("title", ""), fields)] if title_store_candidate(video.get("title", ""), fields) else []), "locationCandidates": saved.get("locationCandidates", []), "warnings": [reason], "needsManual": ["具体地址", "菜品名称、价格和菜品截图", "整体评价", "坐标"], "source": "title-and-local-cache", "analysisComplete": False}
+        return {"analysisVersion": ANALYSIS_VERSION, "video": video, "fields": fields, "description": "", "subtitle": saved.get("subtitle", {"status": "unavailable", "source": "", "cues": [], "warnings": []}), "transcript": {"status": "page-failed", "text": "", "reason": reason}, "screenshots": [], "dishCandidates": [], "filteredMentions": [], "storeCandidates": ([title_store_candidate(video.get("title", ""), fields)] if title_store_candidate(video.get("title", ""), fields) else []), "locationCandidates": saved.get("locationCandidates", []), "warnings": [reason], "needsManual": ["具体地址", "菜品名称、价格和菜品截图", "整体评价", "坐标"], "source": "title-and-local-cache", "analysisComplete": False}
     title = meta(page, "og:title") or video.get("title", "") or (saved.get("video") or {}).get("title", "")
     title = re.sub(r"\s*[_｜|·-]?\s*哔哩哔哩(?:_bilibili)?\s*$", "", title, flags=re.I).strip() or video.get("title", "")
     description = meta(page, "description", "name")

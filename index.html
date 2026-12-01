@@ -217,6 +217,7 @@
         </section>
 
         <a class="video-link" :href="selected.videoUrl" target="_blank" rel="noopener">观看 B 站探店视频</a>
+        <a v-for="visit in selected.repeatVisits || []" :key="visit.id" class="video-link" :href="visit.url" target="_blank" rel="noopener">复访视频 · {{ visit.title || visit.id }}</a>
       </div>
     </aside>
 
@@ -811,6 +812,6 @@
 <script src="./vendor/leaflet.js"></script>
 <script src="./js/price-review.js?v=local-currencies-2"></script>
 <script src="./js/store-expansion.js?v=59"></script>
-<script src="./js/app.js?v=food-map-publish-20261124"></script>
+<script src="./js/app.js?v=food-map-publish-20261201"></script>
 </body>
 </html>

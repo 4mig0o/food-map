@@ -11,6 +11,7 @@ from urllib.parse import urlencode, urlsplit
 from uuid import uuid4
 
 from analysis_jobs import timestamp
+from restaurant_storage import video_ids, withdrawn_ids
 from bilibili_client import VIDEO_ID
 
 VIDEO_FILE = "data/store-expansion-videos.json"
@@ -58,6 +59,7 @@ def load_videos(root):
 
 def apply_expansion_exclusions(root, document):
     exclusions = read(root / EXCLUSIONS_FILE, {})
+    exclusions = {**exclusions, **dict.fromkeys(withdrawn_ids(root), "正式门店已撤回")}
     for bv, reason in exclusions.items():
         if bv in document["videos"]:
             document["videos"][bv].update(status="excluded", reason=reason, expansionExcluded=True)
@@ -71,6 +73,14 @@ def get_video(root, bv, row=None):
     if not row:
         return None
     return {**row, **read(root / EVIDENCE_DIR / f"{bv}.json", {})}
+
+
+def video_detail(root, bv):
+    row = get_video(root, bv)
+    if row:
+        placements = placement_index(original_stores(root), load_stores(root)["restaurants"].values())
+        apply_placement(row, placements)
+    return row
 
 
 def save_video_evidence(root, row, write):
@@ -95,7 +105,7 @@ def address_only_video_ids(root):
     linked = {link["id"] for row in load_stores(root)["restaurants"].values()
               if row["status"] == "located" or published_address(row) for link in row["videos"]}
     if linked:
-        linked.difference_update(row.get("sourceVideoId") for row in original_stores(root))
+        linked.difference_update(bv for row in original_stores(root) for bv in video_ids(row))
     return linked
 
 
@@ -284,6 +294,16 @@ def base_name(name):
     return norm(re.sub(r"\s*[（(][^()（）]+[）)]\s*$", "", name))
 
 
+def same_formal_branch(first, second):
+    """Require matching locality, full branch name and address before linking two visits."""
+    for key in ("province", "city", "name", "address"):
+        a, b = (unicodedata.normalize("NFKC", str(row.get(key) or "")).strip().casefold()
+                for row in (first, second))
+        if not a or a != b:
+            return False
+    return True
+
+
 def same_store(first, second):
     return base_name(first["name"]) == base_name(second["name"]) and norm(first["address"]) == norm(second["address"])
 
@@ -380,11 +400,8 @@ def point_on_map(row):
     return {"latitude": lat, "longitude": lon, "routeUrl": route}
 
 
-def snapshot(root, job=None, details=False):
-    doc = load_videos(root)
-    original = original_stores(root)
-    stores = list(load_stores(root)["restaurants"].values())
-    placed = {row["sourceVideoId"]: [row["id"]] for row in original if row.get("sourceVideoId")}
+def placement_index(original, stores):
+    placed = {bv: [row["id"]] for row in original for bv in video_ids(row)}
     linked = {}
     published_links = {}
     for row in stores:
@@ -392,6 +409,35 @@ def snapshot(root, job=None, details=False):
             target = published_links if published_address(row) else linked
             for link in row["videos"]:
                 target.setdefault(link["id"], []).append(row["id"])
+    return placed, linked, published_links
+
+
+def apply_placement(row, placements):
+    bv = row["id"]
+    placed, linked, published_links = placements
+    row["processingStatus"] = row["status"]
+    if row.get("expansionExcluded") and bv not in placed:
+        row["label"] = LABELS[row["status"]]
+        return
+    if bv in placed or row.get("existingStoreId"):
+        row.update(status="existing", storeIds=placed.get(bv) or [row["existingStoreId"]])
+    if bv in linked or bv in published_links:
+        row["storeIds"] = list(dict.fromkeys([*row.get("storeIds", []),
+                                              *linked.get(bv, []), *published_links.get(bv, [])]))
+        if not row.get("multiUnresolved"):
+            row["status"] = ("located" if bv in linked else
+                             "existing" if bv in placed or row.get("existingStoreId") else "published")
+    row["label"] = LABELS[row["status"]]
+
+
+def snapshot(root, job=None, details=False):
+    doc = load_videos(root)
+    original = original_stores(root)
+    stores = list(load_stores(root)["restaurants"].values())
+    placements = placement_index(original, stores)
+    _, linked, _ = placements
+    for row in stores:
+        if row["status"] == "located" or published_address(row):
             row.update(point_on_map(row))
         for link in row["videos"]:
             link["title"] = doc["videos"].get(link["id"], {}).get("title", link["id"])
@@ -400,18 +446,11 @@ def snapshot(root, job=None, details=False):
     for item in sorted(doc["videos"].values(), key=lambda x: x.get("publishedAt", 0), reverse=True):
         bv = item["id"]
         row = get_video(root, bv, item) if details else dict(item)
-        if bv in placed or row.get("existingStoreId"):
-            row.update(status="existing", storeIds=placed.get(bv) or [row["existingStoreId"]])
-        if bv in linked or bv in published_links:
-            row["storeIds"] = list(dict.fromkeys([*row.get("storeIds", []),
-                                                  *linked.get(bv, []), *published_links.get(bv, [])]))
-            if not row.get("multiUnresolved"):
-                row["status"] = ("located" if bv in linked else
-                                 "existing" if bv in placed or row.get("existingStoreId") else "published")
-        row["label"] = LABELS[row["status"]]
+        apply_placement(row, placements)
         if not details:
             row = {k: v for k, v in row.items() if k not in (EVIDENCE_FIELDS | {"sources"})}
         videos.append(row)
+    revisit_ids = {v["id"] for store in original for v in store.get("repeatVisits", [])}
     counts = Counter(row["status"] for row in videos)
     pilot = read(root / PILOT_FILE, {})
     return {"videos": videos, "restaurants": stores, "inventory": {
@@ -421,7 +460,7 @@ def snapshot(root, job=None, details=False):
             "counts": {**{key: counts[key] for key in LABELS}, "videos": len(videos),
                        "original": len(original), "newStores": sum(r["status"] == "located" for r in stores),
                        "publishedAddressStores": sum(published_address(r) for r in stores),
-                       "linkedVideos": len(linked), "repeatVisits": sum(bool(r.get("existingStoreId")) for r in videos) +
+                       "linkedVideos": len(linked), "repeatVisits": sum(bool(r.get("existingStoreId")) or r["id"] in revisit_ids for r in videos) +
                        sum(len(r["videos"]) - 1 for r in stores if r["status"] == "located"),
                        "multiLinked": sum(len(r.get("storeIds", [])) > 1 for r in videos),
                        "titleChecked": sum("title" in row.get("finishedPhases", []) for row in videos),

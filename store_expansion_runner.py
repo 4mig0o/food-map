@@ -522,8 +522,6 @@ def execute(root, action, write, backup, lock, progress, cancel):
     for row in doc["videos"].values():
         catalog.save_video_evidence(root, row, write)
     stores = catalog.load_stores(root)
-    initial = catalog.original_stores(root)
-    original_videos = {r.get("sourceVideoId") for r in initial}
     network = Bilibili(cancel)
     counters = Counter()
     provider = doc.get("addressProvider") or {}
@@ -556,17 +554,20 @@ def execute(root, action, write, backup, lock, progress, cancel):
 
     def place(fields, link, row):
         record = catalog.validate_store(dict(fields, videos=[link]), doc["videos"])
-        original = next((r for r in initial if catalog.same_store(r, record)), None)
-        if original:
-            row.update(existingStoreId=original["id"], status="existing")
-            return
-        if any(catalog.norm(record["name"]) == catalog.norm(r["name"])
-               and catalog.norm(record["city"]) == catalog.norm(r.get("city", ""))
-               for r in initial):
-            row.update(status="conflict", reason="同城正式门店同名，需确认是否同店或迁址")
-            return
         with lock:
+            official = catalog.original_stores(root)
             current = catalog.load_stores(root)
+            placed, _, published = catalog.placement_index(official, current["restaurants"].values())
+            if link["id"] in placed or link["id"] in published or link["id"] in catalog.withdrawn_ids(root):
+                return
+            original = next((r for r in official if catalog.same_formal_branch(r, record)), None)
+            if original:
+                row.update(existingStoreId=original["id"], status="existing")
+                return
+            if any(catalog.norm(record["name"]) == catalog.norm(r["name"])
+                   and catalog.norm(record["city"]) == catalog.norm(r.get("city", "")) for r in official):
+                row.update(status="conflict", reason="同城正式门店同名，需确认是否同店或迁址")
+                return
             existing = next((r for r in current["restaurants"].values() if catalog.same_store(r, record)), None)
             if existing and (existing["status"] == "withdrawn" or any(v["id"] == link["id"] for v in existing["videos"])):
                 return
@@ -606,7 +607,8 @@ def execute(root, action, write, backup, lock, progress, cancel):
     for phase in ("title", "clues"):
         if (action == "addresses" or counters["inventoryError"]) and phase == "clues":
             break
-        linked = {v["id"] for r in stores["restaurants"].values() if r["status"] == "located" for v in r["videos"]}
+        original_videos, linked, published = catalog.placement_index(
+            catalog.original_stores(root), catalog.load_stores(root)["restaurants"].values())
         def due(bv):
             row = rows[bv]
             if phase not in row.get("finishedPhases", []):
@@ -619,7 +621,7 @@ def execute(root, action, write, backup, lock, progress, cancel):
             return any(not (result.get("exact") or result.get("similar"))
                        for result in detail.get("lookups", {}).values())
 
-        targets = [rows[bv] for bv in order if bv not in original_videos and
+        targets = [rows[bv] for bv in order if bv not in original_videos and bv not in published and not rows[bv].get("existingStoreId") and
                    rows[bv].get("status") not in {"existing", "excluded", "unavailable"} and
                    (bv not in linked or rows[bv].get("multiUnresolved")) and
                    due(bv)]

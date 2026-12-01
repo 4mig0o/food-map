@@ -411,12 +411,16 @@ class FlowTests(unittest.TestCase):
         frame = self.root / "analysis-work" / VID / "timeline-frames" / "frame-000001.jpg"
         frame.parent.mkdir(parents=True)
         Image.new("RGB", (24, 24), color=(80, 110, 140)).save(frame)
+        media = frame.parent.parent / "video.m4s"
+        media.write_bytes(b"fixture")
         result_path = self.root / "analysis-results" / f"{VID}.json"
         server.write_json(result_path, {
             "analysisVersion": ANALYSIS_VERSION,
             "analysisFingerprint": analysis_fingerprint(self.root),
             "analysisComplete": True,
             "frameCoverage": {"complete": True, "frames": 1, "duration": 0.5},
+            "media": {"bytes": media.stat().st_size, "mtimeNs": media.stat().st_mtime_ns,
+                      "sha256": video_analyzer.source_digest(media)},
             "ocr": {"status": "ok", "inputFrames": 1, "processedFrames": 1, "textFrames": 1},
             "transcript": {"status": "media-analyzed", "text": "报菜名：肠粉"},
             "screenshots": [frame.relative_to(self.root).as_posix()],

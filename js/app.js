@@ -66,13 +66,19 @@ createApp({
     const dishBackfillError = ref("");
     const dishBackfillQuery = ref("");
     const reviewUndo = ref(null);
+    async function requireCurrentWriter() {
+      const response = await fetch("/api/health", {cache:"no-store"});
+      if (!response.ok || (await response.json()).appVersion !== APP_VERSION)
+        throw new Error("服务版本已变化，请保存手头的草稿，重新启动本机地图后再提交。");
+    }
     async function setReviewState(row, state) {
       try {
         if (dishReviewForm.value && state === "completed") throw new Error("请先保存当前表单，或取消编辑后再完成核对。");
-        const response = await fetch(`/api/restaurants/${row.id}/review-state`, {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({state, expectedVersion:row.restaurantVersion})});
+        await requireCurrentWriter();
+        const response = await fetch(`/api/restaurants/${row.id}/review-state`, {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({state, expectedVersion:row.restaurantVersion, expectedReviewRevision:row.reviewProgress?.revision ?? null})});
         const result = await response.json();
         if (!response.ok) throw new Error(result.error);
-        reviewUndo.value = {row, state:state === "completed" ? "pending" : "completed"};
+        reviewUndo.value = {row:{...row, reviewProgress:result.reviewProgress}, state:state === "completed" ? "pending" : "completed"};
         if (dishReviewForm.value?.restaurant.sourceVideoId === row.id) dishReviewForm.value = null;
         await refreshDishBackfill();
         actionMessage.value = state === "completed" ? "已完成核对并移出待办，地图记录保留。" : "已恢复到待核对。";
@@ -435,7 +441,7 @@ createApp({
     let pointerCache = new Map();
     let pinchDistance = 0;
     let hasFittedInitialView = false;
-    const APP_VERSION = "food-map-analysis-20261124-59";
+    const APP_VERSION = "food-map-analysis-20261201-60";
     const DATA_VERSION = APP_VERSION;
 
     const mapRestaurants = computed(() => showCandidates.value ? [...restaurants.value, ...candidateRestaurants.value] : restaurants.value);
@@ -1445,7 +1451,7 @@ createApp({
       const candidates = candidateRows.filter((item) => !legacyKeys.has(reviewDishKey(item)));
       const mergedDishes = mergeReviewRows([...legacyRows, ...overlappingCandidates]);
       dishReviewForm.value = {
-        restaurant, expectedVersion: row.restaurantVersion, candidates, dishes: mergedDishes,
+        restaurant, expectedVersion: row.restaurantVersion, expectedReviewRevision: row.reviewProgress?.revision ?? null, candidates, dishes: mergedDishes,
         analysisRevision: result.analysisRevision || "", videoDuration: result.media?.duration || null,
         diagnostics,
         frameImages,
@@ -1521,7 +1527,8 @@ createApp({
           priceUnit:item.priceUnit||'',quantity:item.quantity??null,quantityUnit:item.quantityUnit||'',priceTime:item.priceTime??null,priceEvidence:item.priceEvidence||'',
           evidence:item.evidence,sourceTime:item.sourceTime,imageTime:item.imageTime??null,image:item.image,description:item.description,variant:item.variant
         }));
-        const response = await fetch(`/api/restaurants/${encodeURIComponent(form.restaurant.sourceVideoId)}/dishes`, {method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({expectedVersion:form.expectedVersion,dishes,completeReview:completeAfter===true,priceContractVersion:1})});
+        if (completeAfter === true) await requireCurrentWriter();
+        const response = await fetch(`/api/restaurants/${encodeURIComponent(form.restaurant.sourceVideoId)}/dishes`, {method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({expectedVersion:form.expectedVersion,expectedReviewRevision:form.expectedReviewRevision,dishes,completeReview:completeAfter===true,priceContractVersion:1})});
         let result;
         try { result=await response.json(); } catch { throw new Error(`保存未获有效响应（HTTP ${response.status}），请检查服务；表单修改已保留。`); }
         if (!response.ok) {
@@ -1829,7 +1836,8 @@ createApp({
       updateError.value = false;
       try {
         await Promise.all([loadData(), expansion.refresh()]);
-        selected.value = restaurants.value.find(item => item.sourceVideoId === videoId) || null;
+        selected.value = restaurants.value.find(item => item.sourceVideoId === videoId ||
+          item.repeatVisits?.some(visit => visit.id === videoId)) || null;
       } catch {
         updateMessage.value += " 地图刷新失败，请重新载入页面。";
       }
@@ -1902,17 +1910,23 @@ createApp({
           sourceVideoId: form.video.id,
           dishes
         };
-        const response = await fetch("/api/confirm", jsonPost({
-          video: form.video, restaurant, singleStoreVerified: form.singleStoreVerified,
-          fromExpansionId: form.fromExpansionId, expansionVersion: form.expansionVersion
-        }));
-        const result = await response.json();
+        const payload = {video: form.video, restaurant, singleStoreVerified: form.singleStoreVerified,
+          fromExpansionId: form.fromExpansionId, expansionVersion: form.expansionVersion};
+        await requireCurrentWriter();
+        let response = await fetch("/api/confirm", jsonPost(payload));
+        let result = await response.json();
+        if (response.status === 409 && result.code === "repeat-visit") {
+          const message = `已有门店：${result.name}（${result.address}）。仅将本视频关联为复访，当前表单的菜品、价格和店铺资料将不会提交。继续吗？`;
+          if (!window.confirm(message)) return;
+          response = await fetch("/api/confirm", jsonPost({...payload, linkVisitTo: result.storeId}));
+          result = await response.json();
+        }
         if (response.status === 409 && result.code === "restaurant-exists") {
           await previewDraftMerge(form, dishes, result.changedFields);
           return;
         }
         if (!response.ok) throw new Error([result.error || "确认失败", ...Object.values(result.fields || {})].join("；"));
-        await finishDraft(form.video.id, `已确认 ${result.confirmed || form.name} 入图。`);
+        await finishDraft(form.video.id, result.repeatVisit ? `已关联到 ${result.confirmed} 的复访视频。` : `已确认 ${result.confirmed || form.name} 入图。`);
       } catch (error) {
         actionMessage.value = error.message;
       } finally {

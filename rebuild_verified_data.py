@@ -511,6 +511,8 @@ def build() -> tuple[list[dict], dict, list[str]]:
         row.get("id") for row in excluded_rows
         if isinstance(row, dict) and row.get("id")
     }
+    from restaurant_storage import video_ids, withdrawn_ids
+    excluded_ids.update(withdrawn_ids(ROOT))
     restaurants: list[dict] = []
     included: list[str] = []
     skipped: list[str] = []
@@ -580,6 +582,7 @@ def build() -> tuple[list[dict], dict, list[str]]:
         included.append(video_id)
     # Web-confirmed stores are persistent inputs, not disposable published output.
     manual_path = ROOT / "data" / "confirmed-restaurants.json"
+    address_conflicts = {}
     if manual_path.exists():
         manual = json.loads(manual_path.read_text(encoding="utf-8"))
         if not isinstance(manual, dict):
@@ -591,9 +594,22 @@ def build() -> tuple[list[dict], dict, list[str]]:
             if video_id in excluded_ids or "合集" in item.get("sourceVideoTitle", ""):
                 skipped.append(video_id)
                 continue
+            # Historical mirrors also contain unedited fields. Neither source records
+            # field-level authorship, so surface disagreements before adopting an export.
+            verified = addresses.get(video_id, {})
+            differences = {
+                field: {"verification": verified[field], "confirmed": item.get(field)}
+                for field in ("name", "province", "city", "address", "longitude", "latitude",
+                              "coordinateSystem", "coordinateConfidence")
+                if field in verified and verified[field] != item.get(field)
+            }
+            if differences:
+                address_conflicts[video_id] = differences
             merged[video_id] = item
-        restaurants = list(merged.values())
+        linked_visits = {bv for row in manual.values() for bv in video_ids(row)[1:]}
+        restaurants = [row for bv, row in merged.items() if bv not in linked_visits]
         included = [item["sourceVideoId"] for item in restaurants]
+    address_conflicts = {bv: address_conflicts[bv] for bv in sorted(set(included) & address_conflicts.keys())}
     # Apply independent overall reviews AFTER the persisted manual-store merge.
     # Keep the legacy review field untouched on disk; HTTP decoration gates quotes.
     from overall_reviews import decorate_restaurants
@@ -613,6 +629,7 @@ def build() -> tuple[list[dict], dict, list[str]]:
     }
     index["_meta"] = {
         "rule": "只收录一视频一家店且地址已核验的视频；合集、无法确认单店的视频不入图。",
+        "addressConflicts": address_conflicts,
         "includedVideos": included,
         "skippedVideos": skipped,
         "ignoredEvidence": ["danmaku", "unrelated-comments", "city-center-placeholder"],
@@ -633,6 +650,8 @@ def main() -> None:
     result = {"added": sorted(proposed.keys() - published.keys()),
               "missing": sorted(published.keys() - proposed.keys()),
               "changed": sorted(k for k in proposed.keys() & published.keys() if proposed[k] != published[k])}
+    result["addressConflictCount"] = len(index["_meta"]["addressConflicts"])
+    result["addressConflicts"] = index["_meta"]["addressConflicts"]
     if args.output_dir:
         output = args.output_dir.resolve()
         if output.is_relative_to((ROOT / "data").resolve()):

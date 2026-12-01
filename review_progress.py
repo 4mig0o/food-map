@@ -14,6 +14,11 @@ def read(root):
 def completed(root, video_id):
     return read(root).get(video_id, {}).get('state') == 'completed'
 
+def conflicting_revision(root, video_id, state, expected):
+    current = read(root).get(video_id, {})
+    return current.get("state") != state and expected != current.get("revision")
+
+
 def prepare_record(root, restaurant, state, version):
     root = Path(root)
     data = read(root)

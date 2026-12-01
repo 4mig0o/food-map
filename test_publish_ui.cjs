@@ -42,6 +42,9 @@ async function main() {
     const page = await browser.newPage();
     const pageErrors = [];
     page.on("pageerror", error => pageErrors.push(error.message));
+    const code = await fs.readFile(path.join(__dirname, "js/app.js"), "utf8");
+    const appVersion = code.match(/const APP_VERSION = "([^"]+)"/)[1];
+    let useRevisit = false;
     let store = existing;
     let pending = [video];
     let version = "version-1";
@@ -62,6 +65,7 @@ async function main() {
       }
       const reply = (json, status = 200) => route.fulfill({ json, status });
       switch (url.pathname) {
+        case "/api/health": return reply({ok:true,appVersion,analysisApi:true});
         case "/data/restaurants.json": return reply([store]);
         case "/data/pending-videos.json": return reply({ videos: pending });
         case "/data/candidate-restaurants.json":
@@ -72,6 +76,12 @@ async function main() {
         case "/api/confirm": {
           const payload = request.postDataJSON();
           confirmWrites.push(payload);
+          if (useRevisit) {
+            if (!payload.linkVisitTo) return reply({code:"repeat-visit",storeId:store.id,name:store.name,address:store.address},409);
+            assert.equal(payload.linkVisitTo,store.id);
+            store={...store,repeatVisits:[otherVideo]};
+            return reply({confirmed:store.name,repeatVisit:true});
+          }
           if (payload.fromExpansionId) return reply({ confirmed: expansionRow.name });
           return reply({
             code: "restaurant-exists", restaurantVersion: version,
@@ -141,6 +151,20 @@ async function main() {
     assert.equal(confirmWrites[2].fromExpansionId, expansionRow.id);
     assert.equal(confirmWrites[2].expansionVersion, 3);
     assert.equal(confirmWrites[2].restaurant.coordinatePrecision, "building");
+    useRevisit = true;
+    await page.goto(base + "/?queue=addresses", {waitUntil:"domcontentloaded"});
+    await page.getByRole("button", {name:"补充菜品并发布"}).click();
+    await form.getByRole("checkbox").check();
+    const submit = form.getByRole("button", {name:"确认入图并完成视频"});
+    const dismissed = new Promise((resolve,reject) => page.once("dialog", dialog => dialog.dismiss().then(resolve,reject)));
+    await submit.click();
+    await dismissed;
+    assert.equal(await form.isVisible(), true);
+    const accepted = new Promise((resolve,reject) => page.once("dialog", dialog => dialog.accept().then(resolve,reject)));
+    await submit.click();
+    await accepted;
+    const revisit = page.locator(".detail-panel").getByRole("link", {name:/复访视频/});
+    assert.equal(await revisit.getAttribute("href"), otherVideo.url);
     assert.deepEqual(pageErrors, []);
     console.log("发布预览、过期版本、保留原有菜品、导航和扩充队列发布通过");
   } finally {

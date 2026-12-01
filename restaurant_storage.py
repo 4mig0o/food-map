@@ -17,7 +17,8 @@ COMPANION_FILES = (
     "pending-videos.json",
     "store-expansion-restaurants.json",
 )
-TRANSACTION_FILES = ("restaurants.json", "confirmed-restaurants.json", *COMPANION_FILES)
+WITHDRAWALS = "withdrawn-restaurant-videos.json"
+TRANSACTION_FILES = ("restaurants.json", "confirmed-restaurants.json", WITHDRAWALS, *COMPANION_FILES)
 
 
 def read_json(path):
@@ -85,6 +86,20 @@ def write_session(root):
             release()
 
 
+def video_ids(row):
+    return [row["sourceVideoId"], *(visit["id"] for visit in row.get("repeatVisits", []))]
+
+
+def withdrawn_ids(root):
+    path = root / "data" / WITHDRAWALS
+    if not path.exists():
+        return set()
+    values = read_json(path)
+    if not isinstance(values, list) or any(not isinstance(v, str) or not re.fullmatch(r"BV[A-Za-z0-9]{10}", v) for v in values):
+        raise ValueError("Invalid formal-store withdrawal ledger")
+    return set(values)
+
+
 def compatibility_copy(rows):
     if not isinstance(rows, list):
         raise ValueError("restaurants.json must contain a list")
@@ -121,15 +136,21 @@ def save_restaurants(root, rows, extras=None):
         raise ValueError("Unsupported restaurant transaction companion file")
     recover(root)
     canonical = compatibility_copy(rows)
-    prior = read_json(root / "data/confirmed-restaurants.json")
-    if isinstance(prior, dict):
-        projected = {key: canonical[key] for key in prior if key in canonical}
-        projected.update(canonical)
-    else:
-        projected = canonical
-    documents = {"restaurants.json": rows, "confirmed-restaurants.json": projected, **extras}
-    changes = {name: value for name, value in documents.items() if
-               not (root / "data" / name).is_file() or read_json(root / "data" / name) != value}
+    previous_rows = read_json(root / "data/restaurants.json")
+    previous_ids = {bv for row in previous_rows or [] for bv in video_ids(row)}
+    current_ids = [bv for row in rows for bv in video_ids(row)]
+    if len(current_ids) != len(set(current_ids)):
+        raise ValueError("A video is linked to more than one published visit")
+    withdrawn = withdrawn_ids(root)
+    remaining = (withdrawn | previous_ids) - set(current_ids)
+    if withdrawn != remaining:
+        extras[WITHDRAWALS] = sorted(remaining)
+    documents = {"restaurants.json": rows, "confirmed-restaurants.json": canonical, **extras}
+    changes = {}
+    for name, value in documents.items():
+        previous = previous_rows if name == "restaurants.json" else read_json(root / "data" / name)
+        if previous != value:
+            changes[name] = value
     if changes:
         for name in changes:
             backup_file(root, root / "data" / name)
