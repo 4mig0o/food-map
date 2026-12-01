@@ -20,6 +20,12 @@ py -3 -m pip install -r requirements.txt
 
 也可在项目目录运行 `python server.py`，再打开 [本机地图](http://127.0.0.1:4174/)。Windows 启动器在端口被占用时会提示实际地址。用 `stop-food-map.bat` 停止 Windows 启动器运行的服务，或在前台进程按 Ctrl+C。服务监听本机回环地址，在线底图和外部链接需要联网。
 
+## 用户版与维护版
+
+启动后，默认首页 [用户版](http://127.0.0.1:4174/) 提供店铺搜索、地区与菜系筛选、地图、地址、导航、已收录菜品及已核实的总体评价。[维护版](http://127.0.0.1:4174/maintenance.html) 保留原有视频更新、分析、核对和发布功能。若启动器提示另一端口，两页用同一端口。
+
+用户版的页面、样式与交互分别在 `index.html`、`css/visitor.css`、`js/visitor.js`。页面通过 `GET /api/visitor/stores` 读取已发布的数据。维护版使用 `maintenance.html` 和原有脚本。两页共用本地服务，页面分离不提供公网写接口访问控制。
+
 ## 更新与分析
 
 浏览已收录数据无需 B 站 Cookie，也无需安装语音模型。需要获取新视频时，在 Windows 双击 `设置B站更新.bat`，按本机工具提示设置 Cookie；需要分析时，在启动服务的同一个 Python 解释器中安装 `requirements-media.txt`，在地图的分析环境区配置本地 Whisper 模型。
@@ -35,3 +41,19 @@ py -3 -m pip install -r requirements.txt
 - 可运行 `python -X utf8 -m unittest test_store_expansion test_map_migration test_hk_price_save` 检查地址、迁移与保存流程。UI 回归依赖 Node.js 和 Playwright。
 
 本仓库包含本地运行所需的代码及地图数据。地图底图、视频画面等第三方素材的权利归各自权利人。
+
+## 建立和验证业务数据恢复点
+
+在项目目录运行以下 PowerShell 命令。先关闭本目录的地图服务和离线维护脚本，再创建恢复点。把示例目录改成项目外的备份目录。
+
+```powershell
+$points = Join-Path $env:USERPROFILE 'Documents\FoodMapRecovery'
+$point = python recovery_points.py create $points
+python recovery_points.py verify $point
+python recovery_points.py restore $point (Join-Path $env:TEMP ('food-map-restore-' + [guid]::NewGuid()))
+python recovery_points.py plan $points
+```
+
+创建成功后即可重新启动地图。ZIP 内的清单记录格式版本、UTC 时间、可用的 Git 提交号，以及每份业务 JSON 的 SHA-256 或缺失状态。范围包括正式门店、确认镜像、菜品核对、总体评价、地址核验及扩充来源。项目代码、媒体图片、模型和分析缓存需另行备份。
+
+恢复命令把已验证的 JSON 写到一个新目录，供比对、演练或人工迁移。保留计划列出最近三个恢复点，加上最近十四个有记录的 UTC 日期每天最后一个恢复点；只列出可清理项。历史 data/backups 独立保留。

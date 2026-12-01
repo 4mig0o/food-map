@@ -33,7 +33,7 @@ const path = require('node:path');
       await page.route('**/api/bilibili/auth-status', route => route.fulfill({ json: { loginState: 'not-configured' } }));
       await page.route('**/api/dishes/backfill', route => route.fulfill({ json: report }));
       await page.route('**/api/analysis/*/diagnostics', route => route.fulfill({ json: {} }));
-      await page.goto(base, {waitUntil:'domcontentloaded'});
+      await page.goto(base + "/maintenance.html", {waitUntil:'domcontentloaded'});
       if(width===390) await page.getByRole('button',{name:'展开工具栏'}).click();
       await page.getByRole('button',{name:/^菜品补全与核对/}).click();
       await page.locator('.backfill-row').first().waitFor();

@@ -43,7 +43,7 @@ DATA_LOCK = threading.RLock()
 JOB_MANAGERS = {}
 EXPANSION_MANAGERS = {}
 EXPANSION_ACTIVE = {"queued", "running", "cancelling"}
-APP_VERSION = "food-map-analysis-20261201-60"
+APP_VERSION = "food-map-analysis-20261201-61"
 # 菜品价格允许的币种（2026-11-20 用户要求新增泰铢、澳门币、其他）。
 #   CNY 人民币 / HKD 港币 / THB 泰铢 / MOP 澳门币 / OTHER 其他
 PRICE_CURRENCIES = (None, "CNY", "HKD", "THB", "MOP", "KRW", "OTHER")
@@ -1530,9 +1530,42 @@ def with_projected_point(row):
     return {**row, "mapLatitude": point["latitude"], "mapLongitude": point["longitude"], "mapRouteUrl": route}
 
 
+def visitor_stores(root):
+    # Published stores and display fields only.
+    rows = restaurant_storage.read_json(root / "data/restaurants.json") or []
+    result = []
+    for item in overall_reviews.decorate_restaurants(root, rows):
+        row = with_projected_point(item)
+        store = {key: row.get(key) for key in (
+            "id", "name", "province", "city", "address", "cuisine", "averagePrice",
+            "coverImage", "coordinatePrecision", "approximateLocation", "videoUrl")}
+        store.update(latitude=row.get("mapLatitude", row.get("latitude")),
+                     longitude=row.get("mapLongitude", row.get("longitude")),
+                     routeUrl=row.get("mapRouteUrl"), addressOnly=False)
+        store["dishes"] = [
+            {key: dish.get(key) for key in ("name", "variant", "image", "price", "priceCurrency",
+                                             "priceBasis", "description", "priceUnit")}
+            for dish in row.get("dishes", [])
+            if not (row.get("dishEvidenceOnly") or dish.get("evidenceOnly")
+                    or dish.get("verificationStatus") == "needs-review")]
+        store["quotes"] = []
+        if row.get("overallReviewStatus") == "verified":
+            for segment in (row.get("overallReview") or {}).get("segments", []):
+                store["quotes"].append("".join(s["text"] for s in segment["sentences"]))
+        result.append(store)
+    for row in store_expansion.load_stores(root)["restaurants"].values():
+        if store_expansion.published_address(row):
+            point = store_expansion.point_on_map(row)
+            result.append({**{key: row.get(key) for key in ("id", "name", "province", "city", "address")},
+                           **point, "addressOnly": True, "dishes": [], "quotes": [],
+                           "coordinatePrecision": row["coordinates"].get("precision"),
+                           "videoUrl": store_expansion.video_url(row["videos"][0]["id"]) if row["videos"] else None})
+    return result
+
+
 def static_file_allowed(path):
     name = path.as_posix()
-    if name in {"index.html", "blindspot_review_page.html", "data/candidate-restaurants.json",
+    if name in {"index.html", "maintenance.html", "blindspot_review_page.html", "data/candidate-restaurants.json",
                 "data/analysis-index.json", "data/regions.json"}:
         return True
     if path.parts and path.parts[0] in {"js", "css", "vendor", "assets"}:
@@ -1839,6 +1872,15 @@ class FoodMapHandler(BaseHTTPRequestHandler):
             return
         parsed = urlparse(self.path)
         path = unquote(parsed.path)
+        if path == "/api/visitor/stores":
+            try:
+                with DATA_LOCK:
+                    restaurant_storage.recover(ROOT)
+                    stores = visitor_stores(ROOT)
+                self.send_json(200, {"stores": stores})
+            except (OSError, ValueError, KeyError, RuntimeError):
+                self.send_json(503, {"error": "店铺资料暂时无法读取"})
+            return
         if path == "/api/store-expansion":
             try:
                 jobs = expansion_manager().recent()

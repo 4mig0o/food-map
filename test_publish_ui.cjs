@@ -27,7 +27,7 @@ const expansionRow = {
 };
 const newDish = { name: "炖牛肉", sourceTime: 55, evidence: "来一份炖牛肉" };
 const staticTypes = new Map([
-  ["/", ["index.html", "text/html"]], ["/css/style.css", ["css/style.css", "text/css"]],
+  ["/maintenance.html", ["maintenance.html", "text/html"]], ["/css/style.css", ["css/style.css", "text/css"]],
   ...["vendor/vue.js", "js/app.js", "js/store-expansion.js", "js/price-review.js"]
     .map(name => ["/" + name, [name, "application/javascript"]])
 ]);
@@ -101,7 +101,7 @@ async function main() {
       }
     });
 
-    await page.goto(base, { waitUntil: "domcontentloaded" });
+    await page.goto(base + "/maintenance.html", { waitUntil: "domcontentloaded" });
     await page.waitForFunction(() => window.foodMapTestPoints?.length > 0);
     assert.deepEqual(await page.evaluate(() => window.foodMapTestPoints[0]), [existing.mapLatitude, existing.mapLongitude]);
     await page.locator(".draft-toggle").click();
@@ -141,7 +141,7 @@ async function main() {
     assert.equal(store.address, existing.address);
     assert.equal(await page.locator(".detail-panel").getByRole("link", { name: "路线" }).getAttribute("href"), existing.mapRouteUrl);
 
-    await page.goto(base + "/?queue=addresses", { waitUntil: "domcontentloaded" });
+    await page.goto(base + "/maintenance.html?queue=addresses", { waitUntil: "domcontentloaded" });
     await page.getByRole("button", { name: "补充菜品并发布" }).click();
     assert.equal(await form.getByLabel("店名", { exact: true }).inputValue(), expansionRow.name);
     assert.equal(await form.getByLabel("纬度", { exact: true }).inputValue(), "39.81");
@@ -152,7 +152,7 @@ async function main() {
     assert.equal(confirmWrites[2].expansionVersion, 3);
     assert.equal(confirmWrites[2].restaurant.coordinatePrecision, "building");
     useRevisit = true;
-    await page.goto(base + "/?queue=addresses", {waitUntil:"domcontentloaded"});
+    await page.goto(base + "/maintenance.html?queue=addresses", {waitUntil:"domcontentloaded"});
     await page.getByRole("button", {name:"补充菜品并发布"}).click();
     await form.getByRole("checkbox").check();
     const submit = form.getByRole("button", {name:"确认入图并完成视频"});

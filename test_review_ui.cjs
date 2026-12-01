@@ -133,7 +133,7 @@ async function main() {
       });
       await page.route("**/api/dishes/backfill", route => route.fulfill({ json: report }));
       await page.route("**/data/restaurants.json*", route => route.fulfill({ json: restaurants }));
-      await page.goto(base, { waitUntil: "domcontentloaded" });
+      await page.goto(base + "/maintenance.html", { waitUntil: "domcontentloaded" });
       if (width === 390) await page.getByRole("button", { name: "展开工具栏" }).click();
       await page.getByRole("button", { name: /^菜品补全与核对/ }).click();
       await page.locator(".backfill-row").first().waitFor();

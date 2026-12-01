@@ -441,7 +441,7 @@ createApp({
     let pointerCache = new Map();
     let pinchDistance = 0;
     let hasFittedInitialView = false;
-    const APP_VERSION = "food-map-analysis-20261201-60";
+    const APP_VERSION = "food-map-analysis-20261201-61";
     const DATA_VERSION = APP_VERSION;
 
     const mapRestaurants = computed(() => showCandidates.value ? [...restaurants.value, ...candidateRestaurants.value] : restaurants.value);

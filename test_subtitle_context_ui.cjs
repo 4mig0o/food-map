@@ -18,7 +18,7 @@ const restaurants=require('./data/restaurants.json').map(row=>fixture.has(row.so
   await page.route('**/api/dishes/backfill',route=>route.fulfill({json:reviewReport}));
   await page.route('**/data/restaurants.json*',route=>route.fulfill({json:restaurants}));
   await page.route(url=>url.origin!=='http://127.0.0.1:4174',route=>route.abort());
-  await page.goto('http://127.0.0.1:4174/',{waitUntil:'domcontentloaded',timeout:60000});
+  await page.goto('http://127.0.0.1:4174/maintenance.html',{waitUntil:'domcontentloaded',timeout:60000});
   await page.waitForFunction(()=>document.querySelector('#app')?.__vue_app__ && !document.body.innerText.includes('{{'),{},{timeout:60000});
   if(width===390)await page.getByRole('button',{name:'展开工具栏'}).click();
   await page.getByRole('button',{name:/^菜品补全与核对/}).click();

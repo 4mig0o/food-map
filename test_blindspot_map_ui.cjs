@@ -22,7 +22,7 @@ const fs=require('node:fs/promises');
   await page.route('**/api/dishes/backfill',route=>route.fulfill({json:reviewReport}));
   await page.route('**/data/restaurants.json*',route=>route.fulfill({json:restaurants}));
   await page.route(url=>url.origin!=='http://127.0.0.1:4174',route=>route.abort());
-  await page.goto('http://127.0.0.1:4174/',{waitUntil:'domcontentloaded'});
+  await page.goto('http://127.0.0.1:4174/maintenance.html',{waitUntil:'domcontentloaded'});
   if(width===390)await page.getByRole('button',{name:'展开工具栏'}).click();
   await page.getByRole('button',{name:/^菜品补全与核对/}).click();
   await page.locator('.backfill-row').first().waitFor();

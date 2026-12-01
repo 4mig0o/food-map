@@ -25,7 +25,7 @@ async function waitForMount(page,errors,net){
  page.on('requestfailed',r=>net.push('failed '+r.url()+' '+(r.failure()?.errorText||'')));
  page.on('response',r=>{if(/app\.js|vue\.js/.test(r.url()))net.push(r.status()+' '+r.url());});
  await page.route('**/api/restaurants/*/review-state',r=>r.fulfill({status:200,contentType:'application/json',body:'{}'}));
- await page.goto(BASE,{waitUntil:'domcontentloaded',timeout:60000});
+ await page.goto(BASE+"maintenance.html",{waitUntil:'domcontentloaded',timeout:60000});
  // 窄屏工具栏默认收起；先等 Vue 挂载完成，再按真实状态决定要不要展开，
  // 不要假设初始一定是收起（否则偶发取不到按钮）。
  if(width===390){
