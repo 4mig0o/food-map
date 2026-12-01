@@ -114,12 +114,60 @@ def compatibility_copy(rows):
     return by_video
 
 
+# Only point updates whose replay preserves the order and membership of the map
+# use a compact journal. Structural edits keep the original full-document format.
+PATCHABLE = {"restaurants.json", "confirmed-restaurants.json", "dish-review-history.json"}
+
+
+def record_updates(name, previous, current):
+    if name not in PATCHABLE:
+        return None
+    if name == "restaurants.json":
+        if not isinstance(previous, list):
+            return None
+        before = compatibility_copy(previous)
+        after = compatibility_copy(current)
+        if list(before) != list(after):
+            return None
+    else:
+        if not isinstance(previous, dict) or not isinstance(current, dict):
+            return None
+        before, after = previous, current
+        if list(before) != list(after)[:len(before)]:
+            return None
+    return {key: value for key, value in after.items() if key not in before or before[key] != value}
+
+
+def replay_updates(root, updates):
+    if not isinstance(updates, dict) or not updates or set(updates) - PATCHABLE:
+        raise RuntimeError("Invalid record update journal")
+    documents = {}
+    for name, patch in updates.items():
+        if not isinstance(patch, dict) or not patch:
+            raise RuntimeError("Invalid record updates")
+        current = read_json(root / "data" / name)
+        if name == "restaurants.json":
+            records = compatibility_copy(current)
+            if set(patch) - records.keys() or any(row.get("sourceVideoId") != key for key, row in patch.items()):
+                raise RuntimeError("Published records do not match the journal")
+            records.update(patch)
+            documents[name] = list(records.values())
+        else:
+            if not isinstance(current, dict):
+                raise RuntimeError("Missing record update base")
+            current.update(patch)
+            documents[name] = current
+    return documents
+
+
 def recover(root):
     """Replay the entire prepared transaction. Replaying after a second interruption is safe."""
     journal = root / TRANSACTION
     if not journal.exists():
         return False
     documents = read_json(journal)
+    if isinstance(documents, dict) and set(documents) == {"recordUpdatesV1"}:
+        documents = replay_updates(root, documents["recordUpdatesV1"])
     if (not isinstance(documents, dict) or not documents
             or set(documents).difference(TRANSACTION_FILES)):
         raise RuntimeError("Invalid restaurant transaction journal")
@@ -147,13 +195,21 @@ def save_restaurants(root, rows, extras=None):
         extras[WITHDRAWALS] = sorted(remaining)
     documents = {"restaurants.json": rows, "confirmed-restaurants.json": canonical, **extras}
     changes = {}
+    updates = {}
     for name, value in documents.items():
         previous = previous_rows if name == "restaurants.json" else read_json(root / "data" / name)
         if previous != value:
             changes[name] = value
+            patch = record_updates(name, previous, value)
+            if patch:
+                updates[name] = patch
     if changes:
         for name in changes:
             backup_file(root, root / "data" / name)
-        write_json(root / TRANSACTION, changes)
-        recover(root)
+        journal = {"recordUpdatesV1": updates} if updates.keys() == changes.keys() else changes
+        write_json(root / TRANSACTION, journal)
+        # These are the same final documents that replay would reconstruct.
+        for name, value in changes.items():
+            write_json(root / "data" / name, value)
+        (root / TRANSACTION).unlink()
     return tuple(changes)
