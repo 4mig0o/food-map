@@ -8,7 +8,10 @@
 <header><div class="brand"><img src="assets/images/sample-shaokao.svg" alt=""><h1>探店地图</h1></div>
 <button v-if="mobile && !selected" class="view-toggle" @click="setView(view==='map'?'list':'map')">{{view==='map'?'看列表':'看地图'}}</button></header>
 <aside ref="panel" aria-label="店铺列表与详情">
-<section v-if="!selected">
+<section v-if="!mobile && choices.length" class="group-results"><div class="summary"><strong>附近 {{choices.length}} 家店铺</strong><button @click="choices=[]">返回结果</button></div>
+<ul class="results"><li v-for="r in choices" :key="r.id"><button class="choice" @click="open(r)">
+<img v-if="r.coverImage" v-list-cover="r.coverImage" alt="" @error="$event.target.hidden=true"><span><strong>{{r.name}}</strong><small>{{r.address}}</small></span>
+</button></li></ul></section><section v-else-if="!selected">
 <div class="search"><label for="find">找店铺</label><input id="find" v-model="query" type="search" placeholder="店名、菜名、城市或地址">
 <button v-if="mobile" class="filter-toggle" @click="editFilters" :aria-expanded="filtersOpen">{{[region,city,cuisine].filter(Boolean).join(' · ') || '筛选地区与菜系'}}</button>
 <div v-if="!mobile" class="filters"><label>地区<select aria-label="地区" v-model="region" @change="city=''"><option value="">全部地区</option><option v-for="p in regions">{{p}}</option></select></label>
@@ -36,13 +39,18 @@
 <img v-if="selected.coverImage" class="cover" :src="selected.coverImage" alt="" @error="$event.target.hidden=true">
 <p v-if="selected.averagePrice!=null && !foreign(selected)">人均约 ¥{{selected.averagePrice}}</p>
 <section v-if="selected.dishes.length"><h3>视频里的菜</h3><div v-for="(dish,i) in selected.dishes" :key="i" class="dish">
-<img v-if="dish.image" :src="dish.image" :alt="dish.name" loading="lazy" @error="$event.target.hidden=true">
+<button v-if="dish.image" class="dish-thumb" :aria-label="'放大查看'+dish.name" aria-haspopup="dialog" @click="showDishPhoto(dish)">
+<img :src="dish.image" alt="" loading="lazy" @error="$event.target.parentElement.hidden=true"><span aria-hidden="true">⤢</span></button>
 <div><strong>{{dish.name}}{{dish.variant?'（'+dish.variant+'）':''}}</strong><small>{{price(dish,selected)}} {{dish.priceBasis==='video-converted'?'视频标注人民币价':''}}</small>{{dish.description}}</div></div></section>
-<section v-if="selected.quotes.length"><h3>博主店铺总体评价</h3><blockquote v-for="(q,i) in selected.quotes" :key="i">{{q}}</blockquote></section></article></aside>
+<section v-if="selected.quotes.length"><h3>博主店铺总体评价</h3><blockquote v-for="(q,i) in selected.quotes" :key="i">{{q}}</blockquote></section>
+<dialog ref="photoDialog" class="photo-dialog" aria-labelledby="photo-name" @click.self="photoDialog.close()" @close="photo=null">
+<div v-if="photo" class="photo-content"><div class="photo-toolbar"><strong id="photo-name">{{photo.name}}</strong><button autofocus @click="photoDialog.close()">关闭</button></div>
+<p v-if="photoFailed" role="status">图片暂时无法加载</p><img v-else :src="photo.image" :alt="photo.name" @error="photoFailed=true"></div>
+</dialog></article></aside>
 <section class="map-area" aria-label="店铺地图"><div id="visitor-map"></div>
 <div class="legend"><i></i>探店记录 <i class="square"></i>仅地址</div>
 <div v-if="tileError" class="tile-error" role="status">底图暂未载入，仍可从列表查看店铺</div>
-<div v-if="choices.length || preview" class="map-card"><button class="dismiss" aria-label="关闭选店卡" @click="choices=[];preview=null">×</button>
+<div v-if="mobile && (choices.length || preview)" class="map-card"><button class="dismiss" aria-label="关闭选店卡" @click="choices=[];preview=null">×</button>
 <template v-if="choices.length"><h3>选择此处的店铺</h3><button v-for="r in choices" class="choice" @click="open(r)"><strong>{{r.name}}</strong><small>{{r.address}}</small></button></template>
 <template v-else><strong>{{preview.name}}</strong><small>{{preview.address}}</small><button class="primary" @click="open(preview)">查看店铺</button></template></div>
 </section></main></div>

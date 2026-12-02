@@ -38,6 +38,7 @@ Vue.createApp({directives:{listCover},setup() {
     (!cuisine.value || r.cuisine===cuisine.value) && (!needle.value ||
       [r.name,r.city,r.address,r.province].some(v=>v?.toLowerCase().includes(needle.value)) || hitDish(r))));
   const filtered=computed(()=>Boolean(needle.value || region.value || city.value || cuisine.value));
+  const overview=()=>({lat:33,lng:110,zoom:innerWidth>=1200?5:4});
   function url() {
     const u=new URL(location.href);
     for(const [key,val] of Object.entries({q:query.value,province:region.value,city:city.value,
@@ -84,6 +85,7 @@ Vue.createApp({directives:{listCover},setup() {
       if(selected.value) map.focus(selected.value);
       else if(ctx?.position) map.restore(ctx.position);
       else if(filtered.value) map.fit(matches.value);
+      else map.restore(overview());
     });
     if(selected.value) panel.value.scrollTop=0;
     else {
@@ -106,6 +108,13 @@ Vue.createApp({directives:{listCover},setup() {
   function precise(r) {return Boolean(r.routeUrl && !r.approximateLocation && r.coordinatePrecision==='shop');}
   function route(r) {return precise(r)?r.routeUrl:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([r.name,r.city,r.address].filter(Boolean).join(' '));}
   const foreign=r=>/香港|澳门|澳門|海外|台湾|臺灣/.test(r.province||'');
+  const photoDialog=ref(null), photo=ref(null), photoFailed=ref(false);
+  async function showDishPhoto(dish) {
+    photo.value=dish;
+    photoFailed.value=false;
+    await nextTick();
+    photoDialog.value?.showModal();
+  }
   function price(dish,row) {
     const amount=FoodMapPrices.format(dish,foreign(row));
     const unit=(dish.priceUnit||'').match(/[/／].+$/)?.[0] || '';
@@ -128,19 +137,19 @@ Vue.createApp({directives:{listCover},setup() {
     if(!ready) return;
     await nextTick();
     map.update(matches.value,'',()=>{
-      if(filtered.value) map.fit(matches.value); else map.restore({lat:34.5,lng:105,zoom:4});
+      if(filtered.value) map.fit(matches.value); else map.restore(overview());
     });
   });
   onMounted(()=>{
     map=createVisitorMap(r=>{
       choices.value=[];
       if(mobile.value) preview.value=r; else open(r);
-    },rows=>{choices.value=rows;preview.value=null;},value=>tileError.value=value);
+    },rows=>{choices.value=rows;preview.value=null;nextTick(()=>{panel.value.scrollTop=0;});},value=>tileError.value=value,()=>query.value);
     media.addEventListener('change',()=>{mobile.value=media.matches;filtersOpen.value=false;nextTick(()=>map.resize());});
     window.addEventListener('popstate',()=>{if(ready) restore();});
     load();
   });
-  return {query,region,city,cuisine,selected,preview,choices,view,mobile,limit,message,failed,tileError,filtered,
+  return {photoDialog,photo,photoFailed,showDishPhoto,query,region,city,cuisine,selected,preview,choices,view,mobile,limit,message,failed,tileError,filtered,
     filtersOpen,draft,panel,matches,regions,cities,draftCities,cuisines,load,open,close,reset,route,precise,hitDish,
     setView,editFilters,applyFilters,foreign,price};
 }}).mount('#visitor');
