@@ -1,59 +1,120 @@
-const {ref, computed, watch, onMounted} = Vue;
+const {ref,computed,nextTick,onMounted,watch} = Vue;
 Vue.createApp({setup() {
-  const stores=ref([]), query=ref(''), region=ref(''), cuisine=ref(''), selected=ref(null);
-  const limit=ref(40), message=ref('正在加载店铺…'), failed=ref(false), tileError=ref(false);
-  let map, pins;
-  const options = field => computed(() => [...new Set(stores.value.map(r=>r[field]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN')));
+  const stores=ref([]), query=ref(''), region=ref(''), city=ref(''), cuisine=ref('');
+  const limit=ref(40), selected=ref(null), preview=ref(null), choices=ref([]), view=ref('list');
+  const message=ref('正在加载店铺…'), failed=ref(false), tileError=ref(false), filtersOpen=ref(false);
+  const draft=ref({}), panel=ref(null);
+  const media=matchMedia('(max-width:767px)'), mobile=ref(media.matches);
+  let map, restoring=false, ready=false;
+  const sorted = values => [...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
+  const regions=computed(()=>sorted(stores.value.map(r=>r.province)));
+  const citiesFor = province => sorted(stores.value.filter(r=>!province || r.province===province).map(r=>r.city));
+  const cuisines=computed(()=>sorted(stores.value.map(r=>r.cuisine)));
+  const needle=computed(()=>query.value.trim().toLowerCase());
+  const hitDish = r => needle.value && r.dishes.find(d=>d.name?.toLowerCase().includes(needle.value))?.name;
   const matches=computed(()=>stores.value.filter(r=>
-    (!region.value || r.province===region.value) && (!cuisine.value || r.cuisine===cuisine.value) &&
-    (!query.value || [r.name,r.province,r.city,r.address,...r.dishes.map(d=>d.name)].join(' ').toLowerCase().includes(query.value.toLowerCase()))
-  ));
-  function point(r) {
-    const {latitude,longitude}=r;
-    return Number.isFinite(latitude) && Number.isFinite(longitude) && Math.abs(latitude)<=90 && Math.abs(longitude)<=180 ? [latitude,longitude] : null;
+    (!region.value || r.province===region.value) && (!city.value || r.city===city.value) &&
+    (!cuisine.value || r.cuisine===cuisine.value) && (!needle.value ||
+      [r.name,r.city,r.address,r.province].some(v=>v?.toLowerCase().includes(needle.value)) || hitDish(r))));
+  const filtered=computed(()=>Boolean(needle.value || region.value || city.value || cuisine.value));
+  function url() {
+    const u=new URL(location.href);
+    for(const [key,val] of Object.entries({q:query.value,province:region.value,city:city.value,
+      cuisine:cuisine.value,view:view.value==='map'?'map':'',store:selected.value?.id})) {
+      if(val) u.searchParams.set(key,val); else u.searchParams.delete(key);
+    }
+    return u;
   }
-  function select(r) {
-    selected.value=r;
-    if(point(r)) map.setView(point(r), r.approximateLocation?11:15);
-    document.querySelector('#visitor aside').scrollTop=0;
+  function context(focus) {
+    return {limit:limit.value,scroll:panel.value.scrollTop,focus,position:map.snapshot()};
   }
-  function reset() {query.value=''; region.value=''; cuisine.value='';}
-  function route(r) {
-    if(r.routeUrl && r.coordinatePrecision!=='building' && !r.approximateLocation) return r.routeUrl;
-    return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([r.name,r.city,r.address].join(' '));
+  function setView(value) {
+    view.value=value; preview.value=null; choices.value=[];
+    history.replaceState(history.state,'',url());
+    nextTick(()=>map.resize());
+  }
+  function open(row) {
+    const switching=Boolean(selected.value);
+    const previous=switching ? history.state?.browse : context(row.id);
+    if(!switching) history.replaceState({browse:previous},'',url());
+    selected.value=row; preview.value=null; choices.value=[]; filtersOpen.value=false;
+    if(switching) history.replaceState({...history.state,browse:previous},'',url());
+    else history.pushState({fromList:true,browse:previous},'',url());
+    nextTick(()=>{panel.value.scrollTop=0;document.querySelector('.back').focus({preventScroll:true});map.resize();map.focus(row);map.update(matches.value,row.id);});
+  }
+  function close() {
+    if(history.state?.fromList) return history.back();
+    selected.value=null;
+    history.replaceState({},'',url());
+    restore();
+  }
+  async function restore() {
+    restoring=true;
+    const p=new URL(location.href).searchParams, ctx=history.state?.browse;
+    query.value=p.get('q')||'';region.value=p.get('province')||'';city.value=p.get('city')||'';
+    cuisine.value=p.get('cuisine')||'';view.value=p.get('view')==='map'?'map':'list';
+    limit.value=ctx?.limit||40;
+    selected.value=stores.value.find(r=>r.id===p.get('store'))||null;
+    if(p.has('store') && !selected.value) history.replaceState({},'',url());
+    preview.value=null;choices.value=[];filtersOpen.value=false;
+    await nextTick();
+    map.resize();map.update(matches.value,selected.value?.id);
+    if(selected.value) {map.focus(selected.value);panel.value.scrollTop=0;}
+    else {
+      if(ctx?.position) map.restore(ctx.position); else if(filtered.value) map.fit(matches.value);
+      panel.value.scrollTop=ctx?.scroll||0;
+      if(ctx?.focus) {
+        const target=mobile.value && view.value==='map' ? document.querySelector('.view-toggle') :
+          document.getElementById('result-'+ctx.focus);
+        target?.focus({preventScroll:true});
+      }
+    }
+    restoring=false;
+  }
+  function reset() {query.value='';region.value='';city.value='';cuisine.value='';filtersOpen.value=false;}
+  function editFilters() {
+    draft.value={province:region.value,city:city.value,cuisine:cuisine.value};filtersOpen.value=!filtersOpen.value;
+  }
+  function applyFilters() {
+    region.value=draft.value.province;city.value=draft.value.city;cuisine.value=draft.value.cuisine;filtersOpen.value=false;
+  }
+  function precise(r) {return Boolean(r.routeUrl && !r.approximateLocation && r.coordinatePrecision==='shop');}
+  function route(r) {return precise(r)?r.routeUrl:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([r.name,r.city,r.address].filter(Boolean).join(' '));}
+  const foreign=r=>/香港|澳门|澳門|海外|台湾|臺灣/.test(r.province||'');
+  function price(dish,row) {
+    const amount=FoodMapPrices.format(dish,foreign(row));
+    const unit=(dish.priceUnit||'').match(/[/／].+$/)?.[0] || '';
+    return amount ? amount+unit : '';
   }
   async function load() {
     failed.value=false; message.value='正在加载店铺…';
     try {
-      const res=await fetch('./api/visitor/stores');
-      if(!res.ok) throw Error(String(res.status));
-      stores.value=(await res.json()).stores;
-      message.value='';
+      const response=await fetch('./api/visitor/stores');
+      if(!response.ok) throw Error(String(response.status));
+      const data=await response.json();
+      if(!Array.isArray(data.stores)) throw Error('invalid stores');
+      stores.value=data.stores;message.value='';await restore();ready=true;
     } catch {failed.value=true;message.value='店铺加载失败，请检查地图服务。';}
   }
-  watch(matches, rows=>{
-    limit.value=40;
-    pins.clearLayers();
-    const bounds=[];
-    for(const row of rows) {
-      const location=point(row);
-      if(!location) continue;
-      const name=document.createElement('span'); name.textContent=row.name;
-      L.circleMarker(location,{radius:7,color:'#fff',weight:2,fillColor:row.addressOnly?'#32736a':'#bb4c28',fillOpacity:1})
-        .bindTooltip(name).on('click',()=>select(row)).addTo(pins);
-      bounds.push(location);
-    }
-    if(bounds.length && (query.value || region.value || cuisine.value)) map.fitBounds(bounds,{padding:[24,24],maxZoom:14});
-    else map.setView([34.5,105],4);
+  watch([query,region,city,cuisine],async ()=>{
+    if(!ready || restoring) return;
+    limit.value=40;preview.value=null;choices.value=[];
+    history.replaceState({},'',url());
+    await nextTick();
+    map.update(matches.value,'',()=>{
+      if(filtered.value) map.fit(matches.value); else map.restore({lat:34.5,lng:105,zoom:4});
+    });
   });
   onMounted(()=>{
-    map=L.map('visitor-map',{zoomControl:false}).setView([34.5,105],4);
-    L.control.zoom({position:'topright'}).addTo(map);
-    L.tileLayer('https://webrd04.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}',{maxZoom:18,attribution:'高德地图'})
-      .on('tileerror',()=>tileError.value=true).on('tileload',()=>tileError.value=false).addTo(map);
-    pins=L.layerGroup().addTo(map);
+    map=createVisitorMap(r=>{
+      choices.value=[];
+      if(mobile.value) preview.value=r; else open(r);
+    },rows=>{choices.value=rows;preview.value=null;},value=>tileError.value=value);
+    media.addEventListener('change',()=>{mobile.value=media.matches;filtersOpen.value=false;nextTick(()=>map.resize());});
+    window.addEventListener('popstate',()=>{if(ready) restore();});
     load();
   });
-  return {query,region,cuisine,selected,limit,message,failed,tileError,matches,regions:options('province'),cuisines:options('cuisine'),load,select,reset,route,
-    price:(dish,row)=>FoodMapPrices.format(dish,/香港|澳门|澳門|海外|台湾|臺灣/.test(row.province||''))};
+  return {query,region,city,cuisine,selected,preview,choices,view,mobile,limit,message,failed,tileError,filtered,
+    filtersOpen,draft,panel,matches,regions,citiesFor,cuisines,load,open,close,reset,route,precise,hitDish,
+    setView,editFilters,applyFilters,foreign,price};
 }}).mount('#visitor');
