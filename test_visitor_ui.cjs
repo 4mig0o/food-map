@@ -15,22 +15,32 @@ async function run() {
   try {
     for(const width of [1440,768,390]) {
       const page=await browser.newPage({viewport:{width,height:width===390?844:900}});
-      const errors=[],api=[];let fail=true, data=stores;
+      const errors=[],api=[];let fail=true, data=stores, responseGate;
       page.on('pageerror',e=>errors.push(e.message));
       await page.route('**/*',async route=>{
         const u=new URL(route.request().url());
         if(u.origin!==base) return route.abort();
         if(u.pathname.startsWith('/api/')) {
           api.push(route.request().method()+' '+u.pathname);
+          if(responseGate) await responseGate;
           return route.fulfill({status:fail?503:200,json:{stores:data}});
         }
         const file=u.pathname==='/'?'index.html':decodeURIComponent(u.pathname.slice(1));
         try {await route.fulfill({path:path.join(/^(assets|analysis-work)\//.test(file)?root:__dirname,file)});}
         catch {await route.fulfill({status:404,body:''});}
       });
-      await page.goto(base);
+      await page.goto(base+'/?q='+encodeURIComponent('爱文生'),{waitUntil:'domcontentloaded'});
+      assert.equal(await page.locator('#find').inputValue(),'爱文生');
       await page.getByText('重新加载').waitFor();fail=false;
+      let release;
+      responseGate=new Promise(resolve=>{release=resolve;});
       await page.getByText('重新加载').click();
+      await page.locator('#find').fill('牛杂面');
+      release();responseGate=null;
+      await page.locator('.results button').filter({hasText:'阿波牛肉'}).waitFor();
+      assert.equal(await page.locator('#find').inputValue(),'牛杂面');
+      assert.equal(new URL(page.url()).searchParams.get('q'),'牛杂面');
+      await page.locator('#find').fill('');
       await page.getByText('找到 '+stores.length+' 家店铺').waitFor();
       if(width===1440) {
         const measurements=await page.evaluate(async ()=>{
@@ -42,13 +52,15 @@ async function run() {
             for(const term of ['牛杂面','','爱文生','','牛杂面']) {
               const started=performance.now(), input=document.querySelector('#find');
               input.value=term;input.dispatchEvent(new Event('input',{bubbles:true}));
-              await Vue.nextTick();await new Promise(requestAnimationFrame);
-              samples.push(Math.round((performance.now()-started)*10)/10);
+              await Vue.nextTick();
+              const resultsMs=performance.now()-started;
+              await new Promise(requestAnimationFrame);
+              samples.push({resultsMs:Math.round(resultsMs),nextFrameMs:Math.round(performance.now()-started)});
             }
           } finally {L.LayerGroup.prototype.clearLayers=clear;}
           return {samples,redraws};
         });
-        console.log('Search-to-next-frame (ms) and marker rebuilds:',measurements);
+        console.log('Search results, next frame (ms) and marker rebuilds:',measurements);
         assert.equal(measurements.redraws,5);
         await page.locator('#find').fill('');
       }

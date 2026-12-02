@@ -16,8 +16,11 @@ const listCover={
   unmounted(el) {coverObserver.unobserve(el);}
 };
 Vue.createApp({directives:{listCover},setup() {
-  const stores=Vue.shallowRef([]), query=ref(''), region=ref(''), city=ref(''), cuisine=ref('');
-  const limit=ref(40), selected=ref(null), preview=ref(null), choices=ref([]), view=ref('list');
+  const initial=new URLSearchParams(location.search);
+  const stores=Vue.shallowRef([]);
+  const query=ref(initial.get('q')||''), region=ref(initial.get('province')||'');
+  const city=ref(initial.get('city')||''), cuisine=ref(initial.get('cuisine')||'');
+  const limit=ref(40), selected=ref(null), preview=ref(null), choices=ref([]), view=ref(initial.get('view')==='map'?'map':'list');
   const message=ref('正在加载店铺…'), failed=ref(false), tileError=ref(false), filtersOpen=ref(false);
   const draft=ref({}), panel=ref(null);
   const media=matchMedia('(max-width:767px)'), mobile=ref(media.matches);
@@ -76,10 +79,14 @@ Vue.createApp({directives:{listCover},setup() {
     if(p.has('store') && !selected.value) history.replaceState({},'',url());
     preview.value=null;choices.value=[];filtersOpen.value=false;
     await nextTick();
-    map.resize();map.update(matches.value,selected.value?.id);
-    if(selected.value) {map.focus(selected.value);panel.value.scrollTop=0;}
+    map.resize();
+    map.update(matches.value,selected.value?.id,()=>{
+      if(selected.value) map.focus(selected.value);
+      else if(ctx?.position) map.restore(ctx.position);
+      else if(filtered.value) map.fit(matches.value);
+    });
+    if(selected.value) panel.value.scrollTop=0;
     else {
-      if(ctx?.position) map.restore(ctx.position); else if(filtered.value) map.fit(matches.value);
       panel.value.scrollTop=ctx?.scroll||0;
       if(ctx?.focus) {
         const target=mobile.value && view.value==='map' ? document.querySelector('.view-toggle') :
@@ -115,9 +122,10 @@ Vue.createApp({directives:{listCover},setup() {
     } catch {failed.value=true;message.value='店铺加载失败，请检查地图服务。';}
   }
   watch([query,region,city,cuisine],async ()=>{
-    if(!ready || restoring) return;
+    if(restoring) return;
     limit.value=40;preview.value=null;choices.value=[];
     history.replaceState({},'',url());
+    if(!ready) return;
     await nextTick();
     map.update(matches.value,'',()=>{
       if(filtered.value) map.fit(matches.value); else map.restore({lat:34.5,lng:105,zoom:4});
