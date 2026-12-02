@@ -1,6 +1,22 @@
 const {ref,computed,nextTick,onMounted,watch} = Vue;
-Vue.createApp({setup() {
-  const stores=ref([]), query=ref(''), region=ref(''), city=ref(''), cuisine=ref('');
+// Native lazy loading may fetch several screens of full-size video covers.
+const coverObserver=new IntersectionObserver(entries=>{
+  for(const {target,isIntersecting} of entries) {
+    if(!isIntersecting) continue;
+    target.src=target.dataset.cover;
+    coverObserver.unobserve(target);
+  }
+},{rootMargin:'100px'});
+const listCover={
+  mounted(el,{value}) {el.dataset.cover=value;coverObserver.observe(el);},
+  updated(el,{value,oldValue}) {
+    if(value===oldValue) return;
+    el.hidden=false;el.removeAttribute('src');el.dataset.cover=value;coverObserver.observe(el);
+  },
+  unmounted(el) {coverObserver.unobserve(el);}
+};
+Vue.createApp({directives:{listCover},setup() {
+  const stores=Vue.shallowRef([]), query=ref(''), region=ref(''), city=ref(''), cuisine=ref('');
   const limit=ref(40), selected=ref(null), preview=ref(null), choices=ref([]), view=ref('list');
   const message=ref('正在加载店铺…'), failed=ref(false), tileError=ref(false), filtersOpen=ref(false);
   const draft=ref({}), panel=ref(null);
@@ -9,6 +25,8 @@ Vue.createApp({setup() {
   const sorted = values => [...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
   const regions=computed(()=>sorted(stores.value.map(r=>r.province)));
   const citiesFor = province => sorted(stores.value.filter(r=>!province || r.province===province).map(r=>r.city));
+  const cities=computed(()=>citiesFor(region.value));
+  const draftCities=computed(()=>citiesFor(draft.value.province));
   const cuisines=computed(()=>sorted(stores.value.map(r=>r.cuisine)));
   const needle=computed(()=>query.value.trim().toLowerCase());
   const hitDish = r => needle.value && r.dishes.find(d=>d.name?.toLowerCase().includes(needle.value))?.name;
@@ -115,6 +133,6 @@ Vue.createApp({setup() {
     load();
   });
   return {query,region,city,cuisine,selected,preview,choices,view,mobile,limit,message,failed,tileError,filtered,
-    filtersOpen,draft,panel,matches,regions,citiesFor,cuisines,load,open,close,reset,route,precise,hitDish,
+    filtersOpen,draft,panel,matches,regions,cities,draftCities,cuisines,load,open,close,reset,route,precise,hitDish,
     setView,editFilters,applyFilters,foreign,price};
 }}).mount('#visitor');

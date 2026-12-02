@@ -55,6 +55,12 @@ async function run() {
       const panel=page.locator('aside'), cards=page.locator('.results button'), search=page.locator('#find');
       assert.equal(await page.locator('.store-pin').evaluateAll(nodes=>nodes.reduce((n,e)=>n+Number(e.dataset.count),0)),
         stores.filter(r=>Number.isFinite(r.latitude)&&Number.isFinite(r.longitude)&&Math.abs(r.latitude)<=90&&Math.abs(r.longitude)<=180).length);
+      const covers=page.locator('.results img');
+      await page.waitForFunction(()=>document.querySelector('.results img[src]')?.complete);
+      const distantCover=covers.last();
+      assert.equal(await distantCover.getAttribute('src'),null);
+      await distantCover.scrollIntoViewIfNeeded();
+      await page.waitForFunction(()=>Array.from(document.querySelectorAll('.results img')).at(-1)?.getAttribute('src'));
       await page.getByText('显示更多店铺').click();
       const card=cards.nth(42), id=await card.getAttribute('id');
       await card.scrollIntoViewIfNeeded();

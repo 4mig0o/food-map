@@ -12,18 +12,18 @@
 <div class="search"><label for="find">找店铺</label><input id="find" v-model="query" type="search" placeholder="店名、菜名、城市或地址">
 <button v-if="mobile" class="filter-toggle" @click="editFilters" :aria-expanded="filtersOpen">{{[region,city,cuisine].filter(Boolean).join(' · ') || '筛选地区与菜系'}}</button>
 <div v-if="!mobile" class="filters"><label>地区<select aria-label="地区" v-model="region" @change="city=''"><option value="">全部地区</option><option v-for="p in regions">{{p}}</option></select></label>
-<label>城市<select aria-label="城市" v-model="city"><option value="">全部城市</option><option v-for="p in citiesFor(region)">{{p}}</option></select></label>
+<label>城市<select aria-label="城市" v-model="city"><option value="">全部城市</option><option v-for="p in cities">{{p}}</option></select></label>
 <label>菜系<select aria-label="菜系" v-model="cuisine"><option value="">全部菜系</option><option v-for="p in cuisines">{{p}}</option></select></label></div>
 <div v-else-if="filtersOpen" class="mobile-filters"><div class="filters">
 <label>地区<select aria-label="地区" v-model="draft.province" @change="draft.city=''"><option value="">全部地区</option><option v-for="p in regions">{{p}}</option></select></label>
-<label>城市<select aria-label="城市" v-model="draft.city"><option value="">全部城市</option><option v-for="p in citiesFor(draft.province)">{{p}}</option></select></label>
+<label>城市<select aria-label="城市" v-model="draft.city"><option value="">全部城市</option><option v-for="p in draftCities">{{p}}</option></select></label>
 <label>菜系<select aria-label="菜系" v-model="draft.cuisine"><option value="">全部菜系</option><option v-for="p in cuisines">{{p}}</option></select></label></div>
 <button @click="reset">清除筛选</button><button class="primary" @click="applyFilters">应用筛选</button></div></div>
 <div class="summary" role="status"><span>{{message || ('找到 '+matches.length+' 家店铺')}}</span>
 <button v-if="failed" @click="load">重新加载</button><button v-else-if="filtered" @click="reset">清除筛选</button></div>
 <p class="empty" v-if="!message && !matches.length">试试其他店名、菜名或地区。</p>
 <ul class="results"><li v-for="r in matches.slice(0,limit)" :key="r.id"><button :id="'result-'+r.id" @click="open(r)">
-<img v-if="r.coverImage" :src="r.coverImage" loading="lazy" alt="" @error="$event.target.hidden=true">
+<img v-if="r.coverImage" v-list-cover="r.coverImage" decoding="async" alt="" @error="$event.target.hidden=true">
 <span><strong>{{r.name}}</strong><small class="meta">{{[r.city,r.addressOnly?'仅地址':r.cuisine].filter(Boolean).join(' · ')}}</small>
 <small v-if="hitDish(r)" class="hit">匹配菜品 · {{hitDish(r)}}</small><small>{{r.address}}</small></span></button></li></ul>
 <button v-if="limit<matches.length" class="more" @click="limit+=40">显示更多店铺</button></section>
