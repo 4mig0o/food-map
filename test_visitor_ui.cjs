@@ -125,7 +125,10 @@ async function run() {
       await page.goto(base+'/?store=obsolete');await page.getByText('找到 3 家店铺').waitFor();
       assert.equal(new URL(page.url()).searchParams.get('store'),null);
       if(width===390) await page.locator('.view-toggle').click();
-      for(let i=0;i<2;i++){await page.locator('.cluster').first().click();if(await page.locator('.choice').first().isVisible()) break;}
+      const cluster=page.locator('.cluster').first();
+      await cluster.locator('.cover-front img').evaluate(img=>img.decode());
+      await cluster.click();
+      assert.equal(await page.locator('.choice:visible').count(),2);
       await page.locator('.choice').filter({hasText:'同点分店'}).click();
       await page.locator('h2').filter({hasText:'同点分店'}).waitFor();
       if(width===390) {

@@ -123,7 +123,7 @@ Vue.createApp({directives:{listCover},setup() {
   async function load() {
     failed.value=false; message.value='正在加载店铺…';
     try {
-      const response=await fetch('./api/visitor/stores');
+      const response=await fetch(document.documentElement.dataset.storesUrl || './api/visitor/stores');
       if(!response.ok) throw Error(String(response.status));
       const data=await response.json();
       if(!Array.isArray(data.stores)) throw Error('invalid stores');

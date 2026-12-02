@@ -53,3 +53,8 @@ blockquote{margin:12px 0;border-left:3px solid #bc6844;padding-left:12px}.map-ar
 .photo-toolbar button{color:white;min-width:48px}
 .photo-content>img{display:block;width:100%;height:auto;max-height:calc(90dvh - 58px);object-fit:contain}
 .photo-content p{padding:16px}
+
+@media(max-width:767px){
+ .cover-stack .cover-front{width:76px}
+ .leaflet-container .cover-stack img{height:42px}
+}

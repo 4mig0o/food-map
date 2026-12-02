@@ -19,7 +19,7 @@ function createVisitorMap(onStore, onGroup, onTileError, searchTerm) {
     renderedRows=rows; renderedId=selectedId; renderedZoom=map.getZoom();
     pins.clearLayers();
     const desktop=matchMedia('(min-width:768px)').matches;
-    const groups = [], buckets = new Map(), spacing = desktop ? 120 : 46;
+    const groups = [], buckets = new Map(), spacing = desktop ? 120 : 88, verticalSpacing = desktop ? 94 : 74;
     for (const row of rows) {
       const coords = visitorPoint(row);
       if (!coords) continue;
@@ -27,7 +27,7 @@ function createVisitorMap(onStore, onGroup, onTileError, searchTerm) {
       let group;
       for (let dx=-1; dx<=1 && !group; dx++) {
         for (let dy=-1; dy<=1 && !group; dy++) {
-          group = buckets.get([x+dx,y+dy].join(','))?.find(g => desktop ? Math.abs(g.anchor.x-p.x)<120 && Math.abs(g.anchor.y-p.y)<94 : g.anchor.distanceTo(p)<spacing);
+          group = buckets.get([x+dx,y+dy].join(','))?.find(g => Math.abs(g.anchor.x-p.x)<spacing && Math.abs(g.anchor.y-p.y)<verticalSpacing);
         }
       }
       if (!group) {
@@ -50,29 +50,25 @@ function createVisitorMap(onStore, onGroup, onTileError, searchTerm) {
         group.rows.find(r=>r.coverImage) || first;
       const label=multiple ? '附近 '+n+' 家店铺' : first.name;
       const title=multiple ? preferred.name+' · '+label : label;
-      let html=multiple?String(n):'';
-      if(desktop) {
-        html=document.createElement('span');html.className='cover-front';
-        if(preferred.coverImage) {
-          const img=document.createElement('img');img.alt='';img.decoding='async';img.loading='lazy';
-          img.onerror=()=>img.remove();img.src=preferred.coverImage;html.append(img);
-        }
-        const caption=document.createElement('span');caption.className='pin-caption';
-        const name=document.createElement('b');name.textContent=preferred.name;caption.append(name);
-        if(multiple) {const count=document.createElement('em');count.textContent=n+'家';caption.append(count);}
-        html.append(caption);
+      const html=document.createElement('span');html.className='cover-front';
+      if(preferred.coverImage) {
+        const img=document.createElement('img');img.alt='';img.decoding='async';img.loading='lazy';
+        img.onerror=()=>img.remove();img.src=preferred.coverImage;html.append(img);
       }
-      const icon=L.divIcon({className:'store-pin '+(multiple?'cluster':first.addressOnly?'address-pin':'single-pin')+(active?' current':'')+(desktop?' cover-stack':''),
-        html,iconSize:desktop?[104,80]:[44,44],iconAnchor:desktop?[52,40]:[22,22]});
-      const marker=L.marker(desktop?group.coords[0]:bounds.getCenter(),{icon,title,alt:title,zIndexOffset:active?1000:0}).addTo(pins);
+      const caption=document.createElement('span');caption.className='pin-caption';
+      const name=document.createElement('b');name.textContent=preferred.name;caption.append(name);
+      if(multiple) {const count=document.createElement('em');count.textContent=n+'家';caption.append(count);}
+      html.append(caption);
+      const icon=L.divIcon({className:'store-pin '+(multiple?'cluster':first.addressOnly?'address-pin':'single-pin')+(active?' current':'')+ ' cover-stack',
+        html,iconSize:desktop?[104,80]:[76,62],iconAnchor:desktop?[52,40]:[38,31]});
+      const marker=L.marker(group.coords[0],{icon,title,alt:title,zIndexOffset:active?1000:0}).addTo(pins);
       marker.getElement().dataset.count = String(n);
       marker.on('click',()=>{
         if (!multiple) onStore(first);
-        else if (desktop) {
+        else {
           onGroup(group.rows);
           map.fitBounds(bounds,{padding:[65,55],maxZoom:18,animate:false});
-        } else if (map.getZoom()>=map.getMaxZoom()) onGroup(group.rows);
-        else map.setView(bounds.getCenter(),Math.min(map.getMaxZoom(), Math.max(map.getZoom()+1,map.getBoundsZoom(bounds,false,[60,60]))));
+        }
       });
     }
   }
