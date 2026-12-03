@@ -58,3 +58,5 @@ blockquote{margin:12px 0;border-left:3px solid #bc6844;padding-left:12px}.map-ar
  .cover-stack .cover-front{width:76px}
  .leaflet-container .cover-stack img{height:42px}
 }
+
+.links{flex-wrap:wrap}.share-fallback textarea{width:100%;min-height:6em;font:inherit}

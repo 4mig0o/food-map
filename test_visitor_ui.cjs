@@ -101,9 +101,48 @@ async function run() {
       assert.ok(await thumb.evaluate(el=>el===document.activeElement));
       assert.ok(Math.abs(scrollBefore-await panel.evaluate(el=>el.scrollTop))<=2);
       const share=page.url();
+      const storeId=new URL(share).searchParams.get('store');
+      const canonical=new URL('https://4mig0o.github.io/food-map/');
+      canonical.searchParams.set('store',storeId);
+      let snapshotRequests=0;
+      await page.route('https://4mig0o.github.io/food-map/stores.json',route=>{
+        snapshotRequests++;
+        return route.fulfill({status:snapshotRequests===1?503:200,json:{stores:[{id:storeId}]}});
+      });
+      const send=page.getByRole('button',{name:'分享这家店',exact:true});
+      await send.click();
+      await page.getByText('暂时无法确认公网链接').waitFor();
+      assert.ok(!(await page.getByLabel('分享文本').inputValue()).includes('http'));
+      await page.evaluate(()=>{
+        Object.defineProperty(navigator,'share',{configurable:true,value:async payload=>{window.shared=payload;}});
+      });
+      await send.click();
+      await page.waitForFunction(()=>!!window.shared);
+      const payload=await page.evaluate(()=>window.shared);
+      assert.equal(payload.url,canonical.href);
+      assert.equal(payload.title,await page.locator('h2').innerText());
+      assert.ok(payload.text.includes(stores.find(r=>r.id===storeId).address));
+      await page.evaluate(()=>{
+        navigator.__defineGetter__('share',()=>async()=>{throw new DOMException('Cancelled','AbortError');});
+      });
+      await send.click();
+      assert.equal(await page.getByLabel('分享文本').count(),0);
+      await page.evaluate(()=>{
+        Object.defineProperty(navigator,'share',{configurable:true,value:undefined});
+        Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.copied=text;}}});
+      });
+      await send.click();
+      await page.getByText('已复制店名、地址和链接').waitFor();
+      assert.equal(await page.evaluate(()=>window.copied),payload.text+'\n'+payload.url);
+      await page.evaluate(()=>{navigator.clipboard.writeText=async()=>{throw Error('Denied');};});
+      await send.click();
+      assert.equal(await page.getByLabel('分享文本').inputValue(),payload.text+'\n'+payload.url);
+      assert.equal(snapshotRequests,2);
+      assert.equal(page.url(),share);
       await page.reload();await page.locator('h2').filter({hasText:'阿波牛肉'}).waitFor();
       assert.equal(page.url(),share);await page.locator('.back').click();await search.waitFor();
       await search.fill('爱文生');await cards.first().click();
+      await send.click();await page.getByText('这家店尚未发布到公网').waitFor();
       assert.match(await page.locator('.dish').filter({hasText:'乳鸽'}).innerText(),/HK\$/);
       await page.locator('.back').click();await search.fill('享悦中餐厅');await cards.first().click();
       await page.getByText('定位到建筑，请按店名确认入口').waitFor();
@@ -124,6 +163,7 @@ async function run() {
       data=[sample,{...sample,id:'same-point',name:'同点分店'}, {...sample,id:'no-point',latitude:null}];
       await page.goto(base+'/?store=obsolete');await page.getByText('找到 3 家店铺').waitFor();
       assert.equal(new URL(page.url()).searchParams.get('store'),null);
+      await page.getByText('这家店的分享链接已失效，可以搜索其他店铺').waitFor();
       if(width===390) await page.locator('.view-toggle').click();
       const cluster=page.locator('.cluster').first();
       await cluster.locator('.cover-front img').evaluate(img=>img.decode());

@@ -22,7 +22,7 @@
 <label>城市<select aria-label="城市" v-model="draft.city"><option value="">全部城市</option><option v-for="p in draftCities">{{p}}</option></select></label>
 <label>菜系<select aria-label="菜系" v-model="draft.cuisine"><option value="">全部菜系</option><option v-for="p in cuisines">{{p}}</option></select></label></div>
 <button @click="reset">清除筛选</button><button class="primary" @click="applyFilters">应用筛选</button></div></div>
-<div class="summary" role="status"><span>{{message || ('找到 '+matches.length+' 家店铺')}}</span>
+<p v-if="missingStore" class="empty" role="status">{{missingStore}}</p><div class="summary" role="status"><span>{{message || ('找到 '+matches.length+' 家店铺')}}</span>
 <button v-if="failed" @click="load">重新加载</button><button v-else-if="filtered" @click="reset">清除筛选</button></div>
 <p class="empty" v-if="!message && !matches.length">试试其他店名、菜名或地区。</p>
 <ul class="results"><li v-for="r in matches.slice(0,limit)" :key="r.id"><button :id="'result-'+r.id" @click="open(r)">
@@ -35,7 +35,10 @@
 <h2>{{selected.name}}</h2><p>{{selected.address}}</p>
 <small v-if="selected.coordinatePrecision==='building'">定位到建筑，请按店名确认入口</small><small v-else-if="selected.approximateLocation">点位为近似位置，请按地址确认</small>
 <div class="links"><a class="primary" :href="route(selected)" target="_blank" rel="noopener">{{precise(selected)?'路线导航':'按地址搜店'}}</a>
-<a v-if="selected.videoUrl" :href="selected.videoUrl" target="_blank" rel="noopener">探店视频 ↗</a></div>
+<a v-if="selected.videoUrl" :href="selected.videoUrl" target="_blank" rel="noopener">探店视频 ↗</a><button :disabled="sharing" @click="shareStore">{{sharing?'正在准备分享…':'分享这家店'}}</button></div>
+<p v-if="shareNote" role="status">{{shareNote}}</p>
+<div v-if="manualText" class="share-fallback"><textarea readonly aria-label="分享文本" :value="manualText" @focus="$event.target.select()"></textarea>
+<button @click="copyShare(manualText)">复制分享内容</button></div>
 <img v-if="selected.coverImage" class="cover" :src="selected.coverImage" alt="" @error="$event.target.hidden=true">
 <p v-if="selected.averagePrice!=null && !foreign(selected)">人均约 ¥{{selected.averagePrice}}</p>
 <section v-if="selected.dishes.length"><h3>视频里的菜</h3><div v-for="(dish,i) in selected.dishes" :key="i" class="dish">
