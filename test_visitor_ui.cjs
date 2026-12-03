@@ -124,7 +124,7 @@ async function run() {
       await page.waitForFunction(()=>!!window.shared);
       const payload=await page.evaluate(()=>window.shared);
       assert.equal(payload.url,canonical.href);
-      assert.equal(payload.title,await page.locator('h2').innerText());
+      assert.equal(payload.title,await page.locator('.details h2').innerText());
       assert.ok(payload.text.includes(stores.find(r=>r.id===storeId).address));
       await page.evaluate(()=>{
         navigator.__defineGetter__('share',()=>async()=>{throw new DOMException('Cancelled','AbortError');});
