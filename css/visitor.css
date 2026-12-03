@@ -79,3 +79,5 @@ aside{background:linear-gradient(155deg,#fff6fb,#f3efff 65%,#ebfbff)}
 .map-card,.legend{box-shadow:var(--shadow);border-top:3px solid #963aea}
 .search:before{content:"";display:block;height:3px;margin-bottom:10px;border-radius:var(--radius);background:var(--spectrum)}
 @media(max-width:420px){.brand{gap:6px}.brand .micro{font-size:8px;letter-spacing:.06em}.header-tools{gap:4px}.header-tools button{padding-inline:7px}}
+
+.links{flex-wrap:wrap}.share-fallback textarea{width:100%;min-height:6em;font:inherit}

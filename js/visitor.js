@@ -39,6 +39,51 @@ Vue.createApp({directives:{listCover},setup() {
       [r.name,r.city,r.address,r.province].some(v=>v?.toLowerCase().includes(needle.value)) || hitDish(r))));
   const filtered=computed(()=>Boolean(needle.value || region.value || city.value || cuisine.value));
   const overview=()=>({lat:33,lng:110,zoom:innerWidth>=1200?5:4});
+  const publicMap='https://4mig0o.github.io/food-map/';
+  const shareNote=ref(''), manualText=ref(''), sharing=ref(false), missingStore=ref('');
+  let publishedRequest, generation=0;
+  watch(selected,()=>{
+    generation++;shareNote.value='';manualText.value='';sharing.value=false;
+  },{flush:'sync'});
+  function publishedIds() {
+    if(!publishedRequest) publishedRequest=fetch(new URL('stores.json',publicMap),{signal:AbortSignal.timeout(10000)})
+      .then(async response=>{
+        if(!response.ok) throw Error('Public snapshot unavailable');
+        return new Set((await response.json()).stores.map(row=>row.id));
+      }).catch(error=>{publishedRequest=null;throw error;});
+    return publishedRequest;
+  }
+  async function copyShare(text, token=generation, prefix='') {
+    try {
+      await navigator.clipboard.writeText(text);
+      if(token===generation) shareNote.value=prefix+(text.includes(publicMap)?'已复制店名、地址和链接':'已复制店铺信息');
+    } catch {
+      if(token===generation) {manualText.value=text;shareNote.value=prefix+'请手动复制下方文字';}
+    }
+  }
+  async function shareStore() {
+    if(sharing.value || !selected.value) return;
+    const row=selected.value, token=generation;
+    const text=[row.name,row.address].filter(Boolean).join('\n');
+    sharing.value=true;shareNote.value='';manualText.value='';
+    try {
+      if(location.origin!==new URL(publicMap).origin) {
+        let reason='';
+        try {if(!(await publishedIds()).has(row.id)) reason='这家店尚未发布到公网';}
+        catch {reason='暂时无法确认公网链接';}
+        if(token!==generation) return;
+        if(reason) {shareNote.value=reason;manualText.value=text;return;}
+      }
+      const link=new URL(publicMap);link.searchParams.set('store',row.id);
+      const full=text+'\n'+link.href;
+      if(typeof navigator.share==='function') {
+        try {await navigator.share({title:row.name,text,url:link.href});}
+        catch(error) {
+          if(token===generation && error.name!=='AbortError') {manualText.value=full;shareNote.value='可复制下方内容分享';}
+        }
+      } else await copyShare(full,token);
+    } finally {if(token===generation) sharing.value=false;}
+  }
   function url() {
     const u=new URL(location.href);
     for(const [key,val] of Object.entries({q:query.value,province:region.value,city:city.value,
@@ -77,7 +122,8 @@ Vue.createApp({directives:{listCover},setup() {
     cuisine.value=p.get('cuisine')||'';view.value=p.get('view')==='map'?'map':'list';
     limit.value=ctx?.limit||40;
     selected.value=stores.value.find(r=>r.id===p.get('store'))||null;
-    if(p.has('store') && !selected.value) history.replaceState({},'',url());
+    missingStore.value=p.has('store') && !selected.value?'这家店的分享链接已失效，可以搜索其他店铺':'';
+    if(missingStore.value) history.replaceState({},'',url());
     preview.value=null;choices.value=[];filtersOpen.value=false;
     await nextTick();
     map.resize();
@@ -149,7 +195,7 @@ Vue.createApp({directives:{listCover},setup() {
     window.addEventListener('popstate',()=>{if(ready) restore();});
     load();
   });
-  return {photoDialog,photo,photoFailed,showDishPhoto,query,region,city,cuisine,selected,preview,choices,view,mobile,limit,message,failed,tileError,filtered,
+  return {shareNote,manualText,shareStore,copyShare,sharing,missingStore,photoDialog,photo,photoFailed,showDishPhoto,query,region,city,cuisine,selected,preview,choices,view,mobile,limit,message,failed,tileError,filtered,
     filtersOpen,draft,panel,matches,regions,cities,draftCities,cuisines,load,open,close,reset,route,precise,hitDish,
     setView,editFilters,applyFilters,foreign,price};
 }}).mount('#visitor');
