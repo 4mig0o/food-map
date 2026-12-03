@@ -30,6 +30,10 @@ async function run() {
         catch {await route.fulfill({status:404,body:''});}
       });
       await page.goto(base+'/?q='+encodeURIComponent('爱文生'),{waitUntil:'domcontentloaded'});
+      await page.getByRole('button',{name:'免责声明'}).click();
+      await page.locator('#notice:popover-open').waitFor();
+      await page.getByRole('button',{name:'关闭说明'}).click();
+      await page.locator('#notice').waitFor({state:'hidden'});
       assert.equal(await page.locator('#find').inputValue(),'爱文生');
       await page.getByText('重新加载').waitFor();fail=false;
       let release;
