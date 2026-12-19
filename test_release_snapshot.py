@@ -3,11 +3,19 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from build_visitor_site import ROOT, audit, check, asset_path, same_readings
+from build_visitor_site import ROOT, audit, check, asset_path, same_readings, export_coordinates, encode
 from release_snapshot import preview_root, public_proof, verify
 
 
 class ReleaseTest(unittest.TestCase):
+    def test_cross_platform_projection_keeps_one_release_snapshot(self):
+        local = {"longitude": 101.80982366966741, "latitude": None, "price": 71.7}
+        runner = dict(local, longitude=101.8098236696674)
+        self.assertEqual(encode(export_coordinates(local)), encode(export_coordinates(runner)))
+        self.assertEqual(local["longitude"], 101.80982366966741)
+        self.assertEqual(export_coordinates(local)["price"], 71.7)
+        self.assertNotEqual(export_coordinates(local), export_coordinates(dict(local, longitude=101.8098237)))
+
     def test_paths(self):
         for bad in ("../foo.jpg", "assets/images/../data.jpg", "assets/images/b.json",
                     "assets/images/a\\x.jpg", "assets/images/http:x.jpg"):

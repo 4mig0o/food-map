@@ -7,7 +7,7 @@ import subprocess
 from pathlib import Path
 
 from PIL import Image
-from server import visitor_stores
+from server import visitor_stores as server_stores
 
 ROOT = Path(__file__).resolve().parent
 PAGE_FILES = (
@@ -16,6 +16,20 @@ PAGE_FILES = (
     "vendor/leaflet.css", "assets/images/sample-shaokao.svg",
 )
 READINGS = "data/store-overall-review-readings.json"
+
+
+def export_coordinates(store):
+    # Map projection math can differ by one ULP across platforms. Nine decimal
+    # places preserve sub-millimetre precision without changing the source row.
+    row = dict(store)
+    for key in ("latitude", "longitude"):
+        if type(row.get(key)) is float:
+            row[key] = round(row[key], 9)
+    return row
+
+
+def visitor_stores(root):
+    return [export_coordinates(row) for row in server_stores(root)]
 
 
 def encode(obj):
