@@ -32,14 +32,9 @@ async function main() {
   const base = process.env.FOOD_MAP_TEST_URL || "http://127.0.0.1:4174";
   // Serve one copy of the real report to both viewports; this suite checks
   // the review UI, while the server's full report scan is tested separately.
-  const report = await fs.readFile(path.join(__dirname, "data", "dish-backfill-report.json"), "utf8")
-    .then(JSON.parse)
-    .catch(async error => {
-      if (error.code !== "ENOENT") throw error;
-      const response = await fetch(base + "/api/dishes/backfill", { signal: AbortSignal.timeout(120000) });
-      assert.ok(response.ok, "读取核对列表失败");
-      return response.json();
-    });
+  const response = await fetch(base + '/api/dishes/backfill', { signal: AbortSignal.timeout(120000) });
+  assert.ok(response.ok, '读取当前服务核对清单失败');
+  const report = await response.json();
   const fixtureIds = new Set([
     "BV1ww4m1i7rw", "BV1GT411K746", "BV14XtredEze", "BV1nCULYzEcr",
     "BV1JW4y1T7cu", "BV18N411K7iF", "BV1694y1e7sD",
@@ -51,6 +46,9 @@ async function main() {
   const restaurant = restaurants.find(item => item.id === "video-BV1ww4m1i7rw");
   assert.ok(restaurant);
   restaurant.dishes = [];
+  // This case needs an unpublished, pictureless candidate regardless of local edits.
+  const country=restaurants.find(r=>r.sourceVideoId==="BV1GT411K746");
+  country.dishes=country.dishes.filter(d=>d.name!=="失传的油泡猪肚尖");
   const browser = await chromium.launch({ headless: true, executablePath: process.env.FOOD_MAP_BROWSER || "C:/Program Files/Google/Chrome/Application/chrome.exe" });
   const output = path.join(__dirname, "work", "review-ui-regression");
   await fs.mkdir(output, { recursive: true });
@@ -308,7 +306,7 @@ async function main() {
       await countryRow.getByRole("button", { name: /核对候选|核对菜品|查看旧候选|^菜品$|^查看菜品$/ }).click();
       const countryForm = page.locator(".dish-review-form");
       await countryForm.waitFor();
-      const noImageRows = countryForm.locator(".review-dish-row").filter({ has: page.locator(".review-image-options:not(:has(img))") });
+      const noImageRows = countryForm.locator(".review-dish-row").filter({ has: page.locator(".review-check", {hasText:"核实后加入"}) }).filter({ has: page.locator(".review-image-options:not(:has(img))") });
       const noImageCount = await noImageRows.count();
       assert.ok(noImageCount > 0);
       for (let index = 0; index < noImageCount; index++) {

@@ -50,7 +50,9 @@
 <button v-if="dish.image" class="dish-thumb" :aria-label="'放大查看'+dish.name" aria-haspopup="dialog" @click="showDishPhoto(dish)">
 <img :src="dish.image" alt="" loading="lazy" @error="$event.target.parentElement.hidden=true"><span aria-hidden="true">⤢</span></button>
 <div><strong>{{dish.name}}{{dish.variant?'（'+dish.variant+'）':''}}</strong><small>{{price(dish,selected)}} {{dish.priceBasis==='video-converted'?'视频标注人民币价':''}}</small>{{dish.description}}</div></div></section>
-<section v-if="selected.quotes.length"><h3>博主店铺总体评价</h3><blockquote v-for="(q,i) in selected.quotes" :key="i">{{q}}</blockquote></section>
+<section v-if="selected.quotes.length"><h3>博主店铺总体评价</h3><blockquote v-for="(q,i) in selected.quotes" :key="i">{{q}}
+<small v-if="selected.quoteMeta?.[i]" class="meta">{{quoteLabel(selected.quoteMeta[i])}}
+<a v-if="selected.videoUrl" :href="selected.videoUrl+(selected.videoUrl.includes('?')?'&':'?')+'t='+Math.floor(selected.quoteMeta[i].startTime)" target="_blank" rel="noopener">观看这一段</a></small></blockquote></section>
 <dialog ref="photoDialog" class="photo-dialog" aria-labelledby="photo-name" @click.self="photoDialog.close()" @close="photo=null">
 <div v-if="photo" class="photo-content"><div class="photo-toolbar"><strong id="photo-name">{{photo.name}}</strong><button autofocus @click="photoDialog.close()">关闭</button></div>
 <p v-if="photoFailed" role="status">图片暂时无法加载</p><img v-else :src="photo.image" :alt="photo.name" @error="photoFailed=true"></div>

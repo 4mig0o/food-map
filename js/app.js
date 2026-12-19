@@ -172,7 +172,8 @@ createApp({
     }
     const selectedReviewSentences = computed(() => (selectedOverallReview.value?.segments || []).flatMap(segment => segment.sentences || []));
     const selectedReviewSentenceCount = computed(() => selectedReviewSentences.value.length);
-    const selectedReviewParagraph = computed(() => reviewParagraph(selectedReviewSentences.value));
+    const selectedReviewParagraph = computed(() => (selectedOverallReview.value?.segments || [])
+      .map(segment => segment.displayText || reviewParagraph(segment.sentences)).join('\n\n'));
     // 未核验的店给一段机器识别的草稿，明确标注待核验，不冒充博主原话。
     const selectedReviewDraft = computed(() => {
       if (selectedOverallReview.value) return null;
@@ -284,10 +285,6 @@ createApp({
       const lo = Math.min(...starts) - pad, hi = Math.max(...ends) + pad;
       return lines.filter(line => Number(line.endTime) >= lo && Number(line.startTime) <= hi);
     }
-    function overallReviewMethodLabel(review) {
-      return review?.verification?.method === 'text-transcript' ? '据字幕核对（未听辨）' : '已听辨核验';
-    }
-
     function confirmOverallReviewRanges() {
       const form = overallReviewForm.value;
       if (!form || form.saving || form.saved) return;
@@ -441,7 +438,7 @@ createApp({
     let pointerCache = new Map();
     let pinchDistance = 0;
     let hasFittedInitialView = false;
-    const APP_VERSION = "food-map-analysis-20261201-61";
+    const APP_VERSION = "food-map-analysis-20261218-62";
     const DATA_VERSION = APP_VERSION;
 
     const mapRestaurants = computed(() => showCandidates.value ? [...restaurants.value, ...candidateRestaurants.value] : restaurants.value);
@@ -1275,10 +1272,10 @@ createApp({
 
     function onPriceStatusChange(dish) {
       if (dish.priceStatus !== "conflict") dish.priceConflict = false;
-      if (dish.priceStatus === "known" && dish.priceSuggestion?.priceStatus === "known" && (dish.price === null || dish.price === "")) {
+      if (!dish.initial && dish.priceStatus === "known" && dish.priceSuggestion?.priceStatus === "known" && (dish.price === null || dish.price === "")) {
         for (const field of ["price", "priceCurrency", "priceEvidence", "priceTime", "priceBasis"]) dish[field] = dish.priceSuggestion[field];
       }
-      if (dish.priceStatus === "known" && (dish.price === null || dish.price === "")) {
+      if (!dish.initial && dish.priceStatus === "known" && (dish.price === null || dish.price === "")) {
         const quotes = (dish.priceObservations || []).filter(q => Number.isFinite(Number(q.price)) && q.evidence && Number.isFinite(Number(q.time)) && !q.verification);
         if (new Set(quotes.map(q=>Number(q.price))).size === 1 && quotes.length) {
           dish.price=Number(quotes[0].price);dish.priceEvidence=quotes[0].evidence;dish.priceTime=Number(quotes[0].time);
@@ -1446,10 +1443,22 @@ createApp({
         // 自动截图的画面还没人确认过（可能截到店招），不预选，只提示。
         return {...row, recommended: Boolean(picked?.publishable) && !picked?.publishNeedsReview};
       }));
-      const legacyKeys = new Set(legacyRows.map((item) => reviewDishKey(item)));
-      const overlappingCandidates = candidateRows.filter((item) => legacyKeys.has(reviewDishKey(item)));
-      const candidates = candidateRows.filter((item) => !legacyKeys.has(reviewDishKey(item)));
-      const mergedDishes = mergeReviewRows([...legacyRows, ...overlappingCandidates]);
+      // Suggestions are separate from the stored row, including when the name matches.
+      const mergedDishes = legacyRows.map((dish, index) => {
+        const source = restaurant.dishes[index];
+        const attached = [...(source.images || [])];
+        const suggestions = candidateRows.filter(c => reviewDishKey(c) === reviewDishKey(dish) &&
+          (!dish.priceCurrency || !c.priceCurrency || dish.priceCurrency === c.priceCurrency));
+        const options = [...new Set([source.image, ...attached, ...dish.images, ...suggestions.flatMap(c=>c.images)].filter(Boolean))];
+        const saved = {...dish, index, digest:row.dishHashes?.[index], attached, suggestions,
+          image:source.image || "", images:options.slice(0,6), allImages:options,
+          hasMoreImageChoices:options.length>6, removed:false, priceCurrency:source.priceCurrency || "",
+          imageCandidates:suggestions.flatMap(c=>c.imageCandidates || []),
+          imageTimes:result.frameTimes || {}};
+        saved.initial = JSON.stringify(dishValues(saved));
+        return saved;
+      });
+      const candidates = candidateRows.filter(c=>!mergedDishes.some(d=>d.suggestions.includes(c)));
       dishReviewForm.value = {
         restaurant, expectedVersion: row.restaurantVersion, expectedReviewRevision: row.reviewProgress?.revision ?? null, candidates, dishes: mergedDishes,
         analysisRevision: result.analysisRevision || "", videoDuration: result.media?.duration || null,
@@ -1496,22 +1505,72 @@ createApp({
         error.focus({ preventScroll: true });
       });
     }
+    const priceKeys = ["price","priceStatus","priceReviewConfirmed","priceCurrency","priceBasis","priceObservations",
+      "priceCurrencyEvidence","priceUnit","quantity","quantityUnit","priceTime","priceEvidence"];
+    function dishValues(row) {
+      const value = {};
+      for(const k of ["name","evidence","sourceTime","imageTime","image","description","variant",...priceKeys]) value[k]=row[k]??null;
+      if(row.attached) value.images=row.attached;
+      if(value.priceStatus!=="known") value.price=null;
+      if(!value.priceBasis) value.priceBasis="manual";
+      return value;
+    }
+    function diffDish(d) {
+      const values=dishValues(d);
+      if(!d.initial) return values;
+      const old=JSON.parse(d.initial);
+      const changed=Object.keys(values).filter(k=>JSON.stringify(old[k])!==JSON.stringify(values[k]));
+      if(changed.some(k=>priceKeys.includes(k))) changed.push(...priceKeys);
+      return Object.fromEntries(changed.map(k=>[k,values[k]]));
+    }
+    function reviewChanges(form) {
+      const edits=[], rows=[], dishes=[];
+      let removed=0,modified=0,retained=0;
+      for(const d of form.dishes) {
+        if(!d.initial) continue;
+        const ref={index:d.index,digest:d.digest};
+        if(d.removed) { edits.push({...ref,remove:true}); removed++; continue; }
+        const patch=diffDish(d);
+        if(!Object.keys(patch).length){retained++;continue;}
+        edits.push({...ref,item:dishes.length});
+        modified++; rows.push(d);dishes.push(patch);
+      }
+      for(const d of [...form.dishes,...form.candidates]){
+        if(!d.initial && d.selected){rows.push(d);dishes.push(dishValues(d));}
+      }
+      return {edits,rows,dishes,modified,retained,removed,added:rows.length-modified};
+    }
+    function changeLabel(form){
+      const c=reviewChanges(form);
+      return '新增 '+c.added+' · 修改 '+c.modified+' · 移除 '+c.removed+' · 保留 '+c.retained;
+    }
+    function toggleRemoval(d) {
+      if(d.removed || window.confirm('移除「'+d.name+'」？保存后将从本店记录中移除，保存前可撤销。')) d.removed=!d.removed;
+    }
+    function adoptPrice(d,c) {
+      if(c.staleAnalysis || c.priceStatus!=="known" || !c.priceCurrency || !c.priceEvidence) return;
+      for(const k of priceKeys) d[k]=JSON.parse(JSON.stringify(c[k]??null));
+      d.priceReviewConfirmed=false;
+    }
     async function saveReviewedDishes(completeAfter = false) {
       const form = dishReviewForm.value;
       if (!form || saving.value) return;
       const all = [...form.dishes, ...form.candidates];
       all.forEach(d => d.uiErrors = {});
-      const selectedDishes = form.noEvidence ? [] : all.filter(d => d.selected);
+      const {edits,rows:selectedDishes,dishes,retained}=reviewChanges(form);
       form.saveMessage = ''; form.saveError = false;
-      if (!form.noEvidence && !selectedDishes.length) {
-        form.saveError = true; form.saveMessage = '没有勾选菜品。请勾选“核实后加入”再保存；只修改价格不会自动确认菜品。'; return;
+      if(form.noEvidence && (retained || selectedDishes.length)) {
+        form.saveError=true;form.saveMessage='请先逐项移除旧记录并取消新增选择，或取消“暂无足够证据”。';return;
+      }
+      if (!form.noEvidence && !selectedDishes.length && !retained) {
+        form.saveError=true;form.saveMessage='没有勾选菜品。请勾选要加入的菜，或确认暂无足够证据。';return;
       }
       for (const d of selectedDishes) {
         if (!d.name?.trim()) d.uiErrors.name='请填写完整菜名';
         if (!d.evidence?.trim()) d.uiErrors.evidence='请填写视频证据原文';
         if (!d.image) d.uiErrors.image='请选择同视频的菜品特写';
         if (d.priceStatus === 'known') {
-          if (!PRICE_CURRENCIES.includes(d.priceCurrency)) d.uiErrors.priceCurrency='请选择人民币、港币、泰铢、澳门币、韩元或其他';
+          if ((!d.initial || Object.keys(diffDish(d)).some(k=>priceKeys.includes(k))) && !PRICE_CURRENCIES.includes(d.priceCurrency)) d.uiErrors.priceCurrency='请选择人民币、港币、泰铢、澳门币、韩元或其他';
           if (d.price === '' || d.price === null || !Number.isFinite(Number(d.price)) || Number(d.price)<0) d.uiErrors.price='请填写非负金额';
           if (!d.priceEvidence?.trim()) d.uiErrors.priceEvidence='请填写或采用原视频报价证据';
         }
@@ -1520,15 +1579,8 @@ createApp({
       saving.value = true; form.saveMessage = '正在保存核验结果…';
       let savedMessage = '';
       try {
-        const dishes = selectedDishes.map(item => ({
-          name:item.name, price:item.priceStatus==='known'?item.price:null,
-          priceStatus:item.priceStatus||'unknown',priceReviewConfirmed:item.priceStatus==='not_mentioned'&&item.priceReviewConfirmed===true,
-          priceCurrency:item.priceCurrency||null,priceBasis:item.priceBasis||'manual',priceObservations:item.priceObservations||[],priceCurrencyEvidence:item.priceCurrencyEvidence||[],
-          priceUnit:item.priceUnit||'',quantity:item.quantity??null,quantityUnit:item.quantityUnit||'',priceTime:item.priceTime??null,priceEvidence:item.priceEvidence||'',
-          evidence:item.evidence,sourceTime:item.sourceTime,imageTime:item.imageTime??null,image:item.image,description:item.description,variant:item.variant
-        }));
-        if (completeAfter === true) await requireCurrentWriter();
-        const response = await fetch(`/api/restaurants/${encodeURIComponent(form.restaurant.sourceVideoId)}/dishes`, {method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({expectedVersion:form.expectedVersion,expectedReviewRevision:form.expectedReviewRevision,dishes,completeReview:completeAfter===true,priceContractVersion:1})});
+        await requireCurrentWriter();
+        const response = await fetch(`/api/restaurants/${encodeURIComponent(form.restaurant.sourceVideoId)}/dishes`, {method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({expectedVersion:form.expectedVersion,expectedReviewRevision:form.expectedReviewRevision,edits,dishes,noEvidence:form.noEvidence,completeReview:completeAfter===true,priceContractVersion:1})});
         let result;
         try { result=await response.json(); } catch { throw new Error(`保存未获有效响应（HTTP ${response.status}），请检查服务；表单修改已保留。`); }
         if (!response.ok) {
@@ -1536,7 +1588,8 @@ createApp({
           focusReviewError(form);throw new Error([result.error||`保存失败（HTTP ${response.status}）`,...Object.entries(result.fields||{}).map(([key,v])=>{const m=key.match(/^dishes\[(\d+)\]/);return (m?selectedDishes[Number(m[1])]?.name+'：':'')+v;})].join('；'));
         }
         form.expectedVersion = result.version; form.saveError=false;
-        const saved=`已保存 ${result.dishes} 道核验菜品${completeAfter===true?'，已完成整店核对':''}。`;
+        form.saved=true;
+        const saved=result.unchanged && completeAfter!==true ? "未改动菜品，已保留原记录。" : `已保存 ${result.dishes} 道菜品${completeAfter===true?'，已完成整店核对':''}。`;
         form.saveMessage=saved; actionMessage.value=saved;
         let refreshFailed=false;
         try { await Promise.all([loadData(),refreshDishBackfill()]); } catch {refreshFailed=true;}
@@ -2004,7 +2057,7 @@ createApp({
       pendingBackfillRows, completedBackfillRows, visibleBackfillRows,
       askCompleteAllReviews, cancelCompleteAllReviews, confirmCompleteAllReviews,
       whisperModelPath, saveWhisperModelPath, downloadWhisperBase, openDishBackfill, openDishBackfillForSelected, startDishBackfill, cancelAnalysisJob, resumeAnalysisJob,
-      analyzeBackfillStore, openDishReview, addManualDish, saveReviewedDishes, generateReviewFrames, dishStatusLabel, overallReviewRowLabel, markDraftField,
+      analyzeBackfillStore, openDishReview, addManualDish, saveReviewedDishes, changeLabel, toggleRemoval, adoptPrice, generateReviewFrames, dishStatusLabel, overallReviewRowLabel, markDraftField,
       provinces, cuisines, canUseUpdateApi, filteredRestaurants, resetFilters, directRouteUrl, amapSearchUrl, zoomToSelected, copyAddress,
       openImage, closeLightbox, zoomImage, lightboxWheel, lightboxPointerDown, useAnalysisDishes, chooseStoreCandidate, chooseLocationCandidate,
       dishEvidenceLabel, chooseReviewImage, showMoreReviewImages, onPriceStatusChange, reviewImageLabel,

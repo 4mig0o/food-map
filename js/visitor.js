@@ -26,15 +26,17 @@ Vue.createApp({directives:{listCover},setup() {
   const media=matchMedia('(max-width:767px)'), mobile=ref(media.matches);
   let map, restoring=false, ready=false;
   const sorted = values => [...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
-  const regions=computed(()=>sorted(stores.value.map(r=>r.province)));
-  const citiesFor = province => sorted(stores.value.filter(r=>!province || r.province===province).map(r=>r.city));
+  const regionKey = value => (value || '').replace(/^(北京|上海|天津|重庆)市$/, '$1').replace(/^(.{2,})省$/, '$1');
+  const regions=computed(()=>sorted(stores.value.map(r=>regionKey(r.province))));
+  const cityKey = value => (value || '').replace(/^(.{2,})市$/, '$1');
+  const citiesFor = province => sorted(stores.value.filter(r=>!province || regionKey(r.province)===regionKey(province)).map(r=>cityKey(r.city)));
   const cities=computed(()=>citiesFor(region.value));
   const draftCities=computed(()=>citiesFor(draft.value.province));
   const cuisines=computed(()=>sorted(stores.value.map(r=>r.cuisine)));
   const needle=computed(()=>query.value.trim().toLowerCase());
   const hitDish = r => needle.value && r.dishes.find(d=>d.name?.toLowerCase().includes(needle.value))?.name;
   const matches=computed(()=>stores.value.filter(r=>
-    (!region.value || r.province===region.value) && (!city.value || r.city===city.value) &&
+    (!region.value || regionKey(r.province)===region.value) && (!city.value || cityKey(r.city)===cityKey(city.value)) &&
     (!cuisine.value || r.cuisine===cuisine.value) && (!needle.value ||
       [r.name,r.city,r.address,r.province].some(v=>v?.toLowerCase().includes(needle.value)) || hitDish(r))));
   const filtered=computed(()=>Boolean(needle.value || region.value || city.value || cuisine.value));
@@ -118,7 +120,7 @@ Vue.createApp({directives:{listCover},setup() {
   async function restore() {
     restoring=true;
     const p=new URL(location.href).searchParams, ctx=history.state?.browse;
-    query.value=p.get('q')||'';region.value=p.get('province')||'';city.value=p.get('city')||'';
+    query.value=p.get('q')||'';region.value=regionKey(p.get('province'));city.value=cityKey(p.get('city'));
     cuisine.value=p.get('cuisine')||'';view.value=p.get('view')==='map'?'map':'list';
     limit.value=ctx?.limit||40;
     selected.value=stores.value.find(r=>r.id===p.get('store'))||null;
@@ -150,6 +152,10 @@ Vue.createApp({directives:{listCover},setup() {
   }
   function applyFilters() {
     region.value=draft.value.province;city.value=draft.value.city;cuisine.value=draft.value.cuisine;filtersOpen.value=false;
+  }
+  function quoteLabel(meta) {
+    const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+    return (meta.method==='original-media'?'原片核对':'文字转录')+' · '+stamp(meta.startTime)+'–'+stamp(meta.endTime);
   }
   function precise(r) {return Boolean(r.routeUrl && !r.approximateLocation && r.coordinatePrecision==='shop');}
   function route(r) {return precise(r)?r.routeUrl:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([r.name,r.city,r.address].filter(Boolean).join(' '));}
@@ -196,6 +202,6 @@ Vue.createApp({directives:{listCover},setup() {
     load();
   });
   return {shareNote,manualText,shareStore,copyShare,sharing,missingStore,photoDialog,photo,photoFailed,showDishPhoto,query,region,city,cuisine,selected,preview,choices,view,mobile,limit,message,failed,tileError,filtered,
-    filtersOpen,draft,panel,matches,regions,cities,draftCities,cuisines,load,open,close,reset,route,precise,hitDish,
+    filtersOpen,draft,panel,matches,regions,cities,draftCities,cuisines,load,open,close,reset,route,precise,quoteLabel,hitDish,
     setView,editFilters,applyFilters,foreign,price};
 }}).mount('#visitor');

@@ -1,0 +1,1 @@
+.sheet-head,.member{display:flex;align-items:center;padding:16rpx 24rpx;gap:18rpx}.sheet-head{justify-content:space-between;border-top:1px solid #d9cbbb;font-weight:700}.sheet-head button{margin:0}.member{border-bottom:1px solid #eadfce}.member text{color:#735d50;font-size:24rpx}.thumb{width:104rpx;height:66rpx;flex-shrink:0;border-radius:8rpx}

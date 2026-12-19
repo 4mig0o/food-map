@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import json
 import math
 import os
@@ -12,6 +13,7 @@ import threading
 import time
 from contextlib import contextmanager
 from datetime import datetime, timezone
+from functools import lru_cache
 from pathlib import Path
 
 from store_review import summarize
@@ -79,7 +81,7 @@ def load_source(root, *, readonly=False):
         stat = path.stat()
     except OSError:
         return {"schemaVersion": 1, "records": {}}
-    key = (str(path), stat.st_mtime_ns, stat.st_size)
+    key = (str(path), stat.st_mtime_ns, stat.st_size, stat.st_ino)
     with _SOURCE_CACHE_LOCK:
         cached = _SOURCE_CACHE.get("entry")
         if cached and cached[0] == key:
@@ -132,6 +134,21 @@ def interval(value, label, field=None):
     return start, end
 
 
+def file_revision(path):
+    try:
+        info = path.stat()
+        return info.st_mtime_ns, info.st_size, info.st_ino
+    except FileNotFoundError:
+        return None
+
+
+@lru_cache(maxsize=4096)
+def indexed_duration(path, revision):
+    if revision is None:
+        return None
+    return (json.loads(path.read_text(encoding="utf-8-sig")).get("media") or {}).get("duration")
+
+
 def validate_record(root, video_id, body, source=None):
     # source：调用方已经加载好的整份记录。decorate_restaurants 要校验 90 多家店，
     # 不传的话每次校验都会重读并解析 11.9MB 的 store-overall-reviews.json，
@@ -147,7 +164,7 @@ def validate_record(root, video_id, body, source=None):
         duration = None
         for result_path in (Path(root) / "analysis-work" / video_id / "result.json", Path(root) / "analysis-results" / f"{video_id}.json"):
             try:
-                candidate = (json.loads(result_path.read_text(encoding="utf-8-sig")).get("media") or {}).get("duration")
+                candidate = indexed_duration(result_path, file_revision(result_path))
                 if isinstance(candidate, (int, float)) and not isinstance(candidate, bool) and math.isfinite(candidate) and candidate > 0:
                     duration = candidate
                     break
@@ -418,10 +435,50 @@ def save_review(root, video_id, body):
     return get_review(root, video_id)
 
 
+def reading_key(segment):
+    """An edited or retimed quotation must immediately supersede its reading copy."""
+    fields = [(s.get("sourceVideoId"), s["startTime"], s["endTime"], s["text"],
+               s.get("rawText"), s.get("evidenceSource")) for s in segment["sentences"]]
+    material = [segment["startTime"], segment["endTime"], fields]
+    return hashlib.sha256(json.dumps(material, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+
+
+@lru_cache(maxsize=2)
+def _read_readings(path, mtime_ns, size, inode):
+    return json.loads(path.read_text("utf8"))["readings"]
+
+
+def review_readings(root):
+    path = Path(root) / "data/store-overall-review-readings.json"
+    try:
+        stat = path.stat()
+    except FileNotFoundError:
+        return {}
+    return _read_readings(path, stat.st_mtime_ns, stat.st_size, stat.st_ino)
+
+
+def segment_reading(segment, editions):
+    entry = editions.get(reading_key(segment))
+    if entry:
+        return entry["text"]
+    # Only use the current timed text when there is no matching editorial copy.
+    parts = [s["text"].strip() for s in segment["sentences"] if s["text"].strip()]
+    if not parts:
+        return ""
+    text = parts[0]
+    for part in parts[1:]:
+        if (text[-1] not in "，。；！？：、…,.!?;:“‘「（(" and part[0] not in "，。；！？：、…,.!?;:）)」”’"
+                and not text.endswith(("我觉得", "因为", "但是", "一个", "就是", "特别", "非常"))):
+            text += "，"
+        text += part
+    return text if text[-1] in "。！？…!?.」”’）)" else text + "。"
+
+
 def decorate_restaurants(root, rows, *, preserve_legacy=False):
     # readonly：这里只读 source，每条 record 自己 deepcopy 后再改。
     source_doc = load_source(root, readonly=True)
     source = source_doc["records"]
+    editions = review_readings(root)
     output = []
     for raw in rows:
         row = copy.deepcopy(raw)
@@ -430,7 +487,7 @@ def decorate_restaurants(root, rows, *, preserve_legacy=False):
             row["review"] = ""
             output.append(row)
             continue
-        record = copy.deepcopy(source.get(video_id, default_record(root, video_id)))
+        record = copy.deepcopy(source[video_id]) if video_id in source else default_record(root, video_id)
         # Even hand-edited source cannot publish unless it passes the same guard.
         if record.get("status") in {"verified", "no-summary"}:
             try:
@@ -439,6 +496,8 @@ def decorate_restaurants(root, rows, *, preserve_legacy=False):
                 record["status"] = "needs-verification"
         if record.get("status") != "verified":
             record["segments"] = []
+        for segment in record["segments"]:
+            segment["displayText"] = segment_reading(segment, editions.get(video_id, {}))
         row["overallReview"] = {key: record[key] for key in ("version", "status", "segments", "checkedRanges", "verification", "updatedAt") if key in record}
         row["overallReviewStatus"] = record["status"]
         if record.get("status") != "verified":

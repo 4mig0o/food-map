@@ -1,7 +1,7 @@
 {
   "scope": "media-core-compatible",
   "downloadVersion": "cdn-fallback-1",
-  "currentPipelineSha256": "5f3e24ea01a102afc61a2d1341ab63b1975dde5de1bc2d60bf0f283b53fa759c",
+  "currentPipelineSha256": "2d55951dfb737bfa9b8194132903d9e92854b3e45784dcc2fbbfae0f80e4d56b",
   "compatiblePipelineSha256": "5f3fd7195810ef5bb60521fe1c6d81c5389f8ebb775a42efee0662959d763474",
   "reason": "Previously decoded media remain compatible after content, frame, OCR and rule checks. Sampling and extraction semantics are unchanged."
 }

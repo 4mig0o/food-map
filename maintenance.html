@@ -536,11 +536,24 @@
           <summary>语音线索（未生成菜品） · {{ dishReviewForm.speechClues.length }} 条</summary>
           <p v-for="(clue, index) in dishReviewForm.speechClues" :key="index">{{ clue.time }} 秒：{{ clue.text }}</p>
         </details>
-        <label class="review-check no-evidence-check"><input v-model="dishReviewForm.noEvidence" type="checkbox"><span>已核对视频，暂无足够证据</span></label>
+        <label class="review-check no-evidence-check"><input :disabled="dishReviewForm.dishes.some(d=>d.initial && !d.removed)" v-model="dishReviewForm.noEvidence" type="checkbox"><span>已核对视频，暂无足够证据</span></label>
         <button class="add-dish-button" type="button" @click="addManualDish">新增一行菜品</button>
         <article v-for="(dish, index) in dishReviewForm.dishes" :key="`saved-${index}`" class="review-dish-row">
           <p v-if="Object.keys(dish.uiErrors || {}).length" class="update-message error" role="alert" tabindex="-1" data-review-error>{{ dish.name }}：{{ Object.values(dish.uiErrors).join('；') }}</p>
-          <label class="review-check"><input v-model="dish.selected" type="checkbox" :disabled="dishReviewForm.noEvidence"><span>保留并核验此菜</span></label>
+          <button v-if="dish.initial" type="button" @click="toggleRemoval(dish)" :disabled="saving">{{dish.removed?'撤销移除':'移除菜品'}}</button>
+          <strong v-if="dish.removed"> {{dish.name}} · 保存后移除</strong>
+          <template v-else>
+          <small v-if="dish.initial" class="dish-source">{{dish.selected?'已核实 · 默认保留':'待核 · 保留至核实报价或确认未提及'}}</small>
+          <label v-else class="review-check"><input v-model="dish.selected" type="checkbox" :disabled="dishReviewForm.noEvidence"><span>加入这道菜</span></label>
+          <div v-if="dish.attached?.length" class="review-image-options">
+            <button v-for="(url,n) in dish.attached" :key="url" type="button" @click="openImage(url)"><img :src="url" :alt="'已保存附图 '+(n+1)"></button>
+          </div>
+          <template v-for="(c,n) in dish.suggestions" :key="n">
+            <p v-if="c.priceStatus==='known' && c.priceCurrency && c.priceEvidence && (c.price!==dish.price || c.priceCurrency!==dish.priceCurrency)" class="candidate-hint">
+              {{c.staleAnalysis?'旧报价线索':'报价建议'}} {{c.priceCurrency}} {{c.price}}{{c.priceUnit}} · {{c.priceEvidence}}
+              <button v-if="!c.staleAnalysis" type="button" @click="adoptPrice(dish,c)">采用建议</button>
+            </p>
+          </template>
           <p v-if="dish.existingEvidenceWarning" class="candidate-hint image-warning">{{ dish.existingEvidenceWarning }}</p>
           <img v-if="dish.image" :src="dish.image" :alt="dish.name" @click="openImage(dish.image)">
           <small class="dish-source">证据来源：{{ dishEvidenceLabel(dish.evidenceSource) }}<span v-if="dish.observationCount > 1"> · 已合并 {{ dish.observationCount }} 条记录</span></small>
@@ -569,6 +582,7 @@
           <div class="review-image-options"><button v-for="image in dish.images" :key="image" type="button" :class="{ selected: dish.image === image }" @click="chooseReviewImage(dish, image)" :title="reviewImageLabel(dish, image)" :aria-label="reviewImageLabel(dish, image)"><img :src="image" alt="可选证据画面"></button></div>
           <button v-if="dish.hasMoreImageChoices" type="button" @click="showMoreReviewImages(dish)">显示更多截图（最多 12 张）</button>
           <a v-if="dish.sourceTime !== '' && dishReviewForm.videoUrl" :href="`${dishReviewForm.videoUrl}?t=${Math.floor(Number(dish.sourceTime))}`" target="_blank" rel="noopener">打开视频对应时间</a>
+          </template>
         </article>
         <button type="button" @click="useRecommendations">采用建议结果</button>
         <template v-for="tier in ['candidate', 'clue', 'uncertain', 'stale']" :key="tier">
@@ -630,7 +644,7 @@
         <details v-if="dishReviewForm.excludedContext?.length"><summary>已排除内容（{{ dishReviewForm.excludedContext.length }}）</summary><article v-for="(item, i) in dishReviewForm.excludedContext" :key="i"><p>{{ item.time }} 秒 · {{ item.text }} · {{ item.reason }}</p><img v-if="item.image" :src="item.image" alt="已排除的文字证据" style="max-width:100%" @click="openImage(item.image)"><a :href="`${dishReviewForm.videoUrl}?t=${Math.floor(Number(item.time))}`" target="_blank" rel="noopener">查看原视频</a><button type="button" @click="addManualDish()">手动补充菜品</button></article></details>
         </div>
         <div class="review-save-feedback">
-        <p role="status">已勾选 {{ [...dishReviewForm.dishes, ...dishReviewForm.candidates].filter(d => d.selected).length }} 道菜；修改字段不会自动勾选。</p>
+        <p role="status">{{ changeLabel(dishReviewForm) }} · 新候选请勾选后加入</p>
         <p v-if="dishReviewForm.saveMessage" :class="['update-message', {error:dishReviewForm.saveError}]" :role="dishReviewForm.saveError ? 'alert' : 'status'">{{ dishReviewForm.saveMessage }}</p>
         <div class="toolbar-actions">
           <button class="primary-button" type="submit" :disabled="saving || dishReviewForm.saved">{{ saving ? '保存中...' : (dishReviewForm.noEvidence ? '保存暂无足够证据' : '保存已核验菜品') }}</button>

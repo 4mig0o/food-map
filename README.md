@@ -4,7 +4,7 @@
 
 ## 数据快照
 
-截至 2026 年 11 月 30 日，地图展示 435 家店铺，其中 425 家在主图层、10 家在仅地址图层。主图层收录 1,946 条菜品记录。
+2026 年 12 月 19 日发布快照有 435 家店铺，其中 425 家在主图层、10 家仅有地址。主表保存 1,943 条菜品，访客可见 1,931 条。417 段评价来自文字转录。线上版本以已发布的快照为准。
 
 投稿按 BV 号去重，门店按实际分店和地址区分。查证时交叉使用视频画面、公开评论和地图商户资料。已核实的地址保留来源链接，门店或分店仍有疑点的记录留在待核队列。
 
@@ -12,7 +12,9 @@
 
 [打开探店地图](https://4mig0o.github.io/food-map/) · [手机地图视图](https://4mig0o.github.io/food-map/?view=map)
 
-推送到 main 后，GitHub Actions 会从该提交导出访客数据和引用图片并发布到 Pages。可在 Actions 的 Publish visitor map 查看部署状态。在本地运行 `python build_visitor_site.py _visitor_site` 可以生成相同的站点，输出目录需尚未创建。维护操作仍使用本机 Python 服务。
+推送到 main 后，GitHub Actions 在发布前先核对阅读稿、图片、门店数据与小程序导出结果。缺图、未跟踪图片、阅读稿尚未纳入 Git 或与暂存版本不一致 等情况会阻止发布。可在 Actions 的 Publish visitor map 查看部署状态。在本地运行 `python build_visitor_site.py _visitor_site` 可以生成本地静态预览。用 `python release_snapshot.py pages ../pages-check` 演练严格发布检查，输出目录需尚未创建。失败时查看输出目录中的 preflight.json。只纳入确认有权公开的文件。
+
+网页与小程序配套预览请见 [微信说明](wechat/README.md)。维护版按菜品提交变化。已有记录默认保留，取消选择候选不删除已保存菜。旧客户端遇到版本提示时先保留手头编辑，再重新打开页面。维护操作仍使用本机 Python 服务。
 
 ## 快速启动
 
@@ -56,12 +58,12 @@ py -3 -m pip install -r requirements.txt
 
 ```powershell
 $points = Join-Path $env:USERPROFILE 'Documents\FoodMapRecovery'
-$point = python recovery_points.py create $points
+$point = python recovery_points.py create $points --mode full
 python recovery_points.py verify $point
-python recovery_points.py restore $point (Join-Path $env:TEMP ('food-map-restore-' + [guid]::NewGuid()))
+python recovery_points.py restore $point (Join-Path $env:TEMP ('food-map-restore-' + [guid]::NewGuid())) --project
 python recovery_points.py plan $points
 ```
 
-创建成功后即可重新启动地图。ZIP 内的清单记录格式版本、UTC 时间、可用的 Git 提交号，以及每份业务 JSON 的 SHA-256 或缺失状态。范围包括正式门店、确认镜像、菜品核对、总体评价、地址核验及扩充来源。项目代码、媒体图片、模型和分析缓存需另行备份。
+创建成功后即可重新启动地图。ZIP 内的清单记录格式版本、UTC 时间、可用的 Git 提交号，以及每份业务 JSON 的 SHA-256 或缺失状态。范围包括正式门店、确认镜像、菜品核对、总体评价、地址核验及扩充来源。第二版同时保护评价阅读稿、人工确认快照及图片清单。full 包含受保护且可读取的图片。light 为默认模式，仅记录图片摘要。请单独备份项目代码、视频、模型、分析缓存及轻量包所需图片。核对清单中的历史缺图记录。
 
-恢复命令把已验证的 JSON 写到一个新目录，供比对、演练或人工迁移。保留计划列出最近三个恢复点，加上最近十四个有记录的 UTC 日期每天最后一个恢复点；只列出可清理项。历史 data/backups 独立保留。
+恢复命令把校验后的内容写到一个新目录，--project 保留项目目录结构，供比对、演练或人工迁移。保留计划列出最近三个恢复点，加上最近十四个有记录的 UTC 日期每天最后一个恢复点；只列出可清理项。历史 data/backups 独立保留。

@@ -17,7 +17,6 @@ import shutil
 import subprocess
 import time
 import unicodedata
-import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlencode, urljoin, urlparse
 from urllib.request import Request, urlopen
@@ -167,18 +166,6 @@ def importable(name: str) -> bool:
         return False
 
 
-def parse_vtt(path: Path) -> str:
-    lines = []
-    for line in path.read_text(encoding="utf-8", errors="ignore").splitlines():
-        line = line.strip()
-        if not line or "-->" in line or line.upper() == "WEBVTT" or line.isdigit():
-            continue
-        clean = re.sub(r"<[^>]+>", "", line)
-        if not lines or lines[-1] != clean:
-            lines.append(clean)
-    return " ".join(lines)
-
-
 def playinfo(content: str) -> dict:
     start = content.find("window.__playinfo__=")
     if start < 0:
@@ -289,76 +276,6 @@ def _subtitle_request(url: str, video_url: str = ""):
             return requests.get(url, headers=headers, timeout=30)
     request = Request(url, headers=headers)
     return urlopen(request, timeout=30)
-
-
-def _fetch_bilibili_subtitles_legacy(content: str, video_url: str, workdir: Path) -> dict:
-    """Fetch public Bilibili subtitles without persisting Cookie or subtitle URLs."""
-    result = {"status": "unavailable", "source": "", "language": "", "cues": [], "warnings": []}
-    bvid = _video_bvid(content, video_url)
-    cid = resolve_content_id(content, video_url)
-    if not bvid or not cid:
-        result["warnings"].append("页面没有找到 bvid 或 cid，无法读取 B 站字幕")
-        return result
-    try:
-        endpoint = f"https://api.bilibili.com/x/player/v2?bvid={bvid}&cid={cid}"
-        subtitle_list = []
-        for attempt in range(3):
-            response = _subtitle_request(endpoint, video_url)
-            if hasattr(response, "raise_for_status"):
-                response.raise_for_status()
-                payload = response.json()
-            else:
-                with response:
-                    payload = json.loads(response.read().decode("utf-8", errors="replace"))
-            data = payload.get("data", {}) if isinstance(payload, dict) else {}
-            if not isinstance(payload, dict) or payload.get("code", 0) != 0:
-                raise ValueError("字幕接口未返回成功状态")
-            if data.get("bvid") and data["bvid"] != bvid:
-                raise ValueError("字幕响应 BV 号不匹配，已拒绝此轨道")
-            if data.get("cid") and str(data["cid"]) != str(cid):
-                raise ValueError("字幕响应分段编号不匹配，已拒绝此轨道")
-            subtitle_data = data.get("subtitle", {}) if isinstance(data, dict) else {}
-            raw_list = subtitle_data.get("list") or subtitle_data.get("subtitles") or [] if isinstance(subtitle_data, dict) else []
-            subtitle_list = [item for item in raw_list if isinstance(item, dict) and item.get("subtitle_url")] if isinstance(raw_list, list) else []
-            subtitle_list.sort(key=lambda item: (not str(item.get("lan", "")).lower().startswith(("zh", "ai-zh")), str(item.get("lan", ""))))
-            if subtitle_list or attempt == 2:
-                break
-            time.sleep(0.2)
-        if not subtitle_list:
-            result["warnings"].append("B 站没有返回可读取的字幕轨道；将继续识别视频内烧录字幕。")
-            return result
-        selected = subtitle_list[0]
-        subtitle_url = urljoin("https://www.bilibili.com/", str(selected.get("subtitle_url")))
-        subtitle_response = _subtitle_request(subtitle_url, video_url)
-        if hasattr(subtitle_response, "raise_for_status"):
-            subtitle_response.raise_for_status()
-            raw_bytes = getattr(subtitle_response, "content", None)
-            raw = raw_bytes.decode("utf-8", errors="replace") if isinstance(raw_bytes, (bytes, bytearray)) else subtitle_response.text
-        else:
-            with subtitle_response:
-                raw = subtitle_response.read().decode("utf-8", errors="replace")
-        try:
-            subtitle_payload = json.loads(raw)
-            cues = parse_subtitle_payload(subtitle_payload)
-        except json.JSONDecodeError:
-            cues = parse_subtitle_payload(raw)
-        if not cues:
-            result["warnings"].append("B 站字幕轨道为空或格式无法识别")
-            return result
-        result.update({
-            "status": "ok",
-            "source": "bilibili-subtitle",
-            "language": str(selected.get("lan_doc") or selected.get("lan") or "zh"),
-            "sourceVideoId": bvid,
-            "cid": str(cid),
-            "cues": cues,
-        })
-        workdir.mkdir(parents=True, exist_ok=True)
-        (workdir / "subtitle.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    except Exception as exc:
-        result["status"] = "failed"
-        result["warnings"].append(f"B 站字幕读取失败：{exc}")
-    return result
 
 
 def _subtitle_response_json(response):
@@ -656,48 +573,6 @@ def resolve_content_id(content: str, video_url: str = "") -> str:
     return ""
 
 
-def fetch_danmaku(content: str, video_url: str, workdir: Path) -> dict:
-    """读取 B 站公开弹幕；弹幕经常包含菜单名、价格和店名补充信息。"""
-    result = {"status": "not-run", "comments": [], "text": "", "warnings": []}
-    cid = resolve_content_id(content, video_url)
-    if not cid:
-        result["warnings"].append("页面没有找到视频 cid，无法读取弹幕")
-        return result
-    xml_path = workdir / "danmaku.xml"
-    try:
-        if not xml_path.exists():
-            endpoint = f"https://api.bilibili.com/x/v1/dm/list.so?oid={cid}"
-            headers = {"User-Agent": "Mozilla/5.0", "Referer": video_url or "https://www.bilibili.com/"}
-            if requests is not None:
-                # 当前桌面环境的系统代理不可用时，直连 B 站 API；失败后仍返回语音结果。
-                session = requests.Session()
-                session.trust_env = False
-                response = session.get(endpoint, headers=headers, timeout=30)
-                response.raise_for_status()
-                xml_path.write_bytes(response.content)
-            else:
-                request = Request(endpoint, headers=headers)
-                with urlopen(request, timeout=30) as response:
-                    xml_path.write_bytes(response.read())
-        root = ET.parse(xml_path).getroot()
-        comments = []
-        for node in root.findall("d"):
-            text = (node.text or "").strip()
-            if not text:
-                continue
-            parts = (node.get("p") or "").split(",")
-            try:
-                seconds = float(parts[0]) if parts else None
-            except ValueError:
-                seconds = None
-            comments.append({"time": seconds, "text": text})
-        result.update({"status": "ok", "comments": comments, "text": "\n".join(item["text"] for item in comments)})
-    except Exception as exc:
-        result["status"] = "failed"
-        result["warnings"].append(f"弹幕读取失败：{exc}")
-    return result
-
-
 def ffmpeg_path() -> str | None:
     found = shutil.which("ffmpeg")
     if found:
@@ -836,25 +711,31 @@ def file_digest(path: Path, sample: int = 1 << 20) -> str:
     大模型文件全量哈希太慢（whisper 150 MB），首尾取样配合 size 已足以识别替换；
     小文件（规则 .py、config）直接全量。
     """
+    if sample <= 0:
+        raise ValueError("sample must be positive")
     path = Path(path)
     try:
         stat = path.stat()
     except OSError:
         return "missing"
-    key = (str(path), stat.st_size, stat.st_mtime_ns)
-    hit = _DIGEST_CACHE.get(key)
+    sampled = stat.st_size > 2 * sample
+    key = (str(path.absolute()), sample, stat.st_size, stat.st_mtime_ns, stat.st_ino, stat.st_ctime_ns)
+    # Small rules/models can be replaced in-place with a preserved timestamp.
+    hit = _DIGEST_CACHE.get(key) if sampled else None
     if hit:
         return hit
     digest = hashlib.sha256()
     try:
         with path.open("rb") as handle:
-            digest.update(handle.read(sample))
-            if stat.st_size > 2 * sample:
+            digest.update(handle.read(sample if sampled else stat.st_size))
+            if sampled:
                 handle.seek(stat.st_size - sample)
                 digest.update(handle.read(sample))
     except OSError:
         return "unreadable"
     value = "%s:%d" % (digest.hexdigest()[:40], stat.st_size)
+    if not sampled:
+        return value
     if len(_DIGEST_CACHE) > 4096:
         _DIGEST_CACHE.clear()
     _DIGEST_CACHE[key] = value
@@ -2286,9 +2167,11 @@ def reusable_result(result, workdir, fingerprint, digest, cancel_event=None):
     manifest = result.get("media") or {}
     if (not digest or not isinstance(manifest, dict) or manifest.get("sha256") != digest
             or result.get("analysisVersion") != ANALYSIS_VERSION or result.get("analysisFingerprint") != fingerprint
-            or result.get("analysisComplete") is not True or not (result.get("frameCoverage") or {}).get("complete")
-            or not isinstance(ocr, dict) or ocr.get("status") != "ok" or not ocr.get("inputFrames")
-            or ocr.get("inputFrames") != ocr.get("processedFrames") or not isinstance(frames, list) or not frames):
+            or result.get("analysisComplete") is not True or not isinstance(result.get("frameCoverage"), dict)
+            or result["frameCoverage"].get("complete") is not True
+            or not isinstance(ocr, dict) or ocr.get("status") != "ok" or type(ocr.get("inputFrames")) is not int
+            or ocr["inputFrames"] <= 0 or type(ocr.get("processedFrames")) is not int
+            or ocr["inputFrames"] != ocr["processedFrames"] or not isinstance(frames, list) or not frames):
         return False
     candidates = result.get("dishCandidates", [])
     if not isinstance(candidates, list) or any(not isinstance(d, dict) for d in candidates):
@@ -2481,10 +2364,7 @@ def run_media(url: str, page: str, workdir: Path, progress_callback=None, cancel
         "screenshots": [], "frameTimes": {}, "frameCoverage": {}, "ocr": [], "dishCandidates": [], "filteredMentions": [], "warnings": [],
     }
     workdir.mkdir(parents=True, exist_ok=True)
-    def progress(stage, message):
-        check_cancelled(cancel_event)
-        if progress_callback:
-            progress_callback(stage, message)
+    progress = analysis_progress(progress_callback, cancel_event)
 
     ffmpeg = ffmpeg_path()
     streams = media_streams(page, url)
@@ -2493,7 +2373,6 @@ def run_media(url: str, page: str, workdir: Path, progress_callback=None, cancel
     subtitle = fetch_bilibili_subtitles(page, url, workdir)
     result["subtitle"] = subtitle
     result["warnings"].extend(subtitle.get("warnings", []))
-    danmaku = {"status": "disabled", "comments": [], "text": "", "warnings": []}
     audio = workdir / "audio.m4s"
     progress("audio", "正在准备本地音轨")
     if not audio.exists() and not download_url(audio_url, audio, cancel_event, backup_urls=streams.get("audioBackupUrls")):
@@ -2673,8 +2552,7 @@ def run_media(url: str, page: str, workdir: Path, progress_callback=None, cancel
     if scorer.error:
         result["warnings"].append(scorer.error)
     result["ocr"] = ocr
-    result["danmaku"] = {"status": danmaku.get("status"), "count": len(danmaku.get("comments", [])), "text": danmaku.get("text", ""), "warnings": danmaku.get("warnings", [])}
-    result["warnings"].extend(danmaku.get("warnings", []))
+    result["danmaku"] = {"status": "disabled", "count": 0, "text": "", "warnings": []}
     result["warnings"].extend(ocr.get("warnings", []))
     # 字幕是主证据；OCR/Whisper 缺失时仍可完成字幕 + 画面分析。
     result["scanComplete"] = bool(result["frameCoverage"].get("complete") and ocr.get("status") == "ok" and ocr.get("processedFrames") == ocr.get("inputFrames") and ocr.get("processedFrames", 0) > 0)
@@ -2722,11 +2600,16 @@ def read_analysis_result(path):
         return {}
 
 
-def analyze_video(video: dict, root: Path | None = None, progress_callback=None, cancel_event=None) -> dict:
+def analysis_progress(progress_callback, cancel_event):
     def progress(stage, message):
         check_cancelled(cancel_event)
         if progress_callback:
             progress_callback(stage, message)
+    return progress
+
+
+def analyze_video(video: dict, root: Path | None = None, progress_callback=None, cancel_event=None) -> dict:
+    progress = analysis_progress(progress_callback, cancel_event)
 
     root = root or Path.cwd()
     url = video.get("url", "")

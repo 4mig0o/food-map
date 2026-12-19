@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import json
 import math
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 
 
@@ -647,9 +647,14 @@ def main() -> None:
     restaurants, index, _ = build()
     published = {row["sourceVideoId"]: row for row in read_json(ROOT / "data/restaurants.json", [])}
     proposed = {row["sourceVideoId"]: row for row in restaurants}
+    def base_fields(row):
+        return {k: v for k, v in row.items() if k not in {"overallReviewStatus", "overallReview"}}
+
+    changed = {k for k in proposed.keys() & published.keys() if proposed[k] != published[k]}
+    derived = {k for k in changed if base_fields(proposed[k]) == base_fields(published[k])}
     result = {"added": sorted(proposed.keys() - published.keys()),
               "missing": sorted(published.keys() - proposed.keys()),
-              "changed": sorted(k for k in proposed.keys() & published.keys() if proposed[k] != published[k])}
+              "changed": sorted(changed - derived), "displayOnly": sorted(derived)}
     result["addressConflictCount"] = len(index["_meta"]["addressConflicts"])
     result["addressConflicts"] = index["_meta"]["addressConflicts"]
     if args.output_dir:

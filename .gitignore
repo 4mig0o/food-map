@@ -43,3 +43,10 @@ data/store-overall-reviews.lock
 /dish-candidates-all.jpg
 /analysis-results-BV*.json
 data/dish-backfill-report.json
+# Local WeChat developer settings and generated snapshots
+/wechat/project.config.json
+/wechat/project.private.config.json
+/wechat/app/config.js
+/wechat/app/sample/
+/wechat/app/map-covers/
+/_release/

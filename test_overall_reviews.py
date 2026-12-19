@@ -187,6 +187,25 @@ class OverallReviewsTest(unittest.TestCase):
         self.assertEqual(rows[0]['overallReview']['status'], 'verified')
         self.assertEqual(rows[0]['review'], 'Legacy paraphrase')
 
+    def test_reading_edition_requires_current_verified_words_and_times(self):
+        saved = reviews.save_review(self.root, BV, self.body())['record']
+        segment = saved['segments'][0]
+        digest = reviews.reading_key(segment)
+        self.write('data/store-overall-review-readings.json',
+                   {'readings': {BV: {digest: {'text': '已断句的本段原话。'}}}})
+        store = server.visitor_stores(self.root)[0]
+        self.assertEqual(store['quotes'], ['已断句的本段原话。'])
+        self.assertEqual(reviews.get_review(self.root, BV)['record']['segments'][0], segment)
+        self.assertNotEqual(reviews.segment_reading({**segment, 'endTime': segment['endTime']+1},
+                            {digest: {'text': store['quotes'][0]}}), store['quotes'][0])
+        new = self.body(version=saved['version'])
+        new['segments'][0]['sentences'][0]['text'] = '我觉得不错。'
+        reviews.save_review(self.root, BV, new)
+        self.assertIn('我觉得不错。', server.visitor_stores(self.root)[0]['quotes'][0])
+        current = reviews.get_review(self.root, BV)['version']
+        reviews.save_review(self.root, BV, {**self.body('no-summary', version=current), 'segments': []})
+        self.assertEqual(server.visitor_stores(self.root)[0]['quotes'], [])
+
     def test_http_range_and_contract(self):
         class QuietHandler(server.FoodMapHandler):
             def log_message(self, *args):

@@ -1,0 +1,2 @@
+.page .back-link { display: block; width: fit-content; margin: 0 0 22rpx; color: #86381d; }
+.review-quote { line-height: 1.75; white-space: pre-line; }

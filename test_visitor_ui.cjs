@@ -155,6 +155,9 @@ async function run() {
       await page.locator('.empty').waitFor();await page.locator('.summary button').click();
       if(width===390) await page.locator('.filter-toggle').click();
       const province=page.getByLabel('地区',{exact:true}), city=page.getByLabel('城市',{exact:true});
+      await province.selectOption({label:'北京'});
+      assert.equal(await city.locator('option').filter({hasText:/^北京市?$/}).count(),1);
+      assert.equal(await province.locator('option').filter({hasText:/^北京市?$/}).count(),1);
       await province.selectOption({label:'福建'});await city.selectOption({label:'泉州'});
       if(width===390) await page.getByText('应用筛选').click();
       await page.waitForFunction(()=>location.search.includes('city='));

@@ -1,0 +1,16 @@
+<view class="mapPage">
+  <button wx:if="{{error}}" bindtap="load">{{error}}</button>
+  <view wx:elif="{{loading}}" class="hint">正在加载点位…</view>
+  <block wx:else>
+    <map id="shops" class="map" latitude="{{latitude}}" longitude="{{longitude}}" scale="{{scale}}" skew="{{0}}" enable-overlooking="{{false}}" enable-3D="{{false}}" enable-zoom="{{true}}" markers="{{markers}}" bindmarkertap="select" bindlabeltap="select" bindregionchange="region"/>
+    <block wx:if="{{members.length}}">
+      <view class="sheet-head"><text>附近 {{members.length}} 家店铺</text><button size="mini" bindtap="close">收起</button></view>
+      <scroll-view scroll-y class="members">
+        <view class="member" wx:for="{{members}}" wx:key="id" data-id="{{item.id}}" bindtap="open">
+          <image wx:if="{{item.cover}}" class="thumb" src="{{item.cover}}" mode="aspectFill"/>
+          <view><view class="name">{{item.name}}</view><text>{{item.city}}</text></view>
+        </view>
+      </scroll-view>
+    </block>
+  </block>
+</view>

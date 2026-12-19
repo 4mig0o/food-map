@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/find/index",
+    "pages/map/index",
+    "pages/store/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "探店地图",
+    "navigationBarBackgroundColor": "#fffaf2",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#655d54",
+    "selectedColor": "#9d401f",
+    "list": [
+      {
+        "pagePath": "pages/find/index",
+        "text": "找店",
+        "iconPath": "tab-icons/search.png",
+        "selectedIconPath": "tab-icons/search-selected.png"
+      },
+      {
+        "pagePath": "pages/map/index",
+        "text": "地图",
+        "iconPath": "tab-icons/map.png",
+        "selectedIconPath": "tab-icons/map-selected.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}
