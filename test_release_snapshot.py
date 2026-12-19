@@ -3,7 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-from build_visitor_site import ROOT, audit, check, asset_path
+from build_visitor_site import ROOT, audit, check, asset_path, same_readings
 from release_snapshot import preview_root, public_proof, verify
 
 
@@ -33,6 +33,11 @@ class ReleaseTest(unittest.TestCase):
         report.update(untracked=[], changed=["b"])
         with self.assertRaises(ValueError):
             check(report, True)
+
+    def test_reading_newlines_but_no_content_drift(self):
+        self.assertTrue(same_readings(b'{\r\n"x": 1\r\n}', b'{\n"x": 1\n}'))
+        self.assertFalse(same_readings(b'{"x":1}', b'{"x":2}'))
+        self.assertFalse(same_readings(b'{"x":"a\\nb"}', b'{"x":"ab"}'))
 
     def test_readings_must_match_index_for_public_build(self):
         report = dict(missing=[], invalid=[], untracked=[], changed=[], gitChecked=True,

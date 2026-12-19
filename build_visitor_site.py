@@ -59,6 +59,11 @@ def git_index(repo):
     return index
 
 
+def same_readings(local, indexed):
+    # Git for Windows may convert line endings differently on checkout and staging.
+    return local.replace(b"\r\n", b"\n") == indexed.replace(b"\r\n", b"\n")
+
+
 def audit(stores, assets, repo=None):
     if not stores or len({s["id"] for s in stores}) != len(stores):
         raise ValueError("Empty visitor snapshot or duplicate store ID")
@@ -68,10 +73,8 @@ def audit(stores, assets, repo=None):
     # A tracked but unstaged reading copy would render differently on Pages.
     readings_match = False
     if READINGS in index and (ROOT / READINGS).is_file():
-        oid = subprocess.check_output([
-            "git", "-C", str(repo), "hash-object", "--path=" + READINGS, "--stdin"
-        ], input=(ROOT / READINGS).read_bytes()).decode("ascii").strip()
-        readings_match = oid == index[READINGS]
+        indexed = subprocess.check_output(["git", "-C", str(repo), "cat-file", "blob", index[READINGS]])
+        readings_match = same_readings((ROOT / READINGS).read_bytes(), indexed)
     hashes, missing, invalid, untracked, changed = {}, [], [], [], []
     for name in sorted(refs.keys() | legacy):
         path = asset_path(assets, name)
