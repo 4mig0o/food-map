@@ -55,7 +55,9 @@ def offline(out, rows, assets, report, image_root):
     if not project.is_file():
         project = ROOT / "wechat/project.example.json"
     shutil.copyfile(project, app.parent / "project.config.json")
-    shutil.copyfile(ROOT / "wechat/test.cjs", app.parent / "test.cjs")
+    # In-tree builds otherwise inherit the website's ES module mode.
+    for name in ("package.json", "test.cjs"):
+        shutil.copyfile(ROOT / "wechat" / name, app.parent / name)
     (app / "config.js").write_bytes(b"module.exports=" + encode(
         dict(root="", env="", imageRoot=image_root, snapshot=report["snapshot"])))
     (app / "sample").mkdir()
